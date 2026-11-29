@@ -20,6 +20,10 @@ import de.schaetzit.core.stats.GameMode
 import de.schaetzit.app.data.ThemeMode
 import de.schaetzit.app.data.DesignSettings
 import de.schaetzit.app.data.DesignStyle
+import de.schaetzit.app.data.PlaySettings
+import de.schaetzit.app.data.AnimSettings
+import kotlin.test.assertTrue
+import kotlin.test.assertFalse
 import androidx.compose.ui.test.onNodeWithContentDescription
 import de.schaetzit.core.model.GameAction
 import de.schaetzit.core.model.GameConfig
@@ -116,6 +120,74 @@ class UiFlowTest {
             shot("${tag}_3_game")
             vm.endSession()
         }
+    }
+
+
+    /** Plays the first turn wrongly and lets the second player doubt (justified) using the engine directly. */
+    private fun reachCorrectBlocks(vm: AppViewModel) {
+        val session = vm.session.value!!
+        fun st() = session.state.value!!
+        fun act(a: GameAction) = assertTrue(session.perform(a), "rejected $a in ${st().phase}")
+        act(GameAction.DrawCard("h0")); act(GameAction.FlipHolder("h0")); act(GameAction.InsertCard("h0")); act(GameAction.FlipHolder("h0"))
+        act(GameAction.CloseWindow("h0")); act(GameAction.AdvanceCard("h0"))
+        val q = session.engine.question(st())!!
+        val (a, b) = st().pendingItems
+        val first = if (q.before(a, b)) b else a
+        act(GameAction.PlaceBlock("h0", first, 0)); act(GameAction.PlaceBlock("h0", if (first == a) b else a, 1))
+        act(GameAction.ConfirmPlacement("h0"))
+        act(GameAction.Doubt("h1"))
+        assertEquals(Phase.CORRECT_BLOCKS, st().phase)
+    }
+
+    @Test fun autoSortSortsAfterJustifiedDoubt() {
+        val vm = vm()
+        vm.updateSettings { it.copy(passScreen = false, play = PlaySettings(autoSort = true, sortStepMillis = 150)) }
+        rule.mainClock.autoAdvance = false
+        rule.setContent { App(vm) }
+        vm.startLocalGame(GameConfig(listOf(Player("h0", "Anna", 0), Player("h1", "Ben", 3)), firstStarter = 0, seed = 11), GameMode.LOCAL)
+        rule.mainClock.advanceTimeBy(500)
+        reachCorrectBlocks(vm)
+        val session = vm.session.value!!
+        // the doubt drama is shown first; afterwards the blocks sort themselves
+        repeat(60) { rule.mainClock.advanceTimeBy(200) }
+        val s = session.state.value!!
+        assertTrue(session.engine.question(s)!!.isCorrect(s.arrangement), "auto sort must produce the correct row, got ${s.arrangement}")
+        assertEquals(Phase.CORRECT_BLOCKS, s.phase, "closing the window stays the player's action")
+        shot("v3_autosort_done")
+    }
+
+    @Test fun confirmAutoShowsButtonAndManualModeDoesNothing() {
+        val vm = vm()
+        vm.updateSettings { it.copy(passScreen = false, play = PlaySettings(autoSort = true, confirmAuto = true, sortStepMillis = 150)) }
+        rule.mainClock.autoAdvance = false
+        rule.setContent { App(vm) }
+        vm.startLocalGame(GameConfig(listOf(Player("h0", "Anna", 0), Player("h1", "Ben", 3)), firstStarter = 0, seed = 11), GameMode.LOCAL)
+        rule.mainClock.advanceTimeBy(500)
+        reachCorrectBlocks(vm)
+        val session = vm.session.value!!
+        repeat(30) { rule.mainClock.advanceTimeBy(200) }
+        assertFalse(session.engine.question(session.state.value!!)!!.isCorrect(session.state.value!!.arrangement), "nothing happens before confirming")
+        rule.onNodeWithText("Automatisch sortieren").performClick()
+        repeat(30) { rule.mainClock.advanceTimeBy(200) }
+        assertTrue(session.engine.question(session.state.value!!)!!.isCorrect(session.state.value!!.arrangement))
+        // manual mode: switch auto sort off for a new game – the row stays as it is
+        vm.endSession()
+        vm.updateSettings { it.copy(play = PlaySettings(autoSort = false)) }
+        vm.startLocalGame(GameConfig(listOf(Player("h0", "Anna", 0), Player("h1", "Ben", 3)), firstStarter = 0, seed = 11), GameMode.LOCAL)
+        rule.mainClock.advanceTimeBy(500)
+        reachCorrectBlocks(vm)
+        repeat(30) { rule.mainClock.advanceTimeBy(200) }
+        val s2 = vm.session.value!!.state.value!!
+        assertFalse(vm.session.value!!.engine.question(s2)!!.isCorrect(s2.arrangement))
+    }
+
+    @Test fun introCanBeSwitchedOff() {
+        val vm = vm()
+        vm.updateSettings { it.copy(anim = AnimSettings(intro = false)) }
+        rule.mainClock.autoAdvance = false
+        rule.setContent { App(vm) }
+        rule.mainClock.advanceTimeBy(400)
+        assertEquals(Screen.Menu, vm.stack.value.last())
     }
 
     @Test fun roundIsPlayedWithGestures() {

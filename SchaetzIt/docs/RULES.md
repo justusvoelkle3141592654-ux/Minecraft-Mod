@@ -45,3 +45,10 @@ nächsten Begriff einordnet**. Die App folgt der Anleitung: nach dem Zweifel geh
 ## Nicht umgesetzt
 
 - Tiebreak-Karte des Originals: Bei Gleichstand gibt es einen geteilten Sieg.
+
+## Automatische Sortierung (3.0.0) und Spielregeln
+
+Die Komfort-Sortierung greift nur, wenn die Reihenfolge laut Regel bereits für alle sichtbar
+feststeht (nach berechtigtem Zweifel bei offenem Kontrollfenster) oder die Karte schon aufgedeckt
+ist (Auflösung). Schätzungen und das heimliche Neu-Sortieren beim letzten Zweifel bleiben immer
+Entscheidung des Spielers (`SortPlanner.autoSortAllowed`, getestet in `V3Test`).

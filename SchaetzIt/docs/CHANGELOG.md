@@ -1,5 +1,18 @@
 # Changelog
 
+## 3.0.0
+
+- Drei Designwelten (Premium Glas, Bunte Party, Minimal), jeweils hell/dunkel; Personalisierung mit Live-Vorschau (Akzent, Hintergrundfarbe und -gestaltung, Transparenz, Glas, Schatten, Kartenaussehen, Rundungen, Partikel, Helligkeit).
+- Einstellungen in fünf Reitern (Allgemein, Design, Animationen, Spiel, Audio & Haptik).
+- Animationsstufen Reduziert/Normal/Ausführlich/Maximum, Geschwindigkeit, acht einzeln schaltbare Effekte; viele neue Animationen (siehe FEATURES_V3.md).
+- Sortieroptionen: automatische Sortierung (nur regelneutral: nach berechtigtem Zweifel und in der Auflösung), Sortieranimation und -geschwindigkeit, Bestätigung, Einrasten, Hilfslinien, Positionshinweise.
+- 1065 Karten in 16 Kategorien (neu: Fahrzeuge, Weltraum, Bauwerke, Körper & Gesundheit); datenbankweite Duplikatprüfung.
+- KI V3: 11 Persönlichkeiten mit Merkmalen, Gedächtnis für öffentlich aufgedeckte Reihenfolgen, Gegnermodell, Spielstand-Strategie; Vergleich mit V2 in SIMULATION.md.
+- Größeres Spielfeld, kompaktere Leisten.
+- Statistik: Gewinnquote, Gesamtpunkte, persönliche Entwicklung, häufig gespielte Kategorien, animierte Diagramme.
+- Behoben (durch neue Tests gefunden): Sortierplaner bildete Indizes auf die falsche Liste ab.
+- Spielstand-Schema 3 und Online-Protokoll 3 (ältere Spielstände werden verworfen; Server mitaktualisieren).
+
 ## 2.0.0
 
 Grundlage: Audit von 1.0.0 mit 21 Befunden (AUDIT_V1.md); alle Punkte unten beziehen sich darauf.

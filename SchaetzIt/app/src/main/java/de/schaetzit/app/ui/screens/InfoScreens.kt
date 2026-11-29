@@ -161,10 +161,16 @@ fun StatsScreen(vm: AppViewModel) {
                 SectionTitle(tr("Überblick: ${me.name}", "Overview: ${me.name}"))
                 Panel(Modifier.fillMaxWidth()) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-                        BigNumber("${me.games}", tr("Spiele", "Games"))
-                        BigNumber("${me.wins}", tr("Siege", "Wins"))
-                        BigNumber("${me.draws}", tr("Unentsch.", "Draws"))
-                        BigNumber("${me.losses}", tr("Niederl.", "Losses"))
+                        BigNumber(me.games, tr("Spiele", "Games"))
+                        BigNumber(me.wins, tr("Siege", "Wins"))
+                        BigNumber(me.draws, tr("Unentsch.", "Draws"))
+                        BigNumber(me.losses, tr("Niederl.", "Losses"))
+                    }
+                    Spacer(Modifier.height(6.dp))
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
+                        BigNumber((me.rate(me.wins, me.games) * 100).roundToInt(), tr("Gewinnquote", "Win rate"), suffix = " %")
+                        BigNumber(me.totalPoints, tr("Punkte gesamt", "Total points"))
+                        BigNumber(me.bestScore, tr("Bestwert", "Best"))
                     }
                     Spacer(Modifier.height(8.dp))
                     StatLine(tr("Ø Punkte pro Spiel", "Avg. points per game"), Format.number(me.averagePoints, lang))
@@ -178,6 +184,36 @@ fun StatsScreen(vm: AppViewModel) {
                         Donut(me.rate(me.correctPlacements, me.placements).toFloat(), p.accent3, p.surfaceHi, tr("Platzier-Quote", "Placement rate"))
                     }
                 }
+            }
+
+            if (me != null) {
+                SectionTitle(tr("Persönliche Entwicklung: ${me.name}", "Personal development: ${me.name}"))
+                Panel(Modifier.fillMaxWidth()) {
+                    val mine = history.mapNotNull { e -> e.players.firstOrNull { !it.ai && it.name.equals(me.name, true) } }
+                    val scores = mine.map { it.score.toFloat() }
+                    val rolling = scores.indices.map { i -> scores.subList(maxOf(0, i - 4), i + 1).average().toFloat() }
+                    LineChart(listOf(scores, rolling), listOf(p.muted, p.accent3))
+                    Legend(listOf(tr("Punkte je Spiel", "Points per game"), tr("Gleitender Durchschnitt (5 Spiele)", "Moving average (5 games)")), listOf(p.muted, p.accent3))
+                    if (mine.size >= 4) {
+                        val half = mine.size / 2
+                        val early = mine.take(half).map { it.score }.average()
+                        val late = mine.drop(half).map { it.score }.average()
+                        val trend = late - early
+                        Text(
+                            if (trend >= 0) tr("Trend: +${"%.1f".format(trend)} Punkte im Schnitt gegenüber deinen ersten Spielen", "Trend: +${"%.1f".format(trend)} points on average compared with your first games")
+                            else tr("Trend: ${"%.1f".format(trend)} Punkte im Schnitt gegenüber deinen ersten Spielen", "Trend: ${"%.1f".format(trend)} points on average compared with your first games"),
+                            style = Type.small, color = if (trend >= 0) p.good else p.bad,
+                        )
+                    }
+                }
+            }
+
+            SectionTitle(tr("Häufig gespielte Kategorien", "Most played categories"))
+            Panel(Modifier.fillMaxWidth()) {
+                val counts = history.flatMap { it.categories }.groupingBy { it }.eachCount().entries.sortedByDescending { it.value }.take(8)
+                if (counts.isEmpty()) Text(tr("Noch keine Daten", "No data yet"), style = Type.small, color = p.muted)
+                else BarChart(counts.map { Format.categoryEmoji(it.key) + " " + Format.category(it.key, lang) }, counts.map { it.value.toFloat() }, counts.indices.map { playerColor(it) })
+                Text(tr("Anzahl der Spiele, in denen Karten der Kategorie vorkamen", "Number of games in which cards of the category appeared"), style = Type.tiny, color = p.muted)
             }
 
             SectionTitle(tr("Siege je Spieler", "Wins per player"))
@@ -285,13 +321,26 @@ private fun HistoryDetail(e: HistoryEntry, onDismiss: () -> Unit) {
     )
 }
 
+/** Number that counts up when it appears (animation level permitting). */
 @Composable
-private fun BigNumber(value: String, label: String) {
+private fun BigNumber(value: Int, label: String, suffix: String = "") {
     val p = LocalPalette.current
+    val anim = de.schaetzit.app.ui.theme.LocalAnim.current
+    val shown = remember { androidx.compose.animation.core.Animatable(if (anim.reduced) value.toFloat() else 0f) }
+    androidx.compose.runtime.LaunchedEffect(value) { shown.animateTo(value.toFloat(), tween(anim.ms(900))) }
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(value, style = Type.title, color = p.accent3)
+        Text("${shown.value.roundToInt()}$suffix", style = Type.title, color = p.accent3)
         Text(label, style = Type.tiny, color = p.muted)
     }
+}
+
+/** 0 → 1 when a chart appears (instant with reduced animations). */
+@Composable
+private fun rememberGrow(key: Any?): Float {
+    val anim = de.schaetzit.app.ui.theme.LocalAnim.current
+    val g = remember(key) { androidx.compose.animation.core.Animatable(if (anim.reduced) 1f else 0f) }
+    androidx.compose.runtime.LaunchedEffect(key) { g.animateTo(1f, tween(anim.ms(800))) }
+    return g.value
 }
 
 @Composable
@@ -316,6 +365,7 @@ private fun RateBar(rate: Float) {
 @Composable
 private fun Donut(rate: Float, on: Color, off: Color, label: String) {
     val p = LocalPalette.current
+    val grow = rememberGrow(rate)
     Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.semantics { contentDescription = "$label ${(rate * 100).roundToInt()} %" }) {
         Box(contentAlignment = Alignment.Center) {
             Canvas(Modifier.size(84.dp)) {
@@ -323,7 +373,7 @@ private fun Donut(rate: Float, on: Color, off: Color, label: String) {
                 val inset = stroke / 2
                 val arcSize = Size(size.width - stroke, size.height - stroke)
                 drawArc(off, 0f, 360f, false, Offset(inset, inset), arcSize, style = Stroke(stroke))
-                drawArc(on, -90f, 360f * rate.coerceIn(0f, 1f), false, Offset(inset, inset), arcSize, style = Stroke(stroke, cap = StrokeCap.Round))
+                drawArc(on, -90f, 360f * rate.coerceIn(0f, 1f) * grow, false, Offset(inset, inset), arcSize, style = Stroke(stroke, cap = StrokeCap.Round))
             }
             Text("${(rate * 100).roundToInt()}%", style = Type.smallBold, color = p.onSurface)
         }
@@ -335,12 +385,13 @@ private fun Donut(rate: Float, on: Color, off: Color, label: String) {
 private fun BarChart(labels: List<String>, values: List<Float>, colors: List<Color>) {
     val p = LocalPalette.current
     val maxV = max(1f, values.maxOrNull() ?: 1f)
+    val grow = rememberGrow(values)
     Column {
         labels.forEachIndexed { i, l ->
             Row(Modifier.fillMaxWidth().padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text(l, style = Type.small, color = p.onSurface, modifier = Modifier.width(110.dp), maxLines = 1)
                 Canvas(Modifier.weight(1f).height(18.dp)) {
-                    drawRoundRect(colors[i], size = Size(size.width * (values[i] / maxV).coerceAtLeast(0.02f), size.height), cornerRadius = androidx.compose.ui.geometry.CornerRadius(6f))
+                    drawRoundRect(colors[i], size = Size(size.width * (values[i] / maxV).coerceAtLeast(0.02f) * grow, size.height), cornerRadius = androidx.compose.ui.geometry.CornerRadius(6f))
                 }
                 Text(" ${values[i].roundToInt()}", style = Type.smallBold, color = p.onSurface, modifier = Modifier.width(36.dp))
             }
@@ -357,6 +408,7 @@ private fun LineChart(series: List<List<Float?>>, colors: List<Color>) {
     val minV = minOf(0f, all.min())
     val maxV = max(minV + 1f, all.max())
     val n = series.maxOf { it.size }
+    val grow = rememberGrow(series)
     Canvas(Modifier.fillMaxWidth().height(150.dp).padding(vertical = 6.dp)) {
         val w = size.width; val h = size.height
         for (k in 0..4) { val y = h * k / 4f; drawLine(p.muted.copy(alpha = 0.25f), Offset(0f, y), Offset(w, y), 1f) }
@@ -365,7 +417,7 @@ private fun LineChart(series: List<List<Float?>>, colors: List<Color>) {
         series.forEachIndexed { si, s ->
             val path = Path(); var started = false
             s.forEachIndexed { i, v ->
-                if (v == null) { started = false; return@forEachIndexed }
+                if (v == null || (n > 1 && i.toFloat() / (n - 1) > grow + 0.001f)) { started = false; return@forEachIndexed }
                 if (!started) { path.moveTo(x(i), y(v)); started = true } else path.lineTo(x(i), y(v))
                 drawCircle(colors[si % colors.size], 4.dp.toPx(), Offset(x(i), y(v)))
             }

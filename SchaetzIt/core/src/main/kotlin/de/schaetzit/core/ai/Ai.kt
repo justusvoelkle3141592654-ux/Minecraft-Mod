@@ -272,8 +272,14 @@ class AiBrain(private val engine: GameEngine, private val v2Behaviour: Boolean =
         if (arrangement.size < 2) return 1.0
         val persona = AiPersonas.byId(player.aiPersona)
         val rnd = Random(seed(player.id, q.id, arrangement.toString()))
-        // Confident players judge more sharply (smaller spread in their own simulation).
-        val confidence = if (!v2Behaviour && persona.trait == AiTrait.CONFIDENT) 0.7 else 1.0
+        // Self-assessment: beginners overrate their (inaccurate) estimates, confident players judge
+        // more sharply. Both use a smaller spread in their own simulation than their real error.
+        var confidence = if (v2Behaviour) 1.0 else when (player.aiLevel) {
+            AiLevel.EASY -> 0.45
+            AiLevel.MEDIUM -> 0.75
+            else -> 1.0
+        }
+        if (!v2Behaviour && persona.trait == AiTrait.CONFIDENT) confidence *= 0.7
         val s = sigma(player, q) * confidence
         val sp = spread(q)
         val base = arrangement.map { perceived(player, q, it) }
@@ -346,9 +352,9 @@ class AiBrain(private val engine: GameEngine, private val v2Behaviour: Boolean =
         var bias = persona.doubtBias
         var noise = rnd.nextGaussian() * persona.whim
         when (player.aiLevel) {
-            // Beginners rarely doubt, and if they do, often without reason.
-            AiLevel.EASY -> { bias -= 0.35; noise += rnd.nextGaussian() * 0.7 }
-            AiLevel.MEDIUM -> noise += rnd.nextGaussian() * 0.25
+            // Beginners: strong reluctance in V3, but their noisy estimates still make them doubt often and mostly wrongly.
+            AiLevel.EASY -> { bias -= if (v2Behaviour) 0.35 else 0.9; noise += rnd.nextGaussian() * 0.7 }
+            AiLevel.MEDIUM -> { if (!v2Behaviour) bias -= 0.2; noise += rnd.nextGaussian() * 0.25 }
             AiLevel.HARD -> noise += rnd.nextGaussian() * 0.08
             AiLevel.EXPERT -> Unit
         }

@@ -109,7 +109,7 @@ data class SavedGame(
 ) {
     companion object {
         /** Increase when GameState changes incompatibly; older saves are then discarded with a notice. */
-        const val SCHEMA_VERSION = 2
+        const val SCHEMA_VERSION = 3
     }
 }
 

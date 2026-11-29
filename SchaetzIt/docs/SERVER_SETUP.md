@@ -20,7 +20,7 @@ PORT=9000 ./run-server.sh    # anderer Port
 3. Hauptmenü → Spielmodus → Online → Raum erstellen, Code an die anderen schicken.
 
 Prüfen im Browser: `http://192.168.0.10:8080/health` liefert z. B.
-`{"status":"ok","protocol":2,"rooms":0,"questions":498}`.
+`{"status":"ok","protocol":3,"rooms":0,"questions":1065}`.
 
 ## Variante B: Docker
 
@@ -56,7 +56,7 @@ der WLAN-Betrieb ohne Zertifikat klappt.
 | Raumcode | 5 Zeichen ohne 0/O/1/I |
 | Max. Spieler | 5 (Menschen + KI) |
 
-## Protokoll (Version 2)
+## Protokoll (Version 3)
 
 WebSocket `/ws`, JSON-Nachrichten mit Feld `type`:
 

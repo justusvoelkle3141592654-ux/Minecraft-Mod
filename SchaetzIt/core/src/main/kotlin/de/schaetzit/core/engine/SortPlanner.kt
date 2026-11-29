@@ -29,7 +29,7 @@ object SortPlanner {
     fun plan(current: List<Int>, target: List<Int>): List<Pair<Int, Int>> {
         require(current.toSet() == target.toSet() && current.size == target.size) { "same items expected" }
         val rank = target.withIndex().associate { it.value to it.index }
-        val keep = longestIncreasing(current.map { rank.getValue(it) }).map { target[it] }.toSet()
+        val keep = longestIncreasing(current.map { rank.getValue(it) }).map { current[it] }.toSet()
         val work = current.toMutableList()
         val moves = mutableListOf<Pair<Int, Int>>()
         // insert the remaining items one after another, in target order

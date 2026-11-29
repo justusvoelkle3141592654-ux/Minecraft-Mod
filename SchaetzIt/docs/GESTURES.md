@@ -20,6 +20,14 @@ bis 6°; Zielzonen leuchten auf, solange ein passendes Objekt gezogen wird; ein 
 lässt das Klötzchen kurz wackeln (7 dp); Federn mit Dämpfung 0,70 und Steifigkeit 400.
 Über dem Spielbrett werden System-Zurück-Gesten mit `systemGestureExclusion()` ausgeschlossen (Android begrenzt die ausgeschlossene Randhöhe; die Konstante `EDGE_EXCLUSION_DP` ist derzeit nicht verdrahtet).
 
+## Sortier-Hilfen (Einstellungen → Spiel)
+
+- **Automatisches Einrasten** an: Die Reihe öffnet beim Ziehen eine Lücke, das Klötzchen rastet ein.
+  Aus: Die Reihe bleibt stehen; eingesetzt wird beim Loslassen an der nächstgelegenen Stelle.
+- **Positionshinweise**: Markierung an der Zielstelle und Punkte an allen möglichen Plätzen.
+- **Hilfslinien**: gestrichelte Linien zwischen den Plätzen auf dem Pfeil-Feld.
+- **Automatische Sortierung**: siehe FEATURES_V3.md (nur regelneutral).
+
 ## Alternative Steuerung (Barrierefreiheit)
 
 Einstellungen → Barrierefreiheit → „Alternative Steuerung“: Alle Spielaktionen sind dann

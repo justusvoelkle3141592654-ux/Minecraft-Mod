@@ -1,4 +1,4 @@
-# Architektur (Version 2.0.0)
+# Architektur (Version 3.0.0)
 
 ## Technologie
 
@@ -21,8 +21,8 @@ tools/            Python-Generator für die Fragen (tools/build_questions.py, to
 | Paket | Inhalt |
 |---|---|
 | `model` | `Question`, `GameState`, `GameAction`, `Phase`, `RuleConfig`, `Player`, Farben/Symbole |
-| `engine` | `GameEngine.reduce(state, action): Result<GameState>` – reine Funktion, Zufall nur über den Seed im Zustand; `validateConfig`, `ranking`, `availableQuestions` |
-| `ai` | `AiBrain` (Entscheidung + Denkzeit 0,8–2,5 s), 8 Persönlichkeiten, Schätzrauschen je Stufe 3,0 / 1,8 / 1,35 / 1,15 |
+| `engine` | `SortPlanner` (regelneutrale Komfort-Sortierung, minimale Züge); `GameEngine.reduce(state, action): Result<GameState>` – reine Funktion, Zufall nur über den Seed im Zustand; `validateConfig`, `ranking`, `availableQuestions` |
+| `ai` | `AiBrain` V3 (Gedächtnis über `GameState.knownOrder`, Gegnermodell über `GameState.doubtLog`, Spielstand-Strategie, Merkmale `AiTrait`; V2-Verhalten per `v2Behaviour` für Vergleiche), Denkzeit 0,8–2,5 s, 11 Persönlichkeiten, Schätzrauschen je Stufe 3,0 / 1,8 / 1,35 / 1,15 |
 | `protocol` | Online-Nachrichten (Version 2), Raumcodes |
 | `questions` | Laden der JSON-Dateien, `QuestionValidator` (Mindestabstand 8 % bzw. 2 Jahre, ≥ 40 pro Kategorie, ≥ 480 gesamt, Einheiten-/Quellenprüfung) |
 | `stats` | Statistik-Datenmodell und Berechnung (Profile, Verlauf, Rangliste, Top 10, Filter) |
@@ -39,8 +39,10 @@ Balken auflegen, Karte hochschieben, Klötzchen legen, bestätigen, anzweifeln, 
 | `data` | `JsonStore` (atomare Schreibvorgänge über `.tmp` + rename), `Settings`, `SavedGame` (Schema-Version 2, alte Stände werden verworfen und gemeldet), Export/Import |
 | `game` | `LocalSession` (KI-Züge lokal), `OnlineSession` (sendet nur Absichten, zeigt Server-Stand; lokale Vorschau, Rückfall nach 4 s ohne Bestätigung) |
 | `online` | `OnlineClient` (Sequenznummern, Backoff 1–15 s, Re-Join mit Geräte-Token, Health-Test) |
-| `ui/board` | Spielbrett, `GestureConfig` (alle Schwellwerte), Overlays (Übergabe, heimliches Prüfen, Zweifel-Animation) |
-| `ui/screens` | Splash, Hauptmenü, Assistent (8 Schritte), Spiel, Online-Lobby, Statistik, Einstellungen, Regeln, Kategorien, Über |
+| `data/Appearance.kt` | `DesignSettings`, `AnimSettings`, `PlaySettings` (V3) |
+| `ui/theme` | Paletten der drei Welten, `Look`, `Anim`, Schriftsätze |
+| `ui/board` | Spielbrett mit `BoardSkin` je Designwelt, `GestureConfig` (alle Schwellwerte), Overlays (Übergabe, heimliches Prüfen, Zweifel-Animation) |
+| `ui/screens` | Splash, Hauptmenü, Assistent (8 Schritte), Spiel, Online-Lobby, Statistik, Einstellungen (`SettingsScreen.kt`, 5 Reiter), Regeln, Kategorien, Über |
 | `audio` | prozedural erzeugte Effekte und zwei Musikstücke (Menü/Spiel) über `AudioTrack`, Audio-Fokus |
 
 ### server

@@ -1,5 +1,12 @@
 # Design
 
+Seit 3.0.0 gibt es drei Designwelten (Premium Glas, Bunte Party, Minimal) mit Personalisierung –
+Beschreibung in FEATURES_V3.md. Technisch: `buildPalette()` (Farben je Welt, hell/dunkel,
+Akzent, Hintergrund, Helligkeit), `resolveLook()` (Material, Muster, Rundungen, Schatten,
+Transparenz, Glas, Partikel) und je Welt ein eigener Schriftsatz (`TypeSet`). Alle Komponenten
+lesen diese Werte über `LocalPalette`, `LocalLook`, `LocalTypeSet`; das Spielbrett zusätzlich
+`BoardSkin`. Die folgenden Tabellen beschreiben die Party-Welt.
+
 ## Farben (Design-Tokens, `ui/theme/Theme.kt`)
 
 | Token | Hell | Dunkel |
@@ -36,6 +43,8 @@ Hochformat: Brett untereinander. Querformat: Kartenhalter links, Pfeil-Feld, Kl�
 Stapel rechts (siehe `docs/screenshots/land_10_game.png`).
 
 ## Screenshots
+
+`v3_<welt>_<hell|dunkel>_1_menu/2_design_tab/3_game.png` zeigen die drei Designwelten.
 
 `docs/screenshots/` – erzeugt von `UiFlowTest` (Robolectric-Rendering, nicht vom echten Gerät):
 `de_light_*` (Deutsch, hell), `en_dark_*` (Englisch, dunkel), `land_*` (Querformat),

@@ -1,68 +1,73 @@
-# Testbericht Version 2.0.0
+# Testbericht Version 3.0.0
 
-Stand: 29.11.2026. Alle Zahlen stammen aus dem letzten vollständigen Lauf
-`./gradlew :core:test :server:test :app:testDebugUnitTest :app:lintRelease :app:assembleRelease --rerun-tasks`.
+Stand: 29.11.2026. Letzter vollständiger Lauf:
+`./gradlew clean :core:test :server:test :app:testDebugUnitTest :app:lintRelease :app:assembleRelease`
+sowie `./gradlew :core:simulate`.
 
 ## Ergebnis
 
-| Modul | Tests | Fehlgeschlagen | Laufzeit |
-|---|---|---|---|
-| core | 49 | 0 | 4,1 s |
-| server | 13 | 0 | 2,5 s |
-| app (JVM + Robolectric) | 20 | 0 | 47,6 s |
-| **Summe** | **82** | **0** | |
-| KI-Simulation (`:core:simulate`) | 10.000 Partien | 0 Abstürze, 0 ungültige Zustände | 10,4 s |
+| Modul | Tests | Fehlgeschlagen |
+|---|---|---|
+| core | 57 | 0 |
+| server | 13 | 0 |
+| app (JVM + Robolectric) | 27 | 0 |
+| **Summe** | **97** | **0** |
+| KI-Simulation | 10.000 Partien + 4 000 V3-gegen-V2-Partien + 1 000 Experte-gegen-Einfach | 0 Abstürze, 0 ungültige Zustände |
 
-Android Lint (Release): 0 Fehler, 7 Warnungen (unnötiger SDK-Check, `mipmap-anydpi-v26`-Ordner,
-ungenutzte Farbe `ic_bg`, 3× `Modifier.offset` ohne Lambda, kein monochromes Launcher-Icon).
+Android Lint (Release): 0 Fehler, 6 Warnungen (Kleinigkeiten wie ein unnötiger SDK-Check und ein
+fehlendes monochromes Launcher-Icon).
 
-## Was die Tests abdecken
+## Neu in 3.0.0 getestet
 
-- **Spiel-Engine (30):** alle Punkte-Regeln, letzter Zweifel mit/ohne Neusortierung, Rundenwechsel
-  und Spielende, Rangliste mit geteilten Plätzen, jede ungültige Aktion in jeder Phase wird abgelehnt,
-  Serialisierung in jeder Phase, Seed-Reproduzierbarkeit, eigene Punktwerte, Punkte nicht unter 0.
-- **Fuzz (1):** zufällige Aktionsfolgen beschädigen den Zustand nie.
-- **KI (6) + Simulation:** alle Spielerzahlen/Stufen spielen fertig; Denkzeit 0,8–2,5 s; ≥ 6
-  Persönlichkeiten; Profis genauer als Anfänger; KI liest keine verdeckten Werte; riskante
-  Persönlichkeit zweifelt öfter. Simulation: EXPERT schlägt EASY in 98,7 % (siehe SIMULATION.md).
-- **Fragen (7):** alle 498 Karten bestehen den Validator, Mindestmengen, Schwierigkeitsmix,
-  jede gezogene 9er-Auswahl ist gültig, keine Karte geht beim Laden verloren.
-- **Statistik/Protokoll (5):** Siege/Unentschieden/Niederlagen/Durchschnitt, Filter, Top 10, Raumcodes, Nachrichten.
-- **Server (13):** Erstellen/Beitreten, eindeutige Farben, nur Host darf Einstellungen/Start,
-  Züge werden geprüft, doppelte Nachrichten nicht doppelt angewendet, Reconnect stellt Platz und
-  Stand wieder her, Host-Wechsel nach Wartezeit, Autopilot, KI durch Server, max. 5 Spieler,
-  Aufräumen verlassener Räume, `/health` und WebSocket, 3 Clients mit Reconnect.
-- **App-Logik (11):** Einstellungen, Spielstand, defekte Dateien → Standardwerte, Statistik,
-  Export/Import, alter Spielstand wird verworfen, Backoff 1–15 s, URL-Normalisierung, Formatierung.
-- **Online Ende-zu-Ende (4):** echte App-Clients (`OnlineClient` + `OnlineSession`) gegen den echten
-  Ktor-Server über WebSockets: 3 Menschen + Server-KI spielen eine ganze Partie; Netzabbruch mit
-  automatischem Reconnect und Abgleich; Host verschwindet → neuer Host, Autopilot spielt für ihn;
-  Zug auf veraltetem Stand wird abgelehnt.
-- **UI (5, Robolectric):** Splash → Hauptmenü; alle Bildschirme in DE/hell, EN/dunkel und Querformat
-  (Screenshots in `docs/screenshots/`); Rundenvorbereitung und erste Züge nur mit Wischgesten.
+- **Sortierung (core, `V3Test`):** Der Sortierplaner sortiert 2 000 zufällige Reihen korrekt und
+  bewegt jedes Klötzchen höchstens einmal; automatische Sortierung ist nur bei offenem Fenster
+  nach berechtigtem Zweifel erlaubt, nicht beim Schätzen; die geplanten Züge werden von der
+  Engine akzeptiert.
+- **Sortierung (UI, Robolectric):** Auto-Sortierung ordnet nach einem berechtigten Zweifel die
+  Reihe von selbst, den Balken legt weiterhin der Spieler zurück; mit „Bestätigung“ passiert
+  nichts, bis „Automatisch sortieren“ getippt wird; ohne Auto-Sortierung bleibt die Reihe unverändert.
+- **Öffentliches Gedächtnis:** Ein Zweifel macht die Reihenfolge öffentlich (`knownOrder`) und wird
+  protokolliert (`doubtLog`); in der nächsten Runde wird das Gedächtnis geleert.
+- **KI:** alle fünf geforderten Merkmale vorhanden; die KI behandelt öffentlich aufgedeckte Paare als
+  sicher (V2 nicht); das Gegnermodell schätzt Reihen unzuverlässiger Spieler häufiger als falsch
+  ein (Einfach nutzt es nicht); höhere Stufen beurteilen Reihen besser.
+- **Speicherung:** Design-, Animations- und Spieleinstellungen bleiben nach Neustart erhalten;
+  „Animationen reduzieren“ aus 2.0.0 wird zur Stufe „Reduziert“.
+- **Design:** die drei Welten liefern unterschiedliche Farben und Materialien; Akzent, Hintergrund
+  und Helligkeit werden angewendet.
+- **Animationen:** Stufen und Einzelschalter wirken unabhängig (z. B. Partikel aus, Siegereffekte an);
+  Intro abschaltbar (App geht direkt ins Menü).
+- **Fragen:** 1065 Karten bestehen den Validator inkl. der datenbankweiten Duplikatprüfung.
 
-## Während der Tests gefundene und behobene Fehler
+## Simulation (Auszug, siehe SIMULATION.md)
 
-- Online: Der Client meldete „verbunden“ bereits beim Öffnen des Sockets, vor dem Re-Join; ein Zug
-  in diesem Zeitfenster ging verloren (1 sporadischer Testfehlschlag). Jetzt erst nach der
-  Welcome-Nachricht „verbunden“; danach 6 Wiederholungsläufe der Online-Tests ohne Fehler.
-- Server-Start: DEBUG-Logausgaben von Netty → `logback.xml` mit Stufe INFO.
+| Stufe | KI V3 gewinnt | KI V2 gewinnt |
+|---|---|---|
+| Einfach | 42,9 % | 50,2 % |
+| Normal | 49,6 % | 44,9 % |
+| Schwer | 55,6 % | 37,9 % |
+| Experte | 56,2 % | 35,4 % |
+
+Experte schlägt Einfach in 97,5 % der Partien. Zweifel berechtigt: Einfach 36 %, Experte 65 %.
+
+## Während der Arbeit gefundene und behobene Fehler
+
+- Sortierplaner: Indizes der längsten aufsteigenden Teilfolge auf die falsche Liste abgebildet
+  (hätte bei der automatischen Sortierung zu einem Absturz geführt) – durch den Permutationstest gefunden.
+- Generator: doppelte Karten-IDs bei Erweiterungsvarianten; Ähnlichkeitsgruppen über Kategorien hinweg.
 
 ## Manuell geprüft
 
-- `run-server.sh` baut und startet den Server; `/health` liefert `{"status":"ok","protocol":2,...}`.
-- Release-APK: `apksigner verify` → gültig (Signaturschema v2), Zertifikat identisch mit 1.0.0;
-  `apkanalyzer`: versionCode 2, versionName 2.0.0, minSdk 26, targetSdk 35.
-- Screenshots visuell durchgesehen (Menü, Assistent, Einstellungen dunkel, Spielbrett hoch/quer).
+- Release-APK: `apksigner verify` gültig (Schema v2), Zertifikat identisch mit 1.0.0/2.0.0;
+  `apkanalyzer`: versionCode 3, versionName 3.0.0, minSdk 26, targetSdk 35.
+- Screenshots der drei Designwelten (hell/dunkel), Einstellungsreiter, Auto-Sortierung durchgesehen.
 
 ## Nicht getestet
 
-- **Kein echtes Gerät und kein Emulator** (Emulator ohne KVM in der Build-Umgebung zu langsam).
-  Alle UI-Tests laufen mit Robolectric (simulierte Touch-Ereignisse und Rendering). Haptik, Audio-
-  Ausgabe, Audio-Fokus, echte Touch-Physik, Leistung/Bildrate und Verhalten auf verschiedenen
-  Bildschirmgrößen sind ungeprüft.
-- Docker/Docker-Compose (kein Docker-Daemon verfügbar).
-- Online über echtes WLAN/Internet mit mehreren Geräten (nur localhost).
-- Update von einer installierten 1.0.0 mit echten Daten.
+- **Kein echtes Gerät, kein Emulator** – alle UI-Tests mit Robolectric (simulierte Berührungen und
+  Darstellung). Ungeprüft: echtes Gestengefühl, Flüssigkeit/Bildrate auf schwachen Geräten
+  (insbesondere „Maximum“ mit vielen Partikeln und die Glas-Unschärfe ab Android 12), Audio, Haptik.
+- Online über echtes Netz mit mehreren Geräten (nur localhost), Docker.
+- Update einer installierten 2.0.0 mit echten Daten.
 - TalkBack/Screenreader.
-- Inhaltliche Richtigkeit der Fragenwerte (alle als „needs-review“ markiert).
+- Inhaltliche Richtigkeit der Kartenwerte: alle 1065 Karten sind „needs-review“.

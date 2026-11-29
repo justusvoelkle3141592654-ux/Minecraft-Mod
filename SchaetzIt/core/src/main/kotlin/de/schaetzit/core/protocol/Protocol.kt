@@ -22,7 +22,7 @@ import kotlinx.serialization.json.Json
  */
 object Protocol {
     /** Increase when messages change incompatibly. App and server must use the same value. */
-    const val VERSION = 2
+    const val VERSION = 3
 
     val json = Json {
         ignoreUnknownKeys = true

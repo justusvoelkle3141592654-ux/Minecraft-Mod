@@ -2,9 +2,16 @@
 
 ## Stand
 
-498 Karten in 12 Kategorien (je 41–43), Schwierigkeit 1/2/3: 135 / 196 / 167 Karten
-(27 % / 39 % / 34 %; Vorgabe „ca. 30/40/30“). Jede Karte hat 9–12 Begriffe; pro Runde werden
-9 davon gezogen. Dateien: `questions/<kategorie>.json` (Schema-Version 2).
+1065 Karten in 16 Kategorien (je 40–140), Schwierigkeit 1/2/3: 29 % / 40 % / 29 %.
+Jede Karte hat 9–12 Begriffe; pro Runde werden 9 davon gezogen. Dateien:
+`questions/<kategorie>.json` (Schema-Version 2). Neue Kategorien in 3.0.0: Fahrzeuge, Weltraum,
+Bauwerke, Körper & Gesundheit.
+
+**Was „keine Duplikate“ hier bedeutet:** Viele Karten entstehen aus derselben Faktentabelle
+(gleiche Frage, andere Auswahl an Begriffen). Zwei Karten mit derselben Einheit dürfen höchstens
+6 gleiche Begriffe enthalten – das prüft der Generator und der Validator datenbankweit (auch
+kategorieübergreifend). Identische oder fast identische Karten gibt es damit nicht; ähnliche
+Fragestellungen mit anderen Begriffen schon.
 
 **Alle Karten tragen `"verification": "needs-review"`.** Die Werte stammen aus Faktentabellen
 in `tools/qdata/*.py`, die aus allgemeinem Wissen erstellt wurden. Zu jeder Karte ist eine
@@ -18,11 +25,13 @@ gegen diese Quellen abgeglichen**. Liste: `docs/QUESTIONS_REVIEW.md`.
 - Keine doppelten Begriffe auf einer Karte, keine doppelten IDs.
 - Einheit steht im Feld `unit`, nicht im Begriff; Begriffsnamen ohne Zahlen-Einheiten.
 - Quelle mit Titel und Herausgeber, keine generischen Angaben wie „Wikipedia“ allein.
-- ≥ 40 Karten pro Kategorie, ≥ 480 insgesamt.
+- ≥ 40 Karten pro Kategorie, ≥ 1000 insgesamt; je Kategorie jede Schwierigkeit 20–50 %.
+- Höchstens 6 gemeinsame Begriffe zwischen zwei Karten mit gleicher Einheit.
 
 ## Neue Karten hinzufügen
 
-1. Faktentabelle in `tools/qdata/<kategorie>.py` ergänzen (Name DE/EN, Wert, Quelle).
+1. Faktentabelle in `tools/qdata/<kategorie>.py` oder `tools/qdata/x_<kategorie>.py` ergänzen (Name DE/EN, Wert, Quelle).
+   Der Generator bildet pro Frage-Gruppe bis zu 6 (bei großen Tabellen bis zu 8) Varianten.
 2. `python3 tools/build_questions.py` → schreibt `questions/*.json` und `docs/QUESTIONS_REVIEW.md`.
 3. `./gradlew :core:test` → der Validator meldet Verstöße mit Karten-ID.
 

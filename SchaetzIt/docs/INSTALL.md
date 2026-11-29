@@ -2,20 +2,24 @@
 
 ## APK auf dem Handy installieren
 
-1. `deliverables/SchaetzIt-2.0.0-release.apk` auf das Gerät kopieren (USB, Cloud, Messenger).
+1. `deliverables/SchaetzIt-3.0.0/SchaetzIt-3.0.0-release.apk` auf das Gerät kopieren (USB, Cloud, Messenger).
 2. Datei antippen. Android fragt beim ersten Mal, ob die App (z. B. „Dateien“) unbekannte Apps
    installieren darf → erlauben.
 3. Installieren und öffnen. Mindestversion Android 8.0.
 
-Per USB: `adb install -r deliverables/SchaetzIt-2.0.0-release.apk`
+Per USB: `adb install -r deliverables/SchaetzIt-3.0.0/SchaetzIt-3.0.0-release.apk`
 
-**Update von 1.0.0:** Die APK ist mit demselben Schlüssel signiert, ein Update über die alte
-Version ist daher möglich. Ein laufendes Spiel aus 1.0.0 wird wegen des geänderten
-Speicherformats verworfen (die App zeigt einen Hinweis); Einstellungen und Statistik werden
+**Update von 1.0.0 oder 2.0.0:** Die APK ist mit demselben Schlüssel signiert, ein Update über die alte
+Version ist daher möglich. Ein laufendes Spiel aus einer älteren Version wird verworfen, weil die
+Fragen-Datenbank neu aufgebaut wurde (die App zeigt einen Hinweis). Die Einstellung „Animationen
+reduzieren“ aus 2.0.0 wird zur Stufe „Reduziert“. Einstellungen und Statistik werden
 übernommen, sofern sie sich lesen lassen, sonst startet die App mit Standardwerten. Ein Update
 mit echten 1.0.0-Daten wurde nicht getestet.
 
-Prüfsumme kontrollieren: `sha256sum -c SchaetzIt-2.0.0-release.apk.sha256` (im Ordner `deliverables/`).
+Prüfsumme kontrollieren: `sha256sum -c SchaetzIt-3.0.0-release.apk.sha256` (im Ordner `deliverables/SchaetzIt-3.0.0/`).
+
+Online spielen geht nur, wenn App und Server dieselbe Protokollversion haben (3.0.0: Protokoll 3);
+den Server also ebenfalls aktualisieren.
 
 ## Selbst bauen
 
