@@ -92,6 +92,12 @@ data class Settings(
     val lastLocalPlayers: List<Player> = emptyList(),
     val lastAiPlayers: List<Player> = emptyList(),
     val lastMode: GameMode = GameMode.AI,
+    /** Design world and personalisation (V3). */
+    val design: DesignSettings = DesignSettings(),
+    /** Animation level and individual effects (V3). */
+    val anim: AnimSettings = AnimSettings(),
+    /** Sorting and play comfort (V3). */
+    val play: PlaySettings = PlaySettings(),
 )
 
 @Serializable
@@ -111,10 +117,14 @@ data class SavedGame(
 @Serializable
 data class ExportData(val format: String = "schaetzit-export", val version: Int = 1, val settings: Settings, val stats: StatsData)
 
+/** Maps settings of older versions onto the current model (V2 "reduce animations" → V3 level). */
+fun migrate(s: Settings): Settings =
+    if (s.reduceMotion) s.copy(reduceMotion = false, anim = s.anim.copy(level = AnimLevel.REDUCED)) else s
+
 class Repository(dir: File) {
     private val store = JsonStore(dir)
 
-    var settings: Settings = store.read("settings.json", Settings.serializer()) ?: Settings()
+    var settings: Settings = migrate(store.read("settings.json", Settings.serializer()) ?: Settings())
         private set
     var stats: StatsData = store.read("stats.json", StatsData.serializer()) ?: StatsData()
         private set
@@ -173,7 +183,7 @@ class Repository(dir: File) {
     fun importJson(text: String): Boolean {
         val data = try { store.json.decodeFromString(ExportData.serializer(), text) } catch (e: Exception) { return false }
         if (data.format != "schaetzit-export") return false
-        settings = data.settings; stats = data.stats
+        settings = migrate(data.settings); stats = data.stats
         store.write("settings.json", Settings.serializer(), settings)
         store.write("stats.json", StatsData.serializer(), stats)
         return true

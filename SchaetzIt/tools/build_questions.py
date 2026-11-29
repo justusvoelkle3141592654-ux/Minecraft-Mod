@@ -34,7 +34,12 @@ MAX_POOL = 12
 RETRIEVED = "2026-11-29"
 
 CATEGORY_FILES = ["animals", "nature", "science", "technology", "history", "geography",
-                  "sport", "food", "everyday", "records", "curious", "entertainment"]
+                  "sport", "food", "everyday", "records", "curious", "entertainment",
+                  "vehicles", "space", "buildings", "body"]
+# additional fact tables (V3) that add cards to an existing category file: (module, file)
+EXTRA_MODULES = [("x_animals", "animals"), ("x_nature", "nature"), ("x_technology", "technology"), ("x_records", "records"),
+                 ("x_curious", "curious"), ("x_everyday", "everyday"), ("x_food", "food"), ("x_sport", "sport"),
+                 ("x_entertainment", "entertainment")]
 
 
 def L(de, en=None):
@@ -77,32 +82,99 @@ def pick(entries, seed, years, max_items=MAX_POOL):
     return best
 
 
+MAX_SHARED = 6  # two cards with the same question may share at most this many items
+
+
+def pick_fresh(entries, seed, years, max_items, usage):
+    """Greedy pick that prefers entries used least often by earlier cards of the same question."""
+    rnd = random.Random(seed)
+    pool = sorted(entries, key=lambda e: (usage.get(e["de"], 0), rnd.random()))
+    chosen = []
+    for e in pool:
+        if gap_ok([c["v"] for c in chosen], e["v"], years):
+            chosen.append(e)
+        if len(chosen) >= max_items:
+            break
+    return chosen
+
+
 class Builder:
     def __init__(self):
         self.cards = {}
         self.errors = []
+        self.skipped = []
         self.used_sets = set()
+        # question key -> list of item-name sets of the cards built so far
+        self.groups = {}
+        self.by_unit = {}
+        self.diff_count = {}
+        self.meta = {}
+
+    def expand(self, per_group=6):
+        """Adds further variants to every question group (same question, other item combination)
+        as long as the similarity rule (<= MAX_SHARED shared items) can be kept."""
+        for gkey, m in list(self.meta.items()):
+            diffs = sorted(set(m["diffs"]))
+            k = 0
+            tries = 0
+            cap = max(per_group, min(8, len(m["entries"]) // 3))
+            while len(self.groups[gkey]) < cap and tries < cap * 2:
+                tries += 1
+                k += 1
+                cid = f'{m["cid"]}-x{k:02d}'
+                before = len(self.groups[gkey])
+                # pick the group difficulty that is most under-represented overall (target ~30/40/30)
+                cc = {x: self.diff_count.get((m["category"], x), 0) for x in (1, 2, 3)}
+                total = sum(cc.values()) or 1
+                target = {1: 0.30, 2: 0.40, 3: 0.30}
+                d = min(diffs, key=lambda x: (cc[x] / total) / target[x])
+                self.card(m["file"], cid, m["category"], d, m["question"], m["labels"], m["order"], m["unit"], m["entries"], m["source"],
+                          years=m["years"], seed=f'{m["cid"]}/expand{k}', notes=m["notes"], tags=m["tags"], max_items=min(m["max_items"], 10))
+                if len(self.groups[gkey]) == before:
+                    break
 
     def card(self, file, cid, category, difficulty, question, labels, order, unit, entries, source,
              years=False, seed=None, notes=None, tags=None, max_items=MAX_POOL):
         """entries: list of dicts {de, en, v, note?}"""
         if seed is None:
             seed = cid
-        items, key = [], None
-        for variant in range(12):
-            # smaller pools for later variants make distinct cards from small tables possible
-            limit = max_items if variant < 4 else max(9, max_items - (variant - 3))
-            items = pick(entries, f"{seed}#{variant}", years, limit)
-            key = (question["de"], frozenset(i["de"] for i in items))
-            if len(items) >= 9 and key not in self.used_sets:
+        gkey = (category, question["de"], unit["de"])
+        earlier = self.groups.setdefault(gkey, [])
+        if gkey not in self.meta:
+            self.meta[gkey] = dict(file=file, cid=cid, category=category, question=question, labels=labels, order=order, unit=unit,
+                                   entries=entries, source=source, years=years, notes=notes, tags=tags, max_items=max_items, diffs=[])
+        self.meta[gkey]["diffs"].append(difficulty)
+        # similarity is checked database-wide for cards with the same unit (catches near-duplicates
+        # in other categories or with differently worded questions)
+        similar = self.by_unit.setdefault(unit["de"], [])
+        usage = {}
+        for st in earlier:
+            for n in st:
+                usage[n] = usage.get(n, 0) + 1
+        best, best_shared = [], 99
+        for variant in range(40):
+            limit = max(9, max_items - (variant % 4))
+            items = pick_fresh(entries, f"{seed}#{variant}", years, limit, usage) if variant % 2 == 0 else pick(entries, f"{seed}#{variant}", years, limit)
+            if len(items) < 9:
+                continue
+            names = frozenset(i["de"] for i in items)
+            shared = max((len(names & st) for st in similar), default=0)
+            if shared < best_shared or (shared == best_shared and len(items) > len(best)):
+                best, best_shared = items, shared
+            if best_shared <= MAX_SHARED and len(best) >= min(max_items, 10):
                 break
+        items = best
         if len(items) < 9:
             self.errors.append(f"{cid}: only {len(items)} separable items from {len(entries)} entries")
             return
-        if key in self.used_sets:
-            self.errors.append(f"{cid}: duplicate item set")
+        if best_shared > MAX_SHARED:
+            self.skipped.append(f"{cid}: shares {best_shared} items with an earlier card of the same question")
             return
+        key = (question["de"], frozenset(i["de"] for i in items))
         self.used_sets.add(key)
+        earlier.append(frozenset(i["de"] for i in items))
+        similar.append(frozenset(i["de"] for i in items))
+        self.diff_count[(category, difficulty)] = self.diff_count.get((category, difficulty), 0) + 1
         out_items = []
         for i in items:
             it = {"name": L(i["de"], i["en"]), "value": i["v"]}
@@ -128,8 +200,19 @@ class Builder:
 def main():
     b = Builder()
     for name in CATEGORY_FILES:
+        if not os.path.exists(os.path.join(os.path.dirname(__file__), "qdata", name + ".py")):
+            continue
         mod = importlib.import_module(f"qdata.{name}")
         mod.build(b, name)
+    for modname, fname in EXTRA_MODULES:
+        if os.path.exists(os.path.join(os.path.dirname(__file__), "qdata", modname + ".py")):
+            importlib.import_module(f"qdata.{modname}").build(b, fname)
+    b.expand()
+    all_ids = [c["id"] for lst in b.cards.values() for c in lst]
+    dup = {i for i in all_ids if all_ids.count(i) > 1}
+    if dup:
+        print("DUPLICATE IDS:", sorted(dup)[:10])
+        return 1
     os.makedirs(OUT, exist_ok=True)
     for f in os.listdir(OUT):
         if f.endswith(".json"):
@@ -148,6 +231,8 @@ def main():
     for c in cats:
         print(f"  {c:14} total {sum(v for k, v in counts.items() if k[0] == c):3}  "
               + "  ".join(f"d{d}={counts.get((c, d), 0)}" for d in (1, 2, 3)))
+    if b.skipped:
+        print(f"skipped (too similar): {len(b.skipped)}")
     if b.errors:
         print("PROBLEMS:")
         for e in b.errors:

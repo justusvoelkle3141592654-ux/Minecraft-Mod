@@ -1,0 +1,6342 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "veh-speed-001",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell ist das Fahrzeug?",
+    "en": "How fast is the vehicle?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zeppelin Hindenburg (Reise)",
+      "en": "Hindenburg airship (cruising)"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Großes Containerschiff (Reise, ca.)",
+      "en": "Large container ship (cruising, approx.)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (Reise)",
+      "en": "Cessna 172 (cruising)"
+     },
+     "value": 226
+    },
+    {
+     "name": {
+      "de": "TGV-Weltrekord 2007",
+      "en": "TGV world record 2007"
+     },
+     "value": 574.8
+    },
+    {
+     "name": {
+      "de": "Transrapid Shanghai (Betrieb)",
+      "en": "Shanghai Maglev (operating)"
+     },
+     "value": 431
+    },
+    {
+     "name": {
+      "de": "Formel-1-Wagen (Spitze, ca.)",
+      "en": "Formula 1 car (top, approx.)"
+     },
+     "value": 360
+    },
+    {
+     "name": {
+      "de": "Bugatti Chiron Super Sport 300+ (Rekordfahrt)",
+      "en": "Bugatti Chiron Super Sport 300+ (record run)"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird (Rekord)",
+      "en": "SR-71 Blackbird (record)"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "Boeing 747 (Reise)",
+      "en": "Boeing 747 (cruising)"
+     },
+     "value": 910
+    },
+    {
+     "name": {
+      "de": "Titanic (Höchstgeschwindigkeit)",
+      "en": "Titanic (top speed)"
+     },
+     "value": 43
+    }
+   ],
+   "source": {
+    "title": "Höchst- und Reisegeschwindigkeiten von Verkehrsmitteln (Hersteller- und Betreiberangaben)",
+    "publisher": "Hersteller/Betreiber, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/transportation-technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-speed-002",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schnell ist das Fahrzeug?",
+    "en": "How fast is the vehicle?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tretboot (ca.)",
+      "en": "Pedal boat (approx.)"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Rolltreppe (ca.)",
+      "en": "Escalator (approx.)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Concorde (Reise)",
+      "en": "Concorde (cruising)"
+     },
+     "value": 2180
+    },
+    {
+     "name": {
+      "de": "Rennrad-Profi im Flachen (ca.)",
+      "en": "Pro road cyclist on the flat (approx.)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Hubschrauber Airbus H135 (Reise)",
+      "en": "Airbus H135 helicopter (cruising)"
+     },
+     "value": 254
+    },
+    {
+     "name": {
+      "de": "Apollo 10 (Rückkehr, Rekord)",
+      "en": "Apollo 10 (return, record)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "ICE 3 (Höchstgeschwindigkeit im Betrieb)",
+      "en": "ICE 3 (top operating speed)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Mofa (zulässig)",
+      "en": "Moped (limit, Germany)"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Pferdekutsche im Trab (ca.)",
+      "en": "Horse carriage at a trot (approx.)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Segelflugzeug (Reise, ca.)",
+      "en": "Glider (cruising, approx.)"
+     },
+     "value": 100
+    }
+   ],
+   "source": {
+    "title": "Höchst- und Reisegeschwindigkeiten von Verkehrsmitteln (Hersteller- und Betreiberangaben)",
+    "publisher": "Hersteller/Betreiber, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/transportation-technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-speed-003",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schnell ist das Fahrzeug?",
+    "en": "How fast is the vehicle?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Raumstation ISS (Bahn)",
+      "en": "ISS (orbital speed)"
+     },
+     "value": 27600
+    },
+    {
+     "name": {
+      "de": "Kleinkraftrad 50 ccm (zulässig)",
+      "en": "50 cc scooter (limit)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Apollo 10 (Rückkehr, Rekord)",
+      "en": "Apollo 10 (return, record)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "Segelflugzeug (Reise, ca.)",
+      "en": "Glider (cruising, approx.)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Concorde (Reise)",
+      "en": "Concorde (cruising)"
+     },
+     "value": 2180
+    },
+    {
+     "name": {
+      "de": "Bugatti Chiron Super Sport 300+ (Rekordfahrt)",
+      "en": "Bugatti Chiron Super Sport 300+ (record run)"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "Rolltreppe (ca.)",
+      "en": "Escalator (approx.)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird (Rekord)",
+      "en": "SR-71 Blackbird (record)"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "Boeing 747 (Reise)",
+      "en": "Boeing 747 (cruising)"
+     },
+     "value": 910
+    },
+    {
+     "name": {
+      "de": "Zeppelin Hindenburg (Reise)",
+      "en": "Hindenburg airship (cruising)"
+     },
+     "value": 125
+    }
+   ],
+   "source": {
+    "title": "Höchst- und Reisegeschwindigkeiten von Verkehrsmitteln (Hersteller- und Betreiberangaben)",
+    "publisher": "Hersteller/Betreiber, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/transportation-technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-weight-004",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist das Fahrzeug?",
+    "en": "How heavy is the vehicle?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Saturn-V-Rakete (beim Start)",
+      "en": "Saturn V rocket (at launch)"
+     },
+     "value": 2900000
+    },
+    {
+     "name": {
+      "de": "Tesla Model S",
+      "en": "Tesla Model S"
+     },
+     "value": 2100
+    },
+    {
+     "name": {
+      "de": "E-Lok Baureihe 101",
+      "en": "Class 101 electric locomotive"
+     },
+     "value": 87000
+    },
+    {
+     "name": {
+      "de": "Sattelzug (zulässig, Deutschland)",
+      "en": "Articulated lorry (permitted, Germany)"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "Skateboard",
+      "en": "Skateboard"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Linienbus (leer, 12 m)",
+      "en": "City bus (empty, 12 m)"
+     },
+     "value": 11500
+    },
+    {
+     "name": {
+      "de": "Space-Shuttle-Orbiter (leer)",
+      "en": "Space Shuttle orbiter (empty)"
+     },
+     "value": 78000
+    },
+    {
+     "name": {
+      "de": "Kampfpanzer Leopard 2",
+      "en": "Leopard 2 tank"
+     },
+     "value": 62000
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 1300
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-weight-005",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist das Fahrzeug?",
+    "en": "How heavy is the vehicle?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Motorrad (Mittelklasse)",
+      "en": "Motorcycle (mid-size)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "City-Fahrrad",
+      "en": "City bike"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Motorroller 50 ccm",
+      "en": "50 cc scooter"
+     },
+     "value": 95
+    },
+    {
+     "name": {
+      "de": "Rennrad (leicht)",
+      "en": "Road bike (light)"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Traktor (mittel)",
+      "en": "Tractor (medium)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Kinderwagen",
+      "en": "Pram"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Boeing 737-800 (leer)",
+      "en": "Boeing 737-800 (empty)"
+     },
+     "value": 41400
+    },
+    {
+     "name": {
+      "de": "Muldenkipper Caterpillar 797",
+      "en": "Caterpillar 797 dump truck"
+     },
+     "value": 260000
+    },
+    {
+     "name": {
+      "de": "Airbus A380 (max. Startgewicht)",
+      "en": "Airbus A380 (max. take-off weight)"
+     },
+     "value": 575000
+    },
+    {
+     "name": {
+      "de": "Kanu (Kunststoff)",
+      "en": "Canoe (plastic)"
+     },
+     "value": 30
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-weight-006",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist das Fahrzeug?",
+    "en": "How heavy is the vehicle?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pedelec (E-Bike)",
+      "en": "E-bike"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Motorrad (Mittelklasse)",
+      "en": "Motorcycle (mid-size)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Muldenkipper Caterpillar 797",
+      "en": "Caterpillar 797 dump truck"
+     },
+     "value": 260000
+    },
+    {
+     "name": {
+      "de": "Kanu (Kunststoff)",
+      "en": "Canoe (plastic)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "E-Lok Baureihe 101",
+      "en": "Class 101 electric locomotive"
+     },
+     "value": 87000
+    },
+    {
+     "name": {
+      "de": "Boeing 737-800 (leer)",
+      "en": "Boeing 737-800 (empty)"
+     },
+     "value": 41400
+    },
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 1300
+    },
+    {
+     "name": {
+      "de": "Linienbus (leer, 12 m)",
+      "en": "City bus (empty, 12 m)"
+     },
+     "value": 11500
+    },
+    {
+     "name": {
+      "de": "Tesla Model S",
+      "en": "Tesla Model S"
+     },
+     "value": 2100
+    },
+    {
+     "name": {
+      "de": "Skateboard",
+      "en": "Skateboard"
+     },
+     "value": 3.5
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-length-007",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist das Fahrzeug?",
+    "en": "How long is the vehicle?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mercedes S-Klasse",
+      "en": "Mercedes S-Class"
+     },
+     "value": 5.2
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 4.3
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 269
+    },
+    {
+     "name": {
+      "de": "Flugzeugträger USS Gerald R. Ford",
+      "en": "USS Gerald R. Ford aircraft carrier"
+     },
+     "value": 337
+    },
+    {
+     "name": {
+      "de": "Straßenbahn (typisch, ca.)",
+      "en": "Tram (typical, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Fahrrad",
+      "en": "Bicycle"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 8.3
+    },
+    {
+     "name": {
+      "de": "Space-Shuttle-Orbiter",
+      "en": "Space Shuttle orbiter"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Luftschiff Hindenburg",
+      "en": "Hindenburg airship"
+     },
+     "value": 245
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-length-008",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist das Fahrzeug?",
+    "en": "How long is the vehicle?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kanu (Zweier)",
+      "en": "Canoe (two-seater)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Queen Mary 2",
+      "en": "Queen Mary 2"
+     },
+     "value": 345
+    },
+    {
+     "name": {
+      "de": "Linienbus",
+      "en": "City bus"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 72.7
+    },
+    {
+     "name": {
+      "de": "Größte Containerschiffe (ca.)",
+      "en": "Largest container ships (approx.)"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Saturn-V-Rakete",
+      "en": "Saturn V rocket"
+     },
+     "value": 110.6
+    },
+    {
+     "name": {
+      "de": "Gondel (Venedig)",
+      "en": "Gondola (Venice)"
+     },
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Sattelzug (max. EU)",
+      "en": "Articulated lorry (EU max.)"
+     },
+     "value": 16.5
+    },
+    {
+     "name": {
+      "de": "Skateboard",
+      "en": "Skateboard"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Gelenkbus",
+      "en": "Articulated bus"
+     },
+     "value": 18
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-length-009",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist das Fahrzeug?",
+    "en": "How long is the vehicle?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "ICE 4 (13 Wagen)",
+      "en": "ICE 4 (13 cars)"
+     },
+     "value": 374
+    },
+    {
+     "name": {
+      "de": "Space-Shuttle-Orbiter",
+      "en": "Space Shuttle orbiter"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 8.3
+    },
+    {
+     "name": {
+      "de": "Sattelzug (max. EU)",
+      "en": "Articulated lorry (EU max.)"
+     },
+     "value": 16.5
+    },
+    {
+     "name": {
+      "de": "Linienbus",
+      "en": "City bus"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Straßenbahn (typisch, ca.)",
+      "en": "Tram (typical, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Gondel (Venedig)",
+      "en": "Gondola (Venice)"
+     },
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 269
+    },
+    {
+     "name": {
+      "de": "Mercedes S-Klasse",
+      "en": "Mercedes S-Class"
+     },
+     "value": 5.2
+    },
+    {
+     "name": {
+      "de": "Saturn-V-Rakete",
+      "en": "Saturn V rocket"
+     },
+     "value": 110.6
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-pax-010",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Menschen passen hinein?",
+    "en": "How many people fit in?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Personen",
+    "en": "people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Symphony of the Seas (max. Passagiere)",
+      "en": "Symphony of the Seas (max. passengers)"
+     },
+     "value": 6680
+    },
+    {
+     "name": {
+      "de": "ICE 4 (13 Wagen, Sitzplätze)",
+      "en": "ICE 4 (13 cars, seats)"
+     },
+     "value": 918
+    },
+    {
+     "name": {
+      "de": "Fähre (große Ostseefähre, ca.)",
+      "en": "Large Baltic ferry (approx.)"
+     },
+     "value": 2800
+    },
+    {
+     "name": {
+      "de": "Sojus-Kapsel",
+      "en": "Soyuz capsule"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Doppeldecker-Bus London (Sitzplätze, ca.)",
+      "en": "London double-decker (seats, approx.)"
+     },
+     "value": 62
+    },
+    {
+     "name": {
+      "de": "Gondel (Venedig, Fahrgäste)",
+      "en": "Venice gondola (passengers)"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Luftschiff Hindenburg (Passagiere)",
+      "en": "Hindenburg airship (passengers)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Kleinbus (z. B. VW Bus)",
+      "en": "Minibus (e.g. VW van)"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Tandem",
+      "en": "Tandem bicycle"
+     },
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-pax-011",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Menschen passen hinein?",
+    "en": "How many people fit in?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Personen",
+    "en": "people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Space Shuttle (max.)",
+      "en": "Space Shuttle (max.)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Airbus A380 (max. zugelassen)",
+      "en": "Airbus A380 (max. certified)"
+     },
+     "value": 853
+    },
+    {
+     "name": {
+      "de": "Gelenkbus (inkl. Stehplätze, ca.)",
+      "en": "Articulated bus (incl. standing, approx.)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Airbus A320 (typisch)",
+      "en": "Airbus A320 (typical)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Queen Mary 2 (Passagiere)",
+      "en": "Queen Mary 2 (passengers)"
+     },
+     "value": 2691
+    },
+    {
+     "name": {
+      "de": "Concorde",
+      "en": "Concorde"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Boeing 747-400 (typisch)",
+      "en": "Boeing 747-400 (typical)"
+     },
+     "value": 416
+    },
+    {
+     "name": {
+      "de": "Pkw (typisch)",
+      "en": "Car (typical)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Titanic (Passagiere bei der Jungfernfahrt, ca.)",
+      "en": "Titanic (passengers on maiden voyage, approx.)"
+     },
+     "value": 1317
+    },
+    {
+     "name": {
+      "de": "Mondlandefähre",
+      "en": "Lunar module"
+     },
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-pax-012",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen passen hinein?",
+    "en": "How many people fit in?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Personen",
+    "en": "people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Symphony of the Seas (max. Passagiere)",
+      "en": "Symphony of the Seas (max. passengers)"
+     },
+     "value": 6680
+    },
+    {
+     "name": {
+      "de": "Sojus-Kapsel",
+      "en": "Soyuz capsule"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Queen Mary 2 (Passagiere)",
+      "en": "Queen Mary 2 (passengers)"
+     },
+     "value": 2691
+    },
+    {
+     "name": {
+      "de": "Gondel (Venedig, Fahrgäste)",
+      "en": "Venice gondola (passengers)"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Kleinbus (z. B. VW Bus)",
+      "en": "Minibus (e.g. VW van)"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Airbus A320 (typisch)",
+      "en": "Airbus A320 (typical)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Pkw (typisch)",
+      "en": "Car (typical)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Boeing 747-400 (typisch)",
+      "en": "Boeing 747-400 (typical)"
+     },
+     "value": 416
+    },
+    {
+     "name": {
+      "de": "Titanic (Passagiere bei der Jungfernfahrt, ca.)",
+      "en": "Titanic (passengers on maiden voyage, approx.)"
+     },
+     "value": 1317
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-invent-013",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste deutsche Eisenbahn Nürnberg–Fürth",
+      "en": "First German railway Nuremberg–Fürth"
+     },
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "Tesla Roadster",
+      "en": "Tesla Roadster"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Segway",
+      "en": "Segway"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Erstflug der Concorde",
+      "en": "Concorde first flight"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Erster Zeppelin-Aufstieg",
+      "en": "First Zeppelin ascent"
+     },
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "Shinkansen-Eröffnung",
+      "en": "Shinkansen opening"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "TGV-Linienbetrieb",
+      "en": "TGV service start"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Motorflug der Brüder Wright",
+      "en": "Wright brothers' powered flight"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Transrapid Shanghai",
+      "en": "Shanghai Maglev"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Erstes Düsenflugzeug (He 178)",
+      "en": "First jet aircraft (He 178)"
+     },
+     "value": 1939
+    }
+   ],
+   "source": {
+    "title": "Geschichte der Verkehrsmittel – Erfindungen und Erstfahrten",
+    "publisher": "Deutsches Museum",
+    "year": 2024,
+    "url": "https://www.deutsches-museum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-invent-014",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Laufmaschine (Draisine)",
+      "en": "Running machine (draisine)"
+     },
+     "value": 1817
+    },
+    {
+     "name": {
+      "de": "Lokomotive „Rocket“",
+      "en": "Locomotive \"Rocket\""
+     },
+     "value": 1829
+    },
+    {
+     "name": {
+      "de": "ICE-Linienbetrieb",
+      "en": "ICE service start"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Benz Patent-Motorwagen",
+      "en": "Benz Patent-Motorwagen"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Erste U-Bahn (London)",
+      "en": "First underground railway (London)"
+     },
+     "value": 1863
+    },
+    {
+     "name": {
+      "de": "Toyota Prius (Serienhybrid)",
+      "en": "Toyota Prius (production hybrid)"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Erste Montgolfière mit Menschen",
+      "en": "First manned Montgolfier balloon"
+     },
+     "value": 1783
+    },
+    {
+     "name": {
+      "de": "Erster Flug des Airbus A380",
+      "en": "First flight of the Airbus A380"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Erster Flug eines Serienhubschraubers (Sikorsky R-4)",
+      "en": "First flight of a production helicopter (Sikorsky R-4)"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Untergang der Titanic",
+      "en": "Sinking of the Titanic"
+     },
+     "value": 1912
+    }
+   ],
+   "source": {
+    "title": "Geschichte der Verkehrsmittel – Erfindungen und Erstfahrten",
+    "publisher": "Deutsches Museum",
+    "year": 2024,
+    "url": "https://www.deutsches-museum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-invent-015",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Daimlers Reitwagen (Motorrad)",
+      "en": "Daimler's Reitwagen (motorcycle)"
+     },
+     "value": 1885
+    },
+    {
+     "name": {
+      "de": "Ford Modell T",
+      "en": "Ford Model T"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Lokomotive „Rocket“",
+      "en": "Locomotive \"Rocket\""
+     },
+     "value": 1829
+    },
+    {
+     "name": {
+      "de": "ICE-Linienbetrieb",
+      "en": "ICE service start"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Erster Flug des Airbus A380",
+      "en": "First flight of the Airbus A380"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Erstes Düsenflugzeug (He 178)",
+      "en": "First jet aircraft (He 178)"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Shinkansen-Eröffnung",
+      "en": "Shinkansen opening"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Erstflug der Concorde",
+      "en": "Concorde first flight"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Erste deutsche Eisenbahn Nürnberg–Fürth",
+      "en": "First German railway Nuremberg–Fürth"
+     },
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "TGV-Linienbetrieb",
+      "en": "TGV service start"
+     },
+     "value": 1981
+    }
+   ],
+   "source": {
+    "title": "Geschichte der Verkehrsmittel – Erfindungen und Erstfahrten",
+    "publisher": "Deutsches Museum",
+    "year": 2024,
+    "url": "https://www.deutsches-museum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-model-016",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam das Automodell auf den Markt?",
+    "en": "When was the car model launched?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "VW Käfer (Serienfertigung)",
+      "en": "VW Beetle (series production)"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Citroën 2CV",
+      "en": "Citroën 2CV"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Toyota Corolla",
+      "en": "Toyota Corolla"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Trabant P 50",
+      "en": "Trabant P 50"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "BMW Isetta",
+      "en": "BMW Isetta"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Mercedes G-Klasse",
+      "en": "Mercedes G-Class"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Mercedes S-Klasse (Name)",
+      "en": "Mercedes S-Class (name)"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Mazda MX-5",
+      "en": "Mazda MX-5"
+     },
+     "value": 1989
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-model-017",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam das Automodell auf den Markt?",
+    "en": "When was the car model launched?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Audi quattro",
+      "en": "Audi quattro"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Tesla Model S",
+      "en": "Tesla Model S"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "VW Polo",
+      "en": "VW Polo"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Fiat 500 (Nuova)",
+      "en": "Fiat 500 (Nuova)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "VW Bus T1",
+      "en": "VW Bus T1"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Mini (Original)",
+      "en": "Mini (original)"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Ford Mustang",
+      "en": "Ford Mustang"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Range Rover",
+      "en": "Range Rover"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Tesla Model 3",
+      "en": "Tesla Model 3"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Renault Twingo",
+      "en": "Renault Twingo"
+     },
+     "value": 1993
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-model-018",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam das Automodell auf den Markt?",
+    "en": "When was the car model launched?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lamborghini Countach",
+      "en": "Lamborghini Countach"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Porsche 911",
+      "en": "Porsche 911"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "VW Käfer (Serienfertigung)",
+      "en": "VW Beetle (series production)"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Tesla Model S",
+      "en": "Tesla Model S"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Mini (Original)",
+      "en": "Mini (original)"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Range Rover",
+      "en": "Range Rover"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Renault Twingo",
+      "en": "Renault Twingo"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Audi quattro",
+      "en": "Audi quattro"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "BMW Isetta",
+      "en": "BMW Isetta"
+     },
+     "value": 1955
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-power-019",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Leistung hat es?",
+    "en": "How much power does it have?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "PS",
+    "en": "hp"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rasenmäher (Benzin, ca.)",
+      "en": "Lawn mower (petrol, approx.)"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Kampfpanzer Leopard 2",
+      "en": "Leopard 2 tank"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Fiat 500 (Nuova)",
+      "en": "Fiat 500 (Nuova)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Trabant P 601",
+      "en": "Trabant P 601"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Tesla Model S Plaid (ca.)",
+      "en": "Tesla Model S Plaid (approx.)"
+     },
+     "value": 1020
+    },
+    {
+     "name": {
+      "de": "Muldenkipper Caterpillar 797F (ca.)",
+      "en": "Caterpillar 797F dump truck (approx.)"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo (Benziner, ca.)",
+      "en": "Smart Fortwo (petrol, approx.)"
+     },
+     "value": 71
+    },
+    {
+     "name": {
+      "de": "VW Käfer 1200",
+      "en": "VW Beetle 1200"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "E-Lok Baureihe 101 (ca.)",
+      "en": "Class 101 electric locomotive (approx.)"
+     },
+     "value": 8600
+    },
+    {
+     "name": {
+      "de": "Lkw-Sattelzugmaschine (ca.)",
+      "en": "Lorry tractor unit (approx.)"
+     },
+     "value": 480
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-power-020",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Leistung hat es?",
+    "en": "How much power does it have?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "PS",
+    "en": "hp"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Formel-1-Wagen (ca.)",
+      "en": "Formula 1 car (approx.)"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Traktor (mittel, ca.)",
+      "en": "Tractor (medium, approx.)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Pferd (Spitzenleistung, ca.)",
+      "en": "Horse (peak, approx.)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Bugatti Chiron",
+      "en": "Bugatti Chiron"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Rennrad-Profi (Dauerleistung, ca.)",
+      "en": "Pro cyclist (sustained, approx.)"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "VW Golf (typisch, ca.)",
+      "en": "VW Golf (typical, approx.)"
+     },
+     "value": 115
+    },
+    {
+     "name": {
+      "de": "Motorroller 50 ccm (ca.)",
+      "en": "50 cc scooter (approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Porsche 911 Carrera (aktuell, ca.)",
+      "en": "Porsche 911 Carrera (current, approx.)"
+     },
+     "value": 385
+    },
+    {
+     "name": {
+      "de": "Mofa (ca.)",
+      "en": "Moped (approx.)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Fiat 500 (Nuova)",
+      "en": "Fiat 500 (Nuova)"
+     },
+     "value": 13
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-power-021",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Leistung hat es?",
+    "en": "How much power does it have?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "PS",
+    "en": "hp"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pferd (Spitzenleistung, ca.)",
+      "en": "Horse (peak, approx.)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Motorroller 50 ccm (ca.)",
+      "en": "50 cc scooter (approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Lkw-Sattelzugmaschine (ca.)",
+      "en": "Lorry tractor unit (approx.)"
+     },
+     "value": 480
+    },
+    {
+     "name": {
+      "de": "Muldenkipper Caterpillar 797F (ca.)",
+      "en": "Caterpillar 797F dump truck (approx.)"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "E-Lok Baureihe 101 (ca.)",
+      "en": "Class 101 electric locomotive (approx.)"
+     },
+     "value": 8600
+    },
+    {
+     "name": {
+      "de": "Porsche 911 Carrera (aktuell, ca.)",
+      "en": "Porsche 911 Carrera (current, approx.)"
+     },
+     "value": 385
+    },
+    {
+     "name": {
+      "de": "Formel-1-Wagen (ca.)",
+      "en": "Formula 1 car (approx.)"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "VW Golf (typisch, ca.)",
+      "en": "VW Golf (typical, approx.)"
+     },
+     "value": 115
+    },
+    {
+     "name": {
+      "de": "Trabant P 601",
+      "en": "Trabant P 601"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "VW Käfer 1200",
+      "en": "VW Beetle 1200"
+     },
+     "value": 34
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-alt-022",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch fliegt bzw. liegt es?",
+    "en": "How high does it fly or lie?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zugspitze (zum Vergleich)",
+      "en": "Zugspitze (for comparison)"
+     },
+     "value": 2962
+    },
+    {
+     "name": {
+      "de": "Mount Everest (zum Vergleich)",
+      "en": "Mount Everest (for comparison)"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (ca.)",
+      "en": "ISS (approx.)"
+     },
+     "value": 410000
+    },
+    {
+     "name": {
+      "de": "Heißluftballon-Höhenrekord (ca.)",
+      "en": "Hot-air balloon altitude record (approx.)"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "Kármán-Linie (Grenze zum Weltraum)",
+      "en": "Kármán line (edge of space)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Gleitschirm (typisch, ca.)",
+      "en": "Paraglider (typical, approx.)"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Weltraumteleskop Hubble (ca.)",
+      "en": "Hubble Space Telescope (approx.)"
+     },
+     "value": 540000
+    },
+    {
+     "name": {
+      "de": "Fallschirmsprung Felix Baumgartner (Absprung)",
+      "en": "Felix Baumgartner's jump (exit altitude)"
+     },
+     "value": 38969
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (Dienstgipfelhöhe)",
+      "en": "Cessna 172 (service ceiling)"
+     },
+     "value": 4100
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird (Rekord)",
+      "en": "SR-71 Blackbird (record)"
+     },
+     "value": 25929
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-alt-023",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch fliegt bzw. liegt es?",
+    "en": "How high does it fly or lie?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wetterballon (typisch, ca.)",
+      "en": "Weather balloon (typical, approx.)"
+     },
+     "value": 33000
+    },
+    {
+     "name": {
+      "de": "GPS-Satelliten (ca.)",
+      "en": "GPS satellites (approx.)"
+     },
+     "value": 20200000
+    },
+    {
+     "name": {
+      "de": "Höhenaufklärer U-2 (ca.)",
+      "en": "U-2 spy plane (approx.)"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "Hubschrauber (typische Einsatzhöhe, ca.)",
+      "en": "Helicopter (typical operating height, approx.)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Passagierjet (Reiseflughöhe, ca.)",
+      "en": "Airliner (cruising altitude, approx.)"
+     },
+     "value": 11000
+    },
+    {
+     "name": {
+      "de": "Concorde (Reiseflughöhe)",
+      "en": "Concorde (cruising altitude)"
+     },
+     "value": 18000
+    },
+    {
+     "name": {
+      "de": "Mount Everest (zum Vergleich)",
+      "en": "Mount Everest (for comparison)"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Zugspitze (zum Vergleich)",
+      "en": "Zugspitze (for comparison)"
+     },
+     "value": 2962
+    },
+    {
+     "name": {
+      "de": "Weltraumteleskop Hubble (ca.)",
+      "en": "Hubble Space Telescope (approx.)"
+     },
+     "value": 540000
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (ca.)",
+      "en": "ISS (approx.)"
+     },
+     "value": 410000
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-alt-024",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch fliegt bzw. liegt es?",
+    "en": "How high does it fly or lie?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gleitschirm (typisch, ca.)",
+      "en": "Paraglider (typical, approx.)"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Wetterballon (typisch, ca.)",
+      "en": "Weather balloon (typical, approx.)"
+     },
+     "value": 33000
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird (Rekord)",
+      "en": "SR-71 Blackbird (record)"
+     },
+     "value": 25929
+    },
+    {
+     "name": {
+      "de": "Heißluftballon-Höhenrekord (ca.)",
+      "en": "Hot-air balloon altitude record (approx.)"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "GPS-Satelliten (ca.)",
+      "en": "GPS satellites (approx.)"
+     },
+     "value": 20200000
+    },
+    {
+     "name": {
+      "de": "Concorde (Reiseflughöhe)",
+      "en": "Concorde (cruising altitude)"
+     },
+     "value": 18000
+    },
+    {
+     "name": {
+      "de": "Hubschrauber (typische Einsatzhöhe, ca.)",
+      "en": "Helicopter (typical operating height, approx.)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Fallschirmsprung Felix Baumgartner (Absprung)",
+      "en": "Felix Baumgartner's jump (exit altitude)"
+     },
+     "value": 38969
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (Dienstgipfelhöhe)",
+      "en": "Cessna 172 (service ceiling)"
+     },
+     "value": 4100
+    },
+    {
+     "name": {
+      "de": "Passagierjet (Reiseflughöhe, ca.)",
+      "en": "Airliner (cruising altitude, approx.)"
+     },
+     "value": 11000
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-range-025",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit kommt es ohne Nachtanken bzw. Laden?",
+    "en": "How far does it get without refuelling or recharging?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pedelec (Akku, typisch)",
+      "en": "E-bike (battery, typical)"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Hubschrauber H135 (ca.)",
+      "en": "H135 helicopter (approx.)"
+     },
+     "value": 630
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (ca.)",
+      "en": "Cessna 172 (approx.)"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Sattelzug mit vollem Tank (ca.)",
+      "en": "Articulated lorry on a full tank (approx.)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Diesel-Pkw mit vollem Tank (ca.)",
+      "en": "Diesel car on a full tank (approx.)"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Smart EQ Fortwo (WLTP, ca.)",
+      "en": "Smart EQ Fortwo (WLTP, approx.)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Airbus A320 (ca.)",
+      "en": "Airbus A320 (approx.)"
+     },
+     "value": 6100
+    },
+    {
+     "name": {
+      "de": "Concorde (ca.)",
+      "en": "Concorde (approx.)"
+     },
+     "value": 7200
+    },
+    {
+     "name": {
+      "de": "Motorroller 50 ccm (Tank, ca.)",
+      "en": "50 cc scooter (tank, approx.)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Elektro-Lkw (typisch, ca.)",
+      "en": "Electric lorry (typical, approx.)"
+     },
+     "value": 300
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-range-026",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie weit kommt es ohne Nachtanken bzw. Laden?",
+    "en": "How far does it get without refuelling or recharging?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Segelflugzeug (Rekordstrecke, ca.)",
+      "en": "Glider (record distance, approx.)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Tesla Model S (WLTP, ca.)",
+      "en": "Tesla Model S (WLTP, approx.)"
+     },
+     "value": 630
+    },
+    {
+     "name": {
+      "de": "Boeing 787-9 (ca.)",
+      "en": "Boeing 787-9 (approx.)"
+     },
+     "value": 14000
+    },
+    {
+     "name": {
+      "de": "Elektroroller (typisch)",
+      "en": "E-scooter (typical)"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Diesel-Pkw mit vollem Tank (ca.)",
+      "en": "Diesel car on a full tank (approx.)"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Elektro-Lkw (typisch, ca.)",
+      "en": "Electric lorry (typical, approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Motorroller 50 ccm (Tank, ca.)",
+      "en": "50 cc scooter (tank, approx.)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Pedelec (Akku, typisch)",
+      "en": "E-bike (battery, typical)"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Smart EQ Fortwo (WLTP, ca.)",
+      "en": "Smart EQ Fortwo (WLTP, approx.)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (ca.)",
+      "en": "Cessna 172 (approx.)"
+     },
+     "value": 1200
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-range-027",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie weit kommt es ohne Nachtanken bzw. Laden?",
+    "en": "How far does it get without refuelling or recharging?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Airbus A320 (ca.)",
+      "en": "Airbus A320 (approx.)"
+     },
+     "value": 6100
+    },
+    {
+     "name": {
+      "de": "Pedelec (Akku, typisch)",
+      "en": "E-bike (battery, typical)"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Boeing 787-9 (ca.)",
+      "en": "Boeing 787-9 (approx.)"
+     },
+     "value": 14000
+    },
+    {
+     "name": {
+      "de": "Hubschrauber H135 (ca.)",
+      "en": "H135 helicopter (approx.)"
+     },
+     "value": 630
+    },
+    {
+     "name": {
+      "de": "Segelflugzeug (Rekordstrecke, ca.)",
+      "en": "Glider (record distance, approx.)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Motorroller 50 ccm (Tank, ca.)",
+      "en": "50 cc scooter (tank, approx.)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Elektro-Lkw (typisch, ca.)",
+      "en": "Electric lorry (typical, approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Concorde (ca.)",
+      "en": "Concorde (approx.)"
+     },
+     "value": 7200
+    },
+    {
+     "name": {
+      "de": "Elektroroller (typisch)",
+      "en": "E-scooter (typical)"
+     },
+     "value": 25
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-ship-028",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß bzw. schwer ist das Schiff?",
+    "en": "How big or heavy is the ship?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "t",
+    "en": "t"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ruderboot (ca.)",
+      "en": "Rowing boat (approx.)"
+     },
+     "value": 0.15
+    },
+    {
+     "name": {
+      "de": "U-Boot Klasse 212 A (getaucht, ca.)",
+      "en": "Type 212A submarine (submerged, approx.)"
+     },
+     "value": 1830
+    },
+    {
+     "name": {
+      "de": "Segeljacht (10 m, ca.)",
+      "en": "Sailing yacht (10 m, approx.)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Titanic (Verdrängung)",
+      "en": "Titanic (displacement)"
+     },
+     "value": 52300
+    },
+    {
+     "name": {
+      "de": "Rheinschiff (Europaschiff, Tragfähigkeit)",
+      "en": "Rhine barge (Europa type, capacity)"
+     },
+     "value": 1350
+    },
+    {
+     "name": {
+      "de": "Tretboot (ca.)",
+      "en": "Pedal boat (approx.)"
+     },
+     "value": 0.25
+    },
+    {
+     "name": {
+      "de": "Großes Containerschiff (Tragfähigkeit, ca.)",
+      "en": "Large container ship (deadweight, approx.)"
+     },
+     "value": 240000
+    },
+    {
+     "name": {
+      "de": "Santa María (Kolumbus, ca.)",
+      "en": "Santa María (Columbus, approx.)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Mayflower (ca.)",
+      "en": "Mayflower (approx.)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Queen Mary 2 (BRZ)",
+      "en": "Queen Mary 2 (gross tonnage)"
+     },
+     "value": 149215
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-ship-029",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß bzw. schwer ist das Schiff?",
+    "en": "How big or heavy is the ship?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "t",
+    "en": "t"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Symphony of the Seas (BRZ)",
+      "en": "Symphony of the Seas (gross tonnage)"
+     },
+     "value": 228081
+    },
+    {
+     "name": {
+      "de": "USS Gerald R. Ford (Verdrängung, ca.)",
+      "en": "USS Gerald R. Ford (displacement, approx.)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Fregatte (Klasse F125, ca.)",
+      "en": "Frigate (F125 class, approx.)"
+     },
+     "value": 7200
+    },
+    {
+     "name": {
+      "de": "Ruderboot (ca.)",
+      "en": "Rowing boat (approx.)"
+     },
+     "value": 0.15
+    },
+    {
+     "name": {
+      "de": "Rheinschiff (Europaschiff, Tragfähigkeit)",
+      "en": "Rhine barge (Europa type, capacity)"
+     },
+     "value": 1350
+    },
+    {
+     "name": {
+      "de": "Queen Mary 2 (BRZ)",
+      "en": "Queen Mary 2 (gross tonnage)"
+     },
+     "value": 149215
+    },
+    {
+     "name": {
+      "de": "Titanic (Verdrängung)",
+      "en": "Titanic (displacement)"
+     },
+     "value": 52300
+    },
+    {
+     "name": {
+      "de": "U-Boot Klasse 212 A (getaucht, ca.)",
+      "en": "Type 212A submarine (submerged, approx.)"
+     },
+     "value": 1830
+    },
+    {
+     "name": {
+      "de": "Mayflower (ca.)",
+      "en": "Mayflower (approx.)"
+     },
+     "value": 180
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-speed-001-x01",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell ist das Fahrzeug?",
+    "en": "How fast is the vehicle?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Transrapid Shanghai (Betrieb)",
+      "en": "Shanghai Maglev (operating)"
+     },
+     "value": 431
+    },
+    {
+     "name": {
+      "de": "Mofa (zulässig)",
+      "en": "Moped (limit, Germany)"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Kleinkraftrad 50 ccm (zulässig)",
+      "en": "50 cc scooter (limit)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Formel-1-Wagen (Spitze, ca.)",
+      "en": "Formula 1 car (top, approx.)"
+     },
+     "value": 360
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (Bahn)",
+      "en": "ISS (orbital speed)"
+     },
+     "value": 27600
+    },
+    {
+     "name": {
+      "de": "Großes Containerschiff (Reise, ca.)",
+      "en": "Large container ship (cruising, approx.)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (Reise)",
+      "en": "Cessna 172 (cruising)"
+     },
+     "value": 226
+    },
+    {
+     "name": {
+      "de": "TGV-Weltrekord 2007",
+      "en": "TGV world record 2007"
+     },
+     "value": 574.8
+    },
+    {
+     "name": {
+      "de": "Pferdekutsche im Trab (ca.)",
+      "en": "Horse carriage at a trot (approx.)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Hubschrauber Airbus H135 (Reise)",
+      "en": "Airbus H135 helicopter (cruising)"
+     },
+     "value": 254
+    }
+   ],
+   "source": {
+    "title": "Höchst- und Reisegeschwindigkeiten von Verkehrsmitteln (Hersteller- und Betreiberangaben)",
+    "publisher": "Hersteller/Betreiber, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/transportation-technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-speed-001-x02",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell ist das Fahrzeug?",
+    "en": "How fast is the vehicle?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tretboot (ca.)",
+      "en": "Pedal boat (approx.)"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Titanic (Höchstgeschwindigkeit)",
+      "en": "Titanic (top speed)"
+     },
+     "value": 43
+    },
+    {
+     "name": {
+      "de": "ICE 3 (Höchstgeschwindigkeit im Betrieb)",
+      "en": "ICE 3 (top operating speed)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Mofa (zulässig)",
+      "en": "Moped (limit, Germany)"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird (Rekord)",
+      "en": "SR-71 Blackbird (record)"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "Transrapid Shanghai (Betrieb)",
+      "en": "Shanghai Maglev (operating)"
+     },
+     "value": 431
+    },
+    {
+     "name": {
+      "de": "Segelflugzeug (Reise, ca.)",
+      "en": "Glider (cruising, approx.)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Großes Containerschiff (Reise, ca.)",
+      "en": "Large container ship (cruising, approx.)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Concorde (Reise)",
+      "en": "Concorde (cruising)"
+     },
+     "value": 2180
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (Bahn)",
+      "en": "ISS (orbital speed)"
+     },
+     "value": 27600
+    }
+   ],
+   "source": {
+    "title": "Höchst- und Reisegeschwindigkeiten von Verkehrsmitteln (Hersteller- und Betreiberangaben)",
+    "publisher": "Hersteller/Betreiber, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/transportation-technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-speed-001-x03",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell ist das Fahrzeug?",
+    "en": "How fast is the vehicle?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rennrad-Profi im Flachen (ca.)",
+      "en": "Pro road cyclist on the flat (approx.)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "TGV-Weltrekord 2007",
+      "en": "TGV world record 2007"
+     },
+     "value": 574.8
+    },
+    {
+     "name": {
+      "de": "Apollo 10 (Rückkehr, Rekord)",
+      "en": "Apollo 10 (return, record)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "Zeppelin Hindenburg (Reise)",
+      "en": "Hindenburg airship (cruising)"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Rolltreppe (ca.)",
+      "en": "Escalator (approx.)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Hubschrauber Airbus H135 (Reise)",
+      "en": "Airbus H135 helicopter (cruising)"
+     },
+     "value": 254
+    },
+    {
+     "name": {
+      "de": "Pferdekutsche im Trab (ca.)",
+      "en": "Horse carriage at a trot (approx.)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (Reise)",
+      "en": "Cessna 172 (cruising)"
+     },
+     "value": 226
+    },
+    {
+     "name": {
+      "de": "Boeing 747 (Reise)",
+      "en": "Boeing 747 (cruising)"
+     },
+     "value": 910
+    },
+    {
+     "name": {
+      "de": "Formel-1-Wagen (Spitze, ca.)",
+      "en": "Formula 1 car (top, approx.)"
+     },
+     "value": 360
+    }
+   ],
+   "source": {
+    "title": "Höchst- und Reisegeschwindigkeiten von Verkehrsmitteln (Hersteller- und Betreiberangaben)",
+    "publisher": "Hersteller/Betreiber, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/transportation-technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-speed-001-x04",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell ist das Fahrzeug?",
+    "en": "How fast is the vehicle?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kleinkraftrad 50 ccm (zulässig)",
+      "en": "50 cc scooter (limit)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "ICE 3 (Höchstgeschwindigkeit im Betrieb)",
+      "en": "ICE 3 (top operating speed)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Tretboot (ca.)",
+      "en": "Pedal boat (approx.)"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Bugatti Chiron Super Sport 300+ (Rekordfahrt)",
+      "en": "Bugatti Chiron Super Sport 300+ (record run)"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "Transrapid Shanghai (Betrieb)",
+      "en": "Shanghai Maglev (operating)"
+     },
+     "value": 431
+    },
+    {
+     "name": {
+      "de": "Boeing 747 (Reise)",
+      "en": "Boeing 747 (cruising)"
+     },
+     "value": 910
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird (Rekord)",
+      "en": "SR-71 Blackbird (record)"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "Apollo 10 (Rückkehr, Rekord)",
+      "en": "Apollo 10 (return, record)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "Zeppelin Hindenburg (Reise)",
+      "en": "Hindenburg airship (cruising)"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Formel-1-Wagen (Spitze, ca.)",
+      "en": "Formula 1 car (top, approx.)"
+     },
+     "value": 360
+    }
+   ],
+   "source": {
+    "title": "Höchst- und Reisegeschwindigkeiten von Verkehrsmitteln (Hersteller- und Betreiberangaben)",
+    "publisher": "Hersteller/Betreiber, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/transportation-technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-weight-004-x01",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist das Fahrzeug?",
+    "en": "How heavy is the vehicle?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sattelzug (zulässig, Deutschland)",
+      "en": "Articulated lorry (permitted, Germany)"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "Kampfpanzer Leopard 2",
+      "en": "Leopard 2 tank"
+     },
+     "value": 62000
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Traktor (mittel)",
+      "en": "Tractor (medium)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Saturn-V-Rakete (beim Start)",
+      "en": "Saturn V rocket (at launch)"
+     },
+     "value": 2900000
+    },
+    {
+     "name": {
+      "de": "Airbus A380 (max. Startgewicht)",
+      "en": "Airbus A380 (max. take-off weight)"
+     },
+     "value": 575000
+    },
+    {
+     "name": {
+      "de": "Kinderwagen",
+      "en": "Pram"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "City-Fahrrad",
+      "en": "City bike"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Space-Shuttle-Orbiter (leer)",
+      "en": "Space Shuttle orbiter (empty)"
+     },
+     "value": 78000
+    },
+    {
+     "name": {
+      "de": "Pedelec (E-Bike)",
+      "en": "E-bike"
+     },
+     "value": 25
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-weight-004-x02",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist das Fahrzeug?",
+    "en": "How heavy is the vehicle?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Motorroller 50 ccm",
+      "en": "50 cc scooter"
+     },
+     "value": 95
+    },
+    {
+     "name": {
+      "de": "Rennrad (leicht)",
+      "en": "Road bike (light)"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Linienbus (leer, 12 m)",
+      "en": "City bus (empty, 12 m)"
+     },
+     "value": 11500
+    },
+    {
+     "name": {
+      "de": "Kanu (Kunststoff)",
+      "en": "Canoe (plastic)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 1300
+    },
+    {
+     "name": {
+      "de": "Saturn-V-Rakete (beim Start)",
+      "en": "Saturn V rocket (at launch)"
+     },
+     "value": 2900000
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Muldenkipper Caterpillar 797",
+      "en": "Caterpillar 797 dump truck"
+     },
+     "value": 260000
+    },
+    {
+     "name": {
+      "de": "City-Fahrrad",
+      "en": "City bike"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Kampfpanzer Leopard 2",
+      "en": "Leopard 2 tank"
+     },
+     "value": 62000
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-weight-004-x03",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist das Fahrzeug?",
+    "en": "How heavy is the vehicle?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Motorrad (Mittelklasse)",
+      "en": "Motorcycle (mid-size)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Skateboard",
+      "en": "Skateboard"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Airbus A380 (max. Startgewicht)",
+      "en": "Airbus A380 (max. take-off weight)"
+     },
+     "value": 575000
+    },
+    {
+     "name": {
+      "de": "E-Lok Baureihe 101",
+      "en": "Class 101 electric locomotive"
+     },
+     "value": 87000
+    },
+    {
+     "name": {
+      "de": "Rennrad (leicht)",
+      "en": "Road bike (light)"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Space-Shuttle-Orbiter (leer)",
+      "en": "Space Shuttle orbiter (empty)"
+     },
+     "value": 78000
+    },
+    {
+     "name": {
+      "de": "Sattelzug (zulässig, Deutschland)",
+      "en": "Articulated lorry (permitted, Germany)"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "Tesla Model S",
+      "en": "Tesla Model S"
+     },
+     "value": 2100
+    },
+    {
+     "name": {
+      "de": "Traktor (mittel)",
+      "en": "Tractor (medium)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Motorroller 50 ccm",
+      "en": "50 cc scooter"
+     },
+     "value": 95
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-weight-004-x04",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist das Fahrzeug?",
+    "en": "How heavy is the vehicle?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Motorroller 50 ccm",
+      "en": "50 cc scooter"
+     },
+     "value": 95
+    },
+    {
+     "name": {
+      "de": "Sattelzug (zulässig, Deutschland)",
+      "en": "Articulated lorry (permitted, Germany)"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "Kanu (Kunststoff)",
+      "en": "Canoe (plastic)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "E-Lok Baureihe 101",
+      "en": "Class 101 electric locomotive"
+     },
+     "value": 87000
+    },
+    {
+     "name": {
+      "de": "City-Fahrrad",
+      "en": "City bike"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Space-Shuttle-Orbiter (leer)",
+      "en": "Space Shuttle orbiter (empty)"
+     },
+     "value": 78000
+    },
+    {
+     "name": {
+      "de": "Kinderwagen",
+      "en": "Pram"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Muldenkipper Caterpillar 797",
+      "en": "Caterpillar 797 dump truck"
+     },
+     "value": 260000
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-length-007-x01",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist das Fahrzeug?",
+    "en": "How long is the vehicle?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Skateboard",
+      "en": "Skateboard"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 4.3
+    },
+    {
+     "name": {
+      "de": "Fahrrad",
+      "en": "Bicycle"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Flugzeugträger USS Gerald R. Ford",
+      "en": "USS Gerald R. Ford aircraft carrier"
+     },
+     "value": 337
+    },
+    {
+     "name": {
+      "de": "Gelenkbus",
+      "en": "Articulated bus"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "ICE 4 (13 Wagen)",
+      "en": "ICE 4 (13 cars)"
+     },
+     "value": 374
+    },
+    {
+     "name": {
+      "de": "Kanu (Zweier)",
+      "en": "Canoe (two-seater)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 72.7
+    },
+    {
+     "name": {
+      "de": "Luftschiff Hindenburg",
+      "en": "Hindenburg airship"
+     },
+     "value": 245
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-length-007-x02",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist das Fahrzeug?",
+    "en": "How long is the vehicle?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Queen Mary 2",
+      "en": "Queen Mary 2"
+     },
+     "value": 345
+    },
+    {
+     "name": {
+      "de": "Größte Containerschiffe (ca.)",
+      "en": "Largest container ships (approx.)"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Luftschiff Hindenburg",
+      "en": "Hindenburg airship"
+     },
+     "value": 245
+    },
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 72.7
+    },
+    {
+     "name": {
+      "de": "Space-Shuttle-Orbiter",
+      "en": "Space Shuttle orbiter"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 269
+    },
+    {
+     "name": {
+      "de": "Linienbus",
+      "en": "City bus"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 8.3
+    },
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 4.3
+    },
+    {
+     "name": {
+      "de": "Saturn-V-Rakete",
+      "en": "Saturn V rocket"
+     },
+     "value": 110.6
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-length-007-x03",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist das Fahrzeug?",
+    "en": "How long is the vehicle?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fahrrad",
+      "en": "Bicycle"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Straßenbahn (typisch, ca.)",
+      "en": "Tram (typical, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Skateboard",
+      "en": "Skateboard"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Größte Containerschiffe (ca.)",
+      "en": "Largest container ships (approx.)"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Mercedes S-Klasse",
+      "en": "Mercedes S-Class"
+     },
+     "value": 5.2
+    },
+    {
+     "name": {
+      "de": "Flugzeugträger USS Gerald R. Ford",
+      "en": "USS Gerald R. Ford aircraft carrier"
+     },
+     "value": 337
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Sattelzug (max. EU)",
+      "en": "Articulated lorry (EU max.)"
+     },
+     "value": 16.5
+    },
+    {
+     "name": {
+      "de": "Gelenkbus",
+      "en": "Articulated bus"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Gondel (Venedig)",
+      "en": "Gondola (Venice)"
+     },
+     "value": 11
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-length-007-x04",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist das Fahrzeug?",
+    "en": "How long is the vehicle?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kanu (Zweier)",
+      "en": "Canoe (two-seater)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "ICE 4 (13 Wagen)",
+      "en": "ICE 4 (13 cars)"
+     },
+     "value": 374
+    },
+    {
+     "name": {
+      "de": "Linienbus",
+      "en": "City bus"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Straßenbahn (typisch, ca.)",
+      "en": "Tram (typical, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Space-Shuttle-Orbiter",
+      "en": "Space Shuttle orbiter"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Saturn-V-Rakete",
+      "en": "Saturn V rocket"
+     },
+     "value": 110.6
+    },
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 4.3
+    },
+    {
+     "name": {
+      "de": "Fahrrad",
+      "en": "Bicycle"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 72.7
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-pax-010-x01",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen passen hinein?",
+    "en": "How many people fit in?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Personen",
+    "en": "people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Luftschiff Hindenburg (Passagiere)",
+      "en": "Hindenburg airship (passengers)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Fähre (große Ostseefähre, ca.)",
+      "en": "Large Baltic ferry (approx.)"
+     },
+     "value": 2800
+    },
+    {
+     "name": {
+      "de": "Concorde",
+      "en": "Concorde"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Airbus A380 (max. zugelassen)",
+      "en": "Airbus A380 (max. certified)"
+     },
+     "value": 853
+    },
+    {
+     "name": {
+      "de": "Gelenkbus (inkl. Stehplätze, ca.)",
+      "en": "Articulated bus (incl. standing, approx.)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Tandem",
+      "en": "Tandem bicycle"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Doppeldecker-Bus London (Sitzplätze, ca.)",
+      "en": "London double-decker (seats, approx.)"
+     },
+     "value": 62
+    },
+    {
+     "name": {
+      "de": "Space Shuttle (max.)",
+      "en": "Space Shuttle (max.)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Titanic (Passagiere bei der Jungfernfahrt, ca.)",
+      "en": "Titanic (passengers on maiden voyage, approx.)"
+     },
+     "value": 1317
+    },
+    {
+     "name": {
+      "de": "Symphony of the Seas (max. Passagiere)",
+      "en": "Symphony of the Seas (max. passengers)"
+     },
+     "value": 6680
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-pax-010-x02",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen passen hinein?",
+    "en": "How many people fit in?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Personen",
+    "en": "people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mondlandefähre",
+      "en": "Lunar module"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "ICE 4 (13 Wagen, Sitzplätze)",
+      "en": "ICE 4 (13 cars, seats)"
+     },
+     "value": 918
+    },
+    {
+     "name": {
+      "de": "Sojus-Kapsel",
+      "en": "Soyuz capsule"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Concorde",
+      "en": "Concorde"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Gelenkbus (inkl. Stehplätze, ca.)",
+      "en": "Articulated bus (incl. standing, approx.)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Doppeldecker-Bus London (Sitzplätze, ca.)",
+      "en": "London double-decker (seats, approx.)"
+     },
+     "value": 62
+    },
+    {
+     "name": {
+      "de": "Gondel (Venedig, Fahrgäste)",
+      "en": "Venice gondola (passengers)"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Queen Mary 2 (Passagiere)",
+      "en": "Queen Mary 2 (passengers)"
+     },
+     "value": 2691
+    },
+    {
+     "name": {
+      "de": "Airbus A320 (typisch)",
+      "en": "Airbus A320 (typical)"
+     },
+     "value": 180
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-pax-010-x03",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen passen hinein?",
+    "en": "How many people fit in?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Personen",
+    "en": "people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Boeing 747-400 (typisch)",
+      "en": "Boeing 747-400 (typical)"
+     },
+     "value": 416
+    },
+    {
+     "name": {
+      "de": "ICE 4 (13 Wagen, Sitzplätze)",
+      "en": "ICE 4 (13 cars, seats)"
+     },
+     "value": 918
+    },
+    {
+     "name": {
+      "de": "Fähre (große Ostseefähre, ca.)",
+      "en": "Large Baltic ferry (approx.)"
+     },
+     "value": 2800
+    },
+    {
+     "name": {
+      "de": "Luftschiff Hindenburg (Passagiere)",
+      "en": "Hindenburg airship (passengers)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Mondlandefähre",
+      "en": "Lunar module"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Kleinbus (z. B. VW Bus)",
+      "en": "Minibus (e.g. VW van)"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Pkw (typisch)",
+      "en": "Car (typical)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Space Shuttle (max.)",
+      "en": "Space Shuttle (max.)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Concorde",
+      "en": "Concorde"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Doppeldecker-Bus London (Sitzplätze, ca.)",
+      "en": "London double-decker (seats, approx.)"
+     },
+     "value": 62
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-invent-013-x01",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erster Zeppelin-Aufstieg",
+      "en": "First Zeppelin ascent"
+     },
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "Transrapid Shanghai",
+      "en": "Shanghai Maglev"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Erste U-Bahn (London)",
+      "en": "First underground railway (London)"
+     },
+     "value": 1863
+    },
+    {
+     "name": {
+      "de": "Laufmaschine (Draisine)",
+      "en": "Running machine (draisine)"
+     },
+     "value": 1817
+    },
+    {
+     "name": {
+      "de": "Erste Montgolfière mit Menschen",
+      "en": "First manned Montgolfier balloon"
+     },
+     "value": 1783
+    },
+    {
+     "name": {
+      "de": "Motorflug der Brüder Wright",
+      "en": "Wright brothers' powered flight"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Daimlers Reitwagen (Motorrad)",
+      "en": "Daimler's Reitwagen (motorcycle)"
+     },
+     "value": 1885
+    },
+    {
+     "name": {
+      "de": "Erster Flug eines Serienhubschraubers (Sikorsky R-4)",
+      "en": "First flight of a production helicopter (Sikorsky R-4)"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Untergang der Titanic",
+      "en": "Sinking of the Titanic"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Toyota Prius (Serienhybrid)",
+      "en": "Toyota Prius (production hybrid)"
+     },
+     "value": 1997
+    }
+   ],
+   "source": {
+    "title": "Geschichte der Verkehrsmittel – Erfindungen und Erstfahrten",
+    "publisher": "Deutsches Museum",
+    "year": 2024,
+    "url": "https://www.deutsches-museum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-invent-013-x02",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Segway",
+      "en": "Segway"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Tesla Roadster",
+      "en": "Tesla Roadster"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Ford Modell T",
+      "en": "Ford Model T"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Benz Patent-Motorwagen",
+      "en": "Benz Patent-Motorwagen"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Motorflug der Brüder Wright",
+      "en": "Wright brothers' powered flight"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Erste deutsche Eisenbahn Nürnberg–Fürth",
+      "en": "First German railway Nuremberg–Fürth"
+     },
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "Erste Montgolfière mit Menschen",
+      "en": "First manned Montgolfier balloon"
+     },
+     "value": 1783
+    },
+    {
+     "name": {
+      "de": "Transrapid Shanghai",
+      "en": "Shanghai Maglev"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Erste U-Bahn (London)",
+      "en": "First underground railway (London)"
+     },
+     "value": 1863
+    },
+    {
+     "name": {
+      "de": "Erstflug der Concorde",
+      "en": "Concorde first flight"
+     },
+     "value": 1969
+    }
+   ],
+   "source": {
+    "title": "Geschichte der Verkehrsmittel – Erfindungen und Erstfahrten",
+    "publisher": "Deutsches Museum",
+    "year": 2024,
+    "url": "https://www.deutsches-museum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-invent-013-x03",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erster Flug des Airbus A380",
+      "en": "First flight of the Airbus A380"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "ICE-Linienbetrieb",
+      "en": "ICE service start"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Ford Modell T",
+      "en": "Ford Model T"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Shinkansen-Eröffnung",
+      "en": "Shinkansen opening"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Lokomotive „Rocket“",
+      "en": "Locomotive \"Rocket\""
+     },
+     "value": 1829
+    },
+    {
+     "name": {
+      "de": "Benz Patent-Motorwagen",
+      "en": "Benz Patent-Motorwagen"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Tesla Roadster",
+      "en": "Tesla Roadster"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Toyota Prius (Serienhybrid)",
+      "en": "Toyota Prius (production hybrid)"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Segway",
+      "en": "Segway"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "TGV-Linienbetrieb",
+      "en": "TGV service start"
+     },
+     "value": 1981
+    }
+   ],
+   "source": {
+    "title": "Geschichte der Verkehrsmittel – Erfindungen und Erstfahrten",
+    "publisher": "Deutsches Museum",
+    "year": 2024,
+    "url": "https://www.deutsches-museum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-invent-013-x04",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erstes Düsenflugzeug (He 178)",
+      "en": "First jet aircraft (He 178)"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Daimlers Reitwagen (Motorrad)",
+      "en": "Daimler's Reitwagen (motorcycle)"
+     },
+     "value": 1885
+    },
+    {
+     "name": {
+      "de": "Erster Zeppelin-Aufstieg",
+      "en": "First Zeppelin ascent"
+     },
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "Untergang der Titanic",
+      "en": "Sinking of the Titanic"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Erster Flug eines Serienhubschraubers (Sikorsky R-4)",
+      "en": "First flight of a production helicopter (Sikorsky R-4)"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Laufmaschine (Draisine)",
+      "en": "Running machine (draisine)"
+     },
+     "value": 1817
+    },
+    {
+     "name": {
+      "de": "Erste deutsche Eisenbahn Nürnberg–Fürth",
+      "en": "First German railway Nuremberg–Fürth"
+     },
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "Shinkansen-Eröffnung",
+      "en": "Shinkansen opening"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Transrapid Shanghai",
+      "en": "Shanghai Maglev"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Erstflug der Concorde",
+      "en": "Concorde first flight"
+     },
+     "value": 1969
+    }
+   ],
+   "source": {
+    "title": "Geschichte der Verkehrsmittel – Erfindungen und Erstfahrten",
+    "publisher": "Deutsches Museum",
+    "year": 2024,
+    "url": "https://www.deutsches-museum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-model-016-x01",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam das Automodell auf den Markt?",
+    "en": "When was the car model launched?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tesla Model 3",
+      "en": "Tesla Model 3"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Citroën 2CV",
+      "en": "Citroën 2CV"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Porsche 911",
+      "en": "Porsche 911"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "VW Polo",
+      "en": "VW Polo"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Mercedes G-Klasse",
+      "en": "Mercedes G-Class"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "VW Bus T1",
+      "en": "VW Bus T1"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Toyota Corolla",
+      "en": "Toyota Corolla"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Fiat 500 (Nuova)",
+      "en": "Fiat 500 (Nuova)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Mercedes S-Klasse (Name)",
+      "en": "Mercedes S-Class (name)"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Mazda MX-5",
+      "en": "Mazda MX-5"
+     },
+     "value": 1989
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-model-016-x02",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam das Automodell auf den Markt?",
+    "en": "When was the car model launched?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lamborghini Countach",
+      "en": "Lamborghini Countach"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Trabant P 50",
+      "en": "Trabant P 50"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Ford Mustang",
+      "en": "Ford Mustang"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Mazda MX-5",
+      "en": "Mazda MX-5"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Mercedes G-Klasse",
+      "en": "Mercedes G-Class"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Tesla Model 3",
+      "en": "Tesla Model 3"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "VW Käfer (Serienfertigung)",
+      "en": "VW Beetle (series production)"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "VW Bus T1",
+      "en": "VW Bus T1"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Mini (Original)",
+      "en": "Mini (original)"
+     },
+     "value": 1959
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-model-016-x03",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam das Automodell auf den Markt?",
+    "en": "When was the car model launched?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "VW Golf",
+      "en": "VW Golf"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Toyota Corolla",
+      "en": "Toyota Corolla"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Fiat 500 (Nuova)",
+      "en": "Fiat 500 (Nuova)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Tesla Model S",
+      "en": "Tesla Model S"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Audi quattro",
+      "en": "Audi quattro"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Mercedes S-Klasse (Name)",
+      "en": "Mercedes S-Class (name)"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Renault Twingo",
+      "en": "Renault Twingo"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Citroën 2CV",
+      "en": "Citroën 2CV"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Range Rover",
+      "en": "Range Rover"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Porsche 911",
+      "en": "Porsche 911"
+     },
+     "value": 1964
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-model-016-x04",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam das Automodell auf den Markt?",
+    "en": "When was the car model launched?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Trabant P 50",
+      "en": "Trabant P 50"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "VW Polo",
+      "en": "VW Polo"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "BMW Isetta",
+      "en": "BMW Isetta"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Ford Mustang",
+      "en": "Ford Mustang"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "VW Bus T1",
+      "en": "VW Bus T1"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Renault Twingo",
+      "en": "Renault Twingo"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Tesla Model 3",
+      "en": "Tesla Model 3"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Mazda MX-5",
+      "en": "Mazda MX-5"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo",
+      "en": "Smart Fortwo"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Toyota Corolla",
+      "en": "Toyota Corolla"
+     },
+     "value": 1966
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "veh-power-019-x01",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Leistung hat es?",
+    "en": "How much power does it have?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "PS",
+    "en": "hp"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Smart Fortwo (Benziner, ca.)",
+      "en": "Smart Fortwo (petrol, approx.)"
+     },
+     "value": 71
+    },
+    {
+     "name": {
+      "de": "Traktor (mittel, ca.)",
+      "en": "Tractor (medium, approx.)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Tesla Model S Plaid (ca.)",
+      "en": "Tesla Model S Plaid (approx.)"
+     },
+     "value": 1020
+    },
+    {
+     "name": {
+      "de": "Kampfpanzer Leopard 2",
+      "en": "Leopard 2 tank"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Mofa (ca.)",
+      "en": "Moped (approx.)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Rasenmäher (Benzin, ca.)",
+      "en": "Lawn mower (petrol, approx.)"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Rennrad-Profi (Dauerleistung, ca.)",
+      "en": "Pro cyclist (sustained, approx.)"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Lkw-Sattelzugmaschine (ca.)",
+      "en": "Lorry tractor unit (approx.)"
+     },
+     "value": 480
+    },
+    {
+     "name": {
+      "de": "Fiat 500 (Nuova)",
+      "en": "Fiat 500 (Nuova)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Motorroller 50 ccm (ca.)",
+      "en": "50 cc scooter (approx.)"
+     },
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-power-019-x02",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Leistung hat es?",
+    "en": "How much power does it have?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "PS",
+    "en": "hp"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bugatti Chiron",
+      "en": "Bugatti Chiron"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Smart Fortwo (Benziner, ca.)",
+      "en": "Smart Fortwo (petrol, approx.)"
+     },
+     "value": 71
+    },
+    {
+     "name": {
+      "de": "Mofa (ca.)",
+      "en": "Moped (approx.)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Muldenkipper Caterpillar 797F (ca.)",
+      "en": "Caterpillar 797F dump truck (approx.)"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "E-Lok Baureihe 101 (ca.)",
+      "en": "Class 101 electric locomotive (approx.)"
+     },
+     "value": 8600
+    },
+    {
+     "name": {
+      "de": "Rennrad-Profi (Dauerleistung, ca.)",
+      "en": "Pro cyclist (sustained, approx.)"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Porsche 911 Carrera (aktuell, ca.)",
+      "en": "Porsche 911 Carrera (current, approx.)"
+     },
+     "value": 385
+    },
+    {
+     "name": {
+      "de": "Formel-1-Wagen (ca.)",
+      "en": "Formula 1 car (approx.)"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Rasenmäher (Benzin, ca.)",
+      "en": "Lawn mower (petrol, approx.)"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Traktor (mittel, ca.)",
+      "en": "Tractor (medium, approx.)"
+     },
+     "value": 150
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-power-019-x03",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Leistung hat es?",
+    "en": "How much power does it have?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "PS",
+    "en": "hp"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "VW Golf (typisch, ca.)",
+      "en": "VW Golf (typical, approx.)"
+     },
+     "value": 115
+    },
+    {
+     "name": {
+      "de": "VW Käfer 1200",
+      "en": "VW Beetle 1200"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Trabant P 601",
+      "en": "Trabant P 601"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Tesla Model S Plaid (ca.)",
+      "en": "Tesla Model S Plaid (approx.)"
+     },
+     "value": 1020
+    },
+    {
+     "name": {
+      "de": "Pferd (Spitzenleistung, ca.)",
+      "en": "Horse (peak, approx.)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Bugatti Chiron",
+      "en": "Bugatti Chiron"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Rennrad-Profi (Dauerleistung, ca.)",
+      "en": "Pro cyclist (sustained, approx.)"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "E-Lok Baureihe 101 (ca.)",
+      "en": "Class 101 electric locomotive (approx.)"
+     },
+     "value": 8600
+    },
+    {
+     "name": {
+      "de": "Traktor (mittel, ca.)",
+      "en": "Tractor (medium, approx.)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Lkw-Sattelzugmaschine (ca.)",
+      "en": "Lorry tractor unit (approx.)"
+     },
+     "value": 480
+    }
+   ],
+   "source": {
+    "title": "Fahrzeugdaten und Modellgeschichte (Herstellerangaben)",
+    "publisher": "Automobilhersteller, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-alt-022-x01",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch fliegt bzw. liegt es?",
+    "en": "How high does it fly or lie?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mount Everest (zum Vergleich)",
+      "en": "Mount Everest (for comparison)"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Fallschirmsprung Felix Baumgartner (Absprung)",
+      "en": "Felix Baumgartner's jump (exit altitude)"
+     },
+     "value": 38969
+    },
+    {
+     "name": {
+      "de": "Gleitschirm (typisch, ca.)",
+      "en": "Paraglider (typical, approx.)"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Kármán-Linie (Grenze zum Weltraum)",
+      "en": "Kármán line (edge of space)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Wetterballon (typisch, ca.)",
+      "en": "Weather balloon (typical, approx.)"
+     },
+     "value": 33000
+    },
+    {
+     "name": {
+      "de": "Höhenaufklärer U-2 (ca.)",
+      "en": "U-2 spy plane (approx.)"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "Hubschrauber (typische Einsatzhöhe, ca.)",
+      "en": "Helicopter (typical operating height, approx.)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Passagierjet (Reiseflughöhe, ca.)",
+      "en": "Airliner (cruising altitude, approx.)"
+     },
+     "value": 11000
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (ca.)",
+      "en": "ISS (approx.)"
+     },
+     "value": 410000
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-alt-022-x02",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch fliegt bzw. liegt es?",
+    "en": "How high does it fly or lie?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weltraumteleskop Hubble (ca.)",
+      "en": "Hubble Space Telescope (approx.)"
+     },
+     "value": 540000
+    },
+    {
+     "name": {
+      "de": "GPS-Satelliten (ca.)",
+      "en": "GPS satellites (approx.)"
+     },
+     "value": 20200000
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (Dienstgipfelhöhe)",
+      "en": "Cessna 172 (service ceiling)"
+     },
+     "value": 4100
+    },
+    {
+     "name": {
+      "de": "Kármán-Linie (Grenze zum Weltraum)",
+      "en": "Kármán line (edge of space)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Höhenaufklärer U-2 (ca.)",
+      "en": "U-2 spy plane (approx.)"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "Concorde (Reiseflughöhe)",
+      "en": "Concorde (cruising altitude)"
+     },
+     "value": 18000
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird (Rekord)",
+      "en": "SR-71 Blackbird (record)"
+     },
+     "value": 25929
+    },
+    {
+     "name": {
+      "de": "Zugspitze (zum Vergleich)",
+      "en": "Zugspitze (for comparison)"
+     },
+     "value": 2962
+    },
+    {
+     "name": {
+      "de": "Hubschrauber (typische Einsatzhöhe, ca.)",
+      "en": "Helicopter (typical operating height, approx.)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Gleitschirm (typisch, ca.)",
+      "en": "Paraglider (typical, approx.)"
+     },
+     "value": 1500
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-alt-022-x03",
+   "category": "VEHICLES",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch fliegt bzw. liegt es?",
+    "en": "How high does it fly or lie?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "GPS-Satelliten (ca.)",
+      "en": "GPS satellites (approx.)"
+     },
+     "value": 20200000
+    },
+    {
+     "name": {
+      "de": "Fallschirmsprung Felix Baumgartner (Absprung)",
+      "en": "Felix Baumgartner's jump (exit altitude)"
+     },
+     "value": 38969
+    },
+    {
+     "name": {
+      "de": "Mount Everest (zum Vergleich)",
+      "en": "Mount Everest (for comparison)"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Hubschrauber (typische Einsatzhöhe, ca.)",
+      "en": "Helicopter (typical operating height, approx.)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (Dienstgipfelhöhe)",
+      "en": "Cessna 172 (service ceiling)"
+     },
+     "value": 4100
+    },
+    {
+     "name": {
+      "de": "Weltraumteleskop Hubble (ca.)",
+      "en": "Hubble Space Telescope (approx.)"
+     },
+     "value": 540000
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (ca.)",
+      "en": "ISS (approx.)"
+     },
+     "value": 410000
+    },
+    {
+     "name": {
+      "de": "Heißluftballon-Höhenrekord (ca.)",
+      "en": "Hot-air balloon altitude record (approx.)"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "Concorde (Reiseflughöhe)",
+      "en": "Concorde (cruising altitude)"
+     },
+     "value": 18000
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-range-025-x01",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit kommt es ohne Nachtanken bzw. Laden?",
+    "en": "How far does it get without refuelling or recharging?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Airbus A380 (ca.)",
+      "en": "Airbus A380 (approx.)"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Tesla Model S (WLTP, ca.)",
+      "en": "Tesla Model S (WLTP, approx.)"
+     },
+     "value": 630
+    },
+    {
+     "name": {
+      "de": "Sattelzug mit vollem Tank (ca.)",
+      "en": "Articulated lorry on a full tank (approx.)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Smart EQ Fortwo (WLTP, ca.)",
+      "en": "Smart EQ Fortwo (WLTP, approx.)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Concorde (ca.)",
+      "en": "Concorde (approx.)"
+     },
+     "value": 7200
+    },
+    {
+     "name": {
+      "de": "Airbus A320 (ca.)",
+      "en": "Airbus A320 (approx.)"
+     },
+     "value": 6100
+    },
+    {
+     "name": {
+      "de": "Elektroroller (typisch)",
+      "en": "E-scooter (typical)"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (ca.)",
+      "en": "Cessna 172 (approx.)"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Diesel-Pkw mit vollem Tank (ca.)",
+      "en": "Diesel car on a full tank (approx.)"
+     },
+     "value": 1000
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-range-025-x02",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie weit kommt es ohne Nachtanken bzw. Laden?",
+    "en": "How far does it get without refuelling or recharging?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Airbus A380 (ca.)",
+      "en": "Airbus A380 (approx.)"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Hubschrauber H135 (ca.)",
+      "en": "H135 helicopter (approx.)"
+     },
+     "value": 630
+    },
+    {
+     "name": {
+      "de": "Segelflugzeug (Rekordstrecke, ca.)",
+      "en": "Glider (record distance, approx.)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Diesel-Pkw mit vollem Tank (ca.)",
+      "en": "Diesel car on a full tank (approx.)"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Airbus A320 (ca.)",
+      "en": "Airbus A320 (approx.)"
+     },
+     "value": 6100
+    },
+    {
+     "name": {
+      "de": "Concorde (ca.)",
+      "en": "Concorde (approx.)"
+     },
+     "value": 7200
+    },
+    {
+     "name": {
+      "de": "Elektro-Lkw (typisch, ca.)",
+      "en": "Electric lorry (typical, approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Cessna 172 (ca.)",
+      "en": "Cessna 172 (approx.)"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Elektroroller (typisch)",
+      "en": "E-scooter (typical)"
+     },
+     "value": 25
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-range-025-x03",
+   "category": "VEHICLES",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit kommt es ohne Nachtanken bzw. Laden?",
+    "en": "How far does it get without refuelling or recharging?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Motorroller 50 ccm (Tank, ca.)",
+      "en": "50 cc scooter (tank, approx.)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Pedelec (Akku, typisch)",
+      "en": "E-bike (battery, typical)"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Airbus A380 (ca.)",
+      "en": "Airbus A380 (approx.)"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Concorde (ca.)",
+      "en": "Concorde (approx.)"
+     },
+     "value": 7200
+    },
+    {
+     "name": {
+      "de": "Segelflugzeug (Rekordstrecke, ca.)",
+      "en": "Glider (record distance, approx.)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Airbus A320 (ca.)",
+      "en": "Airbus A320 (approx.)"
+     },
+     "value": 6100
+    },
+    {
+     "name": {
+      "de": "Smart EQ Fortwo (WLTP, ca.)",
+      "en": "Smart EQ Fortwo (WLTP, approx.)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Tesla Model S (WLTP, ca.)",
+      "en": "Tesla Model S (WLTP, approx.)"
+     },
+     "value": 630
+    },
+    {
+     "name": {
+      "de": "Elektroroller (typisch)",
+      "en": "E-scooter (typical)"
+     },
+     "value": 25
+    }
+   ],
+   "source": {
+    "title": "Flugzeugtypen – technische Daten (Airport Planning Documents)",
+    "publisher": "Airbus / Boeing",
+    "year": 2024,
+    "url": "https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "veh-ship-028-x01",
+   "category": "VEHICLES",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß bzw. schwer ist das Schiff?",
+    "en": "How big or heavy is the ship?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "t",
+    "en": "t"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Symphony of the Seas (BRZ)",
+      "en": "Symphony of the Seas (gross tonnage)"
+     },
+     "value": 228081
+    },
+    {
+     "name": {
+      "de": "Fregatte (Klasse F125, ca.)",
+      "en": "Frigate (F125 class, approx.)"
+     },
+     "value": 7200
+    },
+    {
+     "name": {
+      "de": "Segeljacht (10 m, ca.)",
+      "en": "Sailing yacht (10 m, approx.)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Tretboot (ca.)",
+      "en": "Pedal boat (approx.)"
+     },
+     "value": 0.25
+    },
+    {
+     "name": {
+      "de": "USS Gerald R. Ford (Verdrängung, ca.)",
+      "en": "USS Gerald R. Ford (displacement, approx.)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Santa María (Kolumbus, ca.)",
+      "en": "Santa María (Columbus, approx.)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Titanic (Verdrängung)",
+      "en": "Titanic (displacement)"
+     },
+     "value": 52300
+    },
+    {
+     "name": {
+      "de": "Mayflower (ca.)",
+      "en": "Mayflower (approx.)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "U-Boot Klasse 212 A (getaucht, ca.)",
+      "en": "Type 212A submarine (submerged, approx.)"
+     },
+     "value": 1830
+    }
+   ],
+   "source": {
+    "title": "Schiffsdaten (Länge, Passagiere, Verdrängung)",
+    "publisher": "Reedereien / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/ship",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

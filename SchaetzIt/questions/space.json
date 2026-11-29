@@ -1,0 +1,7788 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "spa-diam-001",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 6779
+    },
+    {
+     "name": {
+      "de": "Mond (Erdmond)",
+      "en": "Moon (Earth's)"
+     },
+     "value": 3474
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Kallisto",
+      "en": "Callisto"
+     },
+     "value": 4821
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 12104
+    },
+    {
+     "name": {
+      "de": "Enceladus",
+      "en": "Enceladus"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Charon",
+      "en": "Charon"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 116460
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 1392700
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 139820
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-diam-002",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 2377
+    },
+    {
+     "name": {
+      "de": "Triton",
+      "en": "Triton"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 12742
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 940
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 525
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 4879
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 49244
+    },
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 3643
+    },
+    {
+     "name": {
+      "de": "Phobos (Marsmond)",
+      "en": "Phobos (Martian moon)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 6779
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-diam-003",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 50724
+    },
+    {
+     "name": {
+      "de": "Ganymed",
+      "en": "Ganymede"
+     },
+     "value": 5268
+    },
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 3643
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 525
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 116460
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 1392700
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 139820
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 2377
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 12742
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 940
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-sun-004",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie weit ist es von der Sonne entfernt?",
+    "en": "How far is it from the Sun?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. km",
+    "en": "million km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eris (mittlere Entfernung)",
+      "en": "Eris (mean distance)"
+     },
+     "value": 10120
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 227.9
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 5906
+    },
+    {
+     "name": {
+      "de": "Halleyscher Komet (sonnenfernster Punkt, ca.)",
+      "en": "Halley's Comet (aphelion, approx.)"
+     },
+     "value": 5250
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 353
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 108.2
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 778.5
+    },
+    {
+     "name": {
+      "de": "Sedna (sonnennächster Punkt, ca.)",
+      "en": "Sedna (perihelion, approx.)"
+     },
+     "value": 11400
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 4515
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 149.6
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-sun-005",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit ist es von der Sonne entfernt?",
+    "en": "How far is it from the Sun?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. km",
+    "en": "million km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 2867
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 1432
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 414
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 57.9
+    },
+    {
+     "name": {
+      "de": "Voyager 1 (2024, ca.)",
+      "en": "Voyager 1 (2024, approx.)"
+     },
+     "value": 24400
+    },
+    {
+     "name": {
+      "de": "Sedna (sonnennächster Punkt, ca.)",
+      "en": "Sedna (perihelion, approx.)"
+     },
+     "value": 11400
+    },
+    {
+     "name": {
+      "de": "Eris (mittlere Entfernung)",
+      "en": "Eris (mean distance)"
+     },
+     "value": 10120
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 227.9
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 353
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 108.2
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-orbit-006",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert ein Umlauf?",
+    "en": "How long does one orbit take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kallisto um Jupiter",
+      "en": "Callisto around Jupiter"
+     },
+     "value": 16.7
+    },
+    {
+     "name": {
+      "de": "Halleyscher Komet (ca. 76 Jahre)",
+      "en": "Halley's Comet (about 76 years)"
+     },
+     "value": 27700
+    },
+    {
+     "name": {
+      "de": "Saturn um die Sonne",
+      "en": "Saturn around the Sun"
+     },
+     "value": 10759
+    },
+    {
+     "name": {
+      "de": "Ceres um die Sonne",
+      "en": "Ceres around the Sun"
+     },
+     "value": 1682
+    },
+    {
+     "name": {
+      "de": "Erde um die Sonne",
+      "en": "Earth around the Sun"
+     },
+     "value": 365.25
+    },
+    {
+     "name": {
+      "de": "Ganymed um Jupiter",
+      "en": "Ganymede around Jupiter"
+     },
+     "value": 7.15
+    },
+    {
+     "name": {
+      "de": "Pluto um die Sonne",
+      "en": "Pluto around the Sun"
+     },
+     "value": 90560
+    },
+    {
+     "name": {
+      "de": "Merkur um die Sonne",
+      "en": "Mercury around the Sun"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Io um Jupiter",
+      "en": "Io around Jupiter"
+     },
+     "value": 1.77
+    },
+    {
+     "name": {
+      "de": "Mond um die Erde",
+      "en": "Moon around Earth"
+     },
+     "value": 27.3
+    }
+   ],
+   "source": {
+    "title": "Solar System Exploration – Moons",
+    "publisher": "NASA",
+    "year": 2024,
+    "url": "https://science.nasa.gov/solar-system/moons/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-orbit-007",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert ein Umlauf?",
+    "en": "How long does one orbit take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Europa um Jupiter",
+      "en": "Europa around Jupiter"
+     },
+     "value": 3.55
+    },
+    {
+     "name": {
+      "de": "Venus um die Sonne",
+      "en": "Venus around the Sun"
+     },
+     "value": 225
+    },
+    {
+     "name": {
+      "de": "ISS (Erdumlauf, ca. 92 Minuten)",
+      "en": "ISS (orbit, about 92 minutes)"
+     },
+     "value": 0.064
+    },
+    {
+     "name": {
+      "de": "Titan um Saturn",
+      "en": "Titan around Saturn"
+     },
+     "value": 15.9
+    },
+    {
+     "name": {
+      "de": "Mars um die Sonne",
+      "en": "Mars around the Sun"
+     },
+     "value": 687
+    },
+    {
+     "name": {
+      "de": "Jupiter um die Sonne",
+      "en": "Jupiter around the Sun"
+     },
+     "value": 4333
+    },
+    {
+     "name": {
+      "de": "Neptun um die Sonne",
+      "en": "Neptune around the Sun"
+     },
+     "value": 60190
+    },
+    {
+     "name": {
+      "de": "Uranus um die Sonne",
+      "en": "Uranus around the Sun"
+     },
+     "value": 30687
+    },
+    {
+     "name": {
+      "de": "Phobos um den Mars",
+      "en": "Phobos around Mars"
+     },
+     "value": 0.32
+    },
+    {
+     "name": {
+      "de": "Erde um die Sonne",
+      "en": "Earth around the Sun"
+     },
+     "value": 365.25
+    }
+   ],
+   "source": {
+    "title": "Solar System Exploration – Moons",
+    "publisher": "NASA",
+    "year": 2024,
+    "url": "https://science.nasa.gov/solar-system/moons/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-orbit-008",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange dauert ein Umlauf?",
+    "en": "How long does one orbit take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Merkur um die Sonne",
+      "en": "Mercury around the Sun"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Mond um die Erde",
+      "en": "Moon around Earth"
+     },
+     "value": 27.3
+    },
+    {
+     "name": {
+      "de": "Mars um die Sonne",
+      "en": "Mars around the Sun"
+     },
+     "value": 687
+    },
+    {
+     "name": {
+      "de": "Ceres um die Sonne",
+      "en": "Ceres around the Sun"
+     },
+     "value": 1682
+    },
+    {
+     "name": {
+      "de": "Neptun um die Sonne",
+      "en": "Neptune around the Sun"
+     },
+     "value": 60190
+    },
+    {
+     "name": {
+      "de": "Ganymed um Jupiter",
+      "en": "Ganymede around Jupiter"
+     },
+     "value": 7.15
+    },
+    {
+     "name": {
+      "de": "Venus um die Sonne",
+      "en": "Venus around the Sun"
+     },
+     "value": 225
+    },
+    {
+     "name": {
+      "de": "Halleyscher Komet (ca. 76 Jahre)",
+      "en": "Halley's Comet (about 76 years)"
+     },
+     "value": 27700
+    },
+    {
+     "name": {
+      "de": "Europa um Jupiter",
+      "en": "Europa around Jupiter"
+     },
+     "value": 3.55
+    },
+    {
+     "name": {
+      "de": "Titan um Saturn",
+      "en": "Titan around Saturn"
+     },
+     "value": 15.9
+    }
+   ],
+   "source": {
+    "title": "Solar System Exploration – Moons",
+    "publisher": "NASA",
+    "year": 2024,
+    "url": "https://science.nasa.gov/solar-system/moons/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-day-009",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert eine Umdrehung um die eigene Achse?",
+    "en": "How long does one rotation take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 23.9
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 16.1
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 153.3
+    },
+    {
+     "name": {
+      "de": "Sonne (am Äquator)",
+      "en": "Sun (at the equator)"
+     },
+     "value": 609
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 9.07
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 5.34
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 5832.5
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 9.9
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 1407.6
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-day-010",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange dauert eine Umdrehung um die eigene Achse?",
+    "en": "How long does one rotation take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 655.7
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 17.2
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 24.6
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 10.7
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 5.34
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 153.3
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 5832.5
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 1407.6
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 9.07
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-temp-011",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie warm ist es dort?",
+    "en": "How warm is it there?"
+   },
+   "from": {
+    "de": "kalt",
+    "en": "cold"
+   },
+   "to": {
+    "de": "heiß",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Titan (Oberfläche)",
+      "en": "Titan (surface)"
+     },
+     "value": -179
+    },
+    {
+     "name": {
+      "de": "Merkur (Mittel)",
+      "en": "Mercury (mean)"
+     },
+     "value": 167
+    },
+    {
+     "name": {
+      "de": "Venus (Oberfläche)",
+      "en": "Venus (surface)"
+     },
+     "value": 464
+    },
+    {
+     "name": {
+      "de": "Jupiter (Wolkenobergrenze)",
+      "en": "Jupiter (cloud tops)"
+     },
+     "value": -110
+    },
+    {
+     "name": {
+      "de": "Erde (Mittel)",
+      "en": "Earth (mean)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Kosmische Hintergrundstrahlung",
+      "en": "Cosmic background radiation"
+     },
+     "value": -270
+    },
+    {
+     "name": {
+      "de": "Mond (Tagseite, max.)",
+      "en": "Moon (day side, max.)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Saturn (Wolkenobergrenze)",
+      "en": "Saturn (cloud tops)"
+     },
+     "value": -140
+    },
+    {
+     "name": {
+      "de": "Pluto (Oberfläche)",
+      "en": "Pluto (surface)"
+     },
+     "value": -230
+    },
+    {
+     "name": {
+      "de": "Sonnenoberfläche",
+      "en": "Surface of the Sun"
+     },
+     "value": 5500
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-miss-013",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr geschah es?",
+    "en": "In which year did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Voyager 1 und 2 starten",
+      "en": "Voyager 1 and 2 launched"
+     },
+     "value": 1977
+    },
+    {
+     "name": {
+      "de": "Erster chinesischer Raumfahrer",
+      "en": "First Chinese astronaut"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Erster Weltraumausstieg (Leonow)",
+      "en": "First spacewalk (Leonov)"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Erstes ISS-Modul",
+      "en": "First ISS module"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Rosetta-Lander Philae auf einem Kometen",
+      "en": "Rosetta's Philae lands on a comet"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Rover Curiosity landet auf dem Mars",
+      "en": "Curiosity rover lands on Mars"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Pioneer 10 startet",
+      "en": "Pioneer 10 launched"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop startet",
+      "en": "James Webb Telescope launched"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Hubble-Teleskop startet",
+      "en": "Hubble Telescope launched"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin im All",
+      "en": "Yuri Gagarin in space"
+     },
+     "value": 1961
+    }
+   ],
+   "source": {
+    "title": "Chronologie der Raumfahrt",
+    "publisher": "Deutsches Zentrum für Luft- und Raumfahrt (DLR) / NASA",
+    "year": 2024,
+    "url": "https://www.dlr.de/de/forschung-und-transfer/themen/raumfahrt",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-miss-014",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr geschah es?",
+    "en": "In which year did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste Mondlandung (Apollo 11)",
+      "en": "First Moon landing (Apollo 11)"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Erste Landung einer Falcon-9-Erststufe",
+      "en": "First Falcon 9 first-stage landing"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Raumstation Skylab",
+      "en": "Skylab space station"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Erster Space-Shuttle-Flug",
+      "en": "First Space Shuttle flight"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Erster Weltraumtourist (Dennis Tito)",
+      "en": "First space tourist (Dennis Tito)"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "New Horizons startet",
+      "en": "New Horizons launched"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Cassini-Huygens startet",
+      "en": "Cassini–Huygens launched"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Letzter Space-Shuttle-Flug",
+      "en": "Last Space Shuttle flight"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Sigmund Jähn als erster Deutscher im All",
+      "en": "Sigmund Jähn, first German in space"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Raumstation Mir (erstes Modul)",
+      "en": "Mir space station (first module)"
+     },
+     "value": 1986
+    }
+   ],
+   "source": {
+    "title": "Chronologie der Raumfahrt",
+    "publisher": "Deutsches Zentrum für Luft- und Raumfahrt (DLR) / NASA",
+    "year": 2024,
+    "url": "https://www.dlr.de/de/forschung-und-transfer/themen/raumfahrt",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-miss-015",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr geschah es?",
+    "en": "In which year did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sputnik 1",
+      "en": "Sputnik 1"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Raumstation Skylab",
+      "en": "Skylab space station"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Rover Curiosity landet auf dem Mars",
+      "en": "Curiosity rover lands on Mars"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Voyager 1 und 2 starten",
+      "en": "Voyager 1 and 2 launched"
+     },
+     "value": 1977
+    },
+    {
+     "name": {
+      "de": "Rosetta-Lander Philae auf einem Kometen",
+      "en": "Rosetta's Philae lands on a comet"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Erster chinesischer Raumfahrer",
+      "en": "First Chinese astronaut"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin im All",
+      "en": "Yuri Gagarin in space"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Cassini-Huygens startet",
+      "en": "Cassini–Huygens launched"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Erster Space-Shuttle-Flug",
+      "en": "First Space Shuttle flight"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Hubble-Teleskop startet",
+      "en": "Hubble Telescope launched"
+     },
+     "value": 1990
+    }
+   ],
+   "source": {
+    "title": "Chronologie der Raumfahrt",
+    "publisher": "Deutsches Zentrum für Luft- und Raumfahrt (DLR) / NASA",
+    "year": 2024,
+    "url": "https://www.dlr.de/de/forschung-und-transfer/themen/raumfahrt",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-stars-016",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit ist es von uns entfernt?",
+    "en": "How far away from us is it?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Lichtjahre",
+    "en": "light years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Andromedagalaxie (ca.)",
+      "en": "Andromeda Galaxy (approx.)"
+     },
+     "value": 2500000
+    },
+    {
+     "name": {
+      "de": "Aldebaran",
+      "en": "Aldebaran"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Regulus",
+      "en": "Regulus"
+     },
+     "value": 79
+    },
+    {
+     "name": {
+      "de": "Kapella",
+      "en": "Capella"
+     },
+     "value": 42.9
+    },
+    {
+     "name": {
+      "de": "Rigel (ca.)",
+      "en": "Rigel (approx.)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Proxima Centauri",
+      "en": "Proxima Centauri"
+     },
+     "value": 4.24
+    },
+    {
+     "name": {
+      "de": "Große Magellansche Wolke (ca.)",
+      "en": "Large Magellanic Cloud (approx.)"
+     },
+     "value": 160000
+    },
+    {
+     "name": {
+      "de": "Arktur",
+      "en": "Arcturus"
+     },
+     "value": 36.7
+    },
+    {
+     "name": {
+      "de": "Spica (ca.)",
+      "en": "Spica (approx.)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Zentrum der Milchstraße (ca.)",
+      "en": "Centre of the Milky Way (approx.)"
+     },
+     "value": 26000
+    }
+   ],
+   "source": {
+    "title": "Entfernungen naher und heller Sterne (Hipparcos/Gaia)",
+    "publisher": "ESA",
+    "year": 2024,
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-stars-017",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie weit ist es von uns entfernt?",
+    "en": "How far away from us is it?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Lichtjahre",
+    "en": "light years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Polarstern (ca.)",
+      "en": "Polaris (approx.)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Sirius",
+      "en": "Sirius"
+     },
+     "value": 8.6
+    },
+    {
+     "name": {
+      "de": "Tau Ceti",
+      "en": "Tau Ceti"
+     },
+     "value": 11.9
+    },
+    {
+     "name": {
+      "de": "Altair",
+      "en": "Altair"
+     },
+     "value": 16.7
+    },
+    {
+     "name": {
+      "de": "Wega",
+      "en": "Vega"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Barnards Pfeilstern",
+      "en": "Barnard's Star"
+     },
+     "value": 5.96
+    },
+    {
+     "name": {
+      "de": "Epsilon Eridani",
+      "en": "Epsilon Eridani"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Andromedagalaxie (ca.)",
+      "en": "Andromeda Galaxy (approx.)"
+     },
+     "value": 2500000
+    },
+    {
+     "name": {
+      "de": "Rigel (ca.)",
+      "en": "Rigel (approx.)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Zentrum der Milchstraße (ca.)",
+      "en": "Centre of the Milky Way (approx.)"
+     },
+     "value": 26000
+    }
+   ],
+   "source": {
+    "title": "Entfernungen naher und heller Sterne (Hipparcos/Gaia)",
+    "publisher": "ESA",
+    "year": 2024,
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-stars-018",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie weit ist es von uns entfernt?",
+    "en": "How far away from us is it?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Lichtjahre",
+    "en": "light years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Prokyon",
+      "en": "Procyon"
+     },
+     "value": 11.5
+    },
+    {
+     "name": {
+      "de": "Aldebaran",
+      "en": "Aldebaran"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Kapella",
+      "en": "Capella"
+     },
+     "value": 42.9
+    },
+    {
+     "name": {
+      "de": "Große Magellansche Wolke (ca.)",
+      "en": "Large Magellanic Cloud (approx.)"
+     },
+     "value": 160000
+    },
+    {
+     "name": {
+      "de": "Barnards Pfeilstern",
+      "en": "Barnard's Star"
+     },
+     "value": 5.96
+    },
+    {
+     "name": {
+      "de": "Wega",
+      "en": "Vega"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Proxima Centauri",
+      "en": "Proxima Centauri"
+     },
+     "value": 4.24
+    },
+    {
+     "name": {
+      "de": "Polarstern (ca.)",
+      "en": "Polaris (approx.)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Altair",
+      "en": "Altair"
+     },
+     "value": 16.7
+    },
+    {
+     "name": {
+      "de": "Arktur",
+      "en": "Arcturus"
+     },
+     "value": 36.7
+    }
+   ],
+   "source": {
+    "title": "Entfernungen naher und heller Sterne (Hipparcos/Gaia)",
+    "publisher": "ESA",
+    "year": 2024,
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-mass-019",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Masse hat es im Vergleich zur Erde?",
+    "en": "How much mass does it have compared with Earth?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Erdmassen",
+    "en": "Earth masses"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 17.1
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 0.107
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 0.815
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 0.008
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 95.2
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 0.0022
+    },
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 0.015
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 333000
+    },
+    {
+     "name": {
+      "de": "Ganymed",
+      "en": "Ganymede"
+     },
+     "value": 0.025
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 0.0225
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-mass-020",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Masse hat es im Vergleich zur Erde?",
+    "en": "How much mass does it have compared with Earth?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Erdmassen",
+    "en": "Earth masses"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.00016
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 14.5
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 317.8
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 0.0123
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 0.055
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 0.0225
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 0.0022
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 0.008
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 333000
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-flight-021",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauerte der Raumflug?",
+    "en": "How long did the spaceflight last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Längste Space-Shuttle-Mission (STS-80)",
+      "en": "Longest Space Shuttle mission (STS-80)"
+     },
+     "value": 17.7
+    },
+    {
+     "name": {
+      "de": "Waleri Poljakow (Rekord, Mir)",
+      "en": "Valeri Polyakov (record, Mir)"
+     },
+     "value": 437
+    },
+    {
+     "name": {
+      "de": "ISS-Langzeitmission (typisch)",
+      "en": "ISS long-duration mission (typical)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Sigmund Jähn (Sojus 31)",
+      "en": "Sigmund Jähn (Soyuz 31)"
+     },
+     "value": 7.9
+    },
+    {
+     "name": {
+      "de": "Alan Shepard (erster US-Raumflug)",
+      "en": "Alan Shepard (first US spaceflight)"
+     },
+     "value": 0.01
+    },
+    {
+     "name": {
+      "de": "Skylab 4",
+      "en": "Skylab 4"
+     },
+     "value": 84
+    },
+    {
+     "name": {
+      "de": "Apollo 17",
+      "en": "Apollo 17"
+     },
+     "value": 12.6
+    },
+    {
+     "name": {
+      "de": "Alexander Gerst (Mission „Horizons“)",
+      "en": "Alexander Gerst (\"Horizons\" mission)"
+     },
+     "value": 197
+    },
+    {
+     "name": {
+      "de": "Gemini 7",
+      "en": "Gemini 7"
+     },
+     "value": 13.8
+    },
+    {
+     "name": {
+      "de": "Frank Rubio (US-Rekord)",
+      "en": "Frank Rubio (US record)"
+     },
+     "value": 371
+    }
+   ],
+   "source": {
+    "title": "Human Spaceflight Records",
+    "publisher": "NASA / Roskosmos / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.nasa.gov/humans-in-space/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-flight-022",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange dauerte der Raumflug?",
+    "en": "How long did the spaceflight last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Valentina Tereschkowa (Wostok 6)",
+      "en": "Valentina Tereshkova (Vostok 6)"
+     },
+     "value": 2.95
+    },
+    {
+     "name": {
+      "de": "Scott Kelly (Jahr im All)",
+      "en": "Scott Kelly (year in space)"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Apollo 11",
+      "en": "Apollo 11"
+     },
+     "value": 8.1
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin (Wostok 1)",
+      "en": "Yuri Gagarin (Vostok 1)"
+     },
+     "value": 0.075
+    },
+    {
+     "name": {
+      "de": "Gemini 7",
+      "en": "Gemini 7"
+     },
+     "value": 13.8
+    },
+    {
+     "name": {
+      "de": "Alan Shepard (erster US-Raumflug)",
+      "en": "Alan Shepard (first US spaceflight)"
+     },
+     "value": 0.01
+    },
+    {
+     "name": {
+      "de": "ISS-Langzeitmission (typisch)",
+      "en": "ISS long-duration mission (typical)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Längste Space-Shuttle-Mission (STS-80)",
+      "en": "Longest Space Shuttle mission (STS-80)"
+     },
+     "value": 17.7
+    },
+    {
+     "name": {
+      "de": "Frank Rubio (US-Rekord)",
+      "en": "Frank Rubio (US record)"
+     },
+     "value": 371
+    },
+    {
+     "name": {
+      "de": "Apollo 17",
+      "en": "Apollo 17"
+     },
+     "value": 12.6
+    }
+   ],
+   "source": {
+    "title": "Human Spaceflight Records",
+    "publisher": "NASA / Roskosmos / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.nasa.gov/humans-in-space/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-escape-023",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Fluchtgeschwindigkeit?",
+    "en": "How high is the escape velocity?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/s",
+    "en": "km/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 1.21
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 2.38
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 4.25
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 21.3
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 59.5
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 23.5
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 11.19
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.51
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 2.64
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 2.03
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-escape-024",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist die Fluchtgeschwindigkeit?",
+    "en": "How high is the escape velocity?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/s",
+    "en": "km/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 617.7
+    },
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 2.56
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 5.03
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 36.1
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 10.36
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 23.5
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 59.5
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 21.3
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 2.03
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 1.21
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-tel-025",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Spiegel bzw. die Schüssel des Teleskops?",
+    "en": "How large is the telescope's mirror or dish?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Herschel-Weltraumteleskop",
+      "en": "Herschel Space Observatory"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Weltraumteleskop Kepler",
+      "en": "Kepler space telescope"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Hale-Teleskop (Palomar)",
+      "en": "Hale Telescope (Palomar)"
+     },
+     "value": 5.1
+    },
+    {
+     "name": {
+      "de": "Yerkes-Refraktor",
+      "en": "Yerkes refractor"
+     },
+     "value": 1.02
+    },
+    {
+     "name": {
+      "de": "Galileis Fernrohr (1609, ca.)",
+      "en": "Galileo's telescope (1609, approx.)"
+     },
+     "value": 0.037
+    },
+    {
+     "name": {
+      "de": "Very Large Telescope (ein Spiegel)",
+      "en": "Very Large Telescope (one mirror)"
+     },
+     "value": 8.2
+    },
+    {
+     "name": {
+      "de": "Arecibo-Radioteleskop (bis 2020)",
+      "en": "Arecibo radio telescope (until 2020)"
+     },
+     "value": 305
+    },
+    {
+     "name": {
+      "de": "Extremely Large Telescope (im Bau)",
+      "en": "Extremely Large Telescope (under construction)"
+     },
+     "value": 39
+    },
+    {
+     "name": {
+      "de": "Radioteleskop FAST (China)",
+      "en": "FAST radio telescope (China)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 2.4
+    }
+   ],
+   "source": {
+    "title": "Teleskope – Spiegeldurchmesser (Betreiberangaben)",
+    "publisher": "ESO / NASA / ESA / Max-Planck-Institut für Radioastronomie",
+    "year": 2024,
+    "url": "https://www.eso.org/public/teles-instr/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-tel-026",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist der Spiegel bzw. die Schüssel des Teleskops?",
+    "en": "How large is the telescope's mirror or dish?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Radioteleskop Effelsberg",
+      "en": "Effelsberg radio telescope"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop",
+      "en": "James Webb Telescope"
+     },
+     "value": 6.5
+    },
+    {
+     "name": {
+      "de": "Fernglas-Objektiv (typisch 50 mm)",
+      "en": "Binocular objective (typical 50 mm)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Keck-Teleskop",
+      "en": "Keck Telescope"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Weltraumteleskop Spitzer",
+      "en": "Spitzer Space Telescope"
+     },
+     "value": 0.85
+    },
+    {
+     "name": {
+      "de": "Yerkes-Refraktor",
+      "en": "Yerkes refractor"
+     },
+     "value": 1.02
+    },
+    {
+     "name": {
+      "de": "Hale-Teleskop (Palomar)",
+      "en": "Hale Telescope (Palomar)"
+     },
+     "value": 5.1
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "Galileis Fernrohr (1609, ca.)",
+      "en": "Galileo's telescope (1609, approx.)"
+     },
+     "value": 0.037
+    },
+    {
+     "name": {
+      "de": "Herschel-Weltraumteleskop",
+      "en": "Herschel Space Observatory"
+     },
+     "value": 3.5
+    }
+   ],
+   "source": {
+    "title": "Teleskope – Spiegeldurchmesser (Betreiberangaben)",
+    "publisher": "ESO / NASA / ESA / Max-Planck-Institut für Radioastronomie",
+    "year": 2024,
+    "url": "https://www.eso.org/public/teles-instr/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-tel-027",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Spiegel bzw. die Schüssel des Teleskops?",
+    "en": "How large is the telescope's mirror or dish?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Very Large Telescope (ein Spiegel)",
+      "en": "Very Large Telescope (one mirror)"
+     },
+     "value": 8.2
+    },
+    {
+     "name": {
+      "de": "Weltraumteleskop Kepler",
+      "en": "Kepler space telescope"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Weltraumteleskop Spitzer",
+      "en": "Spitzer Space Telescope"
+     },
+     "value": 0.85
+    },
+    {
+     "name": {
+      "de": "Fernglas-Objektiv (typisch 50 mm)",
+      "en": "Binocular objective (typical 50 mm)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Arecibo-Radioteleskop (bis 2020)",
+      "en": "Arecibo radio telescope (until 2020)"
+     },
+     "value": 305
+    },
+    {
+     "name": {
+      "de": "Extremely Large Telescope (im Bau)",
+      "en": "Extremely Large Telescope (under construction)"
+     },
+     "value": 39
+    },
+    {
+     "name": {
+      "de": "Radioteleskop FAST (China)",
+      "en": "FAST radio telescope (China)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop",
+      "en": "James Webb Telescope"
+     },
+     "value": 6.5
+    },
+    {
+     "name": {
+      "de": "Keck-Teleskop",
+      "en": "Keck Telescope"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Radioteleskop Effelsberg",
+      "en": "Effelsberg radio telescope"
+     },
+     "value": 100
+    }
+   ],
+   "source": {
+    "title": "Teleskope – Spiegeldurchmesser (Betreiberangaben)",
+    "publisher": "ESO / NASA / ESA / Max-Planck-Institut für Radioastronomie",
+    "year": 2024,
+    "url": "https://www.eso.org/public/teles-instr/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-craft-028",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer war bzw. ist das Raumfahrzeug?",
+    "en": "How heavy was or is the spacecraft?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sojus-Raumschiff (ca.)",
+      "en": "Soyuz spacecraft (approx.)"
+     },
+     "value": 7100
+    },
+    {
+     "name": {
+      "de": "Rover Sojourner",
+      "en": "Sojourner rover"
+     },
+     "value": 10.6
+    },
+    {
+     "name": {
+      "de": "Rover Curiosity",
+      "en": "Curiosity rover"
+     },
+     "value": 899
+    },
+    {
+     "name": {
+      "de": "Cassini-Huygens (beim Start)",
+      "en": "Cassini–Huygens (at launch)"
+     },
+     "value": 5712
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 11110
+    },
+    {
+     "name": {
+      "de": "Rosetta (beim Start)",
+      "en": "Rosetta (at launch)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "New Horizons",
+      "en": "New Horizons"
+     },
+     "value": 478
+    },
+    {
+     "name": {
+      "de": "Voyager 1",
+      "en": "Voyager 1"
+     },
+     "value": 825
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (ca.)",
+      "en": "ISS (approx.)"
+     },
+     "value": 420000
+    },
+    {
+     "name": {
+      "de": "Lander Philae",
+      "en": "Philae lander"
+     },
+     "value": 100
+    }
+   ],
+   "source": {
+    "title": "Raumfahrzeuge – Startmassen (Missionsseiten)",
+    "publisher": "NASA / ESA / Roskosmos",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/nmc/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-craft-029",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer war bzw. ist das Raumfahrzeug?",
+    "en": "How heavy was or is the spacecraft?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "James-Webb-Teleskop",
+      "en": "James Webb Telescope"
+     },
+     "value": 6161
+    },
+    {
+     "name": {
+      "de": "Sputnik 2 (mit Laika)",
+      "en": "Sputnik 2 (with Laika)"
+     },
+     "value": 508
+    },
+    {
+     "name": {
+      "de": "Hubschrauber Ingenuity (Mars)",
+      "en": "Ingenuity helicopter (Mars)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Sputnik 1",
+      "en": "Sputnik 1"
+     },
+     "value": 83.6
+    },
+    {
+     "name": {
+      "de": "Rover Perseverance",
+      "en": "Perseverance rover"
+     },
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Apollo-Mondlandefähre (ca.)",
+      "en": "Apollo lunar module (approx.)"
+     },
+     "value": 15100
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 11110
+    },
+    {
+     "name": {
+      "de": "Sojus-Raumschiff (ca.)",
+      "en": "Soyuz spacecraft (approx.)"
+     },
+     "value": 7100
+    },
+    {
+     "name": {
+      "de": "Rover Sojourner",
+      "en": "Sojourner rover"
+     },
+     "value": 10.6
+    },
+    {
+     "name": {
+      "de": "Lander Philae",
+      "en": "Philae lander"
+     },
+     "value": 100
+    }
+   ],
+   "source": {
+    "title": "Raumfahrzeuge – Startmassen (Missionsseiten)",
+    "publisher": "NASA / ESA / Roskosmos",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/nmc/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-craft-030",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schwer war bzw. ist das Raumfahrzeug?",
+    "en": "How heavy was or is the spacecraft?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sputnik 2 (mit Laika)",
+      "en": "Sputnik 2 (with Laika)"
+     },
+     "value": 508
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (ca.)",
+      "en": "ISS (approx.)"
+     },
+     "value": 420000
+    },
+    {
+     "name": {
+      "de": "Sputnik 1",
+      "en": "Sputnik 1"
+     },
+     "value": 83.6
+    },
+    {
+     "name": {
+      "de": "Voyager 1",
+      "en": "Voyager 1"
+     },
+     "value": 825
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop",
+      "en": "James Webb Telescope"
+     },
+     "value": 6161
+    },
+    {
+     "name": {
+      "de": "Rover Curiosity",
+      "en": "Curiosity rover"
+     },
+     "value": 899
+    },
+    {
+     "name": {
+      "de": "Rosetta (beim Start)",
+      "en": "Rosetta (at launch)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Hubschrauber Ingenuity (Mars)",
+      "en": "Ingenuity helicopter (Mars)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Rover Perseverance",
+      "en": "Perseverance rover"
+     },
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Apollo-Mondlandefähre (ca.)",
+      "en": "Apollo lunar module (approx.)"
+     },
+     "value": 15100
+    }
+   ],
+   "source": {
+    "title": "Raumfahrzeuge – Startmassen (Missionsseiten)",
+    "publisher": "NASA / ESA / Roskosmos",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/nmc/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-ast-031",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Asteroiden?",
+    "en": "How large is the asteroid's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hygiea",
+      "en": "Hygiea"
+     },
+     "value": 434
+    },
+    {
+     "name": {
+      "de": "Bennu",
+      "en": "Bennu"
+     },
+     "value": 0.49
+    },
+    {
+     "name": {
+      "de": "Mathilde",
+      "en": "Mathilde"
+     },
+     "value": 53
+    },
+    {
+     "name": {
+      "de": "Gaspra",
+      "en": "Gaspra"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Psyche",
+      "en": "Psyche"
+     },
+     "value": 220
+    },
+    {
+     "name": {
+      "de": "Lutetia",
+      "en": "Lutetia"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Chicxulub-Asteroid (geschätzt)",
+      "en": "Chicxulub asteroid (estimated)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 525
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 940
+    },
+    {
+     "name": {
+      "de": "Itokawa",
+      "en": "Itokawa"
+     },
+     "value": 0.33
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-ast-032",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Asteroiden?",
+    "en": "How large is the asteroid's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eros",
+      "en": "Eros"
+     },
+     "value": 16.8
+    },
+    {
+     "name": {
+      "de": "Ryugu",
+      "en": "Ryugu"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Tunguska-Objekt (geschätzt)",
+      "en": "Tunguska object (estimated)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Apophis",
+      "en": "Apophis"
+     },
+     "value": 0.37
+    },
+    {
+     "name": {
+      "de": "Ida",
+      "en": "Ida"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Phobos (zum Vergleich)",
+      "en": "Phobos (for comparison)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Bennu",
+      "en": "Bennu"
+     },
+     "value": 0.49
+    },
+    {
+     "name": {
+      "de": "Gaspra",
+      "en": "Gaspra"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 525
+    },
+    {
+     "name": {
+      "de": "Mathilde",
+      "en": "Mathilde"
+     },
+     "value": 53
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-ast-033",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Asteroiden?",
+    "en": "How large is the asteroid's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Psyche",
+      "en": "Psyche"
+     },
+     "value": 220
+    },
+    {
+     "name": {
+      "de": "Lutetia",
+      "en": "Lutetia"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Ida",
+      "en": "Ida"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Hygiea",
+      "en": "Hygiea"
+     },
+     "value": 434
+    },
+    {
+     "name": {
+      "de": "Phobos (zum Vergleich)",
+      "en": "Phobos (for comparison)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Itokawa",
+      "en": "Itokawa"
+     },
+     "value": 0.33
+    },
+    {
+     "name": {
+      "de": "Chicxulub-Asteroid (geschätzt)",
+      "en": "Chicxulub asteroid (estimated)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Apophis",
+      "en": "Apophis"
+     },
+     "value": 0.37
+    },
+    {
+     "name": {
+      "de": "Tunguska-Objekt (geschätzt)",
+      "en": "Tunguska object (estimated)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Eros",
+      "en": "Eros"
+     },
+     "value": 16.8
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-disc-034",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde es entdeckt?",
+    "en": "In which year was it discovered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erster Exoplanet um einen sonnenähnlichen Stern",
+      "en": "First exoplanet around a Sun-like star"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Plutomond Charon",
+      "en": "Pluto's moon Charon"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Saturnmond Iapetus",
+      "en": "Saturn's moon Iapetus"
+     },
+     "value": 1671
+    },
+    {
+     "name": {
+      "de": "Eris",
+      "en": "Eris"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Saturnmond Enceladus",
+      "en": "Saturn's moon Enceladus"
+     },
+     "value": 1789
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 1781
+    },
+    {
+     "name": {
+      "de": "Saturnmond Titan",
+      "en": "Saturn's moon Titan"
+     },
+     "value": 1655
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 1801
+    }
+   ],
+   "source": {
+    "title": "Entdeckungsgeschichte der Planeten, Monde und Zwergplaneten",
+    "publisher": "IAU / NASA",
+    "year": 2024,
+    "url": "https://www.iau.org/public/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-disc-035",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr wurde es entdeckt?",
+    "en": "In which year was it discovered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Saturnmond Hyperion",
+      "en": "Saturn's moon Hyperion"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Uranusmonde Titania und Oberon",
+      "en": "Uranus' moons Titania and Oberon"
+     },
+     "value": 1787
+    },
+    {
+     "name": {
+      "de": "Galileische Jupitermonde",
+      "en": "Galilean moons of Jupiter"
+     },
+     "value": 1610
+    },
+    {
+     "name": {
+      "de": "Marsmonde Phobos und Deimos",
+      "en": "Martian moons Phobos and Deimos"
+     },
+     "value": 1877
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 1807
+    },
+    {
+     "name": {
+      "de": "Sedna",
+      "en": "Sedna"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Uranusmond Miranda",
+      "en": "Uranus' moon Miranda"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Saturnmond Enceladus",
+      "en": "Saturn's moon Enceladus"
+     },
+     "value": 1789
+    },
+    {
+     "name": {
+      "de": "Saturnmond Titan",
+      "en": "Saturn's moon Titan"
+     },
+     "value": 1655
+    },
+    {
+     "name": {
+      "de": "Eris",
+      "en": "Eris"
+     },
+     "value": 2005
+    }
+   ],
+   "source": {
+    "title": "Entdeckungsgeschichte der Planeten, Monde und Zwergplaneten",
+    "publisher": "IAU / NASA",
+    "year": 2024,
+    "url": "https://www.iau.org/public/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-disc-036",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr wurde es entdeckt?",
+    "en": "In which year was it discovered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Sedna",
+      "en": "Sedna"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Saturnmond Hyperion",
+      "en": "Saturn's moon Hyperion"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Uranusmonde Titania und Oberon",
+      "en": "Uranus' moons Titania and Oberon"
+     },
+     "value": 1787
+    },
+    {
+     "name": {
+      "de": "Erster Exoplanet um einen sonnenähnlichen Stern",
+      "en": "First exoplanet around a Sun-like star"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Plutomond Charon",
+      "en": "Pluto's moon Charon"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Uranusmond Miranda",
+      "en": "Uranus' moon Miranda"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 1781
+    },
+    {
+     "name": {
+      "de": "Marsmonde Phobos und Deimos",
+      "en": "Martian moons Phobos and Deimos"
+     },
+     "value": 1877
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 1930
+    }
+   ],
+   "source": {
+    "title": "Entdeckungsgeschichte der Planeten, Monde und Zwergplaneten",
+    "publisher": "IAU / NASA",
+    "year": 2024,
+    "url": "https://www.iau.org/public/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-diam-001-x01",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 5150
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 50724
+    },
+    {
+     "name": {
+      "de": "Mond (Erdmond)",
+      "en": "Moon (Earth's)"
+     },
+     "value": 3474
+    },
+    {
+     "name": {
+      "de": "Phobos (Marsmond)",
+      "en": "Phobos (Martian moon)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Charon",
+      "en": "Charon"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 12104
+    },
+    {
+     "name": {
+      "de": "Enceladus",
+      "en": "Enceladus"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Triton",
+      "en": "Triton"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 6779
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-diam-001-x02",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kallisto",
+      "en": "Callisto"
+     },
+     "value": 4821
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 49244
+    },
+    {
+     "name": {
+      "de": "Ganymed",
+      "en": "Ganymede"
+     },
+     "value": 5268
+    },
+    {
+     "name": {
+      "de": "Phobos (Marsmond)",
+      "en": "Phobos (Martian moon)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 116460
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 525
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 1392700
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 12104
+    },
+    {
+     "name": {
+      "de": "Mond (Erdmond)",
+      "en": "Moon (Earth's)"
+     },
+     "value": 3474
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 940
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-diam-001-x03",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 5150
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 2377
+    },
+    {
+     "name": {
+      "de": "Enceladus",
+      "en": "Enceladus"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Charon",
+      "en": "Charon"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 49244
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 139820
+    },
+    {
+     "name": {
+      "de": "Triton",
+      "en": "Triton"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 12742
+    },
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 3643
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-diam-001-x04",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 4879
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 50724
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Charon",
+      "en": "Charon"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Triton",
+      "en": "Triton"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 2377
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 116460
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 139820
+    },
+    {
+     "name": {
+      "de": "Phobos (Marsmond)",
+      "en": "Phobos (Martian moon)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 940
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-sun-004-x01",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie weit ist es von der Sonne entfernt?",
+    "en": "How far is it from the Sun?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. km",
+    "en": "million km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 57.9
+    },
+    {
+     "name": {
+      "de": "Eris (mittlere Entfernung)",
+      "en": "Eris (mean distance)"
+     },
+     "value": 10120
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 5906
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 149.6
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 414
+    },
+    {
+     "name": {
+      "de": "Halleyscher Komet (sonnenfernster Punkt, ca.)",
+      "en": "Halley's Comet (aphelion, approx.)"
+     },
+     "value": 5250
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 4515
+    },
+    {
+     "name": {
+      "de": "Voyager 1 (2024, ca.)",
+      "en": "Voyager 1 (2024, approx.)"
+     },
+     "value": 24400
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 227.9
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-sun-004-x02",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie weit ist es von der Sonne entfernt?",
+    "en": "How far is it from the Sun?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. km",
+    "en": "million km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 5906
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 4515
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 414
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 57.9
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 1432
+    },
+    {
+     "name": {
+      "de": "Halleyscher Komet (sonnenfernster Punkt, ca.)",
+      "en": "Halley's Comet (aphelion, approx.)"
+     },
+     "value": 5250
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 108.2
+    },
+    {
+     "name": {
+      "de": "Voyager 1 (2024, ca.)",
+      "en": "Voyager 1 (2024, approx.)"
+     },
+     "value": 24400
+    },
+    {
+     "name": {
+      "de": "Sedna (sonnennächster Punkt, ca.)",
+      "en": "Sedna (perihelion, approx.)"
+     },
+     "value": 11400
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-sun-004-x03",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit ist es von der Sonne entfernt?",
+    "en": "How far is it from the Sun?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. km",
+    "en": "million km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 4515
+    },
+    {
+     "name": {
+      "de": "Halleyscher Komet (sonnenfernster Punkt, ca.)",
+      "en": "Halley's Comet (aphelion, approx.)"
+     },
+     "value": 5250
+    },
+    {
+     "name": {
+      "de": "Voyager 1 (2024, ca.)",
+      "en": "Voyager 1 (2024, approx.)"
+     },
+     "value": 24400
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 414
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 227.9
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 778.5
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 5906
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 2867
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 353
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-sun-004-x04",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie weit ist es von der Sonne entfernt?",
+    "en": "How far is it from the Sun?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. km",
+    "en": "million km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 149.6
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 778.5
+    },
+    {
+     "name": {
+      "de": "Sedna (sonnennächster Punkt, ca.)",
+      "en": "Sedna (perihelion, approx.)"
+     },
+     "value": 11400
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 353
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 2867
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 1432
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 227.9
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 57.9
+    },
+    {
+     "name": {
+      "de": "Halleyscher Komet (sonnenfernster Punkt, ca.)",
+      "en": "Halley's Comet (aphelion, approx.)"
+     },
+     "value": 5250
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-orbit-006-x01",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert ein Umlauf?",
+    "en": "How long does one orbit take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pluto um die Sonne",
+      "en": "Pluto around the Sun"
+     },
+     "value": 90560
+    },
+    {
+     "name": {
+      "de": "Jupiter um die Sonne",
+      "en": "Jupiter around the Sun"
+     },
+     "value": 4333
+    },
+    {
+     "name": {
+      "de": "ISS (Erdumlauf, ca. 92 Minuten)",
+      "en": "ISS (orbit, about 92 minutes)"
+     },
+     "value": 0.064
+    },
+    {
+     "name": {
+      "de": "Io um Jupiter",
+      "en": "Io around Jupiter"
+     },
+     "value": 1.77
+    },
+    {
+     "name": {
+      "de": "Kallisto um Jupiter",
+      "en": "Callisto around Jupiter"
+     },
+     "value": 16.7
+    },
+    {
+     "name": {
+      "de": "Uranus um die Sonne",
+      "en": "Uranus around the Sun"
+     },
+     "value": 30687
+    },
+    {
+     "name": {
+      "de": "Phobos um den Mars",
+      "en": "Phobos around Mars"
+     },
+     "value": 0.32
+    },
+    {
+     "name": {
+      "de": "Saturn um die Sonne",
+      "en": "Saturn around the Sun"
+     },
+     "value": 10759
+    },
+    {
+     "name": {
+      "de": "Halleyscher Komet (ca. 76 Jahre)",
+      "en": "Halley's Comet (about 76 years)"
+     },
+     "value": 27700
+    },
+    {
+     "name": {
+      "de": "Merkur um die Sonne",
+      "en": "Mercury around the Sun"
+     },
+     "value": 88
+    }
+   ],
+   "source": {
+    "title": "Solar System Exploration – Moons",
+    "publisher": "NASA",
+    "year": 2024,
+    "url": "https://science.nasa.gov/solar-system/moons/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-orbit-006-x02",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert ein Umlauf?",
+    "en": "How long does one orbit take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kallisto um Jupiter",
+      "en": "Callisto around Jupiter"
+     },
+     "value": 16.7
+    },
+    {
+     "name": {
+      "de": "Mond um die Erde",
+      "en": "Moon around Earth"
+     },
+     "value": 27.3
+    },
+    {
+     "name": {
+      "de": "Phobos um den Mars",
+      "en": "Phobos around Mars"
+     },
+     "value": 0.32
+    },
+    {
+     "name": {
+      "de": "Ceres um die Sonne",
+      "en": "Ceres around the Sun"
+     },
+     "value": 1682
+    },
+    {
+     "name": {
+      "de": "Venus um die Sonne",
+      "en": "Venus around the Sun"
+     },
+     "value": 225
+    },
+    {
+     "name": {
+      "de": "Pluto um die Sonne",
+      "en": "Pluto around the Sun"
+     },
+     "value": 90560
+    },
+    {
+     "name": {
+      "de": "Uranus um die Sonne",
+      "en": "Uranus around the Sun"
+     },
+     "value": 30687
+    },
+    {
+     "name": {
+      "de": "Europa um Jupiter",
+      "en": "Europa around Jupiter"
+     },
+     "value": 3.55
+    },
+    {
+     "name": {
+      "de": "Ganymed um Jupiter",
+      "en": "Ganymede around Jupiter"
+     },
+     "value": 7.15
+    },
+    {
+     "name": {
+      "de": "Jupiter um die Sonne",
+      "en": "Jupiter around the Sun"
+     },
+     "value": 4333
+    }
+   ],
+   "source": {
+    "title": "Solar System Exploration – Moons",
+    "publisher": "NASA",
+    "year": 2024,
+    "url": "https://science.nasa.gov/solar-system/moons/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-orbit-006-x03",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert ein Umlauf?",
+    "en": "How long does one orbit take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Saturn um die Sonne",
+      "en": "Saturn around the Sun"
+     },
+     "value": 10759
+    },
+    {
+     "name": {
+      "de": "Io um Jupiter",
+      "en": "Io around Jupiter"
+     },
+     "value": 1.77
+    },
+    {
+     "name": {
+      "de": "Neptun um die Sonne",
+      "en": "Neptune around the Sun"
+     },
+     "value": 60190
+    },
+    {
+     "name": {
+      "de": "Titan um Saturn",
+      "en": "Titan around Saturn"
+     },
+     "value": 15.9
+    },
+    {
+     "name": {
+      "de": "ISS (Erdumlauf, ca. 92 Minuten)",
+      "en": "ISS (orbit, about 92 minutes)"
+     },
+     "value": 0.064
+    },
+    {
+     "name": {
+      "de": "Mars um die Sonne",
+      "en": "Mars around the Sun"
+     },
+     "value": 687
+    },
+    {
+     "name": {
+      "de": "Erde um die Sonne",
+      "en": "Earth around the Sun"
+     },
+     "value": 365.25
+    },
+    {
+     "name": {
+      "de": "Merkur um die Sonne",
+      "en": "Mercury around the Sun"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Venus um die Sonne",
+      "en": "Venus around the Sun"
+     },
+     "value": 225
+    },
+    {
+     "name": {
+      "de": "Mond um die Erde",
+      "en": "Moon around Earth"
+     },
+     "value": 27.3
+    }
+   ],
+   "source": {
+    "title": "Solar System Exploration – Moons",
+    "publisher": "NASA",
+    "year": 2024,
+    "url": "https://science.nasa.gov/solar-system/moons/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-miss-013-x01",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr geschah es?",
+    "en": "In which year did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sputnik 1",
+      "en": "Sputnik 1"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Erstes ISS-Modul",
+      "en": "First ISS module"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Sigmund Jähn als erster Deutscher im All",
+      "en": "Sigmund Jähn, first German in space"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop startet",
+      "en": "James Webb Telescope launched"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Letzter Space-Shuttle-Flug",
+      "en": "Last Space Shuttle flight"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Erste Mondlandung (Apollo 11)",
+      "en": "First Moon landing (Apollo 11)"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Erster Weltraumausstieg (Leonow)",
+      "en": "First spacewalk (Leonov)"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Pioneer 10 startet",
+      "en": "Pioneer 10 launched"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Raumstation Mir (erstes Modul)",
+      "en": "Mir space station (first module)"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Erster Weltraumtourist (Dennis Tito)",
+      "en": "First space tourist (Dennis Tito)"
+     },
+     "value": 2001
+    }
+   ],
+   "source": {
+    "title": "Chronologie der Raumfahrt",
+    "publisher": "Deutsches Zentrum für Luft- und Raumfahrt (DLR) / NASA",
+    "year": 2024,
+    "url": "https://www.dlr.de/de/forschung-und-transfer/themen/raumfahrt",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-miss-013-x02",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr geschah es?",
+    "en": "In which year did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste Landung einer Falcon-9-Erststufe",
+      "en": "First Falcon 9 first-stage landing"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "New Horizons startet",
+      "en": "New Horizons launched"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Erste Mondlandung (Apollo 11)",
+      "en": "First Moon landing (Apollo 11)"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Erster Weltraumausstieg (Leonow)",
+      "en": "First spacewalk (Leonov)"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Voyager 1 und 2 starten",
+      "en": "Voyager 1 and 2 launched"
+     },
+     "value": 1977
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop startet",
+      "en": "James Webb Telescope launched"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Erster Space-Shuttle-Flug",
+      "en": "First Space Shuttle flight"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Erster chinesischer Raumfahrer",
+      "en": "First Chinese astronaut"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Raumstation Mir (erstes Modul)",
+      "en": "Mir space station (first module)"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Pioneer 10 startet",
+      "en": "Pioneer 10 launched"
+     },
+     "value": 1972
+    }
+   ],
+   "source": {
+    "title": "Chronologie der Raumfahrt",
+    "publisher": "Deutsches Zentrum für Luft- und Raumfahrt (DLR) / NASA",
+    "year": 2024,
+    "url": "https://www.dlr.de/de/forschung-und-transfer/themen/raumfahrt",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-miss-013-x03",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr geschah es?",
+    "en": "In which year did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sputnik 1",
+      "en": "Sputnik 1"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Erstes ISS-Modul",
+      "en": "First ISS module"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Hubble-Teleskop startet",
+      "en": "Hubble Telescope launched"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Raumstation Skylab",
+      "en": "Skylab space station"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Rosetta-Lander Philae auf einem Kometen",
+      "en": "Rosetta's Philae lands on a comet"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Erster Weltraumtourist (Dennis Tito)",
+      "en": "First space tourist (Dennis Tito)"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "New Horizons startet",
+      "en": "New Horizons launched"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin im All",
+      "en": "Yuri Gagarin in space"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Sigmund Jähn als erster Deutscher im All",
+      "en": "Sigmund Jähn, first German in space"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Rover Curiosity landet auf dem Mars",
+      "en": "Curiosity rover lands on Mars"
+     },
+     "value": 2012
+    }
+   ],
+   "source": {
+    "title": "Chronologie der Raumfahrt",
+    "publisher": "Deutsches Zentrum für Luft- und Raumfahrt (DLR) / NASA",
+    "year": 2024,
+    "url": "https://www.dlr.de/de/forschung-und-transfer/themen/raumfahrt",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-miss-013-x04",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr geschah es?",
+    "en": "In which year did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Letzter Space-Shuttle-Flug",
+      "en": "Last Space Shuttle flight"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Cassini-Huygens startet",
+      "en": "Cassini–Huygens launched"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Erste Landung einer Falcon-9-Erststufe",
+      "en": "First Falcon 9 first-stage landing"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Erster Weltraumausstieg (Leonow)",
+      "en": "First spacewalk (Leonov)"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Raumstation Skylab",
+      "en": "Skylab space station"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Hubble-Teleskop startet",
+      "en": "Hubble Telescope launched"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Erste Mondlandung (Apollo 11)",
+      "en": "First Moon landing (Apollo 11)"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Erster Space-Shuttle-Flug",
+      "en": "First Space Shuttle flight"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin im All",
+      "en": "Yuri Gagarin in space"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop startet",
+      "en": "James Webb Telescope launched"
+     },
+     "value": 2021
+    }
+   ],
+   "source": {
+    "title": "Chronologie der Raumfahrt",
+    "publisher": "Deutsches Zentrum für Luft- und Raumfahrt (DLR) / NASA",
+    "year": 2024,
+    "url": "https://www.dlr.de/de/forschung-und-transfer/themen/raumfahrt",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-stars-016-x01",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit ist es von uns entfernt?",
+    "en": "How far away from us is it?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Lichtjahre",
+    "en": "light years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Prokyon",
+      "en": "Procyon"
+     },
+     "value": 11.5
+    },
+    {
+     "name": {
+      "de": "Spica (ca.)",
+      "en": "Spica (approx.)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Regulus",
+      "en": "Regulus"
+     },
+     "value": 79
+    },
+    {
+     "name": {
+      "de": "Epsilon Eridani",
+      "en": "Epsilon Eridani"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Sirius",
+      "en": "Sirius"
+     },
+     "value": 8.6
+    },
+    {
+     "name": {
+      "de": "Arktur",
+      "en": "Arcturus"
+     },
+     "value": 36.7
+    },
+    {
+     "name": {
+      "de": "Wega",
+      "en": "Vega"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Kapella",
+      "en": "Capella"
+     },
+     "value": 42.9
+    },
+    {
+     "name": {
+      "de": "Polarstern (ca.)",
+      "en": "Polaris (approx.)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Aldebaran",
+      "en": "Aldebaran"
+     },
+     "value": 65
+    }
+   ],
+   "source": {
+    "title": "Entfernungen naher und heller Sterne (Hipparcos/Gaia)",
+    "publisher": "ESA",
+    "year": 2024,
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-stars-016-x02",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie weit ist es von uns entfernt?",
+    "en": "How far away from us is it?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Lichtjahre",
+    "en": "light years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tau Ceti",
+      "en": "Tau Ceti"
+     },
+     "value": 11.9
+    },
+    {
+     "name": {
+      "de": "Große Magellansche Wolke (ca.)",
+      "en": "Large Magellanic Cloud (approx.)"
+     },
+     "value": 160000
+    },
+    {
+     "name": {
+      "de": "Altair",
+      "en": "Altair"
+     },
+     "value": 16.7
+    },
+    {
+     "name": {
+      "de": "Spica (ca.)",
+      "en": "Spica (approx.)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Sirius",
+      "en": "Sirius"
+     },
+     "value": 8.6
+    },
+    {
+     "name": {
+      "de": "Andromedagalaxie (ca.)",
+      "en": "Andromeda Galaxy (approx.)"
+     },
+     "value": 2500000
+    },
+    {
+     "name": {
+      "de": "Barnards Pfeilstern",
+      "en": "Barnard's Star"
+     },
+     "value": 5.96
+    },
+    {
+     "name": {
+      "de": "Epsilon Eridani",
+      "en": "Epsilon Eridani"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Regulus",
+      "en": "Regulus"
+     },
+     "value": 79
+    },
+    {
+     "name": {
+      "de": "Proxima Centauri",
+      "en": "Proxima Centauri"
+     },
+     "value": 4.24
+    }
+   ],
+   "source": {
+    "title": "Entfernungen naher und heller Sterne (Hipparcos/Gaia)",
+    "publisher": "ESA",
+    "year": 2024,
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-stars-016-x03",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit ist es von uns entfernt?",
+    "en": "How far away from us is it?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Lichtjahre",
+    "en": "light years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rigel (ca.)",
+      "en": "Rigel (approx.)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Zentrum der Milchstraße (ca.)",
+      "en": "Centre of the Milky Way (approx.)"
+     },
+     "value": 26000
+    },
+    {
+     "name": {
+      "de": "Polarstern (ca.)",
+      "en": "Polaris (approx.)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Wega",
+      "en": "Vega"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Prokyon",
+      "en": "Procyon"
+     },
+     "value": 11.5
+    },
+    {
+     "name": {
+      "de": "Altair",
+      "en": "Altair"
+     },
+     "value": 16.7
+    },
+    {
+     "name": {
+      "de": "Große Magellansche Wolke (ca.)",
+      "en": "Large Magellanic Cloud (approx.)"
+     },
+     "value": 160000
+    },
+    {
+     "name": {
+      "de": "Spica (ca.)",
+      "en": "Spica (approx.)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Regulus",
+      "en": "Regulus"
+     },
+     "value": 79
+    }
+   ],
+   "source": {
+    "title": "Entfernungen naher und heller Sterne (Hipparcos/Gaia)",
+    "publisher": "ESA",
+    "year": 2024,
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-mass-019-x01",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Masse hat es im Vergleich zur Erde?",
+    "en": "How much mass does it have compared with Earth?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Erdmassen",
+    "en": "Earth masses"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 17.1
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 0.815
+    },
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 0.015
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 14.5
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 317.8
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 0.107
+    },
+    {
+     "name": {
+      "de": "Ganymed",
+      "en": "Ganymede"
+     },
+     "value": 0.025
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 0.0123
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 95.2
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-mass-019-x02",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Masse hat es im Vergleich zur Erde?",
+    "en": "How much mass does it have compared with Earth?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Erdmassen",
+    "en": "Earth masses"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 0.055
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.00016
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 0.107
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 333000
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 17.1
+    },
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 0.015
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 0.0123
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 0.0225
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 95.2
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-mass-019-x03",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Masse hat es im Vergleich zur Erde?",
+    "en": "How much mass does it have compared with Earth?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Erdmassen",
+    "en": "Earth masses"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 0.008
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 317.8
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 0.815
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 0.055
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 14.5
+    },
+    {
+     "name": {
+      "de": "Ganymed",
+      "en": "Ganymede"
+     },
+     "value": 0.025
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.00016
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 0.0022
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 95.2
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 17.1
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-mass-019-x04",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Masse hat es im Vergleich zur Erde?",
+    "en": "How much mass does it have compared with Earth?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Erdmassen",
+    "en": "Earth masses"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 95.2
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.00016
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 0.0022
+    },
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 0.015
+    },
+    {
+     "name": {
+      "de": "Ganymed",
+      "en": "Ganymede"
+     },
+     "value": 0.025
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 333000
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 0.055
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 0.008
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-flight-021-x01",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauerte der Raumflug?",
+    "en": "How long did the spaceflight last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Apollo 17",
+      "en": "Apollo 17"
+     },
+     "value": 12.6
+    },
+    {
+     "name": {
+      "de": "Waleri Poljakow (Rekord, Mir)",
+      "en": "Valeri Polyakov (record, Mir)"
+     },
+     "value": 437
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin (Wostok 1)",
+      "en": "Yuri Gagarin (Vostok 1)"
+     },
+     "value": 0.075
+    },
+    {
+     "name": {
+      "de": "Scott Kelly (Jahr im All)",
+      "en": "Scott Kelly (year in space)"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Alexander Gerst (Mission „Horizons“)",
+      "en": "Alexander Gerst (\"Horizons\" mission)"
+     },
+     "value": 197
+    },
+    {
+     "name": {
+      "de": "Gemini 7",
+      "en": "Gemini 7"
+     },
+     "value": 13.8
+    },
+    {
+     "name": {
+      "de": "Skylab 4",
+      "en": "Skylab 4"
+     },
+     "value": 84
+    },
+    {
+     "name": {
+      "de": "Valentina Tereschkowa (Wostok 6)",
+      "en": "Valentina Tereshkova (Vostok 6)"
+     },
+     "value": 2.95
+    },
+    {
+     "name": {
+      "de": "Apollo 11",
+      "en": "Apollo 11"
+     },
+     "value": 8.1
+    }
+   ],
+   "source": {
+    "title": "Human Spaceflight Records",
+    "publisher": "NASA / Roskosmos / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.nasa.gov/humans-in-space/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-flight-021-x02",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange dauerte der Raumflug?",
+    "en": "How long did the spaceflight last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sigmund Jähn (Sojus 31)",
+      "en": "Sigmund Jähn (Soyuz 31)"
+     },
+     "value": 7.9
+    },
+    {
+     "name": {
+      "de": "Valentina Tereschkowa (Wostok 6)",
+      "en": "Valentina Tereshkova (Vostok 6)"
+     },
+     "value": 2.95
+    },
+    {
+     "name": {
+      "de": "ISS-Langzeitmission (typisch)",
+      "en": "ISS long-duration mission (typical)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Waleri Poljakow (Rekord, Mir)",
+      "en": "Valeri Polyakov (record, Mir)"
+     },
+     "value": 437
+    },
+    {
+     "name": {
+      "de": "Alan Shepard (erster US-Raumflug)",
+      "en": "Alan Shepard (first US spaceflight)"
+     },
+     "value": 0.01
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin (Wostok 1)",
+      "en": "Yuri Gagarin (Vostok 1)"
+     },
+     "value": 0.075
+    },
+    {
+     "name": {
+      "de": "Scott Kelly (Jahr im All)",
+      "en": "Scott Kelly (year in space)"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Frank Rubio (US-Rekord)",
+      "en": "Frank Rubio (US record)"
+     },
+     "value": 371
+    },
+    {
+     "name": {
+      "de": "Alexander Gerst (Mission „Horizons“)",
+      "en": "Alexander Gerst (\"Horizons\" mission)"
+     },
+     "value": 197
+    }
+   ],
+   "source": {
+    "title": "Human Spaceflight Records",
+    "publisher": "NASA / Roskosmos / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.nasa.gov/humans-in-space/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-flight-021-x03",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauerte der Raumflug?",
+    "en": "How long did the spaceflight last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Skylab 4",
+      "en": "Skylab 4"
+     },
+     "value": 84
+    },
+    {
+     "name": {
+      "de": "Sigmund Jähn (Sojus 31)",
+      "en": "Sigmund Jähn (Soyuz 31)"
+     },
+     "value": 7.9
+    },
+    {
+     "name": {
+      "de": "Längste Space-Shuttle-Mission (STS-80)",
+      "en": "Longest Space Shuttle mission (STS-80)"
+     },
+     "value": 17.7
+    },
+    {
+     "name": {
+      "de": "Scott Kelly (Jahr im All)",
+      "en": "Scott Kelly (year in space)"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Valentina Tereschkowa (Wostok 6)",
+      "en": "Valentina Tereshkova (Vostok 6)"
+     },
+     "value": 2.95
+    },
+    {
+     "name": {
+      "de": "Alan Shepard (erster US-Raumflug)",
+      "en": "Alan Shepard (first US spaceflight)"
+     },
+     "value": 0.01
+    },
+    {
+     "name": {
+      "de": "Apollo 17",
+      "en": "Apollo 17"
+     },
+     "value": 12.6
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin (Wostok 1)",
+      "en": "Yuri Gagarin (Vostok 1)"
+     },
+     "value": 0.075
+    },
+    {
+     "name": {
+      "de": "Waleri Poljakow (Rekord, Mir)",
+      "en": "Valeri Polyakov (record, Mir)"
+     },
+     "value": 437
+    }
+   ],
+   "source": {
+    "title": "Human Spaceflight Records",
+    "publisher": "NASA / Roskosmos / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.nasa.gov/humans-in-space/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-flight-021-x04",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange dauerte der Raumflug?",
+    "en": "How long did the spaceflight last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Alexander Gerst (Mission „Horizons“)",
+      "en": "Alexander Gerst (\"Horizons\" mission)"
+     },
+     "value": 197
+    },
+    {
+     "name": {
+      "de": "ISS-Langzeitmission (typisch)",
+      "en": "ISS long-duration mission (typical)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Waleri Poljakow (Rekord, Mir)",
+      "en": "Valeri Polyakov (record, Mir)"
+     },
+     "value": 437
+    },
+    {
+     "name": {
+      "de": "Apollo 11",
+      "en": "Apollo 11"
+     },
+     "value": 8.1
+    },
+    {
+     "name": {
+      "de": "Längste Space-Shuttle-Mission (STS-80)",
+      "en": "Longest Space Shuttle mission (STS-80)"
+     },
+     "value": 17.7
+    },
+    {
+     "name": {
+      "de": "Alan Shepard (erster US-Raumflug)",
+      "en": "Alan Shepard (first US spaceflight)"
+     },
+     "value": 0.01
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin (Wostok 1)",
+      "en": "Yuri Gagarin (Vostok 1)"
+     },
+     "value": 0.075
+    },
+    {
+     "name": {
+      "de": "Skylab 4",
+      "en": "Skylab 4"
+     },
+     "value": 84
+    },
+    {
+     "name": {
+      "de": "Valentina Tereschkowa (Wostok 6)",
+      "en": "Valentina Tereshkova (Vostok 6)"
+     },
+     "value": 2.95
+    }
+   ],
+   "source": {
+    "title": "Human Spaceflight Records",
+    "publisher": "NASA / Roskosmos / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.nasa.gov/humans-in-space/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-escape-023-x01",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Fluchtgeschwindigkeit?",
+    "en": "How high is the escape velocity?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/s",
+    "en": "km/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 5.03
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 10.36
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.51
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 617.7
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 2.38
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 2.64
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 4.25
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 36.1
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 21.3
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-escape-023-x02",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist die Fluchtgeschwindigkeit?",
+    "en": "How high is the escape velocity?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/s",
+    "en": "km/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Io",
+      "en": "Io"
+     },
+     "value": 2.56
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 11.19
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 4.25
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.51
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 36.1
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 59.5
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 1.21
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 617.7
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 2.03
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-escape-023-x03",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Fluchtgeschwindigkeit?",
+    "en": "How high is the escape velocity?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/s",
+    "en": "km/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 5.03
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 2.38
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 617.7
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 21.3
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 36.1
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 11.19
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 59.5
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 1.21
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 2.64
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-escape-023-x04",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Fluchtgeschwindigkeit?",
+    "en": "How high is the escape velocity?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/s",
+    "en": "km/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 4.25
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 1.21
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 10.36
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titan"
+     },
+     "value": 2.64
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 23.5
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.51
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 5.03
+    },
+    {
+     "name": {
+      "de": "Europa",
+      "en": "Europa"
+     },
+     "value": 2.03
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 36.1
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-tel-025-x01",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Spiegel bzw. die Schüssel des Teleskops?",
+    "en": "How large is the telescope's mirror or dish?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Radioteleskop FAST (China)",
+      "en": "FAST radio telescope (China)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Fernglas-Objektiv (typisch 50 mm)",
+      "en": "Binocular objective (typical 50 mm)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Radioteleskop Effelsberg",
+      "en": "Effelsberg radio telescope"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Hale-Teleskop (Palomar)",
+      "en": "Hale Telescope (Palomar)"
+     },
+     "value": 5.1
+    },
+    {
+     "name": {
+      "de": "Arecibo-Radioteleskop (bis 2020)",
+      "en": "Arecibo radio telescope (until 2020)"
+     },
+     "value": 305
+    },
+    {
+     "name": {
+      "de": "Galileis Fernrohr (1609, ca.)",
+      "en": "Galileo's telescope (1609, approx.)"
+     },
+     "value": 0.037
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop",
+      "en": "James Webb Telescope"
+     },
+     "value": 6.5
+    },
+    {
+     "name": {
+      "de": "Very Large Telescope (ein Spiegel)",
+      "en": "Very Large Telescope (one mirror)"
+     },
+     "value": 8.2
+    }
+   ],
+   "source": {
+    "title": "Teleskope – Spiegeldurchmesser (Betreiberangaben)",
+    "publisher": "ESO / NASA / ESA / Max-Planck-Institut für Radioastronomie",
+    "year": 2024,
+    "url": "https://www.eso.org/public/teles-instr/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-tel-025-x02",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Spiegel bzw. die Schüssel des Teleskops?",
+    "en": "How large is the telescope's mirror or dish?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weltraumteleskop Spitzer",
+      "en": "Spitzer Space Telescope"
+     },
+     "value": 0.85
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "Extremely Large Telescope (im Bau)",
+      "en": "Extremely Large Telescope (under construction)"
+     },
+     "value": 39
+    },
+    {
+     "name": {
+      "de": "Yerkes-Refraktor",
+      "en": "Yerkes refractor"
+     },
+     "value": 1.02
+    },
+    {
+     "name": {
+      "de": "Radioteleskop Effelsberg",
+      "en": "Effelsberg radio telescope"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Herschel-Weltraumteleskop",
+      "en": "Herschel Space Observatory"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Very Large Telescope (ein Spiegel)",
+      "en": "Very Large Telescope (one mirror)"
+     },
+     "value": 8.2
+    },
+    {
+     "name": {
+      "de": "Arecibo-Radioteleskop (bis 2020)",
+      "en": "Arecibo radio telescope (until 2020)"
+     },
+     "value": 305
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop",
+      "en": "James Webb Telescope"
+     },
+     "value": 6.5
+    }
+   ],
+   "source": {
+    "title": "Teleskope – Spiegeldurchmesser (Betreiberangaben)",
+    "publisher": "ESO / NASA / ESA / Max-Planck-Institut für Radioastronomie",
+    "year": 2024,
+    "url": "https://www.eso.org/public/teles-instr/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-tel-025-x03",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Spiegel bzw. die Schüssel des Teleskops?",
+    "en": "How large is the telescope's mirror or dish?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weltraumteleskop Kepler",
+      "en": "Kepler space telescope"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Keck-Teleskop",
+      "en": "Keck Telescope"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Weltraumteleskop Spitzer",
+      "en": "Spitzer Space Telescope"
+     },
+     "value": 0.85
+    },
+    {
+     "name": {
+      "de": "Fernglas-Objektiv (typisch 50 mm)",
+      "en": "Binocular objective (typical 50 mm)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Galileis Fernrohr (1609, ca.)",
+      "en": "Galileo's telescope (1609, approx.)"
+     },
+     "value": 0.037
+    },
+    {
+     "name": {
+      "de": "Extremely Large Telescope (im Bau)",
+      "en": "Extremely Large Telescope (under construction)"
+     },
+     "value": 39
+    },
+    {
+     "name": {
+      "de": "Radioteleskop FAST (China)",
+      "en": "FAST radio telescope (China)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Yerkes-Refraktor",
+      "en": "Yerkes refractor"
+     },
+     "value": 1.02
+    },
+    {
+     "name": {
+      "de": "Herschel-Weltraumteleskop",
+      "en": "Herschel Space Observatory"
+     },
+     "value": 3.5
+    }
+   ],
+   "source": {
+    "title": "Teleskope – Spiegeldurchmesser (Betreiberangaben)",
+    "publisher": "ESO / NASA / ESA / Max-Planck-Institut für Radioastronomie",
+    "year": 2024,
+    "url": "https://www.eso.org/public/teles-instr/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-craft-028-x01",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer war bzw. ist das Raumfahrzeug?",
+    "en": "How heavy was or is the spacecraft?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cassini-Huygens (beim Start)",
+      "en": "Cassini–Huygens (at launch)"
+     },
+     "value": 5712
+    },
+    {
+     "name": {
+      "de": "New Horizons",
+      "en": "New Horizons"
+     },
+     "value": 478
+    },
+    {
+     "name": {
+      "de": "Rover Curiosity",
+      "en": "Curiosity rover"
+     },
+     "value": 899
+    },
+    {
+     "name": {
+      "de": "Apollo-Mondlandefähre (ca.)",
+      "en": "Apollo lunar module (approx.)"
+     },
+     "value": 15100
+    },
+    {
+     "name": {
+      "de": "Sputnik 1",
+      "en": "Sputnik 1"
+     },
+     "value": 83.6
+    },
+    {
+     "name": {
+      "de": "Rover Perseverance",
+      "en": "Perseverance rover"
+     },
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 11110
+    },
+    {
+     "name": {
+      "de": "Hubschrauber Ingenuity (Mars)",
+      "en": "Ingenuity helicopter (Mars)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Lander Philae",
+      "en": "Philae lander"
+     },
+     "value": 100
+    }
+   ],
+   "source": {
+    "title": "Raumfahrzeuge – Startmassen (Missionsseiten)",
+    "publisher": "NASA / ESA / Roskosmos",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/nmc/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-craft-028-x02",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer war bzw. ist das Raumfahrzeug?",
+    "en": "How heavy was or is the spacecraft?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rover Sojourner",
+      "en": "Sojourner rover"
+     },
+     "value": 10.6
+    },
+    {
+     "name": {
+      "de": "Rosetta (beim Start)",
+      "en": "Rosetta (at launch)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Sputnik 1",
+      "en": "Sputnik 1"
+     },
+     "value": 83.6
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 11110
+    },
+    {
+     "name": {
+      "de": "Hubschrauber Ingenuity (Mars)",
+      "en": "Ingenuity helicopter (Mars)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Raumstation ISS (ca.)",
+      "en": "ISS (approx.)"
+     },
+     "value": 420000
+    },
+    {
+     "name": {
+      "de": "New Horizons",
+      "en": "New Horizons"
+     },
+     "value": 478
+    },
+    {
+     "name": {
+      "de": "Sojus-Raumschiff (ca.)",
+      "en": "Soyuz spacecraft (approx.)"
+     },
+     "value": 7100
+    },
+    {
+     "name": {
+      "de": "Rover Perseverance",
+      "en": "Perseverance rover"
+     },
+     "value": 1025
+    }
+   ],
+   "source": {
+    "title": "Raumfahrzeuge – Startmassen (Missionsseiten)",
+    "publisher": "NASA / ESA / Roskosmos",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/nmc/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-craft-028-x03",
+   "category": "SPACE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer war bzw. ist das Raumfahrzeug?",
+    "en": "How heavy was or is the spacecraft?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "New Horizons",
+      "en": "New Horizons"
+     },
+     "value": 478
+    },
+    {
+     "name": {
+      "de": "Voyager 1",
+      "en": "Voyager 1"
+     },
+     "value": 825
+    },
+    {
+     "name": {
+      "de": "Rover Sojourner",
+      "en": "Sojourner rover"
+     },
+     "value": 10.6
+    },
+    {
+     "name": {
+      "de": "Hubble",
+      "en": "Hubble"
+     },
+     "value": 11110
+    },
+    {
+     "name": {
+      "de": "James-Webb-Teleskop",
+      "en": "James Webb Telescope"
+     },
+     "value": 6161
+    },
+    {
+     "name": {
+      "de": "Rover Perseverance",
+      "en": "Perseverance rover"
+     },
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Hubschrauber Ingenuity (Mars)",
+      "en": "Ingenuity helicopter (Mars)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Lander Philae",
+      "en": "Philae lander"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Rover Curiosity",
+      "en": "Curiosity rover"
+     },
+     "value": 899
+    }
+   ],
+   "source": {
+    "title": "Raumfahrzeuge – Startmassen (Missionsseiten)",
+    "publisher": "NASA / ESA / Roskosmos",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/nmc/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-ast-031-x01",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Asteroiden?",
+    "en": "How large is the asteroid's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ryugu",
+      "en": "Ryugu"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 940
+    },
+    {
+     "name": {
+      "de": "Apophis",
+      "en": "Apophis"
+     },
+     "value": 0.37
+    },
+    {
+     "name": {
+      "de": "Ida",
+      "en": "Ida"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Psyche",
+      "en": "Psyche"
+     },
+     "value": 220
+    },
+    {
+     "name": {
+      "de": "Mathilde",
+      "en": "Mathilde"
+     },
+     "value": 53
+    },
+    {
+     "name": {
+      "de": "Itokawa",
+      "en": "Itokawa"
+     },
+     "value": 0.33
+    },
+    {
+     "name": {
+      "de": "Gaspra",
+      "en": "Gaspra"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Tunguska-Objekt (geschätzt)",
+      "en": "Tunguska object (estimated)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Chicxulub-Asteroid (geschätzt)",
+      "en": "Chicxulub asteroid (estimated)"
+     },
+     "value": 10
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-ast-031-x02",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Asteroiden?",
+    "en": "How large is the asteroid's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eros",
+      "en": "Eros"
+     },
+     "value": 16.8
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 940
+    },
+    {
+     "name": {
+      "de": "Ryugu",
+      "en": "Ryugu"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Hygiea",
+      "en": "Hygiea"
+     },
+     "value": 434
+    },
+    {
+     "name": {
+      "de": "Bennu",
+      "en": "Bennu"
+     },
+     "value": 0.49
+    },
+    {
+     "name": {
+      "de": "Lutetia",
+      "en": "Lutetia"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 525
+    },
+    {
+     "name": {
+      "de": "Phobos (zum Vergleich)",
+      "en": "Phobos (for comparison)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Chicxulub-Asteroid (geschätzt)",
+      "en": "Chicxulub asteroid (estimated)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Ida",
+      "en": "Ida"
+     },
+     "value": 31
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-ast-031-x03",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Asteroiden?",
+    "en": "How large is the asteroid's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bennu",
+      "en": "Bennu"
+     },
+     "value": 0.49
+    },
+    {
+     "name": {
+      "de": "Apophis",
+      "en": "Apophis"
+     },
+     "value": 0.37
+    },
+    {
+     "name": {
+      "de": "Mathilde",
+      "en": "Mathilde"
+     },
+     "value": 53
+    },
+    {
+     "name": {
+      "de": "Itokawa",
+      "en": "Itokawa"
+     },
+     "value": 0.33
+    },
+    {
+     "name": {
+      "de": "Ryugu",
+      "en": "Ryugu"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Phobos (zum Vergleich)",
+      "en": "Phobos (for comparison)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Chicxulub-Asteroid (geschätzt)",
+      "en": "Chicxulub asteroid (estimated)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 940
+    },
+    {
+     "name": {
+      "de": "Hygiea",
+      "en": "Hygiea"
+     },
+     "value": 434
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet",
+    "publisher": "NASA Goddard Space Flight Center",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spa-disc-034-x01",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde es entdeckt?",
+    "en": "In which year was it discovered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Saturnmond Iapetus",
+      "en": "Saturn's moon Iapetus"
+     },
+     "value": 1671
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 1801
+    },
+    {
+     "name": {
+      "de": "Galileische Jupitermonde",
+      "en": "Galilean moons of Jupiter"
+     },
+     "value": 1610
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 1807
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 1781
+    },
+    {
+     "name": {
+      "de": "Plutomond Charon",
+      "en": "Pluto's moon Charon"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Saturnmond Hyperion",
+      "en": "Saturn's moon Hyperion"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Uranusmond Miranda",
+      "en": "Uranus' moon Miranda"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Saturnmond Enceladus",
+      "en": "Saturn's moon Enceladus"
+     },
+     "value": 1789
+    },
+    {
+     "name": {
+      "de": "Uranusmonde Titania und Oberon",
+      "en": "Uranus' moons Titania and Oberon"
+     },
+     "value": 1787
+    }
+   ],
+   "source": {
+    "title": "Entdeckungsgeschichte der Planeten, Monde und Zwergplaneten",
+    "publisher": "IAU / NASA",
+    "year": 2024,
+    "url": "https://www.iau.org/public/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-disc-034-x02",
+   "category": "SPACE",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr wurde es entdeckt?",
+    "en": "In which year was it discovered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sedna",
+      "en": "Sedna"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Erster Exoplanet um einen sonnenähnlichen Stern",
+      "en": "First exoplanet around a Sun-like star"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Vesta",
+      "en": "Vesta"
+     },
+     "value": 1807
+    },
+    {
+     "name": {
+      "de": "Galileische Jupitermonde",
+      "en": "Galilean moons of Jupiter"
+     },
+     "value": 1610
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 1801
+    },
+    {
+     "name": {
+      "de": "Saturnmond Titan",
+      "en": "Saturn's moon Titan"
+     },
+     "value": 1655
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Eris",
+      "en": "Eris"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Saturnmond Iapetus",
+      "en": "Saturn's moon Iapetus"
+     },
+     "value": 1671
+    },
+    {
+     "name": {
+      "de": "Marsmonde Phobos und Deimos",
+      "en": "Martian moons Phobos and Deimos"
+     },
+     "value": 1877
+    }
+   ],
+   "source": {
+    "title": "Entdeckungsgeschichte der Planeten, Monde und Zwergplaneten",
+    "publisher": "IAU / NASA",
+    "year": 2024,
+    "url": "https://www.iau.org/public/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spa-disc-034-x03",
+   "category": "SPACE",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde es entdeckt?",
+    "en": "In which year was it discovered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Plutomond Charon",
+      "en": "Pluto's moon Charon"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Sedna",
+      "en": "Sedna"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Saturnmond Enceladus",
+      "en": "Saturn's moon Enceladus"
+     },
+     "value": 1789
+    },
+    {
+     "name": {
+      "de": "Uranusmond Miranda",
+      "en": "Uranus' moon Miranda"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Galileische Jupitermonde",
+      "en": "Galilean moons of Jupiter"
+     },
+     "value": 1610
+    },
+    {
+     "name": {
+      "de": "Saturnmond Titan",
+      "en": "Saturn's moon Titan"
+     },
+     "value": 1655
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 1801
+    },
+    {
+     "name": {
+      "de": "Erster Exoplanet um einen sonnenähnlichen Stern",
+      "en": "First exoplanet around a Sun-like star"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Saturnmond Hyperion",
+      "en": "Saturn's moon Hyperion"
+     },
+     "value": 1848
+    }
+   ],
+   "source": {
+    "title": "Entdeckungsgeschichte der Planeten, Monde und Zwergplaneten",
+    "publisher": "IAU / NASA",
+    "year": 2024,
+    "url": "https://www.iau.org/public/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  }
+ ]
+}

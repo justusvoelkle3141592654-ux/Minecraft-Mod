@@ -15,7 +15,8 @@ enum class Lang { DE, EN }
 @Serializable
 enum class Category {
     ANIMALS, NATURE, SCIENCE, TECHNOLOGY, HISTORY, GEOGRAPHY,
-    SPORT, FOOD, EVERYDAY, RECORDS, CURIOUS, ENTERTAINMENT
+    SPORT, FOOD, EVERYDAY, RECORDS, CURIOUS, ENTERTAINMENT,
+    VEHICLES, SPACE, BUILDINGS, BODY
 }
 
 /** Sort direction for a card: the arrow on the card reads "from [Question.from] to [Question.to]". */

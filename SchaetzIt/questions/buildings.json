@@ -1,0 +1,6280 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "bau-height-001",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Rheinturm Düsseldorf",
+      "en": "Rheinturm Düsseldorf"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Merdeka 118 (Kuala Lumpur)",
+      "en": "Merdeka 118 (Kuala Lumpur)"
+     },
+     "value": 679
+    },
+    {
+     "name": {
+      "de": "Empire State Building (mit Antenne)",
+      "en": "Empire State Building (with antenna)"
+     },
+     "value": 443
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "30 St Mary Axe („Gherkin“)",
+      "en": "30 St Mary Axe (\"Gherkin\")"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Olympiaturm München",
+      "en": "Munich Olympic Tower"
+     },
+     "value": 291
+    },
+    {
+     "name": {
+      "de": "Fernsehturm Stuttgart",
+      "en": "Stuttgart TV Tower"
+     },
+     "value": 217
+    },
+    {
+     "name": {
+      "de": "Taipei 101",
+      "en": "Taipei 101"
+     },
+     "value": 508
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 157
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-height-002",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 96
+    },
+    {
+     "name": {
+      "de": "Space Needle (Seattle)",
+      "en": "Space Needle (Seattle)"
+     },
+     "value": 184
+    },
+    {
+     "name": {
+      "de": "Washington Monument",
+      "en": "Washington Monument"
+     },
+     "value": 169
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (heute)",
+      "en": "Great Pyramid (today)"
+     },
+     "value": 139
+    },
+    {
+     "name": {
+      "de": "Christus-Statue in Rio (mit Sockel)",
+      "en": "Christ the Redeemer (with pedestal)"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "One World Trade Center",
+      "en": "One World Trade Center"
+     },
+     "value": 541
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 368
+    },
+    {
+     "name": {
+      "de": "St Paul's Cathedral (London)",
+      "en": "St Paul's Cathedral (London)"
+     },
+     "value": 111
+    },
+    {
+     "name": {
+      "de": "Arc de Triomphe",
+      "en": "Arc de Triomphe"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Tokyo Skytree",
+      "en": "Tokyo Skytree"
+     },
+     "value": 634
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-height-003",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Commerzbank-Tower (Dach)",
+      "en": "Commerzbank Tower (roof)"
+     },
+     "value": 259
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (mit Sockel)",
+      "en": "Statue of Liberty (with pedestal)"
+     },
+     "value": 93
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 330
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 161.5
+    },
+    {
+     "name": {
+      "de": "Abraj Al-Bait (Mekka)",
+      "en": "Abraj Al-Bait (Mecca)"
+     },
+     "value": 601
+    },
+    {
+     "name": {
+      "de": "Größter Stein von Stonehenge (ca.)",
+      "en": "Tallest stone of Stonehenge (approx.)"
+     },
+     "value": 7.3
+    },
+    {
+     "name": {
+      "de": "Hauptkirche St. Michaelis (Hamburg)",
+      "en": "St. Michael's Church (Hamburg)"
+     },
+     "value": 132
+    },
+    {
+     "name": {
+      "de": "Atomium",
+      "en": "Atomium"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "Petronas Towers",
+      "en": "Petronas Towers"
+     },
+     "value": 452
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-height-004",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "CN Tower (Toronto)",
+      "en": "CN Tower (Toronto)"
+     },
+     "value": 553
+    },
+    {
+     "name": {
+      "de": "Hermannsdenkmal",
+      "en": "Hermann Monument"
+     },
+     "value": 53
+    },
+    {
+     "name": {
+      "de": "Space Needle (Seattle)",
+      "en": "Space Needle (Seattle)"
+     },
+     "value": 184
+    },
+    {
+     "name": {
+      "de": "Washington Monument",
+      "en": "Washington Monument"
+     },
+     "value": 169
+    },
+    {
+     "name": {
+      "de": "Atomium",
+      "en": "Atomium"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "Taipei 101",
+      "en": "Taipei 101"
+     },
+     "value": 508
+    },
+    {
+     "name": {
+      "de": "Rheinturm Düsseldorf",
+      "en": "Rheinturm Düsseldorf"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "St Paul's Cathedral (London)",
+      "en": "St Paul's Cathedral (London)"
+     },
+     "value": 111
+    },
+    {
+     "name": {
+      "de": "Empire State Building (mit Antenne)",
+      "en": "Empire State Building (with antenna)"
+     },
+     "value": 443
+    },
+    {
+     "name": {
+      "de": "Olympiaturm München",
+      "en": "Munich Olympic Tower"
+     },
+     "value": 291
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-floors-005",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Stockwerke hat das Gebäude?",
+    "en": "How many floors does the building have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stockwerke",
+    "en": "floors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Turning Torso (Malmö)",
+      "en": "Turning Torso (Malmö)"
+     },
+     "value": 54
+    },
+    {
+     "name": {
+      "de": "Lotte World Tower (Seoul)",
+      "en": "Lotte World Tower (Seoul)"
+     },
+     "value": 123
+    },
+    {
+     "name": {
+      "de": "30 St Mary Axe („Gherkin“)",
+      "en": "30 St Mary Axe (\"Gherkin\")"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Flatiron Building",
+      "en": "Flatiron Building"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Petronas Towers",
+      "en": "Petronas Towers"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Willis Tower (Chicago)",
+      "en": "Willis Tower (Chicago)"
+     },
+     "value": 108
+    },
+    {
+     "name": {
+      "de": "The Shard (London)",
+      "en": "The Shard (London)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 163
+    },
+    {
+     "name": {
+      "de": "Messeturm Frankfurt",
+      "en": "Messeturm Frankfurt"
+     },
+     "value": 63
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-floors-006",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Stockwerke hat das Gebäude?",
+    "en": "How many floors does the building have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stockwerke",
+    "en": "floors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Shanghai Tower",
+      "en": "Shanghai Tower"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "Commerzbank-Tower",
+      "en": "Commerzbank Tower"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Hochhaus „Uptown München“",
+      "en": "\"Uptown München\" high-rise"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Chrysler Building",
+      "en": "Chrysler Building"
+     },
+     "value": 77
+    },
+    {
+     "name": {
+      "de": "Flatiron Building",
+      "en": "Flatiron Building"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 163
+    },
+    {
+     "name": {
+      "de": "Petronas Towers",
+      "en": "Petronas Towers"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Messeturm Frankfurt",
+      "en": "Messeturm Frankfurt"
+     },
+     "value": 63
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-steps-007",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Stufen führen hinauf?",
+    "en": "How many steps lead up?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stufen",
+    "en": "steps"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Stephansdom Wien (Südturm)",
+      "en": "St Stephen's Cathedral Vienna (south tower)"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Wendeltreppe im Glockenturm von Florenz",
+      "en": "Spiral stairs of Giotto's Campanile"
+     },
+     "value": 414
+    },
+    {
+     "name": {
+      "de": "Dom von Florenz (Kuppel)",
+      "en": "Florence Cathedral (dome)"
+     },
+     "value": 463
+    },
+    {
+     "name": {
+      "de": "CN Tower (Treppenlauf)",
+      "en": "CN Tower (stair climb)"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "The Monument (London)",
+      "en": "The Monument (London)"
+     },
+     "value": 311
+    },
+    {
+     "name": {
+      "de": "Empire State Building (Treppenlauf)",
+      "en": "Empire State Building (stair race)"
+     },
+     "value": 1576
+    },
+    {
+     "name": {
+      "de": "Berliner Dom (bis zur Kuppel-Galerie)",
+      "en": "Berlin Cathedral (to the dome gallery)"
+     },
+     "value": 270
+    },
+    {
+     "name": {
+      "de": "Petersdom (bis zur Kuppelspitze)",
+      "en": "St Peter's Basilica (to the top of the dome)"
+     },
+     "value": 551
+    },
+    {
+     "name": {
+      "de": "Eiffelturm (bis zur 2. Etage)",
+      "en": "Eiffel Tower (to the 2nd floor)"
+     },
+     "value": 674
+    },
+    {
+     "name": {
+      "de": "Treppe auf den Montmartre (Sacré-Cœur, ca.)",
+      "en": "Steps up to Sacré-Cœur (approx.)"
+     },
+     "value": 222
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-steps-008",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Stufen führen hinauf?",
+    "en": "How many steps lead up?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stufen",
+    "en": "steps"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kölner Dom (Südturm)",
+      "en": "Cologne Cathedral (south tower)"
+     },
+     "value": 533
+    },
+    {
+     "name": {
+      "de": "Arc de Triomphe",
+      "en": "Arc de Triomphe"
+     },
+     "value": 284
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 334
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris (Türme)",
+      "en": "Notre-Dame de Paris (towers)"
+     },
+     "value": 387
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster (Hauptturm)",
+      "en": "Ulm Minster (main tower)"
+     },
+     "value": 768
+    },
+    {
+     "name": {
+      "de": "Eiffelturm (bis zur 2. Etage)",
+      "en": "Eiffel Tower (to the 2nd floor)"
+     },
+     "value": 674
+    },
+    {
+     "name": {
+      "de": "Dom von Florenz (Kuppel)",
+      "en": "Florence Cathedral (dome)"
+     },
+     "value": 463
+    },
+    {
+     "name": {
+      "de": "Treppe auf den Montmartre (Sacré-Cœur, ca.)",
+      "en": "Steps up to Sacré-Cœur (approx.)"
+     },
+     "value": 222
+    },
+    {
+     "name": {
+      "de": "CN Tower (Treppenlauf)",
+      "en": "CN Tower (stair climb)"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "Empire State Building (Treppenlauf)",
+      "en": "Empire State Building (stair race)"
+     },
+     "value": 1576
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-bridge-009",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist die Brücke insgesamt?",
+    "en": "How long is the bridge in total?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 2737
+    },
+    {
+     "name": {
+      "de": "Hohenzollernbrücke (Köln)",
+      "en": "Hohenzollern Bridge (Cologne)"
+     },
+     "value": 409
+    },
+    {
+     "name": {
+      "de": "Ponte 25 de Abril (Lissabon)",
+      "en": "25 de Abril Bridge (Lisbon)"
+     },
+     "value": 2277
+    },
+    {
+     "name": {
+      "de": "Lake Pontchartrain Causeway",
+      "en": "Lake Pontchartrain Causeway"
+     },
+     "value": 38400
+    },
+    {
+     "name": {
+      "de": "Hongkong-Zhuhai-Macau-Brücke (gesamt, ca.)",
+      "en": "Hong Kong–Zhuhai–Macau Bridge (total, approx.)"
+     },
+     "value": 55000
+    },
+    {
+     "name": {
+      "de": "Karlsbrücke (Prag)",
+      "en": "Charles Bridge (Prague)"
+     },
+     "value": 516
+    },
+    {
+     "name": {
+      "de": "Danyang-Kunshan-Viadukt",
+      "en": "Danyang–Kunshan Grand Bridge"
+     },
+     "value": 164800
+    },
+    {
+     "name": {
+      "de": "Sydney Harbour Bridge",
+      "en": "Sydney Harbour Bridge"
+     },
+     "value": 1149
+    },
+    {
+     "name": {
+      "de": "Rialtobrücke (Venedig)",
+      "en": "Rialto Bridge (Venice)"
+     },
+     "value": 48
+    },
+    {
+     "name": {
+      "de": "Köhlbrandbrücke (Hamburg)",
+      "en": "Köhlbrand Bridge (Hamburg)"
+     },
+     "value": 3618
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-bridge-010",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist die Brücke insgesamt?",
+    "en": "How long is the bridge in total?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kapellbrücke (Luzern)",
+      "en": "Chapel Bridge (Lucerne)"
+     },
+     "value": 204
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 1834
+    },
+    {
+     "name": {
+      "de": "Seebrücke Sellin (Rügen)",
+      "en": "Sellin pier (Rügen)"
+     },
+     "value": 394
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 244
+    },
+    {
+     "name": {
+      "de": "Akashi-Kaikyō-Brücke",
+      "en": "Akashi Kaikyō Bridge"
+     },
+     "value": 3911
+    },
+    {
+     "name": {
+      "de": "Viadukt von Millau",
+      "en": "Millau Viaduct"
+     },
+     "value": 2460
+    },
+    {
+     "name": {
+      "de": "Øresundbrücke",
+      "en": "Øresund Bridge"
+     },
+     "value": 7845
+    },
+    {
+     "name": {
+      "de": "Großer-Belt-Ostbrücke",
+      "en": "Great Belt East Bridge"
+     },
+     "value": 6790
+    },
+    {
+     "name": {
+      "de": "Fehmarnsundbrücke",
+      "en": "Fehmarn Sound Bridge"
+     },
+     "value": 963
+    },
+    {
+     "name": {
+      "de": "Ponte Vecchio (Florenz)",
+      "en": "Ponte Vecchio (Florence)"
+     },
+     "value": 84
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-bridge-011",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist die Brücke insgesamt?",
+    "en": "How long is the bridge in total?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rügenbrücke",
+      "en": "Rügen Bridge"
+     },
+     "value": 2831
+    },
+    {
+     "name": {
+      "de": "Danyang-Kunshan-Viadukt",
+      "en": "Danyang–Kunshan Grand Bridge"
+     },
+     "value": 164800
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 244
+    },
+    {
+     "name": {
+      "de": "Großer-Belt-Ostbrücke",
+      "en": "Great Belt East Bridge"
+     },
+     "value": 6790
+    },
+    {
+     "name": {
+      "de": "Köhlbrandbrücke (Hamburg)",
+      "en": "Köhlbrand Bridge (Hamburg)"
+     },
+     "value": 3618
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 1834
+    },
+    {
+     "name": {
+      "de": "Sydney Harbour Bridge",
+      "en": "Sydney Harbour Bridge"
+     },
+     "value": 1149
+    },
+    {
+     "name": {
+      "de": "Hongkong-Zhuhai-Macau-Brücke (gesamt, ca.)",
+      "en": "Hong Kong–Zhuhai–Macau Bridge (total, approx.)"
+     },
+     "value": 55000
+    },
+    {
+     "name": {
+      "de": "Øresundbrücke",
+      "en": "Øresund Bridge"
+     },
+     "value": 7845
+    },
+    {
+     "name": {
+      "de": "Fehmarnsundbrücke",
+      "en": "Fehmarn Sound Bridge"
+     },
+     "value": 963
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dam-012",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Staumauer bzw. der Damm?",
+    "en": "How high is the dam?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Drei-Schluchten-Damm",
+      "en": "Three Gorges Dam"
+     },
+     "value": 181
+    },
+    {
+     "name": {
+      "de": "Bleilochtalsperre",
+      "en": "Bleiloch Dam"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Inguri-Staumauer",
+      "en": "Enguri Dam"
+     },
+     "value": 271
+    },
+    {
+     "name": {
+      "de": "Glen-Canyon-Damm",
+      "en": "Glen Canyon Dam"
+     },
+     "value": 216
+    },
+    {
+     "name": {
+      "de": "Jinping-I-Staumauer",
+      "en": "Jinping-I Dam"
+     },
+     "value": 305
+    },
+    {
+     "name": {
+      "de": "Möhnetalsperre",
+      "en": "Möhne Dam"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Rappbodetalsperre",
+      "en": "Rappbode Dam"
+     },
+     "value": 106
+    },
+    {
+     "name": {
+      "de": "Oroville-Damm",
+      "en": "Oroville Dam"
+     },
+     "value": 235
+    },
+    {
+     "name": {
+      "de": "Edertalsperre",
+      "en": "Eder Dam"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Okertalsperre",
+      "en": "Oker Dam"
+     },
+     "value": 75
+    }
+   ],
+   "source": {
+    "title": "Talsperren der Welt – Höhen (ICOLD World Register of Dams)",
+    "publisher": "International Commission on Large Dams (ICOLD)",
+    "year": 2024,
+    "url": "https://www.icold-cigb.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dam-013",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist die Staumauer bzw. der Damm?",
+    "en": "How high is the dam?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sorpetalsperre",
+      "en": "Sorpe Dam"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Vajont-Staumauer",
+      "en": "Vajont Dam"
+     },
+     "value": 262
+    },
+    {
+     "name": {
+      "de": "Assuan-Hochdamm",
+      "en": "Aswan High Dam"
+     },
+     "value": 111
+    },
+    {
+     "name": {
+      "de": "Hoover-Damm",
+      "en": "Hoover Dam"
+     },
+     "value": 221
+    },
+    {
+     "name": {
+      "de": "Kariba-Staudamm",
+      "en": "Kariba Dam"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Nurek-Staudamm",
+      "en": "Nurek Dam"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Talsperre Kölnbrein",
+      "en": "Kölnbrein Dam"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Möhnetalsperre",
+      "en": "Möhne Dam"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Okertalsperre",
+      "en": "Oker Dam"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Drei-Schluchten-Damm",
+      "en": "Three Gorges Dam"
+     },
+     "value": 181
+    }
+   ],
+   "source": {
+    "title": "Talsperren der Welt – Höhen (ICOLD World Register of Dams)",
+    "publisher": "International Commission on Large Dams (ICOLD)",
+    "year": 2024,
+    "url": "https://www.icold-cigb.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dam-014",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist die Staumauer bzw. der Damm?",
+    "en": "How high is the dam?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mauvoisin-Staumauer",
+      "en": "Mauvoisin Dam"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Itaipú-Staudamm",
+      "en": "Itaipu Dam"
+     },
+     "value": 196
+    },
+    {
+     "name": {
+      "de": "Kops-Staumauer (Vorarlberg)",
+      "en": "Kops Dam (Vorarlberg)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Grande Dixence",
+      "en": "Grande Dixence Dam"
+     },
+     "value": 285
+    },
+    {
+     "name": {
+      "de": "Hoover-Damm",
+      "en": "Hoover Dam"
+     },
+     "value": 221
+    },
+    {
+     "name": {
+      "de": "Edertalsperre",
+      "en": "Eder Dam"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Bleilochtalsperre",
+      "en": "Bleiloch Dam"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Rappbodetalsperre",
+      "en": "Rappbode Dam"
+     },
+     "value": 106
+    },
+    {
+     "name": {
+      "de": "Okertalsperre",
+      "en": "Oker Dam"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Möhnetalsperre",
+      "en": "Möhne Dam"
+     },
+     "value": 40
+    }
+   ],
+   "source": {
+    "title": "Talsperren der Welt – Höhen (ICOLD World Register of Dams)",
+    "publisher": "International Commission on Large Dams (ICOLD)",
+    "year": 2024,
+    "url": "https://www.icold-cigb.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dur-015",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange wurde daran gebaut?",
+    "en": "How long did construction take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 2.2
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris (ca.)",
+      "en": "Notre-Dame de Paris (approx.)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Kolosseum (ca.)",
+      "en": "Colosseum (approx.)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1.1
+    },
+    {
+     "name": {
+      "de": "Panamakanal (US-Bauphase)",
+      "en": "Panama Canal (US construction phase)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Atomium (ca.)",
+      "en": "Atomium (approx.)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Petersdom (Neubau)",
+      "en": "St Peter's Basilica (new building)"
+     },
+     "value": 120
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dur-016",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange wurde daran gebaut?",
+    "en": "How long did construction take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 632
+    },
+    {
+     "name": {
+      "de": "Hoover-Damm",
+      "en": "Hoover Dam"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "BER-Flughafen",
+      "en": "BER airport"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Taj Mahal (ca.)",
+      "en": "Taj Mahal (approx.)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia (ca.)",
+      "en": "Hagia Sophia (approx.)"
+     },
+     "value": 5.8
+    },
+    {
+     "name": {
+      "de": "Reichstagsgebäude (Wallot-Bau)",
+      "en": "Reichstag building (Wallot)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 4.3
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 8
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dur-017",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange wurde daran gebaut?",
+    "en": "How long did construction take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 513
+    },
+    {
+     "name": {
+      "de": "Schloss Neuschwanstein (bis zum Tod Ludwigs II., ca.)",
+      "en": "Neuschwanstein (until Ludwig II's death, approx.)"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 4.3
+    },
+    {
+     "name": {
+      "de": "Petersdom (Neubau)",
+      "en": "St Peter's Basilica (new building)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Taj Mahal (ca.)",
+      "en": "Taj Mahal (approx.)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Hoover-Damm",
+      "en": "Hoover Dam"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 8
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-statue-018",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist die Statue bzw. Figur?",
+    "en": "How tall is the statue or figure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kleine Meerjungfrau (Kopenhagen)",
+      "en": "Little Mermaid (Copenhagen)"
+     },
+     "value": 1.25
+    },
+    {
+     "name": {
+      "de": "David von Michelangelo",
+      "en": "Michelangelo's David"
+     },
+     "value": 5.17
+    },
+    {
+     "name": {
+      "de": "Christus-Statue in Rio (Figur)",
+      "en": "Christ the Redeemer (figure)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Angel of the North",
+      "en": "Angel of the North"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Mutter Heimat (Wolgograd)",
+      "en": "The Motherland Calls (Volgograd)"
+     },
+     "value": 85
+    },
+    {
+     "name": {
+      "de": "Moai der Osterinsel (typisch, ca.)",
+      "en": "Easter Island moai (typical, approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Figur)",
+      "en": "Statue of Liberty (figure)"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Hermann (Figur des Hermannsdenkmals)",
+      "en": "Hermann (figure of the monument)"
+     },
+     "value": 26.6
+    },
+    {
+     "name": {
+      "de": "Buddha vom Frühlingstempel (Figur)",
+      "en": "Spring Temple Buddha (figure)"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Statue der Einheit (Indien)",
+      "en": "Statue of Unity (India)"
+     },
+     "value": 182
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-statue-019",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Statue bzw. Figur?",
+    "en": "How tall is the statue or figure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Manneken Pis (Figur)",
+      "en": "Manneken Pis (figure)"
+     },
+     "value": 0.61
+    },
+    {
+     "name": {
+      "de": "Bavaria (München)",
+      "en": "Bavaria statue (Munich)"
+     },
+     "value": 18.5
+    },
+    {
+     "name": {
+      "de": "Viktoria auf der Berliner Siegessäule",
+      "en": "Victoria on the Berlin Victory Column"
+     },
+     "value": 8.3
+    },
+    {
+     "name": {
+      "de": "Roland (Bremen)",
+      "en": "Roland (Bremen)"
+     },
+     "value": 5.5
+    },
+    {
+     "name": {
+      "de": "Gartenzwerg (typisch, ca.)",
+      "en": "Garden gnome (typical, approx.)"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Mutter Heimat (Wolgograd)",
+      "en": "The Motherland Calls (Volgograd)"
+     },
+     "value": 85
+    },
+    {
+     "name": {
+      "de": "Hermann (Figur des Hermannsdenkmals)",
+      "en": "Hermann (figure of the monument)"
+     },
+     "value": 26.6
+    },
+    {
+     "name": {
+      "de": "Buddha vom Frühlingstempel (Figur)",
+      "en": "Spring Temple Buddha (figure)"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Moai der Osterinsel (typisch, ca.)",
+      "en": "Easter Island moai (typical, approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Kleine Meerjungfrau (Kopenhagen)",
+      "en": "Little Mermaid (Copenhagen)"
+     },
+     "value": 1.25
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-statue-020",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Statue bzw. Figur?",
+    "en": "How tall is the statue or figure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sphinx von Gizeh",
+      "en": "Great Sphinx of Giza"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "David von Michelangelo",
+      "en": "Michelangelo's David"
+     },
+     "value": 5.17
+    },
+    {
+     "name": {
+      "de": "Statue der Einheit (Indien)",
+      "en": "Statue of Unity (India)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Gartenzwerg (typisch, ca.)",
+      "en": "Garden gnome (typical, approx.)"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Christus-Statue in Rio (Figur)",
+      "en": "Christ the Redeemer (figure)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Figur)",
+      "en": "Statue of Liberty (figure)"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Manneken Pis (Figur)",
+      "en": "Manneken Pis (figure)"
+     },
+     "value": 0.61
+    },
+    {
+     "name": {
+      "de": "Viktoria auf der Berliner Siegessäule",
+      "en": "Victoria on the Berlin Victory Column"
+     },
+     "value": 8.3
+    },
+    {
+     "name": {
+      "de": "Buddha vom Frühlingstempel (Figur)",
+      "en": "Spring Temple Buddha (figure)"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Mutter Heimat (Wolgograd)",
+      "en": "The Motherland Calls (Volgograd)"
+     },
+     "value": 85
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-start-021",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr begann der Bau?",
+    "en": "In which year did construction begin?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Oper von Sydney",
+      "en": "Sydney Opera House"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 1933
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 1248
+    },
+    {
+     "name": {
+      "de": "Panamakanal (US-Bauphase)",
+      "en": "Panama Canal (US phase)"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 1843
+    },
+    {
+     "name": {
+      "de": "Petersdom (Neubau)",
+      "en": "St Peter's Basilica (new building)"
+     },
+     "value": 1506
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Schloss Neuschwanstein",
+      "en": "Neuschwanstein Castle"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Taj Mahal (ca.)",
+      "en": "Taj Mahal (approx.)"
+     },
+     "value": 1632
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bau-start-022",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr begann der Bau?",
+    "en": "In which year did construction begin?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "BER-Flughafen",
+      "en": "BER airport"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Westminster Abbey (gotischer Neubau)",
+      "en": "Westminster Abbey (Gothic rebuilding)"
+     },
+     "value": 1245
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia",
+      "en": "Hagia Sophia"
+     },
+     "value": 532
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Sagrada Família",
+      "en": "Sagrada Família"
+     },
+     "value": 1882
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 1377
+    },
+    {
+     "name": {
+      "de": "Reichstagsgebäude",
+      "en": "Reichstag building"
+     },
+     "value": 1884
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris",
+      "en": "Notre-Dame de Paris"
+     },
+     "value": 1163
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bau-start-023",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr begann der Bau?",
+    "en": "In which year did construction begin?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "Wiederaufbau der Frauenkirche Dresden",
+      "en": "Rebuilding of the Dresden Frauenkirche"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 1999
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 1933
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris",
+      "en": "Notre-Dame de Paris"
+     },
+     "value": 1163
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Taj Mahal (ca.)",
+      "en": "Taj Mahal (approx.)"
+     },
+     "value": 1632
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bau-canal-024",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist der Kanal?",
+    "en": "How long is the canal?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elbe-Lübeck-Kanal",
+      "en": "Elbe–Lübeck Canal"
+     },
+     "value": 62
+    },
+    {
+     "name": {
+      "de": "Nord-Ostsee-Kanal",
+      "en": "Kiel Canal"
+     },
+     "value": 98.6
+    },
+    {
+     "name": {
+      "de": "Main-Donau-Kanal",
+      "en": "Rhine–Main–Danube Canal"
+     },
+     "value": 171
+    },
+    {
+     "name": {
+      "de": "Mittellandkanal",
+      "en": "Mittelland Canal"
+     },
+     "value": 325
+    },
+    {
+     "name": {
+      "de": "Teltowkanal",
+      "en": "Teltow Canal"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Dortmund-Ems-Kanal",
+      "en": "Dortmund–Ems Canal"
+     },
+     "value": 269
+    },
+    {
+     "name": {
+      "de": "Eriekanal (ursprünglich)",
+      "en": "Erie Canal (original)"
+     },
+     "value": 584
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 193
+    },
+    {
+     "name": {
+      "de": "Canal du Midi",
+      "en": "Canal du Midi"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Rhein-Herne-Kanal",
+      "en": "Rhine–Herne Canal"
+     },
+     "value": 45
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-canal-025",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Kanal?",
+    "en": "How long is the canal?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kanal von Korinth",
+      "en": "Corinth Canal"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Panamakanal",
+      "en": "Panama Canal"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Göta-Kanal",
+      "en": "Göta Canal"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Wolga-Don-Kanal",
+      "en": "Volga–Don Canal"
+     },
+     "value": 101
+    },
+    {
+     "name": {
+      "de": "Kaiserkanal (China)",
+      "en": "Grand Canal (China)"
+     },
+     "value": 1794
+    },
+    {
+     "name": {
+      "de": "Rhein-Herne-Kanal",
+      "en": "Rhine–Herne Canal"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Elbe-Lübeck-Kanal",
+      "en": "Elbe–Lübeck Canal"
+     },
+     "value": 62
+    },
+    {
+     "name": {
+      "de": "Main-Donau-Kanal",
+      "en": "Rhine–Main–Danube Canal"
+     },
+     "value": 171
+    },
+    {
+     "name": {
+      "de": "Mittellandkanal",
+      "en": "Mittelland Canal"
+     },
+     "value": 325
+    },
+    {
+     "name": {
+      "de": "Eriekanal (ursprünglich)",
+      "en": "Erie Canal (original)"
+     },
+     "value": 584
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-height-001-x01",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 368
+    },
+    {
+     "name": {
+      "de": "30 St Mary Axe („Gherkin“)",
+      "en": "30 St Mary Axe (\"Gherkin\")"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 330
+    },
+    {
+     "name": {
+      "de": "Fernsehturm Stuttgart",
+      "en": "Stuttgart TV Tower"
+     },
+     "value": 217
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (heute)",
+      "en": "Great Pyramid (today)"
+     },
+     "value": 139
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 157
+    },
+    {
+     "name": {
+      "de": "Petronas Towers",
+      "en": "Petronas Towers"
+     },
+     "value": 452
+    },
+    {
+     "name": {
+      "de": "Christus-Statue in Rio (mit Sockel)",
+      "en": "Christ the Redeemer (with pedestal)"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Arc de Triomphe",
+      "en": "Arc de Triomphe"
+     },
+     "value": 50
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-height-001-x02",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Freiheitsstatue (mit Sockel)",
+      "en": "Statue of Liberty (with pedestal)"
+     },
+     "value": 93
+    },
+    {
+     "name": {
+      "de": "Hermannsdenkmal",
+      "en": "Hermann Monument"
+     },
+     "value": 53
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Größter Stein von Stonehenge (ca.)",
+      "en": "Tallest stone of Stonehenge (approx.)"
+     },
+     "value": 7.3
+    },
+    {
+     "name": {
+      "de": "Commerzbank-Tower (Dach)",
+      "en": "Commerzbank Tower (roof)"
+     },
+     "value": 259
+    },
+    {
+     "name": {
+      "de": "Hauptkirche St. Michaelis (Hamburg)",
+      "en": "St. Michael's Church (Hamburg)"
+     },
+     "value": 132
+    },
+    {
+     "name": {
+      "de": "Merdeka 118 (Kuala Lumpur)",
+      "en": "Merdeka 118 (Kuala Lumpur)"
+     },
+     "value": 679
+    },
+    {
+     "name": {
+      "de": "CN Tower (Toronto)",
+      "en": "CN Tower (Toronto)"
+     },
+     "value": 553
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 161.5
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 26
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-height-001-x03",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 96
+    },
+    {
+     "name": {
+      "de": "Tokyo Skytree",
+      "en": "Tokyo Skytree"
+     },
+     "value": 634
+    },
+    {
+     "name": {
+      "de": "One World Trade Center",
+      "en": "One World Trade Center"
+     },
+     "value": 541
+    },
+    {
+     "name": {
+      "de": "St Paul's Cathedral (London)",
+      "en": "St Paul's Cathedral (London)"
+     },
+     "value": 111
+    },
+    {
+     "name": {
+      "de": "Commerzbank-Tower (Dach)",
+      "en": "Commerzbank Tower (roof)"
+     },
+     "value": 259
+    },
+    {
+     "name": {
+      "de": "Olympiaturm München",
+      "en": "Munich Olympic Tower"
+     },
+     "value": 291
+    },
+    {
+     "name": {
+      "de": "Arc de Triomphe",
+      "en": "Arc de Triomphe"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Christus-Statue in Rio (mit Sockel)",
+      "en": "Christ the Redeemer (with pedestal)"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 161.5
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 330
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-height-001-x04",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Abraj Al-Bait (Mekka)",
+      "en": "Abraj Al-Bait (Mecca)"
+     },
+     "value": 601
+    },
+    {
+     "name": {
+      "de": "Rheinturm Düsseldorf",
+      "en": "Rheinturm Düsseldorf"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Taipei 101",
+      "en": "Taipei 101"
+     },
+     "value": 508
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 96
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Space Needle (Seattle)",
+      "en": "Space Needle (Seattle)"
+     },
+     "value": 184
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (heute)",
+      "en": "Great Pyramid (today)"
+     },
+     "value": 139
+    },
+    {
+     "name": {
+      "de": "Empire State Building (mit Antenne)",
+      "en": "Empire State Building (with antenna)"
+     },
+     "value": 443
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-floors-005-x01",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Stockwerke hat das Gebäude?",
+    "en": "How many floors does the building have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stockwerke",
+    "en": "floors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "One World Trade Center",
+      "en": "One World Trade Center"
+     },
+     "value": 94
+    },
+    {
+     "name": {
+      "de": "Lotte World Tower (Seoul)",
+      "en": "Lotte World Tower (Seoul)"
+     },
+     "value": 123
+    },
+    {
+     "name": {
+      "de": "Main Tower Frankfurt",
+      "en": "Main Tower Frankfurt"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Messeturm Frankfurt",
+      "en": "Messeturm Frankfurt"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Hochhaus „Uptown München“",
+      "en": "\"Uptown München\" high-rise"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Chrysler Building",
+      "en": "Chrysler Building"
+     },
+     "value": 77
+    },
+    {
+     "name": {
+      "de": "Flatiron Building",
+      "en": "Flatiron Building"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 163
+    },
+    {
+     "name": {
+      "de": "Willis Tower (Chicago)",
+      "en": "Willis Tower (Chicago)"
+     },
+     "value": 108
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-floors-005-x02",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Stockwerke hat das Gebäude?",
+    "en": "How many floors does the building have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stockwerke",
+    "en": "floors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Merdeka 118",
+      "en": "Merdeka 118"
+     },
+     "value": 118
+    },
+    {
+     "name": {
+      "de": "Commerzbank-Tower",
+      "en": "Commerzbank Tower"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "30 St Mary Axe („Gherkin“)",
+      "en": "30 St Mary Axe (\"Gherkin\")"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "One World Trade Center",
+      "en": "One World Trade Center"
+     },
+     "value": 94
+    },
+    {
+     "name": {
+      "de": "The Shard (London)",
+      "en": "The Shard (London)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Willis Tower (Chicago)",
+      "en": "Willis Tower (Chicago)"
+     },
+     "value": 108
+    },
+    {
+     "name": {
+      "de": "Messeturm Frankfurt",
+      "en": "Messeturm Frankfurt"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 163
+    },
+    {
+     "name": {
+      "de": "Flatiron Building",
+      "en": "Flatiron Building"
+     },
+     "value": 22
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-floors-005-x03",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Stockwerke hat das Gebäude?",
+    "en": "How many floors does the building have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stockwerke",
+    "en": "floors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Main Tower Frankfurt",
+      "en": "Main Tower Frankfurt"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Merdeka 118",
+      "en": "Merdeka 118"
+     },
+     "value": 118
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "Hochhaus „Uptown München“",
+      "en": "\"Uptown München\" high-rise"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Petronas Towers",
+      "en": "Petronas Towers"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "The Shard (London)",
+      "en": "The Shard (London)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Messeturm Frankfurt",
+      "en": "Messeturm Frankfurt"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Flatiron Building",
+      "en": "Flatiron Building"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 163
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-floors-005-x04",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Stockwerke hat das Gebäude?",
+    "en": "How many floors does the building have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stockwerke",
+    "en": "floors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Shanghai Tower",
+      "en": "Shanghai Tower"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Turning Torso (Malmö)",
+      "en": "Turning Torso (Malmö)"
+     },
+     "value": 54
+    },
+    {
+     "name": {
+      "de": "One World Trade Center",
+      "en": "One World Trade Center"
+     },
+     "value": 94
+    },
+    {
+     "name": {
+      "de": "Chrysler Building",
+      "en": "Chrysler Building"
+     },
+     "value": 77
+    },
+    {
+     "name": {
+      "de": "30 St Mary Axe („Gherkin“)",
+      "en": "30 St Mary Axe (\"Gherkin\")"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Willis Tower (Chicago)",
+      "en": "Willis Tower (Chicago)"
+     },
+     "value": 108
+    },
+    {
+     "name": {
+      "de": "Flatiron Building",
+      "en": "Flatiron Building"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 163
+    },
+    {
+     "name": {
+      "de": "Messeturm Frankfurt",
+      "en": "Messeturm Frankfurt"
+     },
+     "value": 63
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Höhen und Stockwerke",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-steps-007-x01",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Stufen führen hinauf?",
+    "en": "How many steps lead up?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stufen",
+    "en": "steps"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa (ca.)",
+      "en": "Leaning Tower of Pisa (approx.)"
+     },
+     "value": 294
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (bis zur Krone)",
+      "en": "Statue of Liberty (to the crown)"
+     },
+     "value": 354
+    },
+    {
+     "name": {
+      "de": "Völkerschlachtdenkmal (Leipzig)",
+      "en": "Monument to the Battle of the Nations (Leipzig)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster (Hauptturm)",
+      "en": "Ulm Minster (main tower)"
+     },
+     "value": 768
+    },
+    {
+     "name": {
+      "de": "Wendeltreppe im Glockenturm von Florenz",
+      "en": "Spiral stairs of Giotto's Campanile"
+     },
+     "value": 414
+    },
+    {
+     "name": {
+      "de": "Petersdom (bis zur Kuppelspitze)",
+      "en": "St Peter's Basilica (to the top of the dome)"
+     },
+     "value": 551
+    },
+    {
+     "name": {
+      "de": "Berliner Dom (bis zur Kuppel-Galerie)",
+      "en": "Berlin Cathedral (to the dome gallery)"
+     },
+     "value": 270
+    },
+    {
+     "name": {
+      "de": "Treppe auf den Montmartre (Sacré-Cœur, ca.)",
+      "en": "Steps up to Sacré-Cœur (approx.)"
+     },
+     "value": 222
+    },
+    {
+     "name": {
+      "de": "Empire State Building (Treppenlauf)",
+      "en": "Empire State Building (stair race)"
+     },
+     "value": 1576
+    },
+    {
+     "name": {
+      "de": "CN Tower (Treppenlauf)",
+      "en": "CN Tower (stair climb)"
+     },
+     "value": 1776
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-steps-007-x02",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Stufen führen hinauf?",
+    "en": "How many steps lead up?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stufen",
+    "en": "steps"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Völkerschlachtdenkmal (Leipzig)",
+      "en": "Monument to the Battle of the Nations (Leipzig)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "The Monument (London)",
+      "en": "The Monument (London)"
+     },
+     "value": 311
+    },
+    {
+     "name": {
+      "de": "Arc de Triomphe",
+      "en": "Arc de Triomphe"
+     },
+     "value": 284
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris (Türme)",
+      "en": "Notre-Dame de Paris (towers)"
+     },
+     "value": 387
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (bis zur Krone)",
+      "en": "Statue of Liberty (to the crown)"
+     },
+     "value": 354
+    },
+    {
+     "name": {
+      "de": "Eiffelturm (bis zur 2. Etage)",
+      "en": "Eiffel Tower (to the 2nd floor)"
+     },
+     "value": 674
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster (Hauptturm)",
+      "en": "Ulm Minster (main tower)"
+     },
+     "value": 768
+    },
+    {
+     "name": {
+      "de": "Petersdom (bis zur Kuppelspitze)",
+      "en": "St Peter's Basilica (to the top of the dome)"
+     },
+     "value": 551
+    },
+    {
+     "name": {
+      "de": "Treppe auf den Montmartre (Sacré-Cœur, ca.)",
+      "en": "Steps up to Sacré-Cœur (approx.)"
+     },
+     "value": 222
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-steps-007-x03",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Stufen führen hinauf?",
+    "en": "How many steps lead up?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stufen",
+    "en": "steps"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Stephansdom Wien (Südturm)",
+      "en": "St Stephen's Cathedral Vienna (south tower)"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa (ca.)",
+      "en": "Leaning Tower of Pisa (approx.)"
+     },
+     "value": 294
+    },
+    {
+     "name": {
+      "de": "Kölner Dom (Südturm)",
+      "en": "Cologne Cathedral (south tower)"
+     },
+     "value": 533
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris (Türme)",
+      "en": "Notre-Dame de Paris (towers)"
+     },
+     "value": 387
+    },
+    {
+     "name": {
+      "de": "Berliner Dom (bis zur Kuppel-Galerie)",
+      "en": "Berlin Cathedral (to the dome gallery)"
+     },
+     "value": 270
+    },
+    {
+     "name": {
+      "de": "Dom von Florenz (Kuppel)",
+      "en": "Florence Cathedral (dome)"
+     },
+     "value": 463
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster (Hauptturm)",
+      "en": "Ulm Minster (main tower)"
+     },
+     "value": 768
+    },
+    {
+     "name": {
+      "de": "CN Tower (Treppenlauf)",
+      "en": "CN Tower (stair climb)"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "Eiffelturm (bis zur 2. Etage)",
+      "en": "Eiffel Tower (to the 2nd floor)"
+     },
+     "value": 674
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-steps-007-x04",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Stufen führen hinauf?",
+    "en": "How many steps lead up?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stufen",
+    "en": "steps"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 334
+    },
+    {
+     "name": {
+      "de": "Kölner Dom (Südturm)",
+      "en": "Cologne Cathedral (south tower)"
+     },
+     "value": 533
+    },
+    {
+     "name": {
+      "de": "Wendeltreppe im Glockenturm von Florenz",
+      "en": "Spiral stairs of Giotto's Campanile"
+     },
+     "value": 414
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa (ca.)",
+      "en": "Leaning Tower of Pisa (approx.)"
+     },
+     "value": 294
+    },
+    {
+     "name": {
+      "de": "Berliner Dom (bis zur Kuppel-Galerie)",
+      "en": "Berlin Cathedral (to the dome gallery)"
+     },
+     "value": 270
+    },
+    {
+     "name": {
+      "de": "Dom von Florenz (Kuppel)",
+      "en": "Florence Cathedral (dome)"
+     },
+     "value": 463
+    },
+    {
+     "name": {
+      "de": "Empire State Building (Treppenlauf)",
+      "en": "Empire State Building (stair race)"
+     },
+     "value": 1576
+    },
+    {
+     "name": {
+      "de": "Eiffelturm (bis zur 2. Etage)",
+      "en": "Eiffel Tower (to the 2nd floor)"
+     },
+     "value": 674
+    },
+    {
+     "name": {
+      "de": "Treppe auf den Montmartre (Sacré-Cœur, ca.)",
+      "en": "Steps up to Sacré-Cœur (approx.)"
+     },
+     "value": 222
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-bridge-009-x01",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist die Brücke insgesamt?",
+    "en": "How long is the bridge in total?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Seebrücke Sellin (Rügen)",
+      "en": "Sellin pier (Rügen)"
+     },
+     "value": 394
+    },
+    {
+     "name": {
+      "de": "Rügenbrücke",
+      "en": "Rügen Bridge"
+     },
+     "value": 2831
+    },
+    {
+     "name": {
+      "de": "Ponte Vecchio (Florenz)",
+      "en": "Ponte Vecchio (Florence)"
+     },
+     "value": 84
+    },
+    {
+     "name": {
+      "de": "Lake Pontchartrain Causeway",
+      "en": "Lake Pontchartrain Causeway"
+     },
+     "value": 38400
+    },
+    {
+     "name": {
+      "de": "Karlsbrücke (Prag)",
+      "en": "Charles Bridge (Prague)"
+     },
+     "value": 516
+    },
+    {
+     "name": {
+      "de": "Akashi-Kaikyō-Brücke",
+      "en": "Akashi Kaikyō Bridge"
+     },
+     "value": 3911
+    },
+    {
+     "name": {
+      "de": "Kapellbrücke (Luzern)",
+      "en": "Chapel Bridge (Lucerne)"
+     },
+     "value": 204
+    },
+    {
+     "name": {
+      "de": "Rialtobrücke (Venedig)",
+      "en": "Rialto Bridge (Venice)"
+     },
+     "value": 48
+    },
+    {
+     "name": {
+      "de": "Viadukt von Millau",
+      "en": "Millau Viaduct"
+     },
+     "value": 2460
+    },
+    {
+     "name": {
+      "de": "Danyang-Kunshan-Viadukt",
+      "en": "Danyang–Kunshan Grand Bridge"
+     },
+     "value": 164800
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-bridge-009-x02",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist die Brücke insgesamt?",
+    "en": "How long is the bridge in total?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ponte 25 de Abril (Lissabon)",
+      "en": "25 de Abril Bridge (Lisbon)"
+     },
+     "value": 2277
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 2737
+    },
+    {
+     "name": {
+      "de": "Hohenzollernbrücke (Köln)",
+      "en": "Hohenzollern Bridge (Cologne)"
+     },
+     "value": 409
+    },
+    {
+     "name": {
+      "de": "Kapellbrücke (Luzern)",
+      "en": "Chapel Bridge (Lucerne)"
+     },
+     "value": 204
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 1834
+    },
+    {
+     "name": {
+      "de": "Rialtobrücke (Venedig)",
+      "en": "Rialto Bridge (Venice)"
+     },
+     "value": 48
+    },
+    {
+     "name": {
+      "de": "Großer-Belt-Ostbrücke",
+      "en": "Great Belt East Bridge"
+     },
+     "value": 6790
+    },
+    {
+     "name": {
+      "de": "Ponte Vecchio (Florenz)",
+      "en": "Ponte Vecchio (Florence)"
+     },
+     "value": 84
+    },
+    {
+     "name": {
+      "de": "Sydney Harbour Bridge",
+      "en": "Sydney Harbour Bridge"
+     },
+     "value": 1149
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 244
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-bridge-009-x03",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist die Brücke insgesamt?",
+    "en": "How long is the bridge in total?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Karlsbrücke (Prag)",
+      "en": "Charles Bridge (Prague)"
+     },
+     "value": 516
+    },
+    {
+     "name": {
+      "de": "Lake Pontchartrain Causeway",
+      "en": "Lake Pontchartrain Causeway"
+     },
+     "value": 38400
+    },
+    {
+     "name": {
+      "de": "Köhlbrandbrücke (Hamburg)",
+      "en": "Köhlbrand Bridge (Hamburg)"
+     },
+     "value": 3618
+    },
+    {
+     "name": {
+      "de": "Hongkong-Zhuhai-Macau-Brücke (gesamt, ca.)",
+      "en": "Hong Kong–Zhuhai–Macau Bridge (total, approx.)"
+     },
+     "value": 55000
+    },
+    {
+     "name": {
+      "de": "Øresundbrücke",
+      "en": "Øresund Bridge"
+     },
+     "value": 7845
+    },
+    {
+     "name": {
+      "de": "Viadukt von Millau",
+      "en": "Millau Viaduct"
+     },
+     "value": 2460
+    },
+    {
+     "name": {
+      "de": "Fehmarnsundbrücke",
+      "en": "Fehmarn Sound Bridge"
+     },
+     "value": 963
+    },
+    {
+     "name": {
+      "de": "Rügenbrücke",
+      "en": "Rügen Bridge"
+     },
+     "value": 2831
+    },
+    {
+     "name": {
+      "de": "Hohenzollernbrücke (Köln)",
+      "en": "Hohenzollern Bridge (Cologne)"
+     },
+     "value": 409
+    },
+    {
+     "name": {
+      "de": "Ponte Vecchio (Florenz)",
+      "en": "Ponte Vecchio (Florence)"
+     },
+     "value": 84
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-bridge-009-x04",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist die Brücke insgesamt?",
+    "en": "How long is the bridge in total?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Seebrücke Sellin (Rügen)",
+      "en": "Sellin pier (Rügen)"
+     },
+     "value": 394
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 2737
+    },
+    {
+     "name": {
+      "de": "Ponte 25 de Abril (Lissabon)",
+      "en": "25 de Abril Bridge (Lisbon)"
+     },
+     "value": 2277
+    },
+    {
+     "name": {
+      "de": "Akashi-Kaikyō-Brücke",
+      "en": "Akashi Kaikyō Bridge"
+     },
+     "value": 3911
+    },
+    {
+     "name": {
+      "de": "Sydney Harbour Bridge",
+      "en": "Sydney Harbour Bridge"
+     },
+     "value": 1149
+    },
+    {
+     "name": {
+      "de": "Fehmarnsundbrücke",
+      "en": "Fehmarn Sound Bridge"
+     },
+     "value": 963
+    },
+    {
+     "name": {
+      "de": "Danyang-Kunshan-Viadukt",
+      "en": "Danyang–Kunshan Grand Bridge"
+     },
+     "value": 164800
+    },
+    {
+     "name": {
+      "de": "Kapellbrücke (Luzern)",
+      "en": "Chapel Bridge (Lucerne)"
+     },
+     "value": 204
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 1834
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 244
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dam-012-x01",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Staumauer bzw. der Damm?",
+    "en": "How high is the dam?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Itaipú-Staudamm",
+      "en": "Itaipu Dam"
+     },
+     "value": 196
+    },
+    {
+     "name": {
+      "de": "Oroville-Damm",
+      "en": "Oroville Dam"
+     },
+     "value": 235
+    },
+    {
+     "name": {
+      "de": "Kops-Staumauer (Vorarlberg)",
+      "en": "Kops Dam (Vorarlberg)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Sorpetalsperre",
+      "en": "Sorpe Dam"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Jinping-I-Staumauer",
+      "en": "Jinping-I Dam"
+     },
+     "value": 305
+    },
+    {
+     "name": {
+      "de": "Glen-Canyon-Damm",
+      "en": "Glen Canyon Dam"
+     },
+     "value": 216
+    },
+    {
+     "name": {
+      "de": "Assuan-Hochdamm",
+      "en": "Aswan High Dam"
+     },
+     "value": 111
+    },
+    {
+     "name": {
+      "de": "Inguri-Staumauer",
+      "en": "Enguri Dam"
+     },
+     "value": 271
+    },
+    {
+     "name": {
+      "de": "Edertalsperre",
+      "en": "Eder Dam"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Okertalsperre",
+      "en": "Oker Dam"
+     },
+     "value": 75
+    }
+   ],
+   "source": {
+    "title": "Talsperren der Welt – Höhen (ICOLD World Register of Dams)",
+    "publisher": "International Commission on Large Dams (ICOLD)",
+    "year": 2024,
+    "url": "https://www.icold-cigb.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dam-012-x02",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist die Staumauer bzw. der Damm?",
+    "en": "How high is the dam?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Talsperre Kölnbrein",
+      "en": "Kölnbrein Dam"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Kariba-Staudamm",
+      "en": "Kariba Dam"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Mauvoisin-Staumauer",
+      "en": "Mauvoisin Dam"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Grande Dixence",
+      "en": "Grande Dixence Dam"
+     },
+     "value": 285
+    },
+    {
+     "name": {
+      "de": "Drei-Schluchten-Damm",
+      "en": "Three Gorges Dam"
+     },
+     "value": 181
+    },
+    {
+     "name": {
+      "de": "Bleilochtalsperre",
+      "en": "Bleiloch Dam"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Assuan-Hochdamm",
+      "en": "Aswan High Dam"
+     },
+     "value": 111
+    },
+    {
+     "name": {
+      "de": "Hoover-Damm",
+      "en": "Hoover Dam"
+     },
+     "value": 221
+    },
+    {
+     "name": {
+      "de": "Edertalsperre",
+      "en": "Eder Dam"
+     },
+     "value": 47
+    }
+   ],
+   "source": {
+    "title": "Talsperren der Welt – Höhen (ICOLD World Register of Dams)",
+    "publisher": "International Commission on Large Dams (ICOLD)",
+    "year": 2024,
+    "url": "https://www.icold-cigb.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dam-012-x03",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Staumauer bzw. der Damm?",
+    "en": "How high is the dam?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vajont-Staumauer",
+      "en": "Vajont Dam"
+     },
+     "value": 262
+    },
+    {
+     "name": {
+      "de": "Nurek-Staudamm",
+      "en": "Nurek Dam"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Glen-Canyon-Damm",
+      "en": "Glen Canyon Dam"
+     },
+     "value": 216
+    },
+    {
+     "name": {
+      "de": "Oroville-Damm",
+      "en": "Oroville Dam"
+     },
+     "value": 235
+    },
+    {
+     "name": {
+      "de": "Kops-Staumauer (Vorarlberg)",
+      "en": "Kops Dam (Vorarlberg)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Sorpetalsperre",
+      "en": "Sorpe Dam"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Itaipú-Staudamm",
+      "en": "Itaipu Dam"
+     },
+     "value": 196
+    },
+    {
+     "name": {
+      "de": "Rappbodetalsperre",
+      "en": "Rappbode Dam"
+     },
+     "value": 106
+    },
+    {
+     "name": {
+      "de": "Möhnetalsperre",
+      "en": "Möhne Dam"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Edertalsperre",
+      "en": "Eder Dam"
+     },
+     "value": 47
+    }
+   ],
+   "source": {
+    "title": "Talsperren der Welt – Höhen (ICOLD World Register of Dams)",
+    "publisher": "International Commission on Large Dams (ICOLD)",
+    "year": 2024,
+    "url": "https://www.icold-cigb.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dam-012-x04",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist die Staumauer bzw. der Damm?",
+    "en": "How high is the dam?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Jinping-I-Staumauer",
+      "en": "Jinping-I Dam"
+     },
+     "value": 305
+    },
+    {
+     "name": {
+      "de": "Mauvoisin-Staumauer",
+      "en": "Mauvoisin Dam"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Kariba-Staudamm",
+      "en": "Kariba Dam"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Talsperre Kölnbrein",
+      "en": "Kölnbrein Dam"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Drei-Schluchten-Damm",
+      "en": "Three Gorges Dam"
+     },
+     "value": 181
+    },
+    {
+     "name": {
+      "de": "Rappbodetalsperre",
+      "en": "Rappbode Dam"
+     },
+     "value": 106
+    },
+    {
+     "name": {
+      "de": "Bleilochtalsperre",
+      "en": "Bleiloch Dam"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Hoover-Damm",
+      "en": "Hoover Dam"
+     },
+     "value": 221
+    },
+    {
+     "name": {
+      "de": "Okertalsperre",
+      "en": "Oker Dam"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Möhnetalsperre",
+      "en": "Möhne Dam"
+     },
+     "value": 40
+    }
+   ],
+   "source": {
+    "title": "Talsperren der Welt – Höhen (ICOLD World Register of Dams)",
+    "publisher": "International Commission on Large Dams (ICOLD)",
+    "year": 2024,
+    "url": "https://www.icold-cigb.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dur-015-x01",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange wurde daran gebaut?",
+    "en": "How long did construction take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "BER-Flughafen",
+      "en": "BER airport"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 632
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia (ca.)",
+      "en": "Hagia Sophia (approx.)"
+     },
+     "value": 5.8
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris (ca.)",
+      "en": "Notre-Dame de Paris (approx.)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1.1
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 513
+    },
+    {
+     "name": {
+      "de": "Kolosseum (ca.)",
+      "en": "Colosseum (approx.)"
+     },
+     "value": 8
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dur-015-x02",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange wurde daran gebaut?",
+    "en": "How long did construction take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Atomium (ca.)",
+      "en": "Atomium (approx.)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Reichstagsgebäude (Wallot-Bau)",
+      "en": "Reichstag building (Wallot)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 2.2
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1.1
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 513
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dur-015-x03",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange wurde daran gebaut?",
+    "en": "How long did construction take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Panamakanal (US-Bauphase)",
+      "en": "Panama Canal (US construction phase)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Schloss Neuschwanstein (bis zum Tod Ludwigs II., ca.)",
+      "en": "Neuschwanstein (until Ludwig II's death, approx.)"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Petersdom (Neubau)",
+      "en": "St Peter's Basilica (new building)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Atomium (ca.)",
+      "en": "Atomium (approx.)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 632
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 4.3
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris (ca.)",
+      "en": "Notre-Dame de Paris (approx.)"
+     },
+     "value": 182
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dur-015-x04",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange wurde daran gebaut?",
+    "en": "How long did construction take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "BER-Flughafen",
+      "en": "BER airport"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 2.2
+    },
+    {
+     "name": {
+      "de": "Kolosseum (ca.)",
+      "en": "Colosseum (approx.)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Schloss Neuschwanstein (bis zum Tod Ludwigs II., ca.)",
+      "en": "Neuschwanstein (until Ludwig II's death, approx.)"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia (ca.)",
+      "en": "Hagia Sophia (approx.)"
+     },
+     "value": 5.8
+    },
+    {
+     "name": {
+      "de": "Hoover-Damm",
+      "en": "Hoover Dam"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Taj Mahal (ca.)",
+      "en": "Taj Mahal (approx.)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1.1
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-dur-015-x05",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange wurde daran gebaut?",
+    "en": "How long did construction take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Reichstagsgebäude (Wallot-Bau)",
+      "en": "Reichstag building (Wallot)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 513
+    },
+    {
+     "name": {
+      "de": "BER-Flughafen",
+      "en": "BER airport"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Hoover-Damm",
+      "en": "Hoover Dam"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Atomium (ca.)",
+      "en": "Atomium (approx.)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Petersdom (Neubau)",
+      "en": "St Peter's Basilica (new building)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 632
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-statue-018-x01",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist die Statue bzw. Figur?",
+    "en": "How tall is the statue or figure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sphinx von Gizeh",
+      "en": "Great Sphinx of Giza"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Roland (Bremen)",
+      "en": "Roland (Bremen)"
+     },
+     "value": 5.5
+    },
+    {
+     "name": {
+      "de": "Gartenzwerg (typisch, ca.)",
+      "en": "Garden gnome (typical, approx.)"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Moai der Osterinsel (typisch, ca.)",
+      "en": "Easter Island moai (typical, approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Christus-Statue in Rio (Figur)",
+      "en": "Christ the Redeemer (figure)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Manneken Pis (Figur)",
+      "en": "Manneken Pis (figure)"
+     },
+     "value": 0.61
+    },
+    {
+     "name": {
+      "de": "Statue der Einheit (Indien)",
+      "en": "Statue of Unity (India)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Figur)",
+      "en": "Statue of Liberty (figure)"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Hermann (Figur des Hermannsdenkmals)",
+      "en": "Hermann (figure of the monument)"
+     },
+     "value": 26.6
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-statue-018-x02",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Statue bzw. Figur?",
+    "en": "How tall is the statue or figure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Angel of the North",
+      "en": "Angel of the North"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Viktoria auf der Berliner Siegessäule",
+      "en": "Victoria on the Berlin Victory Column"
+     },
+     "value": 8.3
+    },
+    {
+     "name": {
+      "de": "Kleine Meerjungfrau (Kopenhagen)",
+      "en": "Little Mermaid (Copenhagen)"
+     },
+     "value": 1.25
+    },
+    {
+     "name": {
+      "de": "Roland (Bremen)",
+      "en": "Roland (Bremen)"
+     },
+     "value": 5.5
+    },
+    {
+     "name": {
+      "de": "Manneken Pis (Figur)",
+      "en": "Manneken Pis (figure)"
+     },
+     "value": 0.61
+    },
+    {
+     "name": {
+      "de": "Moai der Osterinsel (typisch, ca.)",
+      "en": "Easter Island moai (typical, approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Figur)",
+      "en": "Statue of Liberty (figure)"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Christus-Statue in Rio (Figur)",
+      "en": "Christ the Redeemer (figure)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Gartenzwerg (typisch, ca.)",
+      "en": "Garden gnome (typical, approx.)"
+     },
+     "value": 0.3
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-statue-018-x03",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die Statue bzw. Figur?",
+    "en": "How tall is the statue or figure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Manneken Pis (Figur)",
+      "en": "Manneken Pis (figure)"
+     },
+     "value": 0.61
+    },
+    {
+     "name": {
+      "de": "Kleine Meerjungfrau (Kopenhagen)",
+      "en": "Little Mermaid (Copenhagen)"
+     },
+     "value": 1.25
+    },
+    {
+     "name": {
+      "de": "Bavaria (München)",
+      "en": "Bavaria statue (Munich)"
+     },
+     "value": 18.5
+    },
+    {
+     "name": {
+      "de": "Christus-Statue in Rio (Figur)",
+      "en": "Christ the Redeemer (figure)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Gartenzwerg (typisch, ca.)",
+      "en": "Garden gnome (typical, approx.)"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Moai der Osterinsel (typisch, ca.)",
+      "en": "Easter Island moai (typical, approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "David von Michelangelo",
+      "en": "Michelangelo's David"
+     },
+     "value": 5.17
+    },
+    {
+     "name": {
+      "de": "Buddha vom Frühlingstempel (Figur)",
+      "en": "Spring Temple Buddha (figure)"
+     },
+     "value": 128
+    },
+    {
+     "name": {
+      "de": "Statue der Einheit (Indien)",
+      "en": "Statue of Unity (India)"
+     },
+     "value": 182
+    }
+   ],
+   "source": {
+    "title": "Angaben der Betreiber und Bauherren zu Sehenswürdigkeiten",
+    "publisher": "Betreiber/Bauherren, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology/architecture",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-start-021-x01",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr begann der Bau?",
+    "en": "In which year did construction begin?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Sagrada Família",
+      "en": "Sagrada Família"
+     },
+     "value": 1882
+    },
+    {
+     "name": {
+      "de": "Wiederaufbau der Frauenkirche Dresden",
+      "en": "Rebuilding of the Dresden Frauenkirche"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 1377
+    },
+    {
+     "name": {
+      "de": "Panamakanal (US-Bauphase)",
+      "en": "Panama Canal (US phase)"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Petersdom (Neubau)",
+      "en": "St Peter's Basilica (new building)"
+     },
+     "value": 1506
+    },
+    {
+     "name": {
+      "de": "BER-Flughafen",
+      "en": "BER airport"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 1248
+    },
+    {
+     "name": {
+      "de": "Schloss Neuschwanstein",
+      "en": "Neuschwanstein Castle"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Westminster Abbey (gotischer Neubau)",
+      "en": "Westminster Abbey (Gothic rebuilding)"
+     },
+     "value": 1245
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bau-start-021-x02",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr begann der Bau?",
+    "en": "In which year did construction begin?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Oper von Sydney",
+      "en": "Sydney Opera House"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 1843
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 1999
+    },
+    {
+     "name": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia",
+      "en": "Hagia Sophia"
+     },
+     "value": 532
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 1859
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bau-start-021-x03",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr begann der Bau?",
+    "en": "In which year did construction begin?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Reichstagsgebäude",
+      "en": "Reichstag building"
+     },
+     "value": 1884
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "BER-Flughafen",
+      "en": "BER airport"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Petersdom (Neubau)",
+      "en": "St Peter's Basilica (new building)"
+     },
+     "value": 1506
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris",
+      "en": "Notre-Dame de Paris"
+     },
+     "value": 1163
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia",
+      "en": "Hagia Sophia"
+     },
+     "value": 532
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 1248
+    },
+    {
+     "name": {
+      "de": "Oper von Sydney",
+      "en": "Sydney Opera House"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Westminster Abbey (gotischer Neubau)",
+      "en": "Westminster Abbey (Gothic rebuilding)"
+     },
+     "value": 1245
+    },
+    {
+     "name": {
+      "de": "Sagrada Família",
+      "en": "Sagrada Família"
+     },
+     "value": 1882
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bau-start-021-x04",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr begann der Bau?",
+    "en": "In which year did construction begin?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 1377
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 1999
+    },
+    {
+     "name": {
+      "de": "Taj Mahal (ca.)",
+      "en": "Taj Mahal (approx.)"
+     },
+     "value": 1632
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Reichstagsgebäude",
+      "en": "Reichstag building"
+     },
+     "value": 1884
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 1933
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 1843
+    },
+    {
+     "name": {
+      "de": "Panamakanal (US-Bauphase)",
+      "en": "Panama Canal (US phase)"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 2007
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bau-start-021-x05",
+   "category": "BUILDINGS",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr begann der Bau?",
+    "en": "In which year did construction begin?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Wiederaufbau der Frauenkirche Dresden",
+      "en": "Rebuilding of the Dresden Frauenkirche"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 1248
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Petersdom (Neubau)",
+      "en": "St Peter's Basilica (new building)"
+     },
+     "value": 1506
+    }
+   ],
+   "source": {
+    "title": "Baugeschichte bekannter Bauwerke (Baubeginn und Fertigstellung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bau-canal-024-x01",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Kanal?",
+    "en": "How long is the canal?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Panamakanal",
+      "en": "Panama Canal"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Wolga-Don-Kanal",
+      "en": "Volga–Don Canal"
+     },
+     "value": 101
+    },
+    {
+     "name": {
+      "de": "Kaiserkanal (China)",
+      "en": "Grand Canal (China)"
+     },
+     "value": 1794
+    },
+    {
+     "name": {
+      "de": "Kanal von Korinth",
+      "en": "Corinth Canal"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Canal du Midi",
+      "en": "Canal du Midi"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Dortmund-Ems-Kanal",
+      "en": "Dortmund–Ems Canal"
+     },
+     "value": 269
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 193
+    },
+    {
+     "name": {
+      "de": "Teltowkanal",
+      "en": "Teltow Canal"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Elbe-Lübeck-Kanal",
+      "en": "Elbe–Lübeck Canal"
+     },
+     "value": 62
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-canal-024-x02",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist der Kanal?",
+    "en": "How long is the canal?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Göta-Kanal",
+      "en": "Göta Canal"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Nord-Ostsee-Kanal",
+      "en": "Kiel Canal"
+     },
+     "value": 98.6
+    },
+    {
+     "name": {
+      "de": "Dortmund-Ems-Kanal",
+      "en": "Dortmund–Ems Canal"
+     },
+     "value": 269
+    },
+    {
+     "name": {
+      "de": "Kanal von Korinth",
+      "en": "Corinth Canal"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Mittellandkanal",
+      "en": "Mittelland Canal"
+     },
+     "value": 325
+    },
+    {
+     "name": {
+      "de": "Kaiserkanal (China)",
+      "en": "Grand Canal (China)"
+     },
+     "value": 1794
+    },
+    {
+     "name": {
+      "de": "Canal du Midi",
+      "en": "Canal du Midi"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Teltowkanal",
+      "en": "Teltow Canal"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Panamakanal",
+      "en": "Panama Canal"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Main-Donau-Kanal",
+      "en": "Rhine–Main–Danube Canal"
+     },
+     "value": 171
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-canal-024-x03",
+   "category": "BUILDINGS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist der Kanal?",
+    "en": "How long is the canal?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rhein-Herne-Kanal",
+      "en": "Rhine–Herne Canal"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 193
+    },
+    {
+     "name": {
+      "de": "Wolga-Don-Kanal",
+      "en": "Volga–Don Canal"
+     },
+     "value": 101
+    },
+    {
+     "name": {
+      "de": "Eriekanal (ursprünglich)",
+      "en": "Erie Canal (original)"
+     },
+     "value": 584
+    },
+    {
+     "name": {
+      "de": "Canal du Midi",
+      "en": "Canal du Midi"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Main-Donau-Kanal",
+      "en": "Rhine–Main–Danube Canal"
+     },
+     "value": 171
+    },
+    {
+     "name": {
+      "de": "Kanal von Korinth",
+      "en": "Corinth Canal"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Teltowkanal",
+      "en": "Teltow Canal"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Kaiserkanal (China)",
+      "en": "Grand Canal (China)"
+     },
+     "value": 1794
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bau-canal-024-x04",
+   "category": "BUILDINGS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Kanal?",
+    "en": "How long is the canal?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kanal von Korinth",
+      "en": "Corinth Canal"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Kaiserkanal (China)",
+      "en": "Grand Canal (China)"
+     },
+     "value": 1794
+    },
+    {
+     "name": {
+      "de": "Panamakanal",
+      "en": "Panama Canal"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 193
+    },
+    {
+     "name": {
+      "de": "Elbe-Lübeck-Kanal",
+      "en": "Elbe–Lübeck Canal"
+     },
+     "value": 62
+    },
+    {
+     "name": {
+      "de": "Nord-Ostsee-Kanal",
+      "en": "Kiel Canal"
+     },
+     "value": 98.6
+    },
+    {
+     "name": {
+      "de": "Mittellandkanal",
+      "en": "Mittelland Canal"
+     },
+     "value": 325
+    },
+    {
+     "name": {
+      "de": "Rhein-Herne-Kanal",
+      "en": "Rhine–Herne Canal"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Canal du Midi",
+      "en": "Canal du Midi"
+     },
+     "value": 240
+    }
+   ],
+   "source": {
+    "title": "Structurae – Internationale Datenbank für Ingenieurbauwerke",
+    "publisher": "Structurae (Wiley)",
+    "year": 2024,
+    "url": "https://structurae.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

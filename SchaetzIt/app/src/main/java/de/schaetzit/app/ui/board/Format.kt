@@ -67,6 +67,10 @@ object Format {
         Category.RECORDS -> if (lang == Lang.DE) "Weltrekorde" else "World records"
         Category.CURIOUS -> if (lang == Lang.DE) "Kurioses" else "Curiosities"
         Category.ENTERTAINMENT -> if (lang == Lang.DE) "Unterhaltung" else "Entertainment"
+        Category.VEHICLES -> if (lang == Lang.DE) "Fahrzeuge" else "Vehicles"
+        Category.SPACE -> if (lang == Lang.DE) "Weltraum" else "Space"
+        Category.BUILDINGS -> if (lang == Lang.DE) "Bauwerke" else "Buildings"
+        Category.BODY -> if (lang == Lang.DE) "Körper & Gesundheit" else "Body & health"
     }
 
     fun categoryEmoji(c: Category): String = when (c) {
@@ -82,6 +86,10 @@ object Format {
         Category.RECORDS -> "🏆"
         Category.CURIOUS -> "🦄"
         Category.ENTERTAINMENT -> "🎬"
+        Category.VEHICLES -> "🚗"
+        Category.SPACE -> "🪐"
+        Category.BUILDINGS -> "🏗️"
+        Category.BODY -> "🫀"
     }
 
     fun difficulty(d: Int, lang: Lang) = when (d) {

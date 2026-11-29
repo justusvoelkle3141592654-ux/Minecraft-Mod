@@ -25,73 +25,38 @@
    "items": [
     {
      "name": {
-      "de": "Dione (Saturn)",
-      "en": "Dione (Saturn)"
+      "de": "Rhea (Saturn)",
+      "en": "Rhea (Saturn)"
      },
-     "value": 1123
+     "value": 1528
     },
     {
      "name": {
-      "de": "Io (Jupiter)",
-      "en": "Io (Jupiter)"
+      "de": "Mimas (Saturn)",
+      "en": "Mimas (Saturn)"
      },
-     "value": 3643
+     "value": 396
     },
     {
      "name": {
-      "de": "Kallisto (Jupiter)",
-      "en": "Callisto (Jupiter)"
+      "de": "Erdmond",
+      "en": "Earth's Moon"
      },
-     "value": 4821
+     "value": 3475
     },
     {
      "name": {
-      "de": "Deimos (Mars)",
-      "en": "Deimos (Mars)"
+      "de": "Venus",
+      "en": "Venus"
      },
-     "value": 12.4
+     "value": 12104
     },
     {
      "name": {
-      "de": "Ceres",
-      "en": "Ceres"
+      "de": "Europa (Jupiter)",
+      "en": "Europa (Jupiter)"
      },
-     "value": 939
-    },
-    {
-     "name": {
-      "de": "Erde",
-      "en": "Earth"
-     },
-     "value": 12756
-    },
-    {
-     "name": {
-      "de": "Phobos (Mars)",
-      "en": "Phobos (Mars)"
-     },
-     "value": 22.5
-    },
-    {
-     "name": {
-      "de": "Pluto",
-      "en": "Pluto"
-     },
-     "value": 2376
-    },
-    {
-     "name": {
-      "de": "Triton (Neptun)",
-      "en": "Triton (Neptune)"
-     },
-     "value": 2707
-    },
-    {
-     "name": {
-      "de": "Titania (Uranus)",
-      "en": "Titania (Uranus)"
-     },
-     "value": 1578
+     "value": 3122
     },
     {
      "name": {
@@ -102,10 +67,45 @@
     },
     {
      "name": {
-      "de": "Mimas (Saturn)",
-      "en": "Mimas (Saturn)"
+      "de": "Phobos (Mars)",
+      "en": "Phobos (Mars)"
      },
-     "value": 396
+     "value": 22.5
+    },
+    {
+     "name": {
+      "de": "Enceladus (Saturn)",
+      "en": "Enceladus (Saturn)"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Charon (Pluto)",
+      "en": "Charon (Pluto)"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 939
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 51118
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 1392700
     }
    ],
    "source": {
@@ -142,38 +142,52 @@
    "items": [
     {
      "name": {
-      "de": "Io (Jupiter)",
-      "en": "Io (Jupiter)"
+      "de": "Merkur",
+      "en": "Mercury"
      },
-     "value": 3643
+     "value": 4879
     },
     {
      "name": {
-      "de": "Europa (Jupiter)",
-      "en": "Europa (Jupiter)"
+      "de": "Erde",
+      "en": "Earth"
      },
-     "value": 3122
+     "value": 12756
     },
     {
      "name": {
-      "de": "Sonne",
-      "en": "Sun"
+      "de": "Iapetus (Saturn)",
+      "en": "Iapetus (Saturn)"
      },
-     "value": 1392700
+     "value": 1470
     },
     {
      "name": {
-      "de": "Rhea (Saturn)",
-      "en": "Rhea (Saturn)"
+      "de": "Neptun",
+      "en": "Neptune"
      },
-     "value": 1528
+     "value": 49528
     },
     {
      "name": {
-      "de": "Ganymed (Jupiter)",
-      "en": "Ganymede (Jupiter)"
+      "de": "Dione (Saturn)",
+      "en": "Dione (Saturn)"
      },
-     "value": 5268
+     "value": 1123
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 3475
+    },
+    {
+     "name": {
+      "de": "Miranda (Uranus)",
+      "en": "Miranda (Uranus)"
+     },
+     "value": 472
     },
     {
      "name": {
@@ -184,34 +198,6 @@
     },
     {
      "name": {
-      "de": "Jupiter",
-      "en": "Jupiter"
-     },
-     "value": 142984
-    },
-    {
-     "name": {
-      "de": "Kallisto (Jupiter)",
-      "en": "Callisto (Jupiter)"
-     },
-     "value": 4821
-    },
-    {
-     "name": {
-      "de": "Pluto",
-      "en": "Pluto"
-     },
-     "value": 2376
-    },
-    {
-     "name": {
-      "de": "Uranus",
-      "en": "Uranus"
-     },
-     "value": 51118
-    },
-    {
-     "name": {
       "de": "Triton (Neptun)",
       "en": "Triton (Neptune)"
      },
@@ -219,10 +205,24 @@
     },
     {
      "name": {
-      "de": "Erde",
-      "en": "Earth"
+      "de": "Jupiter",
+      "en": "Jupiter"
      },
-     "value": 12756
+     "value": 142984
+    },
+    {
+     "name": {
+      "de": "Deimos (Mars)",
+      "en": "Deimos (Mars)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 6792
     }
    ],
    "source": {
@@ -259,73 +259,10 @@
    "items": [
     {
      "name": {
-      "de": "Miranda (Uranus)",
-      "en": "Miranda (Uranus)"
+      "de": "Io (Jupiter)",
+      "en": "Io (Jupiter)"
      },
-     "value": 472
-    },
-    {
-     "name": {
-      "de": "Neptun",
-      "en": "Neptune"
-     },
-     "value": 49528
-    },
-    {
-     "name": {
-      "de": "Erdmond",
-      "en": "Earth's Moon"
-     },
-     "value": 3475
-    },
-    {
-     "name": {
-      "de": "Titania (Uranus)",
-      "en": "Titania (Uranus)"
-     },
-     "value": 1578
-    },
-    {
-     "name": {
-      "de": "Venus",
-      "en": "Venus"
-     },
-     "value": 12104
-    },
-    {
-     "name": {
-      "de": "Dione (Saturn)",
-      "en": "Dione (Saturn)"
-     },
-     "value": 1123
-    },
-    {
-     "name": {
-      "de": "Phobos (Mars)",
-      "en": "Phobos (Mars)"
-     },
-     "value": 22.5
-    },
-    {
-     "name": {
-      "de": "Europa (Jupiter)",
-      "en": "Europa (Jupiter)"
-     },
-     "value": 3122
-    },
-    {
-     "name": {
-      "de": "Merkur",
-      "en": "Mercury"
-     },
-     "value": 4879
-    },
-    {
-     "name": {
-      "de": "Mars",
-      "en": "Mars"
-     },
-     "value": 6792
+     "value": 3643
     },
     {
      "name": {
@@ -336,10 +273,73 @@
     },
     {
      "name": {
+      "de": "Kallisto (Jupiter)",
+      "en": "Callisto (Jupiter)"
+     },
+     "value": 4821
+    },
+    {
+     "name": {
+      "de": "Titania (Uranus)",
+      "en": "Titania (Uranus)"
+     },
+     "value": 1578
+    },
+    {
+     "name": {
+      "de": "Enceladus (Saturn)",
+      "en": "Enceladus (Saturn)"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 6792
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 51118
+    },
+    {
+     "name": {
+      "de": "Charon (Pluto)",
+      "en": "Charon (Pluto)"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
       "de": "Mimas (Saturn)",
       "en": "Mimas (Saturn)"
      },
      "value": 396
+    },
+    {
+     "name": {
+      "de": "Deimos (Mars)",
+      "en": "Deimos (Mars)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 142984
+    },
+    {
+     "name": {
+      "de": "Triton (Neptun)",
+      "en": "Triton (Neptune)"
+     },
+     "value": 2707
     }
    ],
    "source": {
@@ -376,10 +376,17 @@
    "items": [
     {
      "name": {
-      "de": "Titania (Uranus)",
-      "en": "Titania (Uranus)"
+      "de": "Rhea (Saturn)",
+      "en": "Rhea (Saturn)"
      },
-     "value": 1578
+     "value": 1528
+    },
+    {
+     "name": {
+      "de": "Erdmond",
+      "en": "Earth's Moon"
+     },
+     "value": 3475
     },
     {
      "name": {
@@ -390,17 +397,10 @@
     },
     {
      "name": {
-      "de": "Triton (Neptun)",
-      "en": "Triton (Neptune)"
+      "de": "Dione (Saturn)",
+      "en": "Dione (Saturn)"
      },
-     "value": 2707
-    },
-    {
-     "name": {
-      "de": "Io (Jupiter)",
-      "en": "Io (Jupiter)"
-     },
-     "value": 3643
+     "value": 1123
     },
     {
      "name": {
@@ -411,17 +411,17 @@
     },
     {
      "name": {
-      "de": "Ganymed (Jupiter)",
-      "en": "Ganymede (Jupiter)"
+      "de": "Miranda (Uranus)",
+      "en": "Miranda (Uranus)"
      },
-     "value": 5268
+     "value": 472
     },
     {
      "name": {
-      "de": "Mimas (Saturn)",
-      "en": "Mimas (Saturn)"
+      "de": "Deimos (Mars)",
+      "en": "Deimos (Mars)"
      },
-     "value": 396
+     "value": 12.4
     },
     {
      "name": {
@@ -432,24 +432,24 @@
     },
     {
      "name": {
-      "de": "Enceladus (Saturn)",
-      "en": "Enceladus (Saturn)"
+      "de": "Mimas (Saturn)",
+      "en": "Mimas (Saturn)"
      },
-     "value": 504
+     "value": 396
     },
     {
      "name": {
-      "de": "Dione (Saturn)",
-      "en": "Dione (Saturn)"
+      "de": "Ganymed (Jupiter)",
+      "en": "Ganymede (Jupiter)"
      },
-     "value": 1123
+     "value": 5268
     },
     {
      "name": {
-      "de": "Deimos (Mars)",
-      "en": "Deimos (Mars)"
+      "de": "Triton (Neptun)",
+      "en": "Triton (Neptune)"
      },
-     "value": 12.4
+     "value": 2707
     }
    ],
    "source": {
@@ -486,10 +486,10 @@
    "items": [
     {
      "name": {
-      "de": "Merkur",
-      "en": "Mercury"
+      "de": "Mars",
+      "en": "Mars"
      },
-     "value": 57.9
+     "value": 227.9
     },
     {
      "name": {
@@ -500,17 +500,10 @@
     },
     {
      "name": {
-      "de": "Neptun",
-      "en": "Neptune"
+      "de": "Eris",
+      "en": "Eris"
      },
-     "value": 4515.0
-    },
-    {
-     "name": {
-      "de": "Erde",
-      "en": "Earth"
-     },
-     "value": 149.6
+     "value": 10125
     },
     {
      "name": {
@@ -521,24 +514,10 @@
     },
     {
      "name": {
-      "de": "Jupiter",
-      "en": "Jupiter"
+      "de": "Merkur",
+      "en": "Mercury"
      },
-     "value": 778.5
-    },
-    {
-     "name": {
-      "de": "Venus",
-      "en": "Venus"
-     },
-     "value": 108.2
-    },
-    {
-     "name": {
-      "de": "Eris",
-      "en": "Eris"
-     },
-     "value": 10125
+     "value": 57.9
     },
     {
      "name": {
@@ -549,10 +528,17 @@
     },
     {
      "name": {
-      "de": "Mars",
-      "en": "Mars"
+      "de": "Erde",
+      "en": "Earth"
      },
-     "value": 227.9
+     "value": 149.6
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 4515.0
     },
     {
      "name": {
@@ -560,6 +546,20 @@
       "en": "Saturn"
      },
      "value": 1432.0
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 108.2
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 778.5
     }
    ],
    "source": {
@@ -596,41 +596,6 @@
    "items": [
     {
      "name": {
-      "de": "Mars",
-      "en": "Mars"
-     },
-     "value": 687.0
-    },
-    {
-     "name": {
-      "de": "Eris",
-      "en": "Eris"
-     },
-     "value": 203830
-    },
-    {
-     "name": {
-      "de": "Pluto",
-      "en": "Pluto"
-     },
-     "value": 90560
-    },
-    {
-     "name": {
-      "de": "Ceres",
-      "en": "Ceres"
-     },
-     "value": 1682
-    },
-    {
-     "name": {
-      "de": "Saturn",
-      "en": "Saturn"
-     },
-     "value": 10747
-    },
-    {
-     "name": {
       "de": "Jupiter",
       "en": "Jupiter"
      },
@@ -645,17 +610,24 @@
     },
     {
      "name": {
-      "de": "Uranus",
-      "en": "Uranus"
+      "de": "Ceres",
+      "en": "Ceres"
      },
-     "value": 30589
+     "value": 1682
     },
     {
      "name": {
-      "de": "Neptun",
-      "en": "Neptune"
+      "de": "Eris",
+      "en": "Eris"
      },
-     "value": 59800
+     "value": 203830
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 224.7
     },
     {
      "name": {
@@ -666,6 +638,20 @@
     },
     {
      "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 59800
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 687.0
+    },
+    {
+     "name": {
       "de": "Merkur",
       "en": "Mercury"
      },
@@ -673,10 +659,24 @@
     },
     {
      "name": {
-      "de": "Venus",
-      "en": "Venus"
+      "de": "Pluto",
+      "en": "Pluto"
      },
-     "value": 224.7
+     "value": 90560
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 10747
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 30589
     }
    ],
    "source": {
@@ -713,20 +713,6 @@
    "items": [
     {
      "name": {
-      "de": "Eris",
-      "en": "Eris"
-     },
-     "value": 0.82
-    },
-    {
-     "name": {
-      "de": "Erde",
-      "en": "Earth"
-     },
-     "value": 9.81
-    },
-    {
-     "name": {
       "de": "Mars",
       "en": "Mars"
      },
@@ -734,31 +720,10 @@
     },
     {
      "name": {
-      "de": "Jupiter",
-      "en": "Jupiter"
+      "de": "Pluto",
+      "en": "Pluto"
      },
-     "value": 24.79
-    },
-    {
-     "name": {
-      "de": "Neptun",
-      "en": "Neptune"
-     },
-     "value": 11.15
-    },
-    {
-     "name": {
-      "de": "Sonne",
-      "en": "Sun"
-     },
-     "value": 274
-    },
-    {
-     "name": {
-      "de": "Venus",
-      "en": "Venus"
-     },
-     "value": 8.87
+     "value": 0.62
     },
     {
      "name": {
@@ -776,10 +741,45 @@
     },
     {
      "name": {
-      "de": "Pluto",
-      "en": "Pluto"
+      "de": "Erde",
+      "en": "Earth"
      },
-     "value": 0.62
+     "value": 9.81
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 274
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 11.15
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 8.87
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 24.79
+    },
+    {
+     "name": {
+      "de": "Eris",
+      "en": "Eris"
+     },
+     "value": 0.82
     }
    ],
    "source": {
@@ -816,10 +816,38 @@
    "items": [
     {
      "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": -140
+    },
+    {
+     "name": {
       "de": "Jupiter",
       "en": "Jupiter"
      },
      "value": -110
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": -65
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": -225
     },
     {
      "name": {
@@ -837,17 +865,10 @@
     },
     {
      "name": {
-      "de": "Uranus",
-      "en": "Uranus"
+      "de": "Neptun",
+      "en": "Neptune"
      },
-     "value": -195
-    },
-    {
-     "name": {
-      "de": "Erde",
-      "en": "Earth"
-     },
-     "value": 15
+     "value": -200
     },
     {
      "name": {
@@ -855,27 +876,6 @@
       "en": "Venus"
      },
      "value": 464
-    },
-    {
-     "name": {
-      "de": "Mars",
-      "en": "Mars"
-     },
-     "value": -65
-    },
-    {
-     "name": {
-      "de": "Saturn",
-      "en": "Saturn"
-     },
-     "value": -140
-    },
-    {
-     "name": {
-      "de": "Pluto",
-      "en": "Pluto"
-     },
-     "value": -225
     }
    ],
    "source": {
@@ -912,38 +912,10 @@
    "items": [
     {
      "name": {
-      "de": "Blei",
-      "en": "Lead"
+      "de": "Neon",
+      "en": "Neon"
      },
-     "value": 327.5
-    },
-    {
-     "name": {
-      "de": "Radium",
-      "en": "Radium"
-     },
-     "value": 700
-    },
-    {
-     "name": {
-      "de": "Kalium",
-      "en": "Potassium"
-     },
-     "value": 63.5
-    },
-    {
-     "name": {
-      "de": "Phosphor (weiß)",
-      "en": "Phosphorus (white)"
-     },
-     "value": 44.2
-    },
-    {
-     "name": {
-      "de": "Sauerstoff",
-      "en": "Oxygen"
-     },
-     "value": -218.8
+     "value": -248.6
     },
     {
      "name": {
@@ -954,6 +926,41 @@
     },
     {
      "name": {
+      "de": "Phosphor (weiß)",
+      "en": "Phosphorus (white)"
+     },
+     "value": 44.2
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 1132
+    },
+    {
+     "name": {
+      "de": "Zink",
+      "en": "Zinc"
+     },
+     "value": 419.5
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 842
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 640
+    },
+    {
+     "name": {
       "de": "Wolfram",
       "en": "Tungsten"
      },
@@ -961,38 +968,31 @@
     },
     {
      "name": {
-      "de": "Neon",
-      "en": "Neon"
+      "de": "Sauerstoff",
+      "en": "Oxygen"
      },
-     "value": -248.6
+     "value": -218.8
     },
     {
      "name": {
-      "de": "Eisen",
-      "en": "Iron"
+      "de": "Jod",
+      "en": "Iodine"
      },
-     "value": 1538
+     "value": 113.7
     },
     {
      "name": {
-      "de": "Zinn",
-      "en": "Tin"
+      "de": "Nickel",
+      "en": "Nickel"
      },
-     "value": 231.9
+     "value": 1455
     },
     {
      "name": {
-      "de": "Platin",
-      "en": "Platinum"
+      "de": "Kalium",
+      "en": "Potassium"
      },
-     "value": 1768
-    },
-    {
-     "name": {
-      "de": "Germanium",
-      "en": "Germanium"
-     },
-     "value": 938
+     "value": 63.5
     }
    ],
    "source": {
@@ -1029,48 +1029,6 @@
    "items": [
     {
      "name": {
-      "de": "Silber",
-      "en": "Silver"
-     },
-     "value": 961.8
-    },
-    {
-     "name": {
-      "de": "Nickel",
-      "en": "Nickel"
-     },
-     "value": 1455
-    },
-    {
-     "name": {
-      "de": "Sauerstoff",
-      "en": "Oxygen"
-     },
-     "value": -218.8
-    },
-    {
-     "name": {
-      "de": "Aluminium",
-      "en": "Aluminium"
-     },
-     "value": 660.3
-    },
-    {
-     "name": {
-      "de": "Blei",
-      "en": "Lead"
-     },
-     "value": 327.5
-    },
-    {
-     "name": {
-      "de": "Calcium",
-      "en": "Calcium"
-     },
-     "value": 842
-    },
-    {
-     "name": {
       "de": "Brom",
       "en": "Bromine"
      },
@@ -1078,24 +1036,52 @@
     },
     {
      "name": {
-      "de": "Chrom",
-      "en": "Chromium"
+      "de": "Radium",
+      "en": "Radium"
      },
-     "value": 1907
+     "value": 700
     },
     {
      "name": {
-      "de": "Zink",
-      "en": "Zinc"
+      "de": "Eisen",
+      "en": "Iron"
      },
-     "value": 419.5
+     "value": 1538
     },
     {
      "name": {
-      "de": "Gallium",
-      "en": "Gallium"
+      "de": "Silber",
+      "en": "Silver"
      },
-     "value": 29.8
+     "value": 961.8
+    },
+    {
+     "name": {
+      "de": "Silicium",
+      "en": "Silicon"
+     },
+     "value": 1414
+    },
+    {
+     "name": {
+      "de": "Stickstoff",
+      "en": "Nitrogen"
+     },
+     "value": -210.0
+    },
+    {
+     "name": {
+      "de": "Lithium",
+      "en": "Lithium"
+     },
+     "value": 180.5
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": -101.5
     },
     {
      "name": {
@@ -1106,10 +1092,24 @@
     },
     {
      "name": {
-      "de": "Kupfer",
-      "en": "Copper"
+      "de": "Chrom",
+      "en": "Chromium"
      },
-     "value": 1085
+     "value": 1907
+    },
+    {
+     "name": {
+      "de": "Blei",
+      "en": "Lead"
+     },
+     "value": 327.5
+    },
+    {
+     "name": {
+      "de": "Argon",
+      "en": "Argon"
+     },
+     "value": -189.3
     }
    ],
    "source": {
@@ -1146,31 +1146,17 @@
    "items": [
     {
      "name": {
-      "de": "Aluminium",
-      "en": "Aluminium"
+      "de": "Fluor",
+      "en": "Fluorine"
      },
-     "value": 660.3
+     "value": -219.7
     },
     {
      "name": {
-      "de": "Kupfer",
-      "en": "Copper"
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
      },
-     "value": 1085
-    },
-    {
-     "name": {
-      "de": "Chrom",
-      "en": "Chromium"
-     },
-     "value": 1907
-    },
-    {
-     "name": {
-      "de": "Chlor",
-      "en": "Chlorine"
-     },
-     "value": -101.5
+     "value": -259.1
     },
     {
      "name": {
@@ -1181,6 +1167,27 @@
     },
     {
      "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 1085
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 3033
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 1668
+    },
+    {
+     "name": {
       "de": "Germanium",
       "en": "Germanium"
      },
@@ -1188,45 +1195,38 @@
     },
     {
      "name": {
-      "de": "Wolfram",
-      "en": "Tungsten"
+      "de": "Aluminium",
+      "en": "Aluminium"
      },
-     "value": 3422
+     "value": 660.3
     },
     {
      "name": {
-      "de": "Fluor",
-      "en": "Fluorine"
+      "de": "Quecksilber",
+      "en": "Mercury"
      },
-     "value": -219.7
+     "value": -38.8
     },
     {
      "name": {
-      "de": "Eisen",
-      "en": "Iron"
+      "de": "Zinn",
+      "en": "Tin"
      },
-     "value": 1538
+     "value": 231.9
     },
     {
      "name": {
-      "de": "Zink",
-      "en": "Zinc"
+      "de": "Calcium",
+      "en": "Calcium"
      },
-     "value": 419.5
+     "value": 842
     },
     {
      "name": {
-      "de": "Natrium",
-      "en": "Sodium"
+      "de": "Jod",
+      "en": "Iodine"
      },
-     "value": 97.8
-    },
-    {
-     "name": {
-      "de": "Blei",
-      "en": "Lead"
-     },
-     "value": 327.5
+     "value": 113.7
     }
    ],
    "source": {
@@ -1263,17 +1263,10 @@
    "items": [
     {
      "name": {
-      "de": "Sauerstoff",
-      "en": "Oxygen"
+      "de": "Platin",
+      "en": "Platinum"
      },
-     "value": -218.8
-    },
-    {
-     "name": {
-      "de": "Brom",
-      "en": "Bromine"
-     },
-     "value": -7.2
+     "value": 1768
     },
     {
      "name": {
@@ -1284,52 +1277,66 @@
     },
     {
      "name": {
-      "de": "Platin",
-      "en": "Platinum"
+      "de": "Magnesium",
+      "en": "Magnesium"
      },
-     "value": 1768
+     "value": 650
     },
     {
      "name": {
-      "de": "Zink",
-      "en": "Zinc"
+      "de": "Silicium",
+      "en": "Silicon"
      },
-     "value": 419.5
+     "value": 1414
     },
     {
      "name": {
-      "de": "Jod",
-      "en": "Iodine"
+      "de": "Schwefel",
+      "en": "Sulfur"
      },
-     "value": 113.7
+     "value": 115.2
     },
     {
      "name": {
-      "de": "Silber",
-      "en": "Silver"
+      "de": "Wolfram",
+      "en": "Tungsten"
      },
-     "value": 961.8
+     "value": 3422
     },
     {
      "name": {
-      "de": "Nickel",
-      "en": "Nickel"
+      "de": "Blei",
+      "en": "Lead"
      },
-     "value": 1455
+     "value": 327.5
     },
     {
      "name": {
-      "de": "Radium",
-      "en": "Radium"
+      "de": "Phosphor (weiß)",
+      "en": "Phosphorus (white)"
      },
-     "value": 700
+     "value": 44.2
     },
     {
      "name": {
-      "de": "Argon",
-      "en": "Argon"
+      "de": "Neon",
+      "en": "Neon"
      },
-     "value": -189.3
+     "value": -248.6
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 3033
+    },
+    {
+     "name": {
+      "de": "Natrium",
+      "en": "Sodium"
+     },
+     "value": 97.8
     },
     {
      "name": {
@@ -1337,13 +1344,6 @@
       "en": "Chlorine"
      },
      "value": -101.5
-    },
-    {
-     "name": {
-      "de": "Wasserstoff",
-      "en": "Hydrogen"
-     },
-     "value": -259.1
     }
    ],
    "source": {
@@ -1380,6 +1380,20 @@
    "items": [
     {
      "name": {
+      "de": "Zink",
+      "en": "Zinc"
+     },
+     "value": 907
+    },
+    {
+     "name": {
+      "de": "Schwefel",
+      "en": "Sulfur"
+     },
+     "value": 444.6
+    },
+    {
+     "name": {
       "de": "Brom",
       "en": "Bromine"
      },
@@ -1387,10 +1401,24 @@
     },
     {
      "name": {
-      "de": "Zink",
-      "en": "Zinc"
+      "de": "Nickel",
+      "en": "Nickel"
      },
-     "value": 907
+     "value": 2913
+    },
+    {
+     "name": {
+      "de": "Zinn",
+      "en": "Tin"
+     },
+     "value": 2602
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 3228
     },
     {
      "name": {
@@ -1401,10 +1429,10 @@
     },
     {
      "name": {
-      "de": "Silicium",
-      "en": "Silicon"
+      "de": "Uran",
+      "en": "Uranium"
      },
-     "value": 3265
+     "value": 4131
     },
     {
      "name": {
@@ -1415,52 +1443,24 @@
     },
     {
      "name": {
-      "de": "Kupfer",
-      "en": "Copper"
+      "de": "Silber",
+      "en": "Silver"
      },
-     "value": 2562
+     "value": 2162
     },
     {
      "name": {
-      "de": "Wolfram",
-      "en": "Tungsten"
+      "de": "Stickstoff",
+      "en": "Nitrogen"
      },
-     "value": 5555
+     "value": -195.8
     },
     {
      "name": {
-      "de": "Quecksilber",
-      "en": "Mercury"
+      "de": "Osmium",
+      "en": "Osmium"
      },
-     "value": 356.7
-    },
-    {
-     "name": {
-      "de": "Chlor",
-      "en": "Chlorine"
-     },
-     "value": -34.0
-    },
-    {
-     "name": {
-      "de": "Sauerstoff",
-      "en": "Oxygen"
-     },
-     "value": -183.0
-    },
-    {
-     "name": {
-      "de": "Gold",
-      "en": "Gold"
-     },
-     "value": 2856
-    },
-    {
-     "name": {
-      "de": "Platin",
-      "en": "Platinum"
-     },
-     "value": 3825
+     "value": 5012
     }
    ],
    "source": {
@@ -1497,10 +1497,59 @@
    "items": [
     {
      "name": {
-      "de": "Aluminium",
-      "en": "Aluminium"
+      "de": "Sauerstoff",
+      "en": "Oxygen"
      },
-     "value": 2470
+     "value": -183.0
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 1484
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": -34.0
+    },
+    {
+     "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 2562
+    },
+    {
+     "name": {
+      "de": "Platin",
+      "en": "Platinum"
+     },
+     "value": 3825
+    },
+    {
+     "name": {
+      "de": "Jod",
+      "en": "Iodine"
+     },
+     "value": 184.3
+    },
+    {
+     "name": {
+      "de": "Silicium",
+      "en": "Silicon"
+     },
+     "value": 3265
+    },
+    {
+     "name": {
+      "de": "Eisen",
+      "en": "Iron"
+     },
+     "value": 2862
     },
     {
      "name": {
@@ -1511,38 +1560,10 @@
     },
     {
      "name": {
-      "de": "Natrium",
-      "en": "Sodium"
+      "de": "Radium",
+      "en": "Radium"
      },
-     "value": 883
-    },
-    {
-     "name": {
-      "de": "Sauerstoff",
-      "en": "Oxygen"
-     },
-     "value": -183.0
-    },
-    {
-     "name": {
-      "de": "Osmium",
-      "en": "Osmium"
-     },
-     "value": 5012
-    },
-    {
-     "name": {
-      "de": "Brom",
-      "en": "Bromine"
-     },
-     "value": 58.8
-    },
-    {
-     "name": {
-      "de": "Blei",
-      "en": "Lead"
-     },
-     "value": 1749
+     "value": 1737
     },
     {
      "name": {
@@ -1553,31 +1574,10 @@
     },
     {
      "name": {
-      "de": "Phosphor (weiß)",
-      "en": "Phosphorus (white)"
+      "de": "Magnesium",
+      "en": "Magnesium"
      },
-     "value": 280.5
-    },
-    {
-     "name": {
-      "de": "Wolfram",
-      "en": "Tungsten"
-     },
-     "value": 5555
-    },
-    {
-     "name": {
-      "de": "Gold",
-      "en": "Gold"
-     },
-     "value": 2856
-    },
-    {
-     "name": {
-      "de": "Lithium",
-      "en": "Lithium"
-     },
-     "value": 1342
+     "value": 1090
     }
    ],
    "source": {
@@ -1614,17 +1614,10 @@
    "items": [
     {
      "name": {
-      "de": "Uran",
-      "en": "Uranium"
+      "de": "Titan",
+      "en": "Titanium"
      },
-     "value": 4131
-    },
-    {
-     "name": {
-      "de": "Plutonium",
-      "en": "Plutonium"
-     },
-     "value": 3228
+     "value": 3287
     },
     {
      "name": {
@@ -1635,17 +1628,17 @@
     },
     {
      "name": {
-      "de": "Zinn",
-      "en": "Tin"
+      "de": "Natrium",
+      "en": "Sodium"
      },
-     "value": 2602
+     "value": 883
     },
     {
      "name": {
-      "de": "Schwefel",
-      "en": "Sulfur"
+      "de": "Blei",
+      "en": "Lead"
      },
-     "value": 444.6
+     "value": 1749
     },
     {
      "name": {
@@ -1656,38 +1649,17 @@
     },
     {
      "name": {
-      "de": "Stickstoff",
-      "en": "Nitrogen"
+      "de": "Argon",
+      "en": "Argon"
      },
-     "value": -195.8
+     "value": -185.8
     },
     {
      "name": {
-      "de": "Radium",
-      "en": "Radium"
+      "de": "Kalium",
+      "en": "Potassium"
      },
-     "value": 1737
-    },
-    {
-     "name": {
-      "de": "Osmium",
-      "en": "Osmium"
-     },
-     "value": 5012
-    },
-    {
-     "name": {
-      "de": "Calcium",
-      "en": "Calcium"
-     },
-     "value": 1484
-    },
-    {
-     "name": {
-      "de": "Lithium",
-      "en": "Lithium"
-     },
-     "value": 1342
+     "value": 759
     },
     {
      "name": {
@@ -1695,6 +1667,34 @@
       "en": "Mercury"
      },
      "value": 356.7
+    },
+    {
+     "name": {
+      "de": "Aluminium",
+      "en": "Aluminium"
+     },
+     "value": 2470
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": -252.9
+    },
+    {
+     "name": {
+      "de": "Schwefel",
+      "en": "Sulfur"
+     },
+     "value": 444.6
+    },
+    {
+     "name": {
+      "de": "Brom",
+      "en": "Bromine"
+     },
+     "value": 58.8
     }
    ],
    "source": {
@@ -1731,66 +1731,10 @@
    "items": [
     {
      "name": {
-      "de": "Zinn",
-      "en": "Tin"
-     },
-     "value": 118.71
-    },
-    {
-     "name": {
-      "de": "Helium",
-      "en": "Helium"
-     },
-     "value": 4.003
-    },
-    {
-     "name": {
-      "de": "Uran",
-      "en": "Uranium"
-     },
-     "value": 238.03
-    },
-    {
-     "name": {
       "de": "Neon",
       "en": "Neon"
      },
      "value": 20.18
-    },
-    {
-     "name": {
-      "de": "Aluminium",
-      "en": "Aluminium"
-     },
-     "value": 26.98
-    },
-    {
-     "name": {
-      "de": "Natrium",
-      "en": "Sodium"
-     },
-     "value": 22.99
-    },
-    {
-     "name": {
-      "de": "Blei",
-      "en": "Lead"
-     },
-     "value": 207.2
-    },
-    {
-     "name": {
-      "de": "Wasserstoff",
-      "en": "Hydrogen"
-     },
-     "value": 1.008
-    },
-    {
-     "name": {
-      "de": "Osmium",
-      "en": "Osmium"
-     },
-     "value": 190.23
     },
     {
      "name": {
@@ -1801,17 +1745,73 @@
     },
     {
      "name": {
-      "de": "Phosphor (weiß)",
-      "en": "Phosphorus (white)"
+      "de": "Eisen",
+      "en": "Iron"
      },
-     "value": 30.97
+     "value": 55.85
     },
     {
      "name": {
-      "de": "Chlor",
-      "en": "Chlorine"
+      "de": "Gallium",
+      "en": "Gallium"
      },
-     "value": 35.45
+     "value": 69.72
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 238.03
+    },
+    {
+     "name": {
+      "de": "Kalium",
+      "en": "Potassium"
+     },
+     "value": 39.1
+    },
+    {
+     "name": {
+      "de": "Schwefel",
+      "en": "Sulfur"
+     },
+     "value": 32.06
+    },
+    {
+     "name": {
+      "de": "Natrium",
+      "en": "Sodium"
+     },
+     "value": 22.99
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": 4.003
+    },
+    {
+     "name": {
+      "de": "Gold",
+      "en": "Gold"
+     },
+     "value": 196.97
+    },
+    {
+     "name": {
+      "de": "Silber",
+      "en": "Silver"
+     },
+     "value": 107.87
+    },
+    {
+     "name": {
+      "de": "Zinn",
+      "en": "Tin"
+     },
+     "value": 118.71
     }
    ],
    "source": {
@@ -1848,52 +1848,17 @@
    "items": [
     {
      "name": {
-      "de": "Nickel",
-      "en": "Nickel"
-     },
-     "value": 1751
-    },
-    {
-     "name": {
-      "de": "Sauerstoff",
-      "en": "Oxygen"
+      "de": "Chlor",
+      "en": "Chlorine"
      },
      "value": 1774
     },
     {
      "name": {
-      "de": "Plutonium",
-      "en": "Plutonium"
+      "de": "Stickstoff",
+      "en": "Nitrogen"
      },
-     "value": 1940
-    },
-    {
-     "name": {
-      "de": "Wolfram",
-      "en": "Tungsten"
-     },
-     "value": 1783
-    },
-    {
-     "name": {
-      "de": "Osmium",
-      "en": "Osmium"
-     },
-     "value": 1803
-    },
-    {
-     "name": {
-      "de": "Titan",
-      "en": "Titanium"
-     },
-     "value": 1791
-    },
-    {
-     "name": {
-      "de": "Natrium",
-      "en": "Sodium"
-     },
-     "value": 1807
+     "value": 1772
     },
     {
      "name": {
@@ -1904,10 +1869,31 @@
     },
     {
      "name": {
+      "de": "Kalium",
+      "en": "Potassium"
+     },
+     "value": 1807
+    },
+    {
+     "name": {
+      "de": "Lithium",
+      "en": "Lithium"
+     },
+     "value": 1817
+    },
+    {
+     "name": {
       "de": "Argon",
       "en": "Argon"
      },
      "value": 1894
+    },
+    {
+     "name": {
+      "de": "Gallium",
+      "en": "Gallium"
+     },
+     "value": 1875
     },
     {
      "name": {
@@ -1918,17 +1904,31 @@
     },
     {
      "name": {
-      "de": "Jod",
-      "en": "Iodine"
+      "de": "Chrom",
+      "en": "Chromium"
      },
-     "value": 1811
+     "value": 1797
     },
     {
      "name": {
-      "de": "Helium",
-      "en": "Helium"
+      "de": "Osmium",
+      "en": "Osmium"
      },
-     "value": 1868
+     "value": 1803
+    },
+    {
+     "name": {
+      "de": "Germanium",
+      "en": "Germanium"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Neon",
+      "en": "Neon"
+     },
+     "value": 1898
     }
    ],
    "source": {
@@ -1966,13 +1966,6 @@
    "items": [
     {
      "name": {
-      "de": "Luft",
-      "en": "Air"
-     },
-     "value": 0.0012
-    },
-    {
-     "name": {
       "de": "Styropor",
       "en": "Polystyrene foam"
      },
@@ -1984,17 +1977,31 @@
     },
     {
      "name": {
+      "de": "Luft",
+      "en": "Air"
+     },
+     "value": 0.0012
+    },
+    {
+     "name": {
+      "de": "Quecksilber",
+      "en": "Mercury"
+     },
+     "value": 13.53
+    },
+    {
+     "name": {
+      "de": "Wasser",
+      "en": "Water"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
       "de": "Gold",
       "en": "Gold"
      },
      "value": 19.32
-    },
-    {
-     "name": {
-      "de": "Glas (Fensterglas)",
-      "en": "Window glass"
-     },
-     "value": 2.5
     },
     {
      "name": {
@@ -2012,13 +2019,6 @@
     },
     {
      "name": {
-      "de": "Wasser",
-      "en": "Water"
-     },
-     "value": 1.0
-    },
-    {
-     "name": {
       "de": "Titan",
       "en": "Titanium"
      },
@@ -2026,10 +2026,10 @@
     },
     {
      "name": {
-      "de": "Benzin",
-      "en": "Petrol"
+      "de": "Glas (Fensterglas)",
+      "en": "Window glass"
      },
-     "value": 0.75
+     "value": 2.5
     },
     {
      "name": {
@@ -2040,17 +2040,17 @@
     },
     {
      "name": {
-      "de": "Helium",
-      "en": "Helium"
+      "de": "Eis",
+      "en": "Ice"
      },
-     "value": 0.000179
+     "value": 0.917
     },
     {
      "name": {
-      "de": "Quecksilber",
-      "en": "Mercury"
+      "de": "Benzin",
+      "en": "Petrol"
      },
-     "value": 13.53
+     "value": 0.75
     }
    ],
    "source": {
@@ -2087,67 +2087,24 @@
    "items": [
     {
      "name": {
-      "de": "Menschlicher Knochen",
-      "en": "Human bone"
+      "de": "Silber",
+      "en": "Silver"
      },
-     "value": 1.9,
-     "valueNote": {
-      "de": "Mittelwert",
-      "en": "average"
-     }
+     "value": 10.49
     },
     {
      "name": {
-      "de": "Titan",
-      "en": "Titanium"
+      "de": "Kupfer",
+      "en": "Copper"
      },
-     "value": 4.51
+     "value": 8.96
     },
     {
      "name": {
-      "de": "Gold",
-      "en": "Gold"
+      "de": "Beton",
+      "en": "Concrete"
      },
-     "value": 19.32
-    },
-    {
-     "name": {
-      "de": "Styropor",
-      "en": "Polystyrene foam"
-     },
-     "value": 0.02,
-     "valueNote": {
-      "de": "typischer Wert",
-      "en": "typical value"
-     }
-    },
-    {
-     "name": {
-      "de": "Blei",
-      "en": "Lead"
-     },
-     "value": 11.34
-    },
-    {
-     "name": {
-      "de": "Eis",
-      "en": "Ice"
-     },
-     "value": 0.917
-    },
-    {
-     "name": {
-      "de": "Glas (Fensterglas)",
-      "en": "Window glass"
-     },
-     "value": 2.5
-    },
-    {
-     "name": {
-      "de": "Helium",
-      "en": "Helium"
-     },
-     "value": 0.000179
+     "value": 2.4
     },
     {
      "name": {
@@ -2162,17 +2119,35 @@
     },
     {
      "name": {
-      "de": "Eisen",
-      "en": "Iron"
+      "de": "Menschlicher Knochen",
+      "en": "Human bone"
      },
-     "value": 7.87
+     "value": 1.9,
+     "valueNote": {
+      "de": "Mittelwert",
+      "en": "average"
+     }
     },
     {
      "name": {
-      "de": "Luft",
-      "en": "Air"
+      "de": "Osmium",
+      "en": "Osmium"
      },
-     "value": 0.0012
+     "value": 22.59
+    },
+    {
+     "name": {
+      "de": "Granit",
+      "en": "Granite"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": 0.000179
     },
     {
      "name": {
@@ -2180,6 +2155,27 @@
       "en": "Cork"
      },
      "value": 0.24
+    },
+    {
+     "name": {
+      "de": "Wasser",
+      "en": "Water"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Diamant",
+      "en": "Diamond"
+     },
+     "value": 3.51
+    },
+    {
+     "name": {
+      "de": "Quecksilber",
+      "en": "Mercury"
+     },
+     "value": 13.53
     }
    ],
    "source": {
@@ -2216,28 +2212,17 @@
    "items": [
     {
      "name": {
-      "de": "Styropor",
-      "en": "Polystyrene foam"
+      "de": "Blei",
+      "en": "Lead"
      },
-     "value": 0.02,
-     "valueNote": {
-      "de": "typischer Wert",
-      "en": "typical value"
-     }
+     "value": 11.34
     },
     {
      "name": {
-      "de": "Silber",
-      "en": "Silver"
+      "de": "Beton",
+      "en": "Concrete"
      },
-     "value": 10.49
-    },
-    {
-     "name": {
-      "de": "Titan",
-      "en": "Titanium"
-     },
-     "value": 4.51
+     "value": 2.4
     },
     {
      "name": {
@@ -2248,6 +2233,24 @@
     },
     {
      "name": {
+      "de": "Fichtenholz",
+      "en": "Spruce wood"
+     },
+     "value": 0.47,
+     "valueNote": {
+      "de": "lufttrocken",
+      "en": "air-dry"
+     }
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 4.51
+    },
+    {
+     "name": {
       "de": "Kupfer",
       "en": "Copper"
      },
@@ -2255,10 +2258,10 @@
     },
     {
      "name": {
-      "de": "Gold",
-      "en": "Gold"
+      "de": "Granit",
+      "en": "Granite"
      },
-     "value": 19.32
+     "value": 2.7
     },
     {
      "name": {
@@ -2273,27 +2276,6 @@
     },
     {
      "name": {
-      "de": "Eis",
-      "en": "Ice"
-     },
-     "value": 0.917
-    },
-    {
-     "name": {
-      "de": "Diamant",
-      "en": "Diamond"
-     },
-     "value": 3.51
-    },
-    {
-     "name": {
-      "de": "Glas (Fensterglas)",
-      "en": "Window glass"
-     },
-     "value": 2.5
-    },
-    {
-     "name": {
       "de": "Helium",
       "en": "Helium"
      },
@@ -2301,10 +2283,24 @@
     },
     {
      "name": {
-      "de": "Wasser",
-      "en": "Water"
+      "de": "Gold",
+      "en": "Gold"
      },
-     "value": 1.0
+     "value": 19.32
+    },
+    {
+     "name": {
+      "de": "Eisen",
+      "en": "Iron"
+     },
+     "value": 7.87
+    },
+    {
+     "name": {
+      "de": "Eis",
+      "en": "Ice"
+     },
+     "value": 0.917
     }
    ],
    "source": {
@@ -2341,38 +2337,10 @@
    "items": [
     {
      "name": {
-      "de": "Entdeckung des Zwergplaneten Pluto",
-      "en": "Discovery of Pluto"
+      "de": "Struktur der DNA-Doppelhelix",
+      "en": "Structure of the DNA double helix"
      },
-     "value": 1930
-    },
-    {
-     "name": {
-      "de": "Nachweis des Higgs-Teilchens",
-      "en": "Higgs boson detected"
-     },
-     "value": 2012
-    },
-    {
-     "name": {
-      "de": "Entdeckung der Kernspaltung",
-      "en": "Discovery of nuclear fission"
-     },
-     "value": 1938
-    },
-    {
-     "name": {
-      "de": "Entdeckung der Radioaktivität",
-      "en": "Discovery of radioactivity"
-     },
-     "value": 1896
-    },
-    {
-     "name": {
-      "de": "Spezielle Relativitätstheorie",
-      "en": "Special relativity"
-     },
-     "value": 1905
+     "value": 1953
     },
     {
      "name": {
@@ -2383,13 +2351,6 @@
     },
     {
      "name": {
-      "de": "Wegeners Kontinentaldrift",
-      "en": "Wegener's continental drift"
-     },
-     "value": 1912
-    },
-    {
-     "name": {
       "de": "Penicillin entdeckt",
       "en": "Penicillin discovered"
      },
@@ -2397,10 +2358,24 @@
     },
     {
      "name": {
-      "de": "Struktur der DNA-Doppelhelix",
-      "en": "Structure of the DNA double helix"
+      "de": "Galilei entdeckt die vier großen Jupitermonde",
+      "en": "Galileo discovers Jupiter's four large moons"
      },
-     "value": 1953
+     "value": 1610
+    },
+    {
+     "name": {
+      "de": "Entdeckung der Radioaktivität",
+      "en": "Discovery of radioactivity"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Entdeckung der Kernspaltung",
+      "en": "Discovery of nuclear fission"
+     },
+     "value": 1938
     },
     {
      "name": {
@@ -2411,17 +2386,38 @@
     },
     {
      "name": {
-      "de": "Erste Impfung gegen Tollwut (Pasteur)",
-      "en": "First rabies vaccination (Pasteur)"
+      "de": "Hooke beschreibt Zellen",
+      "en": "Hooke describes cells"
      },
-     "value": 1885
+     "value": 1665
     },
     {
      "name": {
-      "de": "Darwins Evolutionstheorie veröffentlicht",
-      "en": "Darwin's theory of evolution published"
+      "de": "Entdeckung des Neutrons",
+      "en": "Discovery of the neutron"
      },
-     "value": 1859
+     "value": 1932
+    },
+    {
+     "name": {
+      "de": "Spezielle Relativitätstheorie",
+      "en": "Special relativity"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Mendelejews Periodensystem",
+      "en": "Mendeleev's periodic table"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Newtons Gravitationsgesetz",
+      "en": "Newton's law of gravitation"
+     },
+     "value": 1687
     }
    ],
    "source": {
@@ -2459,59 +2455,24 @@
    "items": [
     {
      "name": {
-      "de": "Entdeckung der Radioaktivität",
-      "en": "Discovery of radioactivity"
+      "de": "Klonschaf Dolly geboren",
+      "en": "Dolly the cloned sheep born"
      },
-     "value": 1896
+     "value": 1996
     },
     {
      "name": {
-      "de": "Entdeckung des Neutrons",
-      "en": "Discovery of the neutron"
+      "de": "Röntgenstrahlen entdeckt",
+      "en": "X-rays discovered"
      },
-     "value": 1932
+     "value": 1895
     },
     {
      "name": {
-      "de": "Hooke beschreibt Zellen",
-      "en": "Hooke describes cells"
+      "de": "Insulin entdeckt",
+      "en": "Insulin discovered"
      },
-     "value": 1665
-    },
-    {
-     "name": {
-      "de": "Supraleitung entdeckt",
-      "en": "Superconductivity discovered"
-     },
-     "value": 1911
-    },
-    {
-     "name": {
-      "de": "Entdeckung des Planeten Uranus",
-      "en": "Discovery of Uranus"
-     },
-     "value": 1781
-    },
-    {
-     "name": {
-      "de": "Erste Impfung gegen Tollwut (Pasteur)",
-      "en": "First rabies vaccination (Pasteur)"
-     },
-     "value": 1885
-    },
-    {
-     "name": {
-      "de": "Jenner führt die Pockenimpfung ein",
-      "en": "Jenner introduces smallpox vaccination"
-     },
-     "value": 1796
-    },
-    {
-     "name": {
-      "de": "Galilei entdeckt die vier großen Jupitermonde",
-      "en": "Galileo discovers Jupiter's four large moons"
-     },
-     "value": 1610
+     "value": 1921
     },
     {
      "name": {
@@ -2522,10 +2483,24 @@
     },
     {
      "name": {
-      "de": "Erste Herztransplantation",
-      "en": "First heart transplant"
+      "de": "Darwins Evolutionstheorie veröffentlicht",
+      "en": "Darwin's theory of evolution published"
      },
-     "value": 1967
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Wegeners Kontinentaldrift",
+      "en": "Wegener's continental drift"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Jenner führt die Pockenimpfung ein",
+      "en": "Jenner introduces smallpox vaccination"
+     },
+     "value": 1796
     },
     {
      "name": {
@@ -2536,10 +2511,31 @@
     },
     {
      "name": {
-      "de": "Penicillin entdeckt",
-      "en": "Penicillin discovered"
+      "de": "Erste Impfung gegen Tollwut (Pasteur)",
+      "en": "First rabies vaccination (Pasteur)"
      },
-     "value": 1928
+     "value": 1885
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Sauerstoffs",
+      "en": "Discovery of oxygen"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Erste Herztransplantation",
+      "en": "First heart transplant"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Erste direkte Messung von Gravitationswellen",
+      "en": "First direct detection of gravitational waves"
+     },
+     "value": 2015
     }
    ],
    "source": {
@@ -2577,66 +2573,52 @@
    "items": [
     {
      "name": {
-      "de": "Entdeckung des Planeten Neptun",
-      "en": "Discovery of Neptune"
+      "de": "Hubble belegt die Ausdehnung des Universums",
+      "en": "Hubble shows the expansion of the universe"
      },
-     "value": 1846
+     "value": 1929
     },
     {
      "name": {
-      "de": "Klonschaf Dolly geboren",
-      "en": "Dolly the cloned sheep born"
+      "de": "Harvey beschreibt den Blutkreislauf",
+      "en": "Harvey describes blood circulation"
      },
-     "value": 1996
+     "value": 1628
     },
     {
      "name": {
-      "de": "Darwins Evolutionstheorie veröffentlicht",
-      "en": "Darwin's theory of evolution published"
+      "de": "Supraleitung entdeckt",
+      "en": "Superconductivity discovered"
      },
-     "value": 1859
+     "value": 1911
     },
     {
      "name": {
-      "de": "Galilei entdeckt die vier großen Jupitermonde",
-      "en": "Galileo discovers Jupiter's four large moons"
+      "de": "Nachweis des Higgs-Teilchens",
+      "en": "Higgs boson detected"
      },
-     "value": 1610
+     "value": 2012
     },
     {
      "name": {
-      "de": "Spezielle Relativitätstheorie",
-      "en": "Special relativity"
+      "de": "Entdeckung des Elektrons",
+      "en": "Discovery of the electron"
      },
-     "value": 1905
+     "value": 1897
     },
     {
      "name": {
-      "de": "Humangenom vollständig entschlüsselt",
-      "en": "Human genome completed"
+      "de": "Insulin entdeckt",
+      "en": "Insulin discovered"
      },
-     "value": 2003
+     "value": 1921
     },
     {
      "name": {
-      "de": "Hooke beschreibt Zellen",
-      "en": "Hooke describes cells"
+      "de": "Erste direkte Messung von Gravitationswellen",
+      "en": "First direct detection of gravitational waves"
      },
-     "value": 1665
-    },
-    {
-     "name": {
-      "de": "Newtons Gravitationsgesetz",
-      "en": "Newton's law of gravitation"
-     },
-     "value": 1687
-    },
-    {
-     "name": {
-      "de": "Entdeckung des Zwergplaneten Pluto",
-      "en": "Discovery of Pluto"
-     },
-     "value": 1930
+     "value": 2015
     },
     {
      "name": {
@@ -2647,6 +2629,20 @@
     },
     {
      "name": {
+      "de": "Entdeckung des Sauerstoffs",
+      "en": "Discovery of oxygen"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Planeten Neptun",
+      "en": "Discovery of Neptune"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
       "de": "Röntgenstrahlen entdeckt",
       "en": "X-rays discovered"
      },
@@ -2654,10 +2650,10 @@
     },
     {
      "name": {
-      "de": "Entdeckung der Kernspaltung",
-      "en": "Discovery of nuclear fission"
+      "de": "Erste Herztransplantation",
+      "en": "First heart transplant"
      },
-     "value": 1938
+     "value": 1967
     }
    ],
    "source": {
@@ -2695,34 +2691,6 @@
    "items": [
     {
      "name": {
-      "de": "Harvey beschreibt den Blutkreislauf",
-      "en": "Harvey describes blood circulation"
-     },
-     "value": 1628
-    },
-    {
-     "name": {
-      "de": "Spezielle Relativitätstheorie",
-      "en": "Special relativity"
-     },
-     "value": 1905
-    },
-    {
-     "name": {
-      "de": "Insulin entdeckt",
-      "en": "Insulin discovered"
-     },
-     "value": 1921
-    },
-    {
-     "name": {
-      "de": "Entdeckung der Radioaktivität",
-      "en": "Discovery of radioactivity"
-     },
-     "value": 1896
-    },
-    {
-     "name": {
       "de": "Supraleitung entdeckt",
       "en": "Superconductivity discovered"
      },
@@ -2730,10 +2698,10 @@
     },
     {
      "name": {
-      "de": "Entdeckung des Zwergplaneten Pluto",
-      "en": "Discovery of Pluto"
+      "de": "Hooke beschreibt Zellen",
+      "en": "Hooke describes cells"
      },
-     "value": 1930
+     "value": 1665
     },
     {
      "name": {
@@ -2744,17 +2712,24 @@
     },
     {
      "name": {
-      "de": "Mendelejews Periodensystem",
-      "en": "Mendeleev's periodic table"
+      "de": "Darwins Evolutionstheorie veröffentlicht",
+      "en": "Darwin's theory of evolution published"
      },
-     "value": 1869
+     "value": 1859
     },
     {
      "name": {
-      "de": "Entdeckung des Planeten Uranus",
-      "en": "Discovery of Uranus"
+      "de": "Klonschaf Dolly geboren",
+      "en": "Dolly the cloned sheep born"
      },
-     "value": 1781
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Neutrons",
+      "en": "Discovery of the neutron"
+     },
+     "value": 1932
     },
     {
      "name": {
@@ -2765,17 +2740,38 @@
     },
     {
      "name": {
-      "de": "Entdeckung der Kernspaltung",
-      "en": "Discovery of nuclear fission"
+      "de": "Hubble belegt die Ausdehnung des Universums",
+      "en": "Hubble shows the expansion of the universe"
      },
-     "value": 1938
+     "value": 1929
     },
     {
      "name": {
-      "de": "Darwins Evolutionstheorie veröffentlicht",
-      "en": "Darwin's theory of evolution published"
+      "de": "Entdeckung der Radioaktivität",
+      "en": "Discovery of radioactivity"
      },
-     "value": 1859
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Humangenom vollständig entschlüsselt",
+      "en": "Human genome completed"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Erste Impfung gegen Tollwut (Pasteur)",
+      "en": "First rabies vaccination (Pasteur)"
+     },
+     "value": 1885
+    },
+    {
+     "name": {
+      "de": "Harvey beschreibt den Blutkreislauf",
+      "en": "Harvey describes blood circulation"
+     },
+     "value": 1628
     }
    ],
    "source": {
@@ -2813,31 +2809,31 @@
    "items": [
     {
      "name": {
-      "de": "Harvey beschreibt den Blutkreislauf",
-      "en": "Harvey describes blood circulation"
+      "de": "Jenner führt die Pockenimpfung ein",
+      "en": "Jenner introduces smallpox vaccination"
      },
-     "value": 1628
+     "value": 1796
     },
     {
      "name": {
-      "de": "Penicillin entdeckt",
-      "en": "Penicillin discovered"
+      "de": "Röntgenstrahlen entdeckt",
+      "en": "X-rays discovered"
      },
-     "value": 1928
+     "value": 1895
     },
     {
      "name": {
-      "de": "Erste direkte Messung von Gravitationswellen",
-      "en": "First direct detection of gravitational waves"
+      "de": "Erste Impfung gegen Tollwut (Pasteur)",
+      "en": "First rabies vaccination (Pasteur)"
      },
-     "value": 2015
+     "value": 1885
     },
     {
      "name": {
-      "de": "Erste Herztransplantation",
-      "en": "First heart transplant"
+      "de": "Entdeckung des Zwergplaneten Pluto",
+      "en": "Discovery of Pluto"
      },
-     "value": 1967
+     "value": 1930
     },
     {
      "name": {
@@ -2855,38 +2851,10 @@
     },
     {
      "name": {
-      "de": "Entdeckung der Kernspaltung",
-      "en": "Discovery of nuclear fission"
+      "de": "Entdeckung des Planeten Uranus",
+      "en": "Discovery of Uranus"
      },
-     "value": 1938
-    },
-    {
-     "name": {
-      "de": "Klonschaf Dolly geboren",
-      "en": "Dolly the cloned sheep born"
-     },
-     "value": 1996
-    },
-    {
-     "name": {
-      "de": "Struktur der DNA-Doppelhelix",
-      "en": "Structure of the DNA double helix"
-     },
-     "value": 1953
-    },
-    {
-     "name": {
-      "de": "Entdeckung des Neutrons",
-      "en": "Discovery of the neutron"
-     },
-     "value": 1932
-    },
-    {
-     "name": {
-      "de": "Darwins Evolutionstheorie veröffentlicht",
-      "en": "Darwin's theory of evolution published"
-     },
-     "value": 1859
+     "value": 1781
     },
     {
      "name": {
@@ -2894,6 +2862,27 @@
       "en": "Newton's law of gravitation"
      },
      "value": 1687
+    },
+    {
+     "name": {
+      "de": "Spezielle Relativitätstheorie",
+      "en": "Special relativity"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Galilei entdeckt die vier großen Jupitermonde",
+      "en": "Galileo discovers Jupiter's four large moons"
+     },
+     "value": 1610
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Neutrons",
+      "en": "Discovery of the neutron"
+     },
+     "value": 1932
     }
    ],
    "source": {
@@ -2931,24 +2920,17 @@
    "items": [
     {
      "name": {
-      "de": "Entdeckung des Elektrons",
-      "en": "Discovery of the electron"
+      "de": "Penicillin entdeckt",
+      "en": "Penicillin discovered"
      },
-     "value": 1897
+     "value": 1928
     },
     {
      "name": {
-      "de": "Entdeckung des Planeten Neptun",
-      "en": "Discovery of Neptune"
+      "de": "Wegeners Kontinentaldrift",
+      "en": "Wegener's continental drift"
      },
-     "value": 1846
-    },
-    {
-     "name": {
-      "de": "Entdeckung des Sauerstoffs",
-      "en": "Discovery of oxygen"
-     },
-     "value": 1774
+     "value": 1912
     },
     {
      "name": {
@@ -2959,52 +2941,59 @@
     },
     {
      "name": {
-      "de": "Hooke beschreibt Zellen",
-      "en": "Hooke describes cells"
+      "de": "Entdeckung der Kernspaltung",
+      "en": "Discovery of nuclear fission"
      },
-     "value": 1665
+     "value": 1938
     },
     {
      "name": {
-      "de": "Nachweis des Higgs-Teilchens",
-      "en": "Higgs boson detected"
+      "de": "Entdeckung des Elektrons",
+      "en": "Discovery of the electron"
      },
-     "value": 2012
+     "value": 1897
     },
     {
      "name": {
-      "de": "Entdeckung des Planeten Uranus",
-      "en": "Discovery of Uranus"
+      "de": "Newtons Gravitationsgesetz",
+      "en": "Newton's law of gravitation"
      },
-     "value": 1781
+     "value": 1687
     },
     {
      "name": {
-      "de": "Entdeckung des Zwergplaneten Pluto",
-      "en": "Discovery of Pluto"
+      "de": "Erste Herztransplantation",
+      "en": "First heart transplant"
      },
-     "value": 1930
+     "value": 1967
     },
     {
      "name": {
-      "de": "Penicillin entdeckt",
-      "en": "Penicillin discovered"
+      "de": "Insulin entdeckt",
+      "en": "Insulin discovered"
      },
-     "value": 1928
+     "value": 1921
     },
     {
      "name": {
-      "de": "Struktur der DNA-Doppelhelix",
-      "en": "Structure of the DNA double helix"
+      "de": "Entdeckung des Planeten Neptun",
+      "en": "Discovery of Neptune"
      },
-     "value": 1953
+     "value": 1846
     },
     {
      "name": {
-      "de": "Entdeckung des Neutrons",
-      "en": "Discovery of the neutron"
+      "de": "Harvey beschreibt den Blutkreislauf",
+      "en": "Harvey describes blood circulation"
      },
-     "value": 1932
+     "value": 1628
+    },
+    {
+     "name": {
+      "de": "Erste direkte Messung von Gravitationswellen",
+      "en": "First direct detection of gravitational waves"
+     },
+     "value": 2015
     },
     {
      "name": {
@@ -3049,73 +3038,10 @@
    "items": [
     {
      "name": {
-      "de": "Weinbergschnecke",
-      "en": "Roman snail"
-     },
-     "value": 0.0014
-    },
-    {
-     "name": {
       "de": "Usain Bolt (Spitze)",
       "en": "Usain Bolt (top speed)"
      },
      "value": 12.4
-    },
-    {
-     "name": {
-      "de": "Raumsonde Voyager 1",
-      "en": "Voyager 1 probe"
-     },
-     "value": 17000
-    },
-    {
-     "name": {
-      "de": "Parker Solar Probe (Rekord)",
-      "en": "Parker Solar Probe (record)"
-     },
-     "value": 191000
-    },
-    {
-     "name": {
-      "de": "Lichtgeschwindigkeit im Vakuum",
-      "en": "Speed of light in vacuum"
-     },
-     "value": 299792458
-    },
-    {
-     "name": {
-      "de": "Fluchtgeschwindigkeit der Erde",
-      "en": "Earth's escape velocity"
-     },
-     "value": 11186
-    },
-    {
-     "name": {
-      "de": "Internationale Raumstation ISS",
-      "en": "International Space Station"
-     },
-     "value": 7660
-    },
-    {
-     "name": {
-      "de": "Erde auf ihrer Bahn um die Sonne",
-      "en": "Earth on its orbit around the Sun"
-     },
-     "value": 29780
-    },
-    {
-     "name": {
-      "de": "Mensch beim Gehen",
-      "en": "Human walking"
-     },
-     "value": 1.4
-    },
-    {
-     "name": {
-      "de": "Verkehrsflugzeug (Reiseflug)",
-      "en": "Airliner (cruising)"
-     },
-     "value": 250
     },
     {
      "name": {
@@ -3126,10 +3052,73 @@
     },
     {
      "name": {
+      "de": "Schnellster Nervenimpuls",
+      "en": "Fastest nerve impulse"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Lichtgeschwindigkeit im Vakuum",
+      "en": "Speed of light in vacuum"
+     },
+     "value": 299792458
+    },
+    {
+     "name": {
+      "de": "Raumsonde Voyager 1",
+      "en": "Voyager 1 probe"
+     },
+     "value": 17000
+    },
+    {
+     "name": {
+      "de": "Schall in Luft (20 °C)",
+      "en": "Sound in air (20 °C)"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Mensch beim Gehen",
+      "en": "Human walking"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
       "de": "Gewehrkugel (typisch)",
       "en": "Rifle bullet (typical)"
      },
      "value": 900
+    },
+    {
+     "name": {
+      "de": "Gepard (Spitze)",
+      "en": "Cheetah (top speed)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Verkehrsflugzeug (Reiseflug)",
+      "en": "Airliner (cruising)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Weinbergschnecke",
+      "en": "Roman snail"
+     },
+     "value": 0.0014
+    },
+    {
+     "name": {
+      "de": "Fluchtgeschwindigkeit der Erde",
+      "en": "Earth's escape velocity"
+     },
+     "value": 11186
     }
    ],
    "source": {
@@ -3166,38 +3155,10 @@
    "items": [
     {
      "name": {
-      "de": "Usain Bolt (Spitze)",
-      "en": "Usain Bolt (top speed)"
+      "de": "Schnellster Nervenimpuls",
+      "en": "Fastest nerve impulse"
      },
-     "value": 12.4
-    },
-    {
-     "name": {
-      "de": "Erdoberfläche am Äquator durch Erdrotation",
-      "en": "Earth's surface at the equator due to rotation"
-     },
-     "value": 465
-    },
-    {
-     "name": {
-      "de": "Gewehrkugel (typisch)",
-      "en": "Rifle bullet (typical)"
-     },
-     "value": 900
-    },
-    {
-     "name": {
-      "de": "Erde auf ihrer Bahn um die Sonne",
-      "en": "Earth on its orbit around the Sun"
-     },
-     "value": 29780
-    },
-    {
-     "name": {
-      "de": "Schall in Luft (20 °C)",
-      "en": "Sound in air (20 °C)"
-     },
-     "value": 343
+     "value": 120
     },
     {
      "name": {
@@ -3208,10 +3169,24 @@
     },
     {
      "name": {
+      "de": "Erdoberfläche am Äquator durch Erdrotation",
+      "en": "Earth's surface at the equator due to rotation"
+     },
+     "value": 465
+    },
+    {
+     "name": {
       "de": "Raumsonde Voyager 1",
       "en": "Voyager 1 probe"
      },
      "value": 17000
+    },
+    {
+     "name": {
+      "de": "Erde auf ihrer Bahn um die Sonne",
+      "en": "Earth on its orbit around the Sun"
+     },
+     "value": 29780
     },
     {
      "name": {
@@ -3229,24 +3204,17 @@
     },
     {
      "name": {
-      "de": "Weinbergschnecke",
-      "en": "Roman snail"
+      "de": "Internationale Raumstation ISS",
+      "en": "International Space Station"
      },
-     "value": 0.0014
+     "value": 7660
     },
     {
      "name": {
-      "de": "Fluchtgeschwindigkeit der Erde",
-      "en": "Earth's escape velocity"
+      "de": "Gewehrkugel (typisch)",
+      "en": "Rifle bullet (typical)"
      },
-     "value": 11186
-    },
-    {
-     "name": {
-      "de": "Schnellster Nervenimpuls",
-      "en": "Fastest nerve impulse"
-     },
-     "value": 120
+     "value": 900
     }
    ],
    "source": {
@@ -3283,6 +3251,13 @@
    "items": [
     {
      "name": {
+      "de": "Erdoberfläche am Äquator durch Erdrotation",
+      "en": "Earth's surface at the equator due to rotation"
+     },
+     "value": 465
+    },
+    {
+     "name": {
       "de": "Erde auf ihrer Bahn um die Sonne",
       "en": "Earth on its orbit around the Sun"
      },
@@ -3290,10 +3265,10 @@
     },
     {
      "name": {
-      "de": "Schnellster Nervenimpuls",
-      "en": "Fastest nerve impulse"
+      "de": "Internationale Raumstation ISS",
+      "en": "International Space Station"
      },
-     "value": 120
+     "value": 7660
     },
     {
      "name": {
@@ -3304,17 +3279,17 @@
     },
     {
      "name": {
-      "de": "Parker Solar Probe (Rekord)",
-      "en": "Parker Solar Probe (record)"
+      "de": "Schnellster Nervenimpuls",
+      "en": "Fastest nerve impulse"
      },
-     "value": 191000
+     "value": 120
     },
     {
      "name": {
-      "de": "Usain Bolt (Spitze)",
-      "en": "Usain Bolt (top speed)"
+      "de": "Mensch beim Gehen",
+      "en": "Human walking"
      },
-     "value": 12.4
+     "value": 1.4
     },
     {
      "name": {
@@ -3332,38 +3307,10 @@
     },
     {
      "name": {
-      "de": "Raumsonde Voyager 1",
-      "en": "Voyager 1 probe"
+      "de": "Parker Solar Probe (Rekord)",
+      "en": "Parker Solar Probe (record)"
      },
-     "value": 17000
-    },
-    {
-     "name": {
-      "de": "Internationale Raumstation ISS",
-      "en": "International Space Station"
-     },
-     "value": 7660
-    },
-    {
-     "name": {
-      "de": "Erdoberfläche am Äquator durch Erdrotation",
-      "en": "Earth's surface at the equator due to rotation"
-     },
-     "value": 465
-    },
-    {
-     "name": {
-      "de": "Gepard (Spitze)",
-      "en": "Cheetah (top speed)"
-     },
-     "value": 30
-    },
-    {
-     "name": {
-      "de": "Weinbergschnecke",
-      "en": "Roman snail"
-     },
-     "value": 0.0014
+     "value": 191000
     }
    ],
    "source": {
@@ -3400,73 +3347,10 @@
    "items": [
     {
      "name": {
-      "de": "GPS-Satelliten",
-      "en": "GPS satellites"
-     },
-     "value": 20200
-    },
-    {
-     "name": {
-      "de": "Internationale Raumstation ISS",
-      "en": "International Space Station"
-     },
-     "value": 410
-    },
-    {
-     "name": {
-      "de": "Passagierflugzeug (Reiseflughöhe)",
-      "en": "Airliner (cruising altitude)"
-     },
-     "value": 11
-    },
-    {
-     "name": {
       "de": "James-Webb-Teleskop (Lagrange-Punkt L2)",
       "en": "James Webb Telescope (Lagrange point L2)"
      },
      "value": 1500000
-    },
-    {
-     "name": {
-      "de": "Mond",
-      "en": "Moon"
-     },
-     "value": 384400
-    },
-    {
-     "name": {
-      "de": "Kármán-Linie (Grenze zum Weltraum)",
-      "en": "Kármán line (edge of space)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Wetterballon (Platzen)",
-      "en": "Weather balloon (bursts)"
-     },
-     "value": 35
-    },
-    {
-     "name": {
-      "de": "Polarlicht (unterer Rand, ca.)",
-      "en": "Aurora (lower edge, approx.)"
-     },
-     "value": 90
-    },
-    {
-     "name": {
-      "de": "Geostationäre Satelliten",
-      "en": "Geostationary satellites"
-     },
-     "value": 35786
-    },
-    {
-     "name": {
-      "de": "Höchste Wolken (Cirrus, ca.)",
-      "en": "Highest clouds (cirrus, approx.)"
-     },
-     "value": 13.5
     },
     {
      "name": {
@@ -3474,212 +3358,6 @@
       "en": "Mount Everest (summit)"
      },
      "value": 8.8
-    },
-    {
-     "name": {
-      "de": "Rekordsprung Felix Baumgartner (Absprung)",
-      "en": "Felix Baumgartner's record jump (exit)"
-     },
-     "value": 39
-    }
-   ],
-   "source": {
-    "title": "NASA Science / ESA – Missions- und Bahndaten",
-    "publisher": "NASA / ESA",
-    "year": 2024,
-    "url": "https://science.nasa.gov/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "sci-alt-031",
-   "category": "SCIENCE",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie hoch über der Erdoberfläche befindet es sich?",
-    "en": "How high above the Earth's surface is it?"
-   },
-   "from": {
-    "de": "niedrig",
-    "en": "low"
-   },
-   "to": {
-    "de": "hoch",
-    "en": "high"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km",
-    "en": "km"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Rekordsprung Felix Baumgartner (Absprung)",
-      "en": "Felix Baumgartner's record jump (exit)"
-     },
-     "value": 39
-    },
-    {
-     "name": {
-      "de": "Wetterballon (Platzen)",
-      "en": "Weather balloon (bursts)"
-     },
-     "value": 35
-    },
-    {
-     "name": {
-      "de": "Passagierflugzeug (Reiseflughöhe)",
-      "en": "Airliner (cruising altitude)"
-     },
-     "value": 11
-    },
-    {
-     "name": {
-      "de": "Höchste Wolken (Cirrus, ca.)",
-      "en": "Highest clouds (cirrus, approx.)"
-     },
-     "value": 13.5
-    },
-    {
-     "name": {
-      "de": "Internationale Raumstation ISS",
-      "en": "International Space Station"
-     },
-     "value": 410
-    },
-    {
-     "name": {
-      "de": "Kármán-Linie (Grenze zum Weltraum)",
-      "en": "Kármán line (edge of space)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Polarlicht (unterer Rand, ca.)",
-      "en": "Aurora (lower edge, approx.)"
-     },
-     "value": 90
-    },
-    {
-     "name": {
-      "de": "James-Webb-Teleskop (Lagrange-Punkt L2)",
-      "en": "James Webb Telescope (Lagrange point L2)"
-     },
-     "value": 1500000
-    },
-    {
-     "name": {
-      "de": "Mond",
-      "en": "Moon"
-     },
-     "value": 384400
-    },
-    {
-     "name": {
-      "de": "Mount Everest (Gipfel)",
-      "en": "Mount Everest (summit)"
-     },
-     "value": 8.8
-    },
-    {
-     "name": {
-      "de": "Geostationäre Satelliten",
-      "en": "Geostationary satellites"
-     },
-     "value": 35786
-    },
-    {
-     "name": {
-      "de": "Hubble-Weltraumteleskop",
-      "en": "Hubble Space Telescope"
-     },
-     "value": 540
-    }
-   ],
-   "source": {
-    "title": "NASA Science / ESA – Missions- und Bahndaten",
-    "publisher": "NASA / ESA",
-    "year": 2024,
-    "url": "https://science.nasa.gov/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "sci-alt-032",
-   "category": "SCIENCE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie hoch über der Erdoberfläche befindet es sich?",
-    "en": "How high above the Earth's surface is it?"
-   },
-   "from": {
-    "de": "niedrig",
-    "en": "low"
-   },
-   "to": {
-    "de": "hoch",
-    "en": "high"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km",
-    "en": "km"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Kármán-Linie (Grenze zum Weltraum)",
-      "en": "Kármán line (edge of space)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Passagierflugzeug (Reiseflughöhe)",
-      "en": "Airliner (cruising altitude)"
-     },
-     "value": 11
-    },
-    {
-     "name": {
-      "de": "Mond",
-      "en": "Moon"
-     },
-     "value": 384400
-    },
-    {
-     "name": {
-      "de": "Rekordsprung Felix Baumgartner (Absprung)",
-      "en": "Felix Baumgartner's record jump (exit)"
-     },
-     "value": 39
-    },
-    {
-     "name": {
-      "de": "James-Webb-Teleskop (Lagrange-Punkt L2)",
-      "en": "James Webb Telescope (Lagrange point L2)"
-     },
-     "value": 1500000
-    },
-    {
-     "name": {
-      "de": "Wetterballon (Platzen)",
-      "en": "Weather balloon (bursts)"
-     },
-     "value": 35
-    },
-    {
-     "name": {
-      "de": "Polarlicht (unterer Rand, ca.)",
-      "en": "Aurora (lower edge, approx.)"
-     },
-     "value": 90
     },
     {
      "name": {
@@ -3697,6 +3375,13 @@
     },
     {
      "name": {
+      "de": "Rekordsprung Felix Baumgartner (Absprung)",
+      "en": "Felix Baumgartner's record jump (exit)"
+     },
+     "value": 39
+    },
+    {
+     "name": {
       "de": "Internationale Raumstation ISS",
       "en": "International Space Station"
      },
@@ -3711,10 +3396,38 @@
     },
     {
      "name": {
-      "de": "Hubble-Weltraumteleskop",
-      "en": "Hubble Space Telescope"
+      "de": "Passagierflugzeug (Reiseflughöhe)",
+      "en": "Airliner (cruising altitude)"
      },
-     "value": 540
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 384400
+    },
+    {
+     "name": {
+      "de": "Polarlicht (unterer Rand, ca.)",
+      "en": "Aurora (lower edge, approx.)"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Wetterballon (Platzen)",
+      "en": "Weather balloon (bursts)"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Kármán-Linie (Grenze zum Weltraum)",
+      "en": "Kármán line (edge of space)"
+     },
+     "value": 100
     }
    ],
    "source": {
@@ -3751,10 +3464,10 @@
    "items": [
     {
      "name": {
-      "de": "1 Mikrometer",
-      "en": "1 micrometre"
+      "de": "1 Lichtsekunde",
+      "en": "1 light-second"
      },
-     "value": 1e-06
+     "value": 299792458
     },
     {
      "name": {
@@ -3765,38 +3478,10 @@
     },
     {
      "name": {
-      "de": "1 Ångström",
-      "en": "1 ångström"
+      "de": "1 Yard",
+      "en": "1 yard"
      },
-     "value": 1e-10
-    },
-    {
-     "name": {
-      "de": "1 Fuß",
-      "en": "1 foot"
-     },
-     "value": 0.3048
-    },
-    {
-     "name": {
-      "de": "1 Kilometer",
-      "en": "1 kilometre"
-     },
-     "value": 1000
-    },
-    {
-     "name": {
-      "de": "1 Faden (Seefahrt)",
-      "en": "1 fathom"
-     },
-     "value": 1.8288
-    },
-    {
-     "name": {
-      "de": "1 Parsec",
-      "en": "1 parsec"
-     },
-     "value": 3.0857e+16
+     "value": 0.9144
     },
     {
      "name": {
@@ -3807,17 +3492,10 @@
     },
     {
      "name": {
-      "de": "1 Lichtsekunde",
-      "en": "1 light-second"
+      "de": "1 Faden (Seefahrt)",
+      "en": "1 fathom"
      },
-     "value": 299792458
-    },
-    {
-     "name": {
-      "de": "1 Yard",
-      "en": "1 yard"
-     },
-     "value": 0.9144
+     "value": 1.8288
     },
     {
      "name": {
@@ -3828,10 +3506,45 @@
     },
     {
      "name": {
-      "de": "1 Marathon",
-      "en": "1 marathon"
+      "de": "1 Zentimeter",
+      "en": "1 centimetre"
      },
-     "value": 42195
+     "value": 0.01
+    },
+    {
+     "name": {
+      "de": "1 Seemeile",
+      "en": "1 nautical mile"
+     },
+     "value": 1852
+    },
+    {
+     "name": {
+      "de": "1 Mikrometer",
+      "en": "1 micrometre"
+     },
+     "value": 1e-06
+    },
+    {
+     "name": {
+      "de": "1 Parsec",
+      "en": "1 parsec"
+     },
+     "value": 3.0857e+16
+    },
+    {
+     "name": {
+      "de": "1 Lichtjahr",
+      "en": "1 light-year"
+     },
+     "value": 9460700000000000.0
+    },
+    {
+     "name": {
+      "de": "1 Ångström",
+      "en": "1 ångström"
+     },
+     "value": 1e-10
     }
    ],
    "source": {
@@ -3868,17 +3581,24 @@
    "items": [
     {
      "name": {
-      "de": "1 Parsec",
-      "en": "1 parsec"
+      "de": "1 Seemeile",
+      "en": "1 nautical mile"
      },
-     "value": 3.0857e+16
+     "value": 1852
     },
     {
      "name": {
-      "de": "1 Zentimeter",
-      "en": "1 centimetre"
+      "de": "1 Fuß",
+      "en": "1 foot"
      },
-     "value": 0.01
+     "value": 0.3048
+    },
+    {
+     "name": {
+      "de": "1 Marathon",
+      "en": "1 marathon"
+     },
+     "value": 42195
     },
     {
      "name": {
@@ -3896,10 +3616,17 @@
     },
     {
      "name": {
-      "de": "1 Astronomische Einheit",
-      "en": "1 astronomical unit"
+      "de": "1 Faden (Seefahrt)",
+      "en": "1 fathom"
      },
-     "value": 149597870700
+     "value": 1.8288
+    },
+    {
+     "name": {
+      "de": "1 Kilometer",
+      "en": "1 kilometre"
+     },
+     "value": 1000
     },
     {
      "name": {
@@ -3914,41 +3641,6 @@
       "en": "1 mile"
      },
      "value": 1609.344
-    },
-    {
-     "name": {
-      "de": "1 Fuß",
-      "en": "1 foot"
-     },
-     "value": 0.3048
-    },
-    {
-     "name": {
-      "de": "1 Kilometer",
-      "en": "1 kilometre"
-     },
-     "value": 1000
-    },
-    {
-     "name": {
-      "de": "1 Ångström",
-      "en": "1 ångström"
-     },
-     "value": 1e-10
-    },
-    {
-     "name": {
-      "de": "1 Lichtjahr",
-      "en": "1 light-year"
-     },
-     "value": 9460700000000000.0
-    },
-    {
-     "name": {
-      "de": "1 Zoll",
-      "en": "1 inch"
-     },
-     "value": 0.0254
     }
    ],
    "source": {
@@ -3985,10 +3677,10 @@
    "items": [
     {
      "name": {
-      "de": "1 Gramm",
-      "en": "1 gram"
+      "de": "1 Zentner (dt.)",
+      "en": "1 German Zentner"
      },
-     "value": 0.001
+     "value": 50
     },
     {
      "name": {
@@ -3999,17 +3691,17 @@
     },
     {
      "name": {
-      "de": "1 Feinunze (Troy)",
-      "en": "1 troy ounce"
+      "de": "1 Doppelzentner",
+      "en": "1 quintal"
      },
-     "value": 0.0311
+     "value": 100
     },
     {
      "name": {
-      "de": "1 Stone",
-      "en": "1 stone"
+      "de": "1 Pfund (engl.)",
+      "en": "1 pound"
      },
-     "value": 6.35
+     "value": 0.4536
     },
     {
      "name": {
@@ -4020,6 +3712,20 @@
     },
     {
      "name": {
+      "de": "1 Stone",
+      "en": "1 stone"
+     },
+     "value": 6.35
+    },
+    {
+     "name": {
+      "de": "1 Feinunze (Troy)",
+      "en": "1 troy ounce"
+     },
+     "value": 0.0311
+    },
+    {
+     "name": {
       "de": "1 Short Ton (USA)",
       "en": "1 short ton (US)"
      },
@@ -4027,24 +3733,10 @@
     },
     {
      "name": {
-      "de": "1 Doppelzentner",
-      "en": "1 quintal"
+      "de": "1 Gramm",
+      "en": "1 gram"
      },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "1 Zentner (dt.)",
-      "en": "1 German Zentner"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "1 Karat",
-      "en": "1 carat"
-     },
-     "value": 0.0002
+     "value": 0.001
     },
     {
      "name": {
@@ -4055,10 +3747,10 @@
     },
     {
      "name": {
-      "de": "1 Pfund (engl.)",
-      "en": "1 pound"
+      "de": "1 Karat",
+      "en": "1 carat"
      },
-     "value": 0.4536
+     "value": 0.0002
     }
    ],
    "source": {
@@ -4095,24 +3787,10 @@
    "items": [
     {
      "name": {
-      "de": "Cobalt-60",
-      "en": "Cobalt-60"
+      "de": "Kalium-40",
+      "en": "Potassium-40"
      },
-     "value": 5.27
-    },
-    {
-     "name": {
-      "de": "Polonium-210",
-      "en": "Polonium-210"
-     },
-     "value": 0.379
-    },
-    {
-     "name": {
-      "de": "Kohlenstoff-14",
-      "en": "Carbon-14"
-     },
-     "value": 5730
+     "value": 1250000000.0
     },
     {
      "name": {
@@ -4123,31 +3801,10 @@
     },
     {
      "name": {
-      "de": "Radon-222",
-      "en": "Radon-222"
-     },
-     "value": 0.0105
-    },
-    {
-     "name": {
       "de": "Plutonium-239",
       "en": "Plutonium-239"
      },
      "value": 24110
-    },
-    {
-     "name": {
-      "de": "Kalium-40",
-      "en": "Potassium-40"
-     },
-     "value": 1250000000.0
-    },
-    {
-     "name": {
-      "de": "Caesium-137",
-      "en": "Caesium-137"
-     },
-     "value": 30.1
     },
     {
      "name": {
@@ -4158,10 +3815,17 @@
     },
     {
      "name": {
-      "de": "Uran-235",
-      "en": "Uranium-235"
+      "de": "Iod-131",
+      "en": "Iodine-131"
      },
-     "value": 704000000.0
+     "value": 0.022
+    },
+    {
+     "name": {
+      "de": "Cobalt-60",
+      "en": "Cobalt-60"
+     },
+     "value": 5.27
     },
     {
      "name": {
@@ -4172,10 +3836,38 @@
     },
     {
      "name": {
-      "de": "Iod-131",
-      "en": "Iodine-131"
+      "de": "Kohlenstoff-14",
+      "en": "Carbon-14"
      },
-     "value": 0.022
+     "value": 5730
+    },
+    {
+     "name": {
+      "de": "Polonium-210",
+      "en": "Polonium-210"
+     },
+     "value": 0.379
+    },
+    {
+     "name": {
+      "de": "Caesium-137",
+      "en": "Caesium-137"
+     },
+     "value": 30.1
+    },
+    {
+     "name": {
+      "de": "Uran-235",
+      "en": "Uranium-235"
+     },
+     "value": 704000000.0
+    },
+    {
+     "name": {
+      "de": "Radium-226",
+      "en": "Radium-226"
+     },
+     "value": 1600
     }
    ],
    "source": {
@@ -4212,66 +3904,10 @@
    "items": [
     {
      "name": {
-      "de": "Natternzunge (Farn)",
-      "en": "Adder's-tongue fern"
+      "de": "Rind",
+      "en": "Cattle"
      },
-     "value": 1260
-    },
-    {
-     "name": {
-      "de": "Kartoffel",
-      "en": "Potato"
-     },
-     "value": 48
-    },
-    {
-     "name": {
-      "de": "Reis",
-      "en": "Rice"
-     },
-     "value": 24
-    },
-    {
-     "name": {
-      "de": "Ameise (Myrmecia pilosula, Männchen)",
-      "en": "Ant (Myrmecia pilosula, male)"
-     },
-     "value": 1
-    },
-    {
-     "name": {
-      "de": "Pferd",
-      "en": "Horse"
-     },
-     "value": 64
-    },
-    {
-     "name": {
-      "de": "Hund",
-      "en": "Dog"
-     },
-     "value": 78
-    },
-    {
-     "name": {
-      "de": "Erbse",
-      "en": "Pea"
-     },
-     "value": 14
-    },
-    {
-     "name": {
-      "de": "Weizen (Brotweizen)",
-      "en": "Bread wheat"
-     },
-     "value": 42
-    },
-    {
-     "name": {
-      "de": "Katze",
-      "en": "Cat"
-     },
-     "value": 38
+     "value": 60
     },
     {
      "name": {
@@ -4282,10 +3918,66 @@
     },
     {
      "name": {
+      "de": "Erbse",
+      "en": "Pea"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Mensch",
+      "en": "Human"
+     },
+     "value": 46
+    },
+    {
+     "name": {
       "de": "Goldfisch (ca.)",
       "en": "Goldfish (approx.)"
      },
      "value": 100
+    },
+    {
+     "name": {
+      "de": "Weizen (Brotweizen)",
+      "en": "Bread wheat"
+     },
+     "value": 42
+    },
+    {
+     "name": {
+      "de": "Natternzunge (Farn)",
+      "en": "Adder's-tongue fern"
+     },
+     "value": 1260
+    },
+    {
+     "name": {
+      "de": "Ameise (Myrmecia pilosula, Männchen)",
+      "en": "Ant (Myrmecia pilosula, male)"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Hund",
+      "en": "Dog"
+     },
+     "value": 78
+    },
+    {
+     "name": {
+      "de": "Reis",
+      "en": "Rice"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Katze",
+      "en": "Cat"
+     },
+     "value": 38
     }
    ],
    "source": {
@@ -4329,10 +4021,10 @@
     },
     {
      "name": {
-      "de": "Zitronensaft",
-      "en": "Lemon juice"
+      "de": "Saurer Regen (typisch)",
+      "en": "Acid rain (typical)"
      },
-     "value": 2.2
+     "value": 4.3
     },
     {
      "name": {
@@ -4343,24 +4035,17 @@
     },
     {
      "name": {
+      "de": "Menschliches Blut",
+      "en": "Human blood"
+     },
+     "value": 7.4
+    },
+    {
+     "name": {
       "de": "Salmiakgeist (Ammoniaklösung)",
       "en": "Household ammonia"
      },
      "value": 11.5
-    },
-    {
-     "name": {
-      "de": "Milch",
-      "en": "Milk"
-     },
-     "value": 6.6
-    },
-    {
-     "name": {
-      "de": "Kaffee",
-      "en": "Coffee"
-     },
-     "value": 5.0
     },
     {
      "name": {
@@ -4371,20 +4056,6 @@
     },
     {
      "name": {
-      "de": "Meerwasser",
-      "en": "Seawater"
-     },
-     "value": 8.1
-    },
-    {
-     "name": {
-      "de": "Saurer Regen (typisch)",
-      "en": "Acid rain (typical)"
-     },
-     "value": 4.3
-    },
-    {
-     "name": {
       "de": "Haushaltsbleiche",
       "en": "Household bleach"
      },
@@ -4392,10 +4063,24 @@
     },
     {
      "name": {
-      "de": "Menschliches Blut",
-      "en": "Human blood"
+      "de": "Milch",
+      "en": "Milk"
      },
-     "value": 7.4
+     "value": 6.6
+    },
+    {
+     "name": {
+      "de": "Zitronensaft",
+      "en": "Lemon juice"
+     },
+     "value": 2.2
+    },
+    {
+     "name": {
+      "de": "Meerwasser",
+      "en": "Seawater"
+     },
+     "value": 8.1
     },
     {
      "name": {
@@ -4403,6 +4088,13 @@
       "en": "Soapy water"
      },
      "value": 10.0
+    },
+    {
+     "name": {
+      "de": "Kaffee",
+      "en": "Coffee"
+     },
+     "value": 5.0
     }
    ],
    "source": {
@@ -4439,10 +4131,17 @@
    "items": [
     {
      "name": {
-      "de": "Staubmilbe",
-      "en": "Dust mite"
+      "de": "Rotes Blutkörperchen",
+      "en": "Red blood cell"
      },
-     "value": 300
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Ribosom",
+      "en": "Ribosome"
+     },
+     "value": 0.025
     },
     {
      "name": {
@@ -4450,20 +4149,6 @@
       "en": "Human hair (thickness)"
      },
      "value": 70
-    },
-    {
-     "name": {
-      "de": "Stecknadelkopf",
-      "en": "Pinhead"
-     },
-     "value": 1500
-    },
-    {
-     "name": {
-      "de": "Darmbakterium E. coli (Länge)",
-      "en": "E. coli bacterium (length)"
-     },
-     "value": 2
     },
     {
      "name": {
@@ -4481,10 +4166,24 @@
     },
     {
      "name": {
-      "de": "Menschliche Eizelle",
-      "en": "Human egg cell"
+      "de": "Darmbakterium E. coli (Länge)",
+      "en": "E. coli bacterium (length)"
      },
-     "value": 120
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Grippevirus",
+      "en": "Influenza virus"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Rote Waldameise",
+      "en": "Red wood ant"
+     },
+     "value": 6000
     },
     {
      "name": {
@@ -4492,6 +4191,20 @@
       "en": "Hydrogen atom"
      },
      "value": 0.0001
+    },
+    {
+     "name": {
+      "de": "Staubmilbe",
+      "en": "Dust mite"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Stecknadelkopf",
+      "en": "Pinhead"
+     },
+     "value": 1500
     },
     {
      "name": {
@@ -4503,27 +4216,6 @@
       "de": "typisch 0,5–1 µm",
       "en": "typically 0.5–1 µm"
      }
-    },
-    {
-     "name": {
-      "de": "Rotes Blutkörperchen",
-      "en": "Red blood cell"
-     },
-     "value": 7.5
-    },
-    {
-     "name": {
-      "de": "Rote Waldameise",
-      "en": "Red wood ant"
-     },
-     "value": 6000
-    },
-    {
-     "name": {
-      "de": "Ribosom",
-      "en": "Ribosome"
-     },
-     "value": 0.025
     }
    ],
    "source": {
@@ -4560,17 +4252,17 @@
    "items": [
     {
      "name": {
-      "de": "Blei",
-      "en": "Lead"
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
      },
-     "value": 2160
+     "value": 1270
     },
     {
      "name": {
-      "de": "Kohlendioxid",
-      "en": "Carbon dioxide"
+      "de": "Wasser",
+      "en": "Water"
      },
-     "value": 259
+     "value": 1480
     },
     {
      "name": {
@@ -4585,31 +4277,10 @@
     },
     {
      "name": {
-      "de": "Helium",
-      "en": "Helium"
+      "de": "Kupfer",
+      "en": "Copper"
      },
-     "value": 1007
-    },
-    {
-     "name": {
-      "de": "Diamant",
-      "en": "Diamond"
-     },
-     "value": 12000
-    },
-    {
-     "name": {
-      "de": "Luft (20 °C)",
-      "en": "Air (20 °C)"
-     },
-     "value": 343
-    },
-    {
-     "name": {
-      "de": "Wasserstoff",
-      "en": "Hydrogen"
-     },
-     "value": 1270
+     "value": 4760
     },
     {
      "name": {
@@ -4620,6 +4291,20 @@
     },
     {
      "name": {
+      "de": "Blei",
+      "en": "Lead"
+     },
+     "value": 2160
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": 1007
+    },
+    {
+     "name": {
       "de": "Stahl",
       "en": "Steel"
      },
@@ -4627,17 +4312,24 @@
     },
     {
      "name": {
-      "de": "Kupfer",
-      "en": "Copper"
+      "de": "Luft (20 °C)",
+      "en": "Air (20 °C)"
      },
-     "value": 4760
+     "value": 343
     },
     {
      "name": {
-      "de": "Wasser",
-      "en": "Water"
+      "de": "Diamant",
+      "en": "Diamond"
      },
-     "value": 1480
+     "value": 12000
+    },
+    {
+     "name": {
+      "de": "Kohlendioxid",
+      "en": "Carbon dioxide"
+     },
+     "value": 259
     }
    ],
    "source": {
@@ -4674,17 +4366,10 @@
    "items": [
     {
      "name": {
-      "de": "Gehörknöchelchen pro Ohr",
-      "en": "Ossicles per ear"
+      "de": "Chromosomen",
+      "en": "Chromosomes"
      },
-     "value": 3
-    },
-    {
-     "name": {
-      "de": "Lungenflügel",
-      "en": "Lungs"
-     },
-     "value": 2
+     "value": 46
     },
     {
      "name": {
@@ -4695,45 +4380,10 @@
     },
     {
      "name": {
-      "de": "Rippen",
-      "en": "Ribs"
+      "de": "Lungenflügel",
+      "en": "Lungs"
      },
-     "value": 24
-    },
-    {
-     "name": {
-      "de": "Knochen einer Hand (mit Handwurzel)",
-      "en": "Bones in one hand (incl. wrist)"
-     },
-     "value": 27
-    },
-    {
-     "name": {
-      "de": "Zähne (mit Weisheitszähnen)",
-      "en": "Teeth (incl. wisdom teeth)"
-     },
-     "value": 32
-    },
-    {
-     "name": {
-      "de": "Knochen",
-      "en": "Bones"
-     },
-     "value": 206
-    },
-    {
-     "name": {
-      "de": "Fingerknochen einer Hand",
-      "en": "Finger bones in one hand"
-     },
-     "value": 14
-    },
-    {
-     "name": {
-      "de": "Chromosomen",
-      "en": "Chromosomes"
-     },
-     "value": 46
+     "value": 2
     },
     {
      "name": {
@@ -4744,10 +4394,52 @@
     },
     {
      "name": {
+      "de": "Gehörknöchelchen pro Ohr",
+      "en": "Ossicles per ear"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Knochen",
+      "en": "Bones"
+     },
+     "value": 206
+    },
+    {
+     "name": {
+      "de": "Knochen einer Hand (mit Handwurzel)",
+      "en": "Bones in one hand (incl. wrist)"
+     },
+     "value": 27
+    },
+    {
+     "name": {
       "de": "Milchzähne (als Kind)",
       "en": "Milk teeth (as a child)"
      },
      "value": 20
+    },
+    {
+     "name": {
+      "de": "Zähne (mit Weisheitszähnen)",
+      "en": "Teeth (incl. wisdom teeth)"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Rippen",
+      "en": "Ribs"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Fingerknochen einer Hand",
+      "en": "Finger bones in one hand"
+     },
+     "value": 14
     }
    ],
    "source": {
@@ -4755,6 +4447,4491 @@
     "publisher": "Elsevier",
     "year": 2020,
     "url": "https://www.elsevier.com/books/grays-anatomy/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-diam-001-x01",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 2376
+    },
+    {
+     "name": {
+      "de": "Titan (Saturn)",
+      "en": "Titan (Saturn)"
+     },
+     "value": 5150
+    },
+    {
+     "name": {
+      "de": "Titania (Uranus)",
+      "en": "Titania (Uranus)"
+     },
+     "value": 1578
+    },
+    {
+     "name": {
+      "de": "Erdmond",
+      "en": "Earth's Moon"
+     },
+     "value": 3475
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 120536
+    },
+    {
+     "name": {
+      "de": "Miranda (Uranus)",
+      "en": "Miranda (Uranus)"
+     },
+     "value": 472
+    },
+    {
+     "name": {
+      "de": "Phobos (Mars)",
+      "en": "Phobos (Mars)"
+     },
+     "value": 22.5
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 939
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 1392700
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 49528
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-diam-001-x02",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ganymed (Jupiter)",
+      "en": "Ganymede (Jupiter)"
+     },
+     "value": 5268
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 3475
+    },
+    {
+     "name": {
+      "de": "Kallisto (Jupiter)",
+      "en": "Callisto (Jupiter)"
+     },
+     "value": 4821
+    },
+    {
+     "name": {
+      "de": "Rhea (Saturn)",
+      "en": "Rhea (Saturn)"
+     },
+     "value": 1528
+    },
+    {
+     "name": {
+      "de": "Europa (Jupiter)",
+      "en": "Europa (Jupiter)"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Eris",
+      "en": "Eris"
+     },
+     "value": 2326
+    },
+    {
+     "name": {
+      "de": "Dione (Saturn)",
+      "en": "Dione (Saturn)"
+     },
+     "value": 1123
+    },
+    {
+     "name": {
+      "de": "Erde",
+      "en": "Earth"
+     },
+     "value": 12756
+    },
+    {
+     "name": {
+      "de": "Phobos (Mars)",
+      "en": "Phobos (Mars)"
+     },
+     "value": 22.5
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 1392700
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-diam-001-x03",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Titan (Saturn)",
+      "en": "Titan (Saturn)"
+     },
+     "value": 5150
+    },
+    {
+     "name": {
+      "de": "Iapetus (Saturn)",
+      "en": "Iapetus (Saturn)"
+     },
+     "value": 1470
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 12104
+    },
+    {
+     "name": {
+      "de": "Io (Jupiter)",
+      "en": "Io (Jupiter)"
+     },
+     "value": 3643
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 2376
+    },
+    {
+     "name": {
+      "de": "Deimos (Mars)",
+      "en": "Deimos (Mars)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 939
+    },
+    {
+     "name": {
+      "de": "Mimas (Saturn)",
+      "en": "Mimas (Saturn)"
+     },
+     "value": 396
+    },
+    {
+     "name": {
+      "de": "Dione (Saturn)",
+      "en": "Dione (Saturn)"
+     },
+     "value": 1123
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 51118
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-diam-001-x04",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 4879
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 142984
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 3475
+    },
+    {
+     "name": {
+      "de": "Enceladus (Saturn)",
+      "en": "Enceladus (Saturn)"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Rhea (Saturn)",
+      "en": "Rhea (Saturn)"
+     },
+     "value": 1528
+    },
+    {
+     "name": {
+      "de": "Europa (Jupiter)",
+      "en": "Europa (Jupiter)"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 2376
+    },
+    {
+     "name": {
+      "de": "Charon (Pluto)",
+      "en": "Charon (Pluto)"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Triton (Neptun)",
+      "en": "Triton (Neptune)"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 120536
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-diam-001-x05",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Himmelskörpers?",
+    "en": "How large is the diameter of the celestial body?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Miranda (Uranus)",
+      "en": "Miranda (Uranus)"
+     },
+     "value": 472
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 12104
+    },
+    {
+     "name": {
+      "de": "Iapetus (Saturn)",
+      "en": "Iapetus (Saturn)"
+     },
+     "value": 1470
+    },
+    {
+     "name": {
+      "de": "Kallisto (Jupiter)",
+      "en": "Callisto (Jupiter)"
+     },
+     "value": 4821
+    },
+    {
+     "name": {
+      "de": "Eris",
+      "en": "Eris"
+     },
+     "value": 2326
+    },
+    {
+     "name": {
+      "de": "Io (Jupiter)",
+      "en": "Io (Jupiter)"
+     },
+     "value": 3643
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 49528
+    },
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 6792
+    },
+    {
+     "name": {
+      "de": "Ganymed (Jupiter)",
+      "en": "Ganymede (Jupiter)"
+     },
+     "value": 5268
+    },
+    {
+     "name": {
+      "de": "Dione (Saturn)",
+      "en": "Dione (Saturn)"
+     },
+     "value": 1123
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-moon-004-x01",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Mondes?",
+    "en": "How large is the moon's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Io (Jupiter)",
+      "en": "Io (Jupiter)"
+     },
+     "value": 3643
+    },
+    {
+     "name": {
+      "de": "Titan (Saturn)",
+      "en": "Titan (Saturn)"
+     },
+     "value": 5150
+    },
+    {
+     "name": {
+      "de": "Iapetus (Saturn)",
+      "en": "Iapetus (Saturn)"
+     },
+     "value": 1470
+    },
+    {
+     "name": {
+      "de": "Enceladus (Saturn)",
+      "en": "Enceladus (Saturn)"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Charon (Pluto)",
+      "en": "Charon (Pluto)"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Deimos (Mars)",
+      "en": "Deimos (Mars)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Triton (Neptun)",
+      "en": "Triton (Neptune)"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Phobos (Mars)",
+      "en": "Phobos (Mars)"
+     },
+     "value": 22.5
+    },
+    {
+     "name": {
+      "de": "Europa (Jupiter)",
+      "en": "Europa (Jupiter)"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Mimas (Saturn)",
+      "en": "Mimas (Saturn)"
+     },
+     "value": 396
+    }
+   ],
+   "source": {
+    "title": "Planetary Satellite Physical Parameters",
+    "publisher": "NASA Jet Propulsion Laboratory (JPL Solar System Dynamics)",
+    "year": 2024,
+    "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-moon-004-x02",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Mondes?",
+    "en": "How large is the moon's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Charon (Pluto)",
+      "en": "Charon (Pluto)"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Iapetus (Saturn)",
+      "en": "Iapetus (Saturn)"
+     },
+     "value": 1470
+    },
+    {
+     "name": {
+      "de": "Enceladus (Saturn)",
+      "en": "Enceladus (Saturn)"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Erdmond",
+      "en": "Earth's Moon"
+     },
+     "value": 3475
+    },
+    {
+     "name": {
+      "de": "Europa (Jupiter)",
+      "en": "Europa (Jupiter)"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Deimos (Mars)",
+      "en": "Deimos (Mars)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Mimas (Saturn)",
+      "en": "Mimas (Saturn)"
+     },
+     "value": 396
+    },
+    {
+     "name": {
+      "de": "Ganymed (Jupiter)",
+      "en": "Ganymede (Jupiter)"
+     },
+     "value": 5268
+    },
+    {
+     "name": {
+      "de": "Kallisto (Jupiter)",
+      "en": "Callisto (Jupiter)"
+     },
+     "value": 4821
+    }
+   ],
+   "source": {
+    "title": "Planetary Satellite Physical Parameters",
+    "publisher": "NASA Jet Propulsion Laboratory (JPL Solar System Dynamics)",
+    "year": 2024,
+    "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-moon-004-x03",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Mondes?",
+    "en": "How large is the moon's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Titania (Uranus)",
+      "en": "Titania (Uranus)"
+     },
+     "value": 1578
+    },
+    {
+     "name": {
+      "de": "Io (Jupiter)",
+      "en": "Io (Jupiter)"
+     },
+     "value": 3643
+    },
+    {
+     "name": {
+      "de": "Miranda (Uranus)",
+      "en": "Miranda (Uranus)"
+     },
+     "value": 472
+    },
+    {
+     "name": {
+      "de": "Dione (Saturn)",
+      "en": "Dione (Saturn)"
+     },
+     "value": 1123
+    },
+    {
+     "name": {
+      "de": "Titan (Saturn)",
+      "en": "Titan (Saturn)"
+     },
+     "value": 5150
+    },
+    {
+     "name": {
+      "de": "Phobos (Mars)",
+      "en": "Phobos (Mars)"
+     },
+     "value": 22.5
+    },
+    {
+     "name": {
+      "de": "Triton (Neptun)",
+      "en": "Triton (Neptune)"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Deimos (Mars)",
+      "en": "Deimos (Mars)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Europa (Jupiter)",
+      "en": "Europa (Jupiter)"
+     },
+     "value": 3122
+    }
+   ],
+   "source": {
+    "title": "Planetary Satellite Physical Parameters",
+    "publisher": "NASA Jet Propulsion Laboratory (JPL Solar System Dynamics)",
+    "year": 2024,
+    "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-moon-004-x04",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Mondes?",
+    "en": "How large is the moon's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Miranda (Uranus)",
+      "en": "Miranda (Uranus)"
+     },
+     "value": 472
+    },
+    {
+     "name": {
+      "de": "Titania (Uranus)",
+      "en": "Titania (Uranus)"
+     },
+     "value": 1578
+    },
+    {
+     "name": {
+      "de": "Ganymed (Jupiter)",
+      "en": "Ganymede (Jupiter)"
+     },
+     "value": 5268
+    },
+    {
+     "name": {
+      "de": "Triton (Neptun)",
+      "en": "Triton (Neptune)"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Deimos (Mars)",
+      "en": "Deimos (Mars)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Io (Jupiter)",
+      "en": "Io (Jupiter)"
+     },
+     "value": 3643
+    },
+    {
+     "name": {
+      "de": "Phobos (Mars)",
+      "en": "Phobos (Mars)"
+     },
+     "value": 22.5
+    },
+    {
+     "name": {
+      "de": "Charon (Pluto)",
+      "en": "Charon (Pluto)"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Kallisto (Jupiter)",
+      "en": "Callisto (Jupiter)"
+     },
+     "value": 4821
+    }
+   ],
+   "source": {
+    "title": "Planetary Satellite Physical Parameters",
+    "publisher": "NASA Jet Propulsion Laboratory (JPL Solar System Dynamics)",
+    "year": 2024,
+    "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-moon-004-x05",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist der Durchmesser des Mondes?",
+    "en": "How large is the moon's diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Triton (Neptun)",
+      "en": "Triton (Neptune)"
+     },
+     "value": 2707
+    },
+    {
+     "name": {
+      "de": "Europa (Jupiter)",
+      "en": "Europa (Jupiter)"
+     },
+     "value": 3122
+    },
+    {
+     "name": {
+      "de": "Miranda (Uranus)",
+      "en": "Miranda (Uranus)"
+     },
+     "value": 472
+    },
+    {
+     "name": {
+      "de": "Titania (Uranus)",
+      "en": "Titania (Uranus)"
+     },
+     "value": 1578
+    },
+    {
+     "name": {
+      "de": "Charon (Pluto)",
+      "en": "Charon (Pluto)"
+     },
+     "value": 1212
+    },
+    {
+     "name": {
+      "de": "Phobos (Mars)",
+      "en": "Phobos (Mars)"
+     },
+     "value": 22.5
+    },
+    {
+     "name": {
+      "de": "Titan (Saturn)",
+      "en": "Titan (Saturn)"
+     },
+     "value": 5150
+    },
+    {
+     "name": {
+      "de": "Mimas (Saturn)",
+      "en": "Mimas (Saturn)"
+     },
+     "value": 396
+    },
+    {
+     "name": {
+      "de": "Erdmond",
+      "en": "Earth's Moon"
+     },
+     "value": 3475
+    }
+   ],
+   "source": {
+    "title": "Planetary Satellite Physical Parameters",
+    "publisher": "NASA Jet Propulsion Laboratory (JPL Solar System Dynamics)",
+    "year": 2024,
+    "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-grav-007-x01",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie stark ist die Schwerkraft an der Oberfläche?",
+    "en": "How strong is surface gravity?"
+   },
+   "from": {
+    "de": "schwach",
+    "en": "weak"
+   },
+   "to": {
+    "de": "stark",
+    "en": "strong"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m/s²",
+    "en": "m/s²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 3.7
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 10.44
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 8.69
+    },
+    {
+     "name": {
+      "de": "Eris",
+      "en": "Eris"
+     },
+     "value": 0.82
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 274
+    },
+    {
+     "name": {
+      "de": "Mond",
+      "en": "Moon"
+     },
+     "value": 1.62
+    },
+    {
+     "name": {
+      "de": "Ceres",
+      "en": "Ceres"
+     },
+     "value": 0.28
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 24.79
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 0.62
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mp-009-x01",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Bei welcher Temperatur schmilzt das Element?",
+    "en": "At what temperature does the element melt?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zinn",
+      "en": "Tin"
+     },
+     "value": 231.9
+    },
+    {
+     "name": {
+      "de": "Argon",
+      "en": "Argon"
+     },
+     "value": -189.3
+    },
+    {
+     "name": {
+      "de": "Magnesium",
+      "en": "Magnesium"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Kalium",
+      "en": "Potassium"
+     },
+     "value": 63.5
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 1132
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 1668
+    },
+    {
+     "name": {
+      "de": "Silber",
+      "en": "Silver"
+     },
+     "value": 961.8
+    },
+    {
+     "name": {
+      "de": "Brom",
+      "en": "Bromine"
+     },
+     "value": -7.2
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": -259.1
+    },
+    {
+     "name": {
+      "de": "Sauerstoff",
+      "en": "Oxygen"
+     },
+     "value": -218.8
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mp-009-x02",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Bei welcher Temperatur schmilzt das Element?",
+    "en": "At what temperature does the element melt?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Radium",
+      "en": "Radium"
+     },
+     "value": 700
+    },
+    {
+     "name": {
+      "de": "Zink",
+      "en": "Zinc"
+     },
+     "value": 419.5
+    },
+    {
+     "name": {
+      "de": "Lithium",
+      "en": "Lithium"
+     },
+     "value": 180.5
+    },
+    {
+     "name": {
+      "de": "Nickel",
+      "en": "Nickel"
+     },
+     "value": 1455
+    },
+    {
+     "name": {
+      "de": "Germanium",
+      "en": "Germanium"
+     },
+     "value": 938
+    },
+    {
+     "name": {
+      "de": "Chrom",
+      "en": "Chromium"
+     },
+     "value": 1907
+    },
+    {
+     "name": {
+      "de": "Stickstoff",
+      "en": "Nitrogen"
+     },
+     "value": -210.0
+    },
+    {
+     "name": {
+      "de": "Gallium",
+      "en": "Gallium"
+     },
+     "value": 29.8
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 640
+    },
+    {
+     "name": {
+      "de": "Quecksilber",
+      "en": "Mercury"
+     },
+     "value": -38.8
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mp-009-x03",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Bei welcher Temperatur schmilzt das Element?",
+    "en": "At what temperature does the element melt?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eisen",
+      "en": "Iron"
+     },
+     "value": 1538
+    },
+    {
+     "name": {
+      "de": "Aluminium",
+      "en": "Aluminium"
+     },
+     "value": 660.3
+    },
+    {
+     "name": {
+      "de": "Gold",
+      "en": "Gold"
+     },
+     "value": 1064
+    },
+    {
+     "name": {
+      "de": "Platin",
+      "en": "Platinum"
+     },
+     "value": 1768
+    },
+    {
+     "name": {
+      "de": "Fluor",
+      "en": "Fluorine"
+     },
+     "value": -219.7
+    },
+    {
+     "name": {
+      "de": "Kalium",
+      "en": "Potassium"
+     },
+     "value": 63.5
+    },
+    {
+     "name": {
+      "de": "Germanium",
+      "en": "Germanium"
+     },
+     "value": 938
+    },
+    {
+     "name": {
+      "de": "Gallium",
+      "en": "Gallium"
+     },
+     "value": 29.8
+    },
+    {
+     "name": {
+      "de": "Argon",
+      "en": "Argon"
+     },
+     "value": -189.3
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": -259.1
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mp-009-x04",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Bei welcher Temperatur schmilzt das Element?",
+    "en": "At what temperature does the element melt?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 1085
+    },
+    {
+     "name": {
+      "de": "Stickstoff",
+      "en": "Nitrogen"
+     },
+     "value": -210.0
+    },
+    {
+     "name": {
+      "de": "Zink",
+      "en": "Zinc"
+     },
+     "value": 419.5
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 3033
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": -101.5
+    },
+    {
+     "name": {
+      "de": "Magnesium",
+      "en": "Magnesium"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Silicium",
+      "en": "Silicon"
+     },
+     "value": 1414
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 842
+    },
+    {
+     "name": {
+      "de": "Natrium",
+      "en": "Sodium"
+     },
+     "value": 97.8
+    },
+    {
+     "name": {
+      "de": "Platin",
+      "en": "Platinum"
+     },
+     "value": 1768
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-bp-013-x01",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Bei welcher Temperatur siedet das Element?",
+    "en": "At what temperature does the element boil?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gallium",
+      "en": "Gallium"
+     },
+     "value": 2400
+    },
+    {
+     "name": {
+      "de": "Fluor",
+      "en": "Fluorine"
+     },
+     "value": -188.1
+    },
+    {
+     "name": {
+      "de": "Chrom",
+      "en": "Chromium"
+     },
+     "value": 2671
+    },
+    {
+     "name": {
+      "de": "Magnesium",
+      "en": "Magnesium"
+     },
+     "value": 1090
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 5012
+    },
+    {
+     "name": {
+      "de": "Kalium",
+      "en": "Potassium"
+     },
+     "value": 759
+    },
+    {
+     "name": {
+      "de": "Zink",
+      "en": "Zinc"
+     },
+     "value": 907
+    },
+    {
+     "name": {
+      "de": "Wolfram",
+      "en": "Tungsten"
+     },
+     "value": 5555
+    },
+    {
+     "name": {
+      "de": "Neon",
+      "en": "Neon"
+     },
+     "value": -246.0
+    },
+    {
+     "name": {
+      "de": "Platin",
+      "en": "Platinum"
+     },
+     "value": 3825
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-bp-013-x02",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Bei welcher Temperatur siedet das Element?",
+    "en": "At what temperature does the element boil?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gold",
+      "en": "Gold"
+     },
+     "value": 2856
+    },
+    {
+     "name": {
+      "de": "Zinn",
+      "en": "Tin"
+     },
+     "value": 2602
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 4131
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 3228
+    },
+    {
+     "name": {
+      "de": "Blei",
+      "en": "Lead"
+     },
+     "value": 1749
+    },
+    {
+     "name": {
+      "de": "Stickstoff",
+      "en": "Nitrogen"
+     },
+     "value": -195.8
+    },
+    {
+     "name": {
+      "de": "Silber",
+      "en": "Silver"
+     },
+     "value": 2162
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": -34.0
+    },
+    {
+     "name": {
+      "de": "Phosphor (weiß)",
+      "en": "Phosphorus (white)"
+     },
+     "value": 280.5
+    },
+    {
+     "name": {
+      "de": "Jod",
+      "en": "Iodine"
+     },
+     "value": 184.3
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-bp-013-x03",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Bei welcher Temperatur siedet das Element?",
+    "en": "At what temperature does the element boil?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lithium",
+      "en": "Lithium"
+     },
+     "value": 1342
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": -252.9
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 1484
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 3287
+    },
+    {
+     "name": {
+      "de": "Fluor",
+      "en": "Fluorine"
+     },
+     "value": -188.1
+    },
+    {
+     "name": {
+      "de": "Aluminium",
+      "en": "Aluminium"
+     },
+     "value": 2470
+    },
+    {
+     "name": {
+      "de": "Nickel",
+      "en": "Nickel"
+     },
+     "value": 2913
+    },
+    {
+     "name": {
+      "de": "Natrium",
+      "en": "Sodium"
+     },
+     "value": 883
+    },
+    {
+     "name": {
+      "de": "Radium",
+      "en": "Radium"
+     },
+     "value": 1737
+    },
+    {
+     "name": {
+      "de": "Quecksilber",
+      "en": "Mercury"
+     },
+     "value": 356.7
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-bp-013-x04",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Bei welcher Temperatur siedet das Element?",
+    "en": "At what temperature does the element boil?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": -268.9
+    },
+    {
+     "name": {
+      "de": "Sauerstoff",
+      "en": "Oxygen"
+     },
+     "value": -183.0
+    },
+    {
+     "name": {
+      "de": "Chrom",
+      "en": "Chromium"
+     },
+     "value": 2671
+    },
+    {
+     "name": {
+      "de": "Silicium",
+      "en": "Silicon"
+     },
+     "value": 3265
+    },
+    {
+     "name": {
+      "de": "Gallium",
+      "en": "Gallium"
+     },
+     "value": 2400
+    },
+    {
+     "name": {
+      "de": "Quecksilber",
+      "en": "Mercury"
+     },
+     "value": 356.7
+    },
+    {
+     "name": {
+      "de": "Schwefel",
+      "en": "Sulfur"
+     },
+     "value": 444.6
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": -34.0
+    },
+    {
+     "name": {
+      "de": "Kalium",
+      "en": "Potassium"
+     },
+     "value": 759
+    },
+    {
+     "name": {
+      "de": "Magnesium",
+      "en": "Magnesium"
+     },
+     "value": 1090
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-bp-013-x05",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Bei welcher Temperatur siedet das Element?",
+    "en": "At what temperature does the element boil?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Germanium",
+      "en": "Germanium"
+     },
+     "value": 2833
+    },
+    {
+     "name": {
+      "de": "Argon",
+      "en": "Argon"
+     },
+     "value": -185.8
+    },
+    {
+     "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 2562
+    },
+    {
+     "name": {
+      "de": "Neon",
+      "en": "Neon"
+     },
+     "value": -246.0
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": -268.9
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 3228
+    },
+    {
+     "name": {
+      "de": "Silber",
+      "en": "Silver"
+     },
+     "value": 2162
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 1484
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 5012
+    },
+    {
+     "name": {
+      "de": "Platin",
+      "en": "Platinum"
+     },
+     "value": 3825
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mass-016-x01",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein Atom des Elements (Atommasse)?",
+    "en": "How heavy is one atom of the element (atomic mass)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "u",
+    "en": "u"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 40.08
+    },
+    {
+     "name": {
+      "de": "Magnesium",
+      "en": "Magnesium"
+     },
+     "value": 24.305
+    },
+    {
+     "name": {
+      "de": "Brom",
+      "en": "Bromine"
+     },
+     "value": 79.9
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": 35.45
+    },
+    {
+     "name": {
+      "de": "Platin",
+      "en": "Platinum"
+     },
+     "value": 195.08
+    },
+    {
+     "name": {
+      "de": "Nickel",
+      "en": "Nickel"
+     },
+     "value": 58.69
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 47.87
+    },
+    {
+     "name": {
+      "de": "Phosphor (weiß)",
+      "en": "Phosphorus (white)"
+     },
+     "value": 30.97
+    },
+    {
+     "name": {
+      "de": "Germanium",
+      "en": "Germanium"
+     },
+     "value": 72.63
+    },
+    {
+     "name": {
+      "de": "Silicium",
+      "en": "Silicon"
+     },
+     "value": 28.085
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mass-016-x02",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein Atom des Elements (Atommasse)?",
+    "en": "How heavy is one atom of the element (atomic mass)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "u",
+    "en": "u"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Blei",
+      "en": "Lead"
+     },
+     "value": 207.2
+    },
+    {
+     "name": {
+      "de": "Radium",
+      "en": "Radium"
+     },
+     "value": 226
+    },
+    {
+     "name": {
+      "de": "Chrom",
+      "en": "Chromium"
+     },
+     "value": 52.0
+    },
+    {
+     "name": {
+      "de": "Stickstoff",
+      "en": "Nitrogen"
+     },
+     "value": 14.007
+    },
+    {
+     "name": {
+      "de": "Zink",
+      "en": "Zinc"
+     },
+     "value": 65.38
+    },
+    {
+     "name": {
+      "de": "Wolfram",
+      "en": "Tungsten"
+     },
+     "value": 183.84
+    },
+    {
+     "name": {
+      "de": "Sauerstoff",
+      "en": "Oxygen"
+     },
+     "value": 15.999
+    },
+    {
+     "name": {
+      "de": "Jod",
+      "en": "Iodine"
+     },
+     "value": 126.9
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": 1.008
+    },
+    {
+     "name": {
+      "de": "Argon",
+      "en": "Argon"
+     },
+     "value": 39.95
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mass-016-x03",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein Atom des Elements (Atommasse)?",
+    "en": "How heavy is one atom of the element (atomic mass)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "u",
+    "en": "u"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fluor",
+      "en": "Fluorine"
+     },
+     "value": 19.0
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 244
+    },
+    {
+     "name": {
+      "de": "Quecksilber",
+      "en": "Mercury"
+     },
+     "value": 200.59
+    },
+    {
+     "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 63.55
+    },
+    {
+     "name": {
+      "de": "Aluminium",
+      "en": "Aluminium"
+     },
+     "value": 26.98
+    },
+    {
+     "name": {
+      "de": "Kalium",
+      "en": "Potassium"
+     },
+     "value": 39.1
+    },
+    {
+     "name": {
+      "de": "Gallium",
+      "en": "Gallium"
+     },
+     "value": 69.72
+    },
+    {
+     "name": {
+      "de": "Eisen",
+      "en": "Iron"
+     },
+     "value": 55.85
+    },
+    {
+     "name": {
+      "de": "Brom",
+      "en": "Bromine"
+     },
+     "value": 79.9
+    },
+    {
+     "name": {
+      "de": "Silber",
+      "en": "Silver"
+     },
+     "value": 107.87
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mass-016-x04",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein Atom des Elements (Atommasse)?",
+    "en": "How heavy is one atom of the element (atomic mass)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "u",
+    "en": "u"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 190.23
+    },
+    {
+     "name": {
+      "de": "Magnesium",
+      "en": "Magnesium"
+     },
+     "value": 24.305
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 40.08
+    },
+    {
+     "name": {
+      "de": "Silicium",
+      "en": "Silicon"
+     },
+     "value": 28.085
+    },
+    {
+     "name": {
+      "de": "Chrom",
+      "en": "Chromium"
+     },
+     "value": 52.0
+    },
+    {
+     "name": {
+      "de": "Phosphor (weiß)",
+      "en": "Phosphorus (white)"
+     },
+     "value": 30.97
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 244
+    },
+    {
+     "name": {
+      "de": "Zink",
+      "en": "Zinc"
+     },
+     "value": 65.38
+    },
+    {
+     "name": {
+      "de": "Lithium",
+      "en": "Lithium"
+     },
+     "value": 6.94
+    },
+    {
+     "name": {
+      "de": "Fluor",
+      "en": "Fluorine"
+     },
+     "value": 19.0
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mass-016-x05",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein Atom des Elements (Atommasse)?",
+    "en": "How heavy is one atom of the element (atomic mass)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "u",
+    "en": "u"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Platin",
+      "en": "Platinum"
+     },
+     "value": 195.08
+    },
+    {
+     "name": {
+      "de": "Sauerstoff",
+      "en": "Oxygen"
+     },
+     "value": 15.999
+    },
+    {
+     "name": {
+      "de": "Stickstoff",
+      "en": "Nitrogen"
+     },
+     "value": 14.007
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": 35.45
+    },
+    {
+     "name": {
+      "de": "Argon",
+      "en": "Argon"
+     },
+     "value": 39.95
+    },
+    {
+     "name": {
+      "de": "Germanium",
+      "en": "Germanium"
+     },
+     "value": 72.63
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 238.03
+    },
+    {
+     "name": {
+      "de": "Jod",
+      "en": "Iodine"
+     },
+     "value": 126.9
+    },
+    {
+     "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 63.55
+    },
+    {
+     "name": {
+      "de": "Aluminium",
+      "en": "Aluminium"
+     },
+     "value": 26.98
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mass-016-x06",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein Atom des Elements (Atommasse)?",
+    "en": "How heavy is one atom of the element (atomic mass)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "u",
+    "en": "u"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 190.23
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": 4.003
+    },
+    {
+     "name": {
+      "de": "Natrium",
+      "en": "Sodium"
+     },
+     "value": 22.99
+    },
+    {
+     "name": {
+      "de": "Radium",
+      "en": "Radium"
+     },
+     "value": 226
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": 1.008
+    },
+    {
+     "name": {
+      "de": "Neon",
+      "en": "Neon"
+     },
+     "value": 20.18
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 47.87
+    },
+    {
+     "name": {
+      "de": "Zinn",
+      "en": "Tin"
+     },
+     "value": 118.71
+    },
+    {
+     "name": {
+      "de": "Schwefel",
+      "en": "Sulfur"
+     },
+     "value": 32.06
+    },
+    {
+     "name": {
+      "de": "Nickel",
+      "en": "Nickel"
+     },
+     "value": 58.69
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-mass-016-x07",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein Atom des Elements (Atommasse)?",
+    "en": "How heavy is one atom of the element (atomic mass)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "u",
+    "en": "u"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wolfram",
+      "en": "Tungsten"
+     },
+     "value": 183.84
+    },
+    {
+     "name": {
+      "de": "Blei",
+      "en": "Lead"
+     },
+     "value": 207.2
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 244
+    },
+    {
+     "name": {
+      "de": "Jod",
+      "en": "Iodine"
+     },
+     "value": 126.9
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": 35.45
+    },
+    {
+     "name": {
+      "de": "Magnesium",
+      "en": "Magnesium"
+     },
+     "value": 24.305
+    },
+    {
+     "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 63.55
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 47.87
+    },
+    {
+     "name": {
+      "de": "Aluminium",
+      "en": "Aluminium"
+     },
+     "value": 26.98
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 40.08
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-disc-017-x01",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Element entdeckt bzw. erstmals dargestellt?",
+    "en": "When was the element discovered or first isolated?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fluor",
+      "en": "Fluorine"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Aluminium",
+      "en": "Aluminium"
+     },
+     "value": 1825
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": 1766
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": 1868
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 1789
+    },
+    {
+     "name": {
+      "de": "Nickel",
+      "en": "Nickel"
+     },
+     "value": 1751
+    },
+    {
+     "name": {
+      "de": "Phosphor (weiß)",
+      "en": "Phosphorus (white)"
+     },
+     "value": 1669
+    },
+    {
+     "name": {
+      "de": "Jod",
+      "en": "Iodine"
+     },
+     "value": 1811
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-disc-017-x02",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Element entdeckt bzw. erstmals dargestellt?",
+    "en": "When was the element discovered or first isolated?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wolfram",
+      "en": "Tungsten"
+     },
+     "value": 1783
+    },
+    {
+     "name": {
+      "de": "Sauerstoff",
+      "en": "Oxygen"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 1808
+    },
+    {
+     "name": {
+      "de": "Radium",
+      "en": "Radium"
+     },
+     "value": 1898
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": 1868
+    },
+    {
+     "name": {
+      "de": "Phosphor (weiß)",
+      "en": "Phosphorus (white)"
+     },
+     "value": 1669
+    },
+    {
+     "name": {
+      "de": "Argon",
+      "en": "Argon"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Fluor",
+      "en": "Fluorine"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Lithium",
+      "en": "Lithium"
+     },
+     "value": 1817
+    },
+    {
+     "name": {
+      "de": "Jod",
+      "en": "Iodine"
+     },
+     "value": 1811
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-disc-017-x03",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Element entdeckt bzw. erstmals dargestellt?",
+    "en": "When was the element discovered or first isolated?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Natrium",
+      "en": "Sodium"
+     },
+     "value": 1807
+    },
+    {
+     "name": {
+      "de": "Gallium",
+      "en": "Gallium"
+     },
+     "value": 1875
+    },
+    {
+     "name": {
+      "de": "Chrom",
+      "en": "Chromium"
+     },
+     "value": 1797
+    },
+    {
+     "name": {
+      "de": "Germanium",
+      "en": "Germanium"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Neon",
+      "en": "Neon"
+     },
+     "value": 1898
+    },
+    {
+     "name": {
+      "de": "Sauerstoff",
+      "en": "Oxygen"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Stickstoff",
+      "en": "Nitrogen"
+     },
+     "value": 1772
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 1803
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": 1766
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-disc-017-x04",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Element entdeckt bzw. erstmals dargestellt?",
+    "en": "When was the element discovered or first isolated?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Natrium",
+      "en": "Sodium"
+     },
+     "value": 1807
+    },
+    {
+     "name": {
+      "de": "Aluminium",
+      "en": "Aluminium"
+     },
+     "value": 1825
+    },
+    {
+     "name": {
+      "de": "Wolfram",
+      "en": "Tungsten"
+     },
+     "value": 1783
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 1789
+    },
+    {
+     "name": {
+      "de": "Radium",
+      "en": "Radium"
+     },
+     "value": 1898
+    },
+    {
+     "name": {
+      "de": "Nickel",
+      "en": "Nickel"
+     },
+     "value": 1751
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Chrom",
+      "en": "Chromium"
+     },
+     "value": 1797
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 1803
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-disc-017-x05",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Element entdeckt bzw. erstmals dargestellt?",
+    "en": "When was the element discovered or first isolated?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Brom",
+      "en": "Bromine"
+     },
+     "value": 1826
+    },
+    {
+     "name": {
+      "de": "Silicium",
+      "en": "Silicon"
+     },
+     "value": 1824
+    },
+    {
+     "name": {
+      "de": "Kalium",
+      "en": "Potassium"
+     },
+     "value": 1807
+    },
+    {
+     "name": {
+      "de": "Radium",
+      "en": "Radium"
+     },
+     "value": 1898
+    },
+    {
+     "name": {
+      "de": "Wolfram",
+      "en": "Tungsten"
+     },
+     "value": 1783
+    },
+    {
+     "name": {
+      "de": "Nickel",
+      "en": "Nickel"
+     },
+     "value": 1751
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Wasserstoff",
+      "en": "Hydrogen"
+     },
+     "value": 1766
+    },
+    {
+     "name": {
+      "de": "Phosphor (weiß)",
+      "en": "Phosphorus (white)"
+     },
+     "value": 1669
+    },
+    {
+     "name": {
+      "de": "Gallium",
+      "en": "Gallium"
+     },
+     "value": 1875
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-disc-017-x06",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Element entdeckt bzw. erstmals dargestellt?",
+    "en": "When was the element discovered or first isolated?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 1808
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": 1868
+    },
+    {
+     "name": {
+      "de": "Brom",
+      "en": "Bromine"
+     },
+     "value": 1826
+    },
+    {
+     "name": {
+      "de": "Jod",
+      "en": "Iodine"
+     },
+     "value": 1811
+    },
+    {
+     "name": {
+      "de": "Germanium",
+      "en": "Germanium"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Lithium",
+      "en": "Lithium"
+     },
+     "value": 1817
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 1789
+    },
+    {
+     "name": {
+      "de": "Neon",
+      "en": "Neon"
+     },
+     "value": 1898
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-disc-017-x07",
+   "category": "SCIENCE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Element entdeckt bzw. erstmals dargestellt?",
+    "en": "When was the element discovered or first isolated?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Silicium",
+      "en": "Silicon"
+     },
+     "value": 1824
+    },
+    {
+     "name": {
+      "de": "Fluor",
+      "en": "Fluorine"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Stickstoff",
+      "en": "Nitrogen"
+     },
+     "value": 1772
+    },
+    {
+     "name": {
+      "de": "Calcium",
+      "en": "Calcium"
+     },
+     "value": 1808
+    },
+    {
+     "name": {
+      "de": "Chlor",
+      "en": "Chlorine"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Argon",
+      "en": "Argon"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Plutonium",
+      "en": "Plutonium"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Wolfram",
+      "en": "Tungsten"
+     },
+     "value": 1783
+    },
+    {
+     "name": {
+      "de": "Uran",
+      "en": "Uranium"
+     },
+     "value": 1789
+    }
+   ],
+   "source": {
+    "title": "PubChem Periodic Table of Elements",
+    "publisher": "National Center for Biotechnology Information (NCBI/NIH)",
+    "year": 2024,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-dens-018-x01",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist die Dichte des Stoffes?",
+    "en": "How high is the density of the substance?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g/cm³",
+    "en": "g/cm³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 22.59
+    },
+    {
+     "name": {
+      "de": "Styropor",
+      "en": "Polystyrene foam"
+     },
+     "value": 0.02,
+     "valueNote": {
+      "de": "typischer Wert",
+      "en": "typical value"
+     }
+    },
+    {
+     "name": {
+      "de": "Silber",
+      "en": "Silver"
+     },
+     "value": 10.49
+    },
+    {
+     "name": {
+      "de": "Benzin",
+      "en": "Petrol"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Glas (Fensterglas)",
+      "en": "Window glass"
+     },
+     "value": 2.5
+    },
+    {
+     "name": {
+      "de": "Eis",
+      "en": "Ice"
+     },
+     "value": 0.917
+    },
+    {
+     "name": {
+      "de": "Menschlicher Knochen",
+      "en": "Human bone"
+     },
+     "value": 1.9,
+     "valueNote": {
+      "de": "Mittelwert",
+      "en": "average"
+     }
+    },
+    {
+     "name": {
+      "de": "Diamant",
+      "en": "Diamond"
+     },
+     "value": 3.51
+    },
+    {
+     "name": {
+      "de": "Quecksilber",
+      "en": "Mercury"
+     },
+     "value": 13.53
+    },
+    {
+     "name": {
+      "de": "Fichtenholz",
+      "en": "Spruce wood"
+     },
+     "value": 0.47,
+     "valueNote": {
+      "de": "lufttrocken",
+      "en": "air-dry"
+     }
+    }
+   ],
+   "source": {
+    "title": "CRC Handbook of Chemistry and Physics (Dichtewerte)",
+    "publisher": "CRC Press",
+    "year": 2023,
+    "url": "https://hbcp.chemnetbase.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-dens-018-x02",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist die Dichte des Stoffes?",
+    "en": "How high is the density of the substance?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g/cm³",
+    "en": "g/cm³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Diamant",
+      "en": "Diamond"
+     },
+     "value": 3.51
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 22.59
+    },
+    {
+     "name": {
+      "de": "Blei",
+      "en": "Lead"
+     },
+     "value": 11.34
+    },
+    {
+     "name": {
+      "de": "Granit",
+      "en": "Granite"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Wasser",
+      "en": "Water"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Eis",
+      "en": "Ice"
+     },
+     "value": 0.917
+    },
+    {
+     "name": {
+      "de": "Eisen",
+      "en": "Iron"
+     },
+     "value": 7.87
+    },
+    {
+     "name": {
+      "de": "Styropor",
+      "en": "Polystyrene foam"
+     },
+     "value": 0.02,
+     "valueNote": {
+      "de": "typischer Wert",
+      "en": "typical value"
+     }
+    },
+    {
+     "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 8.96
+    }
+   ],
+   "source": {
+    "title": "CRC Handbook of Chemistry and Physics (Dichtewerte)",
+    "publisher": "CRC Press",
+    "year": 2023,
+    "url": "https://hbcp.chemnetbase.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-dens-018-x03",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist die Dichte des Stoffes?",
+    "en": "How high is the density of the substance?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g/cm³",
+    "en": "g/cm³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Glas (Fensterglas)",
+      "en": "Window glass"
+     },
+     "value": 2.5
+    },
+    {
+     "name": {
+      "de": "Gold",
+      "en": "Gold"
+     },
+     "value": 19.32
+    },
+    {
+     "name": {
+      "de": "Helium",
+      "en": "Helium"
+     },
+     "value": 0.000179
+    },
+    {
+     "name": {
+      "de": "Benzin",
+      "en": "Petrol"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Blei",
+      "en": "Lead"
+     },
+     "value": 11.34
+    },
+    {
+     "name": {
+      "de": "Luft",
+      "en": "Air"
+     },
+     "value": 0.0012
+    },
+    {
+     "name": {
+      "de": "Kork",
+      "en": "Cork"
+     },
+     "value": 0.24
+    },
+    {
+     "name": {
+      "de": "Titan",
+      "en": "Titanium"
+     },
+     "value": 4.51
+    },
+    {
+     "name": {
+      "de": "Osmium",
+      "en": "Osmium"
+     },
+     "value": 22.59
+    },
+    {
+     "name": {
+      "de": "Fichtenholz",
+      "en": "Spruce wood"
+     },
+     "value": 0.47,
+     "valueNote": {
+      "de": "lufttrocken",
+      "en": "air-dry"
+     }
+    }
+   ],
+   "source": {
+    "title": "CRC Handbook of Chemistry and Physics (Dichtewerte)",
+    "publisher": "CRC Press",
+    "year": 2023,
+    "url": "https://hbcp.chemnetbase.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-dens-018-x04",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist die Dichte des Stoffes?",
+    "en": "How high is the density of the substance?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g/cm³",
+    "en": "g/cm³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Beton",
+      "en": "Concrete"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "Silber",
+      "en": "Silver"
+     },
+     "value": 10.49
+    },
+    {
+     "name": {
+      "de": "Benzin",
+      "en": "Petrol"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Menschlicher Knochen",
+      "en": "Human bone"
+     },
+     "value": 1.9,
+     "valueNote": {
+      "de": "Mittelwert",
+      "en": "average"
+     }
+    },
+    {
+     "name": {
+      "de": "Eisen",
+      "en": "Iron"
+     },
+     "value": 7.87
+    },
+    {
+     "name": {
+      "de": "Styropor",
+      "en": "Polystyrene foam"
+     },
+     "value": 0.02,
+     "valueNote": {
+      "de": "typischer Wert",
+      "en": "typical value"
+     }
+    },
+    {
+     "name": {
+      "de": "Luft",
+      "en": "Air"
+     },
+     "value": 0.0012
+    },
+    {
+     "name": {
+      "de": "Kupfer",
+      "en": "Copper"
+     },
+     "value": 8.96
+    },
+    {
+     "name": {
+      "de": "Wasser",
+      "en": "Water"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Gold",
+      "en": "Gold"
+     },
+     "value": 19.32
+    }
+   ],
+   "source": {
+    "title": "CRC Handbook of Chemistry and Physics (Dichtewerte)",
+    "publisher": "CRC Press",
+    "year": 2023,
+    "url": "https://hbcp.chemnetbase.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-discov-021-x01",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann gelang die Entdeckung bzw. Erkenntnis?",
+    "en": "When was the discovery made?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wegeners Kontinentaldrift",
+      "en": "Wegener's continental drift"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Entdeckung der Kernspaltung",
+      "en": "Discovery of nuclear fission"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Planeten Uranus",
+      "en": "Discovery of Uranus"
+     },
+     "value": 1781
+    },
+    {
+     "name": {
+      "de": "Darwins Evolutionstheorie veröffentlicht",
+      "en": "Darwin's theory of evolution published"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Hubble belegt die Ausdehnung des Universums",
+      "en": "Hubble shows the expansion of the universe"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Nachweis des Higgs-Teilchens",
+      "en": "Higgs boson detected"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Klonschaf Dolly geboren",
+      "en": "Dolly the cloned sheep born"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Mendelejews Periodensystem",
+      "en": "Mendeleev's periodic table"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Spezielle Relativitätstheorie",
+      "en": "Special relativity"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Entdeckung der Radioaktivität",
+      "en": "Discovery of radioactivity"
+     },
+     "value": 1896
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Entdeckungen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-discov-021-x02",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann gelang die Entdeckung bzw. Erkenntnis?",
+    "en": "When was the discovery made?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Penicillin entdeckt",
+      "en": "Penicillin discovered"
+     },
+     "value": 1928
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Zwergplaneten Pluto",
+      "en": "Discovery of Pluto"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Humangenom vollständig entschlüsselt",
+      "en": "Human genome completed"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Struktur der DNA-Doppelhelix",
+      "en": "Structure of the DNA double helix"
+     },
+     "value": 1953
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Sauerstoffs",
+      "en": "Discovery of oxygen"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Elektrons",
+      "en": "Discovery of the electron"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Entdeckung des Neutrons",
+      "en": "Discovery of the neutron"
+     },
+     "value": 1932
+    },
+    {
+     "name": {
+      "de": "Wegeners Kontinentaldrift",
+      "en": "Wegener's continental drift"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Harvey beschreibt den Blutkreislauf",
+      "en": "Harvey describes blood circulation"
+     },
+     "value": 1628
+    },
+    {
+     "name": {
+      "de": "Galilei entdeckt die vier großen Jupitermonde",
+      "en": "Galileo discovers Jupiter's four large moons"
+     },
+     "value": 1610
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Entdeckungen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "sci-speed-027-x01",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell ist es?",
+    "en": "How fast is it?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m/s",
+    "en": "m/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lichtgeschwindigkeit im Vakuum",
+      "en": "Speed of light in vacuum"
+     },
+     "value": 299792458
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitze)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Weinbergschnecke",
+      "en": "Roman snail"
+     },
+     "value": 0.0014
+    },
+    {
+     "name": {
+      "de": "Fluchtgeschwindigkeit der Erde",
+      "en": "Earth's escape velocity"
+     },
+     "value": 11186
+    },
+    {
+     "name": {
+      "de": "Parker Solar Probe (Rekord)",
+      "en": "Parker Solar Probe (record)"
+     },
+     "value": 191000
+    },
+    {
+     "name": {
+      "de": "Gepard (Spitze)",
+      "en": "Cheetah (top speed)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Erde auf ihrer Bahn um die Sonne",
+      "en": "Earth on its orbit around the Sun"
+     },
+     "value": 29780
+    },
+    {
+     "name": {
+      "de": "Internationale Raumstation ISS",
+      "en": "International Space Station"
+     },
+     "value": 7660
+    },
+    {
+     "name": {
+      "de": "Mensch beim Gehen",
+      "en": "Human walking"
+     },
+     "value": 1.4
+    }
+   ],
+   "source": {
+    "title": "NASA Science / ESA – Missions- und Bahndaten",
+    "publisher": "NASA / ESA",
+    "year": 2024,
+    "url": "https://science.nasa.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-speed-027-x02",
+   "category": "SCIENCE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell ist es?",
+    "en": "How fast is it?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m/s",
+    "en": "m/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gepard (Spitze)",
+      "en": "Cheetah (top speed)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Erde auf ihrer Bahn um die Sonne",
+      "en": "Earth on its orbit around the Sun"
+     },
+     "value": 29780
+    },
+    {
+     "name": {
+      "de": "Internationale Raumstation ISS",
+      "en": "International Space Station"
+     },
+     "value": 7660
+    },
+    {
+     "name": {
+      "de": "Raumsonde Voyager 1",
+      "en": "Voyager 1 probe"
+     },
+     "value": 17000
+    },
+    {
+     "name": {
+      "de": "Mensch beim Gehen",
+      "en": "Human walking"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitze)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Erdoberfläche am Äquator durch Erdrotation",
+      "en": "Earth's surface at the equator due to rotation"
+     },
+     "value": 465
+    },
+    {
+     "name": {
+      "de": "Parker Solar Probe (Rekord)",
+      "en": "Parker Solar Probe (record)"
+     },
+     "value": 191000
+    },
+    {
+     "name": {
+      "de": "Schall in Luft (20 °C)",
+      "en": "Sound in air (20 °C)"
+     },
+     "value": 343
+    }
+   ],
+   "source": {
+    "title": "NASA Science / ESA – Missions- und Bahndaten",
+    "publisher": "NASA / ESA",
+    "year": 2024,
+    "url": "https://science.nasa.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-len-033-x01",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist die Längeneinheit?",
+    "en": "How long is the unit of length?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Meter",
+    "en": "metres"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "1 Ångström",
+      "en": "1 ångström"
+     },
+     "value": 1e-10
+    },
+    {
+     "name": {
+      "de": "1 Zoll",
+      "en": "1 inch"
+     },
+     "value": 0.0254
+    },
+    {
+     "name": {
+      "de": "1 Kilometer",
+      "en": "1 kilometre"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "1 Zentimeter",
+      "en": "1 centimetre"
+     },
+     "value": 0.01
+    },
+    {
+     "name": {
+      "de": "1 Lichtjahr",
+      "en": "1 light-year"
+     },
+     "value": 9460700000000000.0
+    },
+    {
+     "name": {
+      "de": "1 Astronomische Einheit",
+      "en": "1 astronomical unit"
+     },
+     "value": 149597870700
+    },
+    {
+     "name": {
+      "de": "1 Parsec",
+      "en": "1 parsec"
+     },
+     "value": 3.0857e+16
+    },
+    {
+     "name": {
+      "de": "1 Marathon",
+      "en": "1 marathon"
+     },
+     "value": 42195
+    },
+    {
+     "name": {
+      "de": "1 Fuß",
+      "en": "1 foot"
+     },
+     "value": 0.3048
+    }
+   ],
+   "source": {
+    "title": "Das Internationale Einheitensystem (SI) und Umrechnungen",
+    "publisher": "Physikalisch-Technische Bundesanstalt (PTB)",
+    "year": 2024,
+    "url": "https://www.ptb.de/cms/de/presseaktuelles/zeitschriften-magazine/ptb-info.html",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "sci-len-033-x02",
+   "category": "SCIENCE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist die Längeneinheit?",
+    "en": "How long is the unit of length?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Meter",
+    "en": "metres"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "1 Yard",
+      "en": "1 yard"
+     },
+     "value": 0.9144
+    },
+    {
+     "name": {
+      "de": "1 Mikrometer",
+      "en": "1 micrometre"
+     },
+     "value": 1e-06
+    },
+    {
+     "name": {
+      "de": "1 Astronomische Einheit",
+      "en": "1 astronomical unit"
+     },
+     "value": 149597870700
+    },
+    {
+     "name": {
+      "de": "1 Meile",
+      "en": "1 mile"
+     },
+     "value": 1609.344
+    },
+    {
+     "name": {
+      "de": "1 Kilometer",
+      "en": "1 kilometre"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "1 Marathon",
+      "en": "1 marathon"
+     },
+     "value": 42195
+    },
+    {
+     "name": {
+      "de": "1 Fuß",
+      "en": "1 foot"
+     },
+     "value": 0.3048
+    },
+    {
+     "name": {
+      "de": "1 Ångström",
+      "en": "1 ångström"
+     },
+     "value": 1e-10
+    },
+    {
+     "name": {
+      "de": "1 Lichtjahr",
+      "en": "1 light-year"
+     },
+     "value": 9460700000000000.0
+    }
+   ],
+   "source": {
+    "title": "Das Internationale Einheitensystem (SI) und Umrechnungen",
+    "publisher": "Physikalisch-Technische Bundesanstalt (PTB)",
+    "year": 2024,
+    "url": "https://www.ptb.de/cms/de/presseaktuelles/zeitschriften-magazine/ptb-info.html",
     "retrievedAt": "2026-11-29"
    },
    "verification": "needs-review",

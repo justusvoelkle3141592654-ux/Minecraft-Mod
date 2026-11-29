@@ -25,87 +25,87 @@
    "items": [
     {
      "name": {
-      "de": "Baubeginn des Hadrianswalls",
-      "en": "Construction of Hadrian's Wall begins"
+      "de": "Deutsche Wiedervereinigung",
+      "en": "German reunification"
      },
-     "value": 122
+     "value": 1990
     },
     {
      "name": {
-      "de": "Beginn des Ersten Kreuzzugs",
-      "en": "Start of the First Crusade"
+      "de": "Schlacht bei Hastings",
+      "en": "Battle of Hastings"
      },
-     "value": 1096
+     "value": 1066
     },
     {
      "name": {
-      "de": "Beginn des Dreißigjährigen Krieges",
-      "en": "Start of the Thirty Years' War"
+      "de": "Französische Revolution",
+      "en": "French Revolution"
      },
-     "value": 1618
+     "value": 1789
     },
     {
      "name": {
-      "de": "Fall Konstantinopels",
-      "en": "Fall of Constantinople"
+      "de": "Einsteins Spezielle Relativitätstheorie",
+      "en": "Einstein's special relativity"
      },
-     "value": 1453
+     "value": 1905
     },
     {
      "name": {
-      "de": "Beginn des Peloponnesischen Krieges",
-      "en": "Start of the Peloponnesian War"
+      "de": "Kolumbus erreicht Amerika",
+      "en": "Columbus reaches the Americas"
      },
-     "value": -431
+     "value": 1492
     },
     {
      "name": {
-      "de": "Schlacht bei Marathon",
-      "en": "Battle of Marathon"
+      "de": "Nelson Mandela wird Präsident Südafrikas",
+      "en": "Nelson Mandela becomes President of South Africa"
      },
-     "value": -490
+     "value": 1994
     },
     {
      "name": {
-      "de": "Tod von Königin Elisabeth II.",
-      "en": "Death of Queen Elizabeth II"
+      "de": "Erste überlieferte Olympische Spiele",
+      "en": "First recorded Olympic Games"
      },
-     "value": 2022
+     "value": -776
     },
     {
      "name": {
-      "de": "Beginn des Ersten Weltkriegs",
-      "en": "Start of World War I"
+      "de": "Euro-Bargeld wird eingeführt",
+      "en": "Euro banknotes and coins introduced"
      },
-     "value": 1914
+     "value": 2002
     },
     {
      "name": {
-      "de": "Erste Olympische Spiele der Neuzeit",
-      "en": "First modern Olympic Games"
+      "de": "Start des James-Webb-Teleskops",
+      "en": "Launch of the James Webb Space Telescope"
      },
-     "value": 1896
+     "value": 2021
     },
     {
      "name": {
-      "de": "Pariser Klimaabkommen",
-      "en": "Paris Climate Agreement"
+      "de": "Schlacht auf dem Lechfeld",
+      "en": "Battle of Lechfeld"
      },
-     "value": 2015
+     "value": 955
     },
     {
      "name": {
-      "de": "Unabhängigkeit Indiens",
-      "en": "Independence of India"
+      "de": "Einweihung der Freiheitsstatue",
+      "en": "Statue of Liberty dedicated"
      },
-     "value": 1947
+     "value": 1886
     },
     {
      "name": {
-      "de": "Erster Motorflug der Brüder Wright",
-      "en": "Wright brothers' first powered flight"
+      "de": "Die Pest erreicht Europa",
+      "en": "The Black Death reaches Europe"
      },
-     "value": 1903
+     "value": 1347
     }
    ],
    "source": {
@@ -143,45 +143,17 @@
    "items": [
     {
      "name": {
-      "de": "Pariser Klimaabkommen",
-      "en": "Paris Climate Agreement"
+      "de": "Newtons „Principia“ erscheinen",
+      "en": "Newton's Principia published"
      },
-     "value": 2015
+     "value": 1687
     },
     {
      "name": {
-      "de": "Hannibal überquert die Alpen",
-      "en": "Hannibal crosses the Alps"
+      "de": "Beginn des Zweiten Weltkriegs",
+      "en": "Start of World War II"
      },
-     "value": -218
-    },
-    {
-     "name": {
-      "de": "Erster Motorflug der Brüder Wright",
-      "en": "Wright brothers' first powered flight"
-     },
-     "value": 1903
-    },
-    {
-     "name": {
-      "de": "Beginn des Peloponnesischen Krieges",
-      "en": "Start of the Peloponnesian War"
-     },
-     "value": -431
-    },
-    {
-     "name": {
-      "de": "Bau der Berliner Mauer",
-      "en": "Construction of the Berlin Wall"
-     },
-     "value": 1961
-    },
-    {
-     "name": {
-      "de": "Erdbeben von Lissabon",
-      "en": "Lisbon earthquake"
-     },
-     "value": 1755
+     "value": 1939
     },
     {
      "name": {
@@ -192,38 +164,66 @@
     },
     {
      "name": {
-      "de": "Fall Konstantinopels",
-      "en": "Fall of Constantinople"
+      "de": "Erstes „Retortenbaby“ geboren",
+      "en": "First IVF baby born"
      },
-     "value": 1453
+     "value": 1978
     },
     {
      "name": {
-      "de": "Sagenhafte Gründung Roms",
-      "en": "Legendary founding of Rome"
+      "de": "Baubeginn des Hadrianswalls",
+      "en": "Construction of Hadrian's Wall begins"
      },
-     "value": -753
+     "value": 122
     },
     {
      "name": {
-      "de": "Nachweis des Higgs-Bosons",
-      "en": "Discovery of the Higgs boson"
+      "de": "Beginn des Ersten Weltkriegs",
+      "en": "Start of World War I"
      },
-     "value": 2012
+     "value": 1914
     },
     {
      "name": {
-      "de": "Nelson Mandela wird Präsident Südafrikas",
-      "en": "Nelson Mandela becomes President of South Africa"
+      "de": "Mailänder Toleranzedikt",
+      "en": "Edict of Milan"
      },
-     "value": 1994
+     "value": 313
     },
     {
      "name": {
-      "de": "Einweihung der Freiheitsstatue",
-      "en": "Statue of Liberty dedicated"
+      "de": "Tod von Königin Elisabeth II.",
+      "en": "Death of Queen Elizabeth II"
      },
-     "value": 1886
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Unabhängigkeitserklärung der USA",
+      "en": "US Declaration of Independence"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "Erste Olympische Spiele der Neuzeit",
+      "en": "First modern Olympic Games"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Gründung des Roten Kreuzes",
+      "en": "Founding of the Red Cross"
+     },
+     "value": 1863
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
     }
    ],
    "source": {
@@ -261,24 +261,10 @@
    "items": [
     {
      "name": {
-      "de": "Qin Shihuangdi einigt China",
-      "en": "Qin Shi Huang unifies China"
+      "de": "Beginn des Amerikanischen Bürgerkriegs",
+      "en": "Start of the American Civil War"
      },
-     "value": -221
-    },
-    {
-     "name": {
-      "de": "Tod des Sokrates",
-      "en": "Death of Socrates"
-     },
-     "value": -399
-    },
-    {
-     "name": {
-      "de": "Ende des Zweiten Weltkriegs",
-      "en": "End of World War II"
-     },
-     "value": 1945
+     "value": 1861
     },
     {
      "name": {
@@ -289,59 +275,73 @@
     },
     {
      "name": {
-      "de": "Angela Merkel wird erste Bundeskanzlerin",
-      "en": "Angela Merkel becomes the first female German chancellor"
+      "de": "Erstes iPhone wird vorgestellt",
+      "en": "First iPhone unveiled"
      },
-     "value": 2005
+     "value": 2007
     },
     {
      "name": {
-      "de": "Kaiserkrönung Karls des Großen",
-      "en": "Coronation of Charlemagne"
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
      },
-     "value": 800
+     "value": 1895
     },
     {
      "name": {
-      "de": "Ermordung Julius Caesars",
-      "en": "Assassination of Julius Caesar"
+      "de": "Vasco da Gama erreicht Indien",
+      "en": "Vasco da Gama reaches India"
      },
-     "value": -44
+     "value": 1498
     },
     {
      "name": {
-      "de": "Die Pest erreicht Europa",
-      "en": "The Black Death reaches Europe"
+      "de": "Magna Carta",
+      "en": "Magna Carta"
      },
-     "value": 1347
+     "value": 1215
     },
     {
      "name": {
-      "de": "Gründung der Universität Heidelberg",
-      "en": "Founding of Heidelberg University"
+      "de": "Börsenkrach in New York",
+      "en": "Wall Street Crash"
      },
-     "value": 1386
+     "value": 1929
     },
     {
      "name": {
-      "de": "Ende des Weströmischen Reiches",
-      "en": "End of the Western Roman Empire"
+      "de": "Erste deutsche Eisenbahn (Nürnberg–Fürth)",
+      "en": "First German railway (Nuremberg–Fürth)"
      },
-     "value": 476
+     "value": 1835
     },
     {
      "name": {
-      "de": "Darwins „Über die Entstehung der Arten“",
-      "en": "Darwin's On the Origin of Species"
+      "de": "Gründung der Wikipedia",
+      "en": "Wikipedia founded"
      },
-     "value": 1859
+     "value": 2001
     },
     {
      "name": {
-      "de": "Fleming entdeckt das Penicillin",
-      "en": "Fleming discovers penicillin"
+      "de": "Eröffnung des Suezkanals",
+      "en": "Opening of the Suez Canal"
      },
-     "value": 1928
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Erste Mondlandung",
+      "en": "First Moon landing"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Märzrevolution",
+      "en": "March Revolution"
+     },
+     "value": 1848
     }
    ],
    "source": {
@@ -379,87 +379,87 @@
    "items": [
     {
      "name": {
-      "de": "Westfälischer Frieden",
-      "en": "Peace of Westphalia"
+      "de": "Ende des Zweiten Weltkriegs",
+      "en": "End of World War II"
      },
-     "value": 1648
+     "value": 1945
     },
     {
      "name": {
-      "de": "Schlacht bei Hastings",
-      "en": "Battle of Hastings"
+      "de": "Bau der Berliner Mauer",
+      "en": "Construction of the Berlin Wall"
      },
-     "value": 1066
+     "value": 1961
     },
     {
      "name": {
-      "de": "EU-Osterweiterung um zehn Staaten",
-      "en": "EU enlargement by ten countries"
+      "de": "Ende der Sowjetunion",
+      "en": "Dissolution of the Soviet Union"
      },
-     "value": 2004
+     "value": 1991
     },
     {
      "name": {
-      "de": "Unabhängigkeitserklärung der USA",
-      "en": "US Declaration of Independence"
+      "de": "Untergang der Spanischen Armada",
+      "en": "Defeat of the Spanish Armada"
      },
-     "value": 1776
+     "value": 1588
     },
     {
      "name": {
-      "de": "Gründung der Universität Heidelberg",
-      "en": "Founding of Heidelberg University"
+      "de": "Kaiserkrönung Ottos I.",
+      "en": "Coronation of Otto I"
      },
-     "value": 1386
+     "value": 962
     },
     {
      "name": {
-      "de": "Tod der Jeanne d'Arc",
-      "en": "Death of Joan of Arc"
+      "de": "Abschaffung der Sklaverei in den USA",
+      "en": "Abolition of slavery in the USA"
      },
-     "value": 1431
+     "value": 1865
     },
     {
      "name": {
-      "de": "Untergang der Titanic",
-      "en": "Sinking of the Titanic"
+      "de": "Gründung der Bundesrepublik Deutschland",
+      "en": "Founding of West Germany"
      },
-     "value": 1912
+     "value": 1949
     },
     {
      "name": {
-      "de": "Tod Alexanders des Großen",
-      "en": "Death of Alexander the Great"
+      "de": "Atomunfall von Fukushima",
+      "en": "Fukushima nuclear accident"
      },
-     "value": -323
+     "value": 2011
     },
     {
      "name": {
-      "de": "Varusschlacht",
-      "en": "Battle of the Teutoburg Forest"
+      "de": "Ende des Weströmischen Reiches",
+      "en": "End of the Western Roman Empire"
      },
-     "value": 9
+     "value": 476
     },
     {
      "name": {
-      "de": "Unterzeichnung des Vertrags von Maastricht",
-      "en": "Maastricht Treaty signed"
+      "de": "Napoleon krönt sich zum Kaiser",
+      "en": "Napoleon crowns himself emperor"
      },
-     "value": 1992
+     "value": 1804
     },
     {
      "name": {
-      "de": "Russische Oktoberrevolution",
-      "en": "Russian October Revolution"
+      "de": "Rücktritt von Papst Benedikt XVI.",
+      "en": "Resignation of Pope Benedict XVI"
      },
-     "value": 1917
+     "value": 2013
     },
     {
      "name": {
-      "de": "Baubeginn des Hadrianswalls",
-      "en": "Construction of Hadrian's Wall begins"
+      "de": "Start von Sputnik 1",
+      "en": "Launch of Sputnik 1"
      },
-     "value": 122
+     "value": 1957
     }
    ],
    "source": {
@@ -497,6 +497,59 @@
    "items": [
     {
      "name": {
+      "de": "Darwins „Über die Entstehung der Arten“",
+      "en": "Darwin's On the Origin of Species"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Die WHO erklärt COVID-19 zur Pandemie",
+      "en": "WHO declares COVID-19 a pandemic"
+     },
+     "value": 2020
+    },
+    {
+     "name": {
+      "de": "Angela Merkel wird erste Bundeskanzlerin",
+      "en": "Angela Merkel becomes the first female German chancellor"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Bau der Cheops-Pyramide vollendet",
+      "en": "Great Pyramid of Giza completed"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Tod Kleopatras",
+      "en": "Death of Cleopatra"
+     },
+     "value": -30
+    },
+    {
+     "name": {
+      "de": "Magellans Flotte bricht zur Weltumsegelung auf",
+      "en": "Magellan's fleet sets out to circle the globe"
+     },
+     "value": 1519
+    },
+    {
+     "name": {
+      "de": "Tod des Sokrates",
+      "en": "Death of Socrates"
+     },
+     "value": -399
+    },
+    {
+     "name": {
       "de": "Tod der Jeanne d'Arc",
       "en": "Death of Joan of Arc"
      },
@@ -504,80 +557,31 @@
     },
     {
      "name": {
-      "de": "Erste Olympische Spiele der Neuzeit",
-      "en": "First modern Olympic Games"
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
      },
-     "value": 1896
+     "value": -431
     },
     {
      "name": {
-      "de": "Die Pest erreicht Europa",
-      "en": "The Black Death reaches Europe"
+      "de": "Fall der Berliner Mauer",
+      "en": "Fall of the Berlin Wall"
      },
-     "value": 1347
+     "value": 1989
     },
     {
      "name": {
-      "de": "Rücktritt von Papst Benedikt XVI.",
-      "en": "Resignation of Pope Benedict XVI"
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
      },
-     "value": 2013
+     "value": 1386
     },
     {
      "name": {
-      "de": "Ende des Zweiten Weltkriegs",
-      "en": "End of World War II"
+      "de": "Ausbruch des Eyjafjallajökull legt den Flugverkehr lahm",
+      "en": "Eyjafjallajökull eruption grounds air traffic"
      },
-     "value": 1945
-    },
-    {
-     "name": {
-      "de": "Unterzeichnung des Vertrags von Maastricht",
-      "en": "Maastricht Treaty signed"
-     },
-     "value": 1992
-    },
-    {
-     "name": {
-      "de": "Einführung der D-Mark",
-      "en": "Introduction of the Deutsche Mark"
-     },
-     "value": 1948
-    },
-    {
-     "name": {
-      "de": "Luthers 95 Thesen",
-      "en": "Luther's 95 Theses"
-     },
-     "value": 1517
-    },
-    {
-     "name": {
-      "de": "Gründung des Roten Kreuzes",
-      "en": "Founding of the Red Cross"
-     },
-     "value": 1863
-    },
-    {
-     "name": {
-      "de": "Sagenhafte Gründung Roms",
-      "en": "Legendary founding of Rome"
-     },
-     "value": -753
-    },
-    {
-     "name": {
-      "de": "Galilei wird verurteilt",
-      "en": "Galileo is convicted"
-     },
-     "value": 1633
-    },
-    {
-     "name": {
-      "de": "Westfälischer Frieden",
-      "en": "Peace of Westphalia"
-     },
-     "value": 1648
+     "value": 2010
     }
    ],
    "source": {
@@ -615,52 +619,35 @@
    "items": [
     {
      "name": {
-      "de": "Nelson Mandela wird Präsident Südafrikas",
-      "en": "Nelson Mandela becomes President of South Africa"
+      "de": "Gründung des Deutschen Kaiserreichs",
+      "en": "Founding of the German Empire"
      },
-     "value": 1994
+     "value": 1871
     },
     {
      "name": {
-      "de": "Erstes iPhone wird vorgestellt",
-      "en": "First iPhone unveiled"
+      "de": "EU-Osterweiterung um zehn Staaten",
+      "en": "EU enlargement by ten countries"
      },
-     "value": 2007
+     "value": 2004
     },
     {
      "name": {
-      "de": "Tod von Königin Elisabeth II.",
-      "en": "Death of Queen Elizabeth II"
+      "de": "Codex Hammurapi entsteht",
+      "en": "Code of Hammurabi written"
      },
-     "value": 2022
+     "value": -1754,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
     },
     {
      "name": {
-      "de": "Ermordung Julius Caesars",
-      "en": "Assassination of Julius Caesar"
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
      },
-     "value": -44
-    },
-    {
-     "name": {
-      "de": "Börsenkrach in New York",
-      "en": "Wall Street Crash"
-     },
-     "value": 1929
-    },
-    {
-     "name": {
-      "de": "Eröffnung des Suezkanals",
-      "en": "Opening of the Suez Canal"
-     },
-     "value": 1869
-    },
-    {
-     "name": {
-      "de": "Die Pest erreicht Europa",
-      "en": "The Black Death reaches Europe"
-     },
-     "value": 1347
+     "value": 9
     },
     {
      "name": {
@@ -671,31 +658,52 @@
     },
     {
      "name": {
-      "de": "Newtons „Principia“ erscheinen",
-      "en": "Newton's Principia published"
+      "de": "Erdbeben von Lissabon",
+      "en": "Lisbon earthquake"
      },
-     "value": 1687
+     "value": 1755
     },
     {
      "name": {
-      "de": "Unabhängigkeitserklärung der USA",
-      "en": "US Declaration of Independence"
+      "de": "Schlacht bei Waterloo",
+      "en": "Battle of Waterloo"
      },
-     "value": 1776
+     "value": 1815
     },
     {
      "name": {
-      "de": "Landung von Philae auf einem Kometen",
-      "en": "Philae lands on a comet"
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
      },
-     "value": 2014
+     "value": -44
     },
     {
      "name": {
-      "de": "Schlacht bei Hastings",
-      "en": "Battle of Hastings"
+      "de": "Gründung von Sankt Petersburg",
+      "en": "Founding of Saint Petersburg"
      },
-     "value": 1066
+     "value": 1703
+    },
+    {
+     "name": {
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
+     },
+     "value": 1648
+    },
+    {
+     "name": {
+      "de": "Brexit-Referendum",
+      "en": "Brexit referendum"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Qin Shihuangdi einigt China",
+      "en": "Qin Shi Huang unifies China"
+     },
+     "value": -221
     }
    ],
    "source": {
@@ -733,45 +741,80 @@
    "items": [
     {
      "name": {
-      "de": "Start von Sputnik 1",
-      "en": "Launch of Sputnik 1"
+      "de": "Reaktorunglück von Tschernobyl",
+      "en": "Chernobyl disaster"
      },
-     "value": 1957
+     "value": 1986
     },
     {
      "name": {
-      "de": "Brexit-Referendum",
-      "en": "Brexit referendum"
+      "de": "Weimarer Verfassung",
+      "en": "Weimar Constitution"
      },
-     "value": 2016
+     "value": 1919
     },
     {
      "name": {
-      "de": "Ende des Weströmischen Reiches",
-      "en": "End of the Western Roman Empire"
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
      },
-     "value": 476
+     "value": 1618
     },
     {
      "name": {
-      "de": "Untergang der Spanischen Armada",
-      "en": "Defeat of the Spanish Armada"
+      "de": "Pleite der Bank Lehman Brothers",
+      "en": "Collapse of Lehman Brothers"
      },
-     "value": 1588
+     "value": 2008
     },
     {
      "name": {
-      "de": "Tod von Königin Elisabeth II.",
-      "en": "Death of Queen Elizabeth II"
+      "de": "Erstes Foto eines Schwarzen Lochs",
+      "en": "First image of a black hole"
      },
-     "value": 2022
+     "value": 2019
     },
     {
      "name": {
-      "de": "Ermordung Julius Caesars",
-      "en": "Assassination of Julius Caesar"
+      "de": "Unabhängigkeit Indiens",
+      "en": "Independence of India"
      },
-     "value": -44
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Tod Alexanders des Großen",
+      "en": "Death of Alexander the Great"
+     },
+     "value": -323
+    },
+    {
+     "name": {
+      "de": "Landung von Philae auf einem Kometen",
+      "en": "Philae lands on a comet"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Untergang der Titanic",
+      "en": "Sinking of the Titanic"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Nachweis des Higgs-Bosons",
+      "en": "Discovery of the Higgs boson"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Erster Motorflug der Brüder Wright",
+      "en": "Wright brothers' first powered flight"
+     },
+     "value": 1903
     },
     {
      "name": {
@@ -779,41 +822,6 @@
       "en": "Fall of Constantinople"
      },
      "value": 1453
-    },
-    {
-     "name": {
-      "de": "Russische Oktoberrevolution",
-      "en": "Russian October Revolution"
-     },
-     "value": 1917
-    },
-    {
-     "name": {
-      "de": "Erste überlieferte Olympische Spiele",
-      "en": "First recorded Olympic Games"
-     },
-     "value": -776
-    },
-    {
-     "name": {
-      "de": "Newtons „Principia“ erscheinen",
-      "en": "Newton's Principia published"
-     },
-     "value": 1687
-    },
-    {
-     "name": {
-      "de": "Fleming entdeckt das Penicillin",
-      "en": "Fleming discovers penicillin"
-     },
-     "value": 1928
-    },
-    {
-     "name": {
-      "de": "Beginn des Peloponnesischen Krieges",
-      "en": "Start of the Peloponnesian War"
-     },
-     "value": -431
     }
    ],
    "source": {
@@ -851,87 +859,87 @@
    "items": [
     {
      "name": {
-      "de": "Tod des Sokrates",
-      "en": "Death of Socrates"
+      "de": "Unterzeichnung des Vertrags von Maastricht",
+      "en": "Maastricht Treaty signed"
      },
-     "value": -399
+     "value": 1992
     },
     {
      "name": {
-      "de": "Start des James-Webb-Teleskops",
-      "en": "Launch of the James Webb Space Telescope"
+      "de": "Kubakrise",
+      "en": "Cuban Missile Crisis"
      },
-     "value": 2021
+     "value": 1962
     },
     {
      "name": {
-      "de": "Luthers 95 Thesen",
-      "en": "Luther's 95 Theses"
+      "de": "Schlacht bei Marathon",
+      "en": "Battle of Marathon"
      },
-     "value": 1517
+     "value": -490
     },
     {
      "name": {
-      "de": "Ende des Zweiten Weltkriegs",
-      "en": "End of World War II"
+      "de": "Fleming entdeckt das Penicillin",
+      "en": "Fleming discovers penicillin"
      },
-     "value": 1945
+     "value": 1928
     },
     {
      "name": {
-      "de": "Bau der Berliner Mauer",
-      "en": "Construction of the Berlin Wall"
+      "de": "Beginn des Ersten Kreuzzugs",
+      "en": "Start of the First Crusade"
      },
-     "value": 1961
+     "value": 1096
     },
     {
      "name": {
-      "de": "Hannibal überquert die Alpen",
-      "en": "Hannibal crosses the Alps"
+      "de": "Vesuv begräbt Pompeji",
+      "en": "Vesuvius buries Pompeii"
      },
-     "value": -218
+     "value": 79
     },
     {
      "name": {
-      "de": "Einsteins Spezielle Relativitätstheorie",
-      "en": "Einstein's special relativity"
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
      },
-     "value": 1905
+     "value": 1948
     },
     {
      "name": {
-      "de": "Pariser Klimaabkommen",
-      "en": "Paris Climate Agreement"
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
      },
-     "value": 2015
+     "value": -753
     },
     {
      "name": {
-      "de": "Eröffnung des Suezkanals",
-      "en": "Opening of the Suez Canal"
+      "de": "Hambacher Fest",
+      "en": "Hambach Festival"
      },
-     "value": 1869
+     "value": 1832
     },
     {
      "name": {
-      "de": "Darwins „Über die Entstehung der Arten“",
-      "en": "Darwin's On the Origin of Species"
+      "de": "Galilei wird verurteilt",
+      "en": "Galileo is convicted"
      },
-     "value": 1859
+     "value": 1633
     },
     {
      "name": {
-      "de": "Unabhängigkeit Indiens",
-      "en": "Independence of India"
+      "de": "Kopernikus veröffentlicht sein Hauptwerk",
+      "en": "Copernicus publishes his main work"
      },
-     "value": 1947
+     "value": 1543
     },
     {
      "name": {
-      "de": "Röntgen entdeckt die X-Strahlen",
-      "en": "Röntgen discovers X-rays"
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
      },
-     "value": 1895
+     "value": 800
     }
    ],
    "source": {
@@ -969,38 +977,10 @@
    "items": [
     {
      "name": {
-      "de": "Unabhängigkeit Indiens",
-      "en": "Independence of India"
+      "de": "Erster abendfüllender Tonfilm",
+      "en": "First feature-length sound film"
      },
-     "value": 1947
-    },
-    {
-     "name": {
-      "de": "Sagenhafte Gründung Roms",
-      "en": "Legendary founding of Rome"
-     },
-     "value": -753
-    },
-    {
-     "name": {
-      "de": "Untergang der Spanischen Armada",
-      "en": "Defeat of the Spanish Armada"
-     },
-     "value": 1588
-    },
-    {
-     "name": {
-      "de": "Ende des Zweiten Weltkriegs",
-      "en": "End of World War II"
-     },
-     "value": 1945
-    },
-    {
-     "name": {
-      "de": "Erster Motorflug der Brüder Wright",
-      "en": "Wright brothers' first powered flight"
-     },
-     "value": 1903
+     "value": 1927
     },
     {
      "name": {
@@ -1011,45 +991,73 @@
     },
     {
      "name": {
-      "de": "Beginn des Peloponnesischen Krieges",
-      "en": "Start of the Peloponnesian War"
+      "de": "Augsburger Religionsfrieden",
+      "en": "Peace of Augsburg"
      },
-     "value": -431
+     "value": 1555
     },
     {
      "name": {
-      "de": "Ausbruch des Eyjafjallajökull legt den Flugverkehr lahm",
-      "en": "Eyjafjallajökull eruption grounds air traffic"
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
      },
-     "value": 2010
+     "value": 9
     },
     {
      "name": {
-      "de": "Magellans Flotte bricht zur Weltumsegelung auf",
-      "en": "Magellan's fleet sets out to circle the globe"
+      "de": "Kolumbus erreicht Amerika",
+      "en": "Columbus reaches the Americas"
      },
-     "value": 1519
+     "value": 1492
     },
     {
      "name": {
-      "de": "Brexit-Referendum",
-      "en": "Brexit referendum"
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
      },
-     "value": 2016
+     "value": 1895
     },
     {
      "name": {
-      "de": "Ende des Weströmischen Reiches",
-      "en": "End of the Western Roman Empire"
+      "de": "Gründung der Wikipedia",
+      "en": "Wikipedia founded"
      },
-     "value": 476
+     "value": 2001
     },
     {
      "name": {
-      "de": "Mailänder Toleranzedikt",
-      "en": "Edict of Milan"
+      "de": "Magna Carta",
+      "en": "Magna Carta"
      },
-     "value": 313
+     "value": 1215
+    },
+    {
+     "name": {
+      "de": "Nachweis des Higgs-Bosons",
+      "en": "Discovery of the Higgs boson"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Ende der Sowjetunion",
+      "en": "Dissolution of the Soviet Union"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Pleite der Bank Lehman Brothers",
+      "en": "Collapse of Lehman Brothers"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Märzrevolution",
+      "en": "March Revolution"
+     },
+     "value": 1848
     }
    ],
    "source": {
@@ -1101,66 +1109,10 @@
     },
     {
      "name": {
-      "de": "Tod des Sokrates",
-      "en": "Death of Socrates"
-     },
-     "value": -399
-    },
-    {
-     "name": {
-      "de": "Sagenhafte Gründung Roms",
-      "en": "Legendary founding of Rome"
-     },
-     "value": -753
-    },
-    {
-     "name": {
       "de": "Varusschlacht",
       "en": "Battle of the Teutoburg Forest"
      },
      "value": 9
-    },
-    {
-     "name": {
-      "de": "Vesuv begräbt Pompeji",
-      "en": "Vesuvius buries Pompeii"
-     },
-     "value": 79
-    },
-    {
-     "name": {
-      "de": "Baubeginn des Hadrianswalls",
-      "en": "Construction of Hadrian's Wall begins"
-     },
-     "value": 122
-    },
-    {
-     "name": {
-      "de": "Erste überlieferte Olympische Spiele",
-      "en": "First recorded Olympic Games"
-     },
-     "value": -776
-    },
-    {
-     "name": {
-      "de": "Beginn des Peloponnesischen Krieges",
-      "en": "Start of the Peloponnesian War"
-     },
-     "value": -431
-    },
-    {
-     "name": {
-      "de": "Ermordung Julius Caesars",
-      "en": "Assassination of Julius Caesar"
-     },
-     "value": -44
-    },
-    {
-     "name": {
-      "de": "Mailänder Toleranzedikt",
-      "en": "Edict of Milan"
-     },
-     "value": 313
     },
     {
      "name": {
@@ -1172,6 +1124,62 @@
       "de": "ca. (Jahr nicht exakt überliefert)",
       "en": "approx. (year not known exactly)"
      }
+    },
+    {
+     "name": {
+      "de": "Erste überlieferte Olympische Spiele",
+      "en": "First recorded Olympic Games"
+     },
+     "value": -776
+    },
+    {
+     "name": {
+      "de": "Tod Alexanders des Großen",
+      "en": "Death of Alexander the Great"
+     },
+     "value": -323
+    },
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
+    },
+    {
+     "name": {
+      "de": "Qin Shihuangdi einigt China",
+      "en": "Qin Shi Huang unifies China"
+     },
+     "value": -221
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Marathon",
+      "en": "Battle of Marathon"
+     },
+     "value": -490
+    },
+    {
+     "name": {
+      "de": "Vesuv begräbt Pompeji",
+      "en": "Vesuvius buries Pompeii"
+     },
+     "value": 79
+    },
+    {
+     "name": {
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
+     },
+     "value": -753
     }
    ],
    "source": {
@@ -1209,49 +1217,24 @@
    "items": [
     {
      "name": {
-      "de": "Erste überlieferte Olympische Spiele",
-      "en": "First recorded Olympic Games"
+      "de": "Mailänder Toleranzedikt",
+      "en": "Edict of Milan"
      },
-     "value": -776
+     "value": 313
     },
     {
      "name": {
-      "de": "Hannibal überquert die Alpen",
-      "en": "Hannibal crosses the Alps"
+      "de": "Tod des Sokrates",
+      "en": "Death of Socrates"
      },
-     "value": -218
+     "value": -399
     },
     {
      "name": {
-      "de": "Sagenhafte Gründung Roms",
-      "en": "Legendary founding of Rome"
+      "de": "Tod Kleopatras",
+      "en": "Death of Cleopatra"
      },
-     "value": -753
-    },
-    {
-     "name": {
-      "de": "Bau der Cheops-Pyramide vollendet",
-      "en": "Great Pyramid of Giza completed"
-     },
-     "value": -2560,
-     "valueNote": {
-      "de": "ca. (Jahr nicht exakt überliefert)",
-      "en": "approx. (year not known exactly)"
-     }
-    },
-    {
-     "name": {
-      "de": "Vesuv begräbt Pompeji",
-      "en": "Vesuvius buries Pompeii"
-     },
-     "value": 79
-    },
-    {
-     "name": {
-      "de": "Varusschlacht",
-      "en": "Battle of the Teutoburg Forest"
-     },
-     "value": 9
+     "value": -30
     },
     {
      "name": {
@@ -1280,24 +1263,35 @@
     },
     {
      "name": {
-      "de": "Ermordung Julius Caesars",
-      "en": "Assassination of Julius Caesar"
+      "de": "Qin Shihuangdi einigt China",
+      "en": "Qin Shi Huang unifies China"
      },
-     "value": -44
+     "value": -221
     },
     {
      "name": {
-      "de": "Tod Alexanders des Großen",
-      "en": "Death of Alexander the Great"
+      "de": "Bau der Cheops-Pyramide vollendet",
+      "en": "Great Pyramid of Giza completed"
      },
-     "value": -323
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
     },
     {
      "name": {
-      "de": "Tod Kleopatras",
-      "en": "Death of Cleopatra"
+      "de": "Schlacht bei Marathon",
+      "en": "Battle of Marathon"
      },
-     "value": -30
+     "value": -490
+    },
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
     }
    ],
    "source": {
@@ -1335,191 +1329,10 @@
    "items": [
     {
      "name": {
-      "de": "Schlacht auf dem Lechfeld",
-      "en": "Battle of Lechfeld"
-     },
-     "value": 955
-    },
-    {
-     "name": {
-      "de": "Schlacht bei Hastings",
-      "en": "Battle of Hastings"
-     },
-     "value": 1066
-    },
-    {
-     "name": {
-      "de": "Goldene Bulle",
-      "en": "Golden Bull of 1356"
-     },
-     "value": 1356
-    },
-    {
-     "name": {
-      "de": "Kaiserkrönung Karls des Großen",
-      "en": "Coronation of Charlemagne"
-     },
-     "value": 800
-    },
-    {
-     "name": {
       "de": "Kolumbus erreicht Amerika",
       "en": "Columbus reaches the Americas"
      },
      "value": 1492
-    },
-    {
-     "name": {
-      "de": "Magna Carta",
-      "en": "Magna Carta"
-     },
-     "value": 1215
-    },
-    {
-     "name": {
-      "de": "Gründung der Universität Heidelberg",
-      "en": "Founding of Heidelberg University"
-     },
-     "value": 1386
-    },
-    {
-     "name": {
-      "de": "Kaiserkrönung Ottos I.",
-      "en": "Coronation of Otto I"
-     },
-     "value": 962
-    },
-    {
-     "name": {
-      "de": "Fall Konstantinopels",
-      "en": "Fall of Constantinople"
-     },
-     "value": 1453
-    },
-    {
-     "name": {
-      "de": "Beginn des Ersten Kreuzzugs",
-      "en": "Start of the First Crusade"
-     },
-     "value": 1096
-    },
-    {
-     "name": {
-      "de": "Die Pest erreicht Europa",
-      "en": "The Black Death reaches Europe"
-     },
-     "value": 1347
-    },
-    {
-     "name": {
-      "de": "Tod der Jeanne d'Arc",
-      "en": "Death of Joan of Arc"
-     },
-     "value": 1431
-    }
-   ],
-   "source": {
-    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
-    "publisher": "Encyclopaedia Britannica",
-    "year": 2024,
-    "url": "https://www.britannica.com/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1,
-   "years": true
-  },
-  {
-   "id": "his-med-013",
-   "category": "HISTORY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wann geschah es im Mittelalter?",
-    "en": "When did it happen in the Middle Ages?"
-   },
-   "from": {
-    "de": "früh",
-    "en": "early"
-   },
-   "to": {
-    "de": "spät",
-    "en": "late"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Jahr",
-    "en": "year"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Schlacht auf dem Lechfeld",
-      "en": "Battle of Lechfeld"
-     },
-     "value": 955
-    },
-    {
-     "name": {
-      "de": "Die Pest erreicht Europa",
-      "en": "The Black Death reaches Europe"
-     },
-     "value": 1347
-    },
-    {
-     "name": {
-      "de": "Tod der Jeanne d'Arc",
-      "en": "Death of Joan of Arc"
-     },
-     "value": 1431
-    },
-    {
-     "name": {
-      "de": "Gründung der Universität Heidelberg",
-      "en": "Founding of Heidelberg University"
-     },
-     "value": 1386
-    },
-    {
-     "name": {
-      "de": "Kolumbus erreicht Amerika",
-      "en": "Columbus reaches the Americas"
-     },
-     "value": 1492
-    },
-    {
-     "name": {
-      "de": "Goldene Bulle",
-      "en": "Golden Bull of 1356"
-     },
-     "value": 1356
-    },
-    {
-     "name": {
-      "de": "Kaiserkrönung Karls des Großen",
-      "en": "Coronation of Charlemagne"
-     },
-     "value": 800
-    },
-    {
-     "name": {
-      "de": "Schlacht bei Hastings",
-      "en": "Battle of Hastings"
-     },
-     "value": 1066
-    },
-    {
-     "name": {
-      "de": "Fall Konstantinopels",
-      "en": "Fall of Constantinople"
-     },
-     "value": 1453
-    },
-    {
-     "name": {
-      "de": "Magna Carta",
-      "en": "Magna Carta"
-     },
-     "value": 1215
     },
     {
      "name": {
@@ -1530,10 +1343,73 @@
     },
     {
      "name": {
+      "de": "Schlacht auf dem Lechfeld",
+      "en": "Battle of Lechfeld"
+     },
+     "value": 955
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Hastings",
+      "en": "Battle of Hastings"
+     },
+     "value": 1066
+    },
+    {
+     "name": {
+      "de": "Die Pest erreicht Europa",
+      "en": "The Black Death reaches Europe"
+     },
+     "value": 1347
+    },
+    {
+     "name": {
       "de": "Kaiserkrönung Ottos I.",
       "en": "Coronation of Otto I"
      },
      "value": 962
+    },
+    {
+     "name": {
+      "de": "Fall Konstantinopels",
+      "en": "Fall of Constantinople"
+     },
+     "value": 1453
+    },
+    {
+     "name": {
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
+     },
+     "value": 1386
+    },
+    {
+     "name": {
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
+     },
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Tod der Jeanne d'Arc",
+      "en": "Death of Joan of Arc"
+     },
+     "value": 1431
+    },
+    {
+     "name": {
+      "de": "Beginn des Ersten Kreuzzugs",
+      "en": "Start of the First Crusade"
+     },
+     "value": 1096
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
+     },
+     "value": 800
     }
    ],
    "source": {
@@ -1571,27 +1447,6 @@
    "items": [
     {
      "name": {
-      "de": "Unabhängigkeitserklärung der USA",
-      "en": "US Declaration of Independence"
-     },
-     "value": 1776
-    },
-    {
-     "name": {
-      "de": "Untergang der Spanischen Armada",
-      "en": "Defeat of the Spanish Armada"
-     },
-     "value": 1588
-    },
-    {
-     "name": {
-      "de": "Westfälischer Frieden",
-      "en": "Peace of Westphalia"
-     },
-     "value": 1648
-    },
-    {
-     "name": {
       "de": "Kopernikus veröffentlicht sein Hauptwerk",
       "en": "Copernicus publishes his main work"
      },
@@ -1599,142 +1454,10 @@
     },
     {
      "name": {
-      "de": "Gründung von Sankt Petersburg",
-      "en": "Founding of Saint Petersburg"
-     },
-     "value": 1703
-    },
-    {
-     "name": {
-      "de": "Französische Revolution",
-      "en": "French Revolution"
-     },
-     "value": 1789
-    },
-    {
-     "name": {
-      "de": "Beginn des Dreißigjährigen Krieges",
-      "en": "Start of the Thirty Years' War"
-     },
-     "value": 1618
-    },
-    {
-     "name": {
-      "de": "Magellans Flotte bricht zur Weltumsegelung auf",
-      "en": "Magellan's fleet sets out to circle the globe"
-     },
-     "value": 1519
-    },
-    {
-     "name": {
       "de": "Erdbeben von Lissabon",
       "en": "Lisbon earthquake"
      },
      "value": 1755
-    },
-    {
-     "name": {
-      "de": "Augsburger Religionsfrieden",
-      "en": "Peace of Augsburg"
-     },
-     "value": 1555
-    },
-    {
-     "name": {
-      "de": "Luthers 95 Thesen",
-      "en": "Luther's 95 Theses"
-     },
-     "value": 1517
-    },
-    {
-     "name": {
-      "de": "Galilei wird verurteilt",
-      "en": "Galileo is convicted"
-     },
-     "value": 1633
-    }
-   ],
-   "source": {
-    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
-    "publisher": "Encyclopaedia Britannica",
-    "year": 2024,
-    "url": "https://www.britannica.com/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1,
-   "years": true
-  },
-  {
-   "id": "his-early-015",
-   "category": "HISTORY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wann geschah es in der frühen Neuzeit?",
-    "en": "When did it happen in the early modern period?"
-   },
-   "from": {
-    "de": "früh",
-    "en": "early"
-   },
-   "to": {
-    "de": "spät",
-    "en": "late"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Jahr",
-    "en": "year"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Untergang der Spanischen Armada",
-      "en": "Defeat of the Spanish Armada"
-     },
-     "value": 1588
-    },
-    {
-     "name": {
-      "de": "Augsburger Religionsfrieden",
-      "en": "Peace of Augsburg"
-     },
-     "value": 1555
-    },
-    {
-     "name": {
-      "de": "Galilei wird verurteilt",
-      "en": "Galileo is convicted"
-     },
-     "value": 1633
-    },
-    {
-     "name": {
-      "de": "Magellans Flotte bricht zur Weltumsegelung auf",
-      "en": "Magellan's fleet sets out to circle the globe"
-     },
-     "value": 1519
-    },
-    {
-     "name": {
-      "de": "Erdbeben von Lissabon",
-      "en": "Lisbon earthquake"
-     },
-     "value": 1755
-    },
-    {
-     "name": {
-      "de": "Luthers 95 Thesen",
-      "en": "Luther's 95 Theses"
-     },
-     "value": 1517
-    },
-    {
-     "name": {
-      "de": "Westfälischer Frieden",
-      "en": "Peace of Westphalia"
-     },
-     "value": 1648
     },
     {
      "name": {
@@ -1745,10 +1468,17 @@
     },
     {
      "name": {
-      "de": "Gründung von Sankt Petersburg",
-      "en": "Founding of Saint Petersburg"
+      "de": "Augsburger Religionsfrieden",
+      "en": "Peace of Augsburg"
      },
-     "value": 1703
+     "value": 1555
+    },
+    {
+     "name": {
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
+     },
+     "value": 1618
     },
     {
      "name": {
@@ -1759,10 +1489,10 @@
     },
     {
      "name": {
-      "de": "Beginn des Dreißigjährigen Krieges",
-      "en": "Start of the Thirty Years' War"
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
      },
-     "value": 1618
+     "value": 1517
     },
     {
      "name": {
@@ -1770,6 +1500,34 @@
       "en": "French Revolution"
      },
      "value": 1789
+    },
+    {
+     "name": {
+      "de": "Untergang der Spanischen Armada",
+      "en": "Defeat of the Spanish Armada"
+     },
+     "value": 1588
+    },
+    {
+     "name": {
+      "de": "Gründung von Sankt Petersburg",
+      "en": "Founding of Saint Petersburg"
+     },
+     "value": 1703
+    },
+    {
+     "name": {
+      "de": "Magellans Flotte bricht zur Weltumsegelung auf",
+      "en": "Magellan's fleet sets out to circle the globe"
+     },
+     "value": 1519
+    },
+    {
+     "name": {
+      "de": "Galilei wird verurteilt",
+      "en": "Galileo is convicted"
+     },
+     "value": 1633
     }
    ],
    "source": {
@@ -1807,59 +1565,10 @@
    "items": [
     {
      "name": {
-      "de": "Eröffnung des Suezkanals",
-      "en": "Opening of the Suez Canal"
+      "de": "Schlacht bei Waterloo",
+      "en": "Battle of Waterloo"
      },
-     "value": 1869
-    },
-    {
-     "name": {
-      "de": "Darwins „Über die Entstehung der Arten“",
-      "en": "Darwin's On the Origin of Species"
-     },
-     "value": 1859
-    },
-    {
-     "name": {
-      "de": "Erste Olympische Spiele der Neuzeit",
-      "en": "First modern Olympic Games"
-     },
-     "value": 1896
-    },
-    {
-     "name": {
-      "de": "Gründung des Roten Kreuzes",
-      "en": "Founding of the Red Cross"
-     },
-     "value": 1863
-    },
-    {
-     "name": {
-      "de": "Erste deutsche Eisenbahn (Nürnberg–Fürth)",
-      "en": "First German railway (Nuremberg–Fürth)"
-     },
-     "value": 1835
-    },
-    {
-     "name": {
-      "de": "Hambacher Fest",
-      "en": "Hambach Festival"
-     },
-     "value": 1832
-    },
-    {
-     "name": {
-      "de": "Beginn des Amerikanischen Bürgerkriegs",
-      "en": "Start of the American Civil War"
-     },
-     "value": 1861
-    },
-    {
-     "name": {
-      "de": "Napoleon krönt sich zum Kaiser",
-      "en": "Napoleon crowns himself emperor"
-     },
-     "value": 1804
+     "value": 1815
     },
     {
      "name": {
@@ -1870,10 +1579,17 @@
     },
     {
      "name": {
-      "de": "Märzrevolution",
-      "en": "March Revolution"
+      "de": "Eröffnung des Suezkanals",
+      "en": "Opening of the Suez Canal"
      },
-     "value": 1848
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Hambacher Fest",
+      "en": "Hambach Festival"
+     },
+     "value": 1832
     },
     {
      "name": {
@@ -1884,10 +1600,52 @@
     },
     {
      "name": {
-      "de": "Schlacht bei Waterloo",
-      "en": "Battle of Waterloo"
+      "de": "Beginn des Amerikanischen Bürgerkriegs",
+      "en": "Start of the American Civil War"
      },
-     "value": 1815
+     "value": 1861
+    },
+    {
+     "name": {
+      "de": "Erste Olympische Spiele der Neuzeit",
+      "en": "First modern Olympic Games"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Erste deutsche Eisenbahn (Nürnberg–Fürth)",
+      "en": "First German railway (Nuremberg–Fürth)"
+     },
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "Darwins „Über die Entstehung der Arten“",
+      "en": "Darwin's On the Origin of Species"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Gründung des Roten Kreuzes",
+      "en": "Founding of the Red Cross"
+     },
+     "value": 1863
+    },
+    {
+     "name": {
+      "de": "Märzrevolution",
+      "en": "March Revolution"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Napoleon krönt sich zum Kaiser",
+      "en": "Napoleon crowns himself emperor"
+     },
+     "value": 1804
     }
    ],
    "source": {
@@ -1925,34 +1683,6 @@
    "items": [
     {
      "name": {
-      "de": "Untergang der Titanic",
-      "en": "Sinking of the Titanic"
-     },
-     "value": 1912
-    },
-    {
-     "name": {
-      "de": "Russische Oktoberrevolution",
-      "en": "Russian October Revolution"
-     },
-     "value": 1917
-    },
-    {
-     "name": {
-      "de": "Beginn des Zweiten Weltkriegs",
-      "en": "Start of World War II"
-     },
-     "value": 1939
-    },
-    {
-     "name": {
-      "de": "Erster abendfüllender Tonfilm",
-      "en": "First feature-length sound film"
-     },
-     "value": 1927
-    },
-    {
-     "name": {
       "de": "Beginn des Ersten Weltkriegs",
       "en": "Start of World War I"
      },
@@ -1960,10 +1690,10 @@
     },
     {
      "name": {
-      "de": "Einsteins Spezielle Relativitätstheorie",
-      "en": "Einstein's special relativity"
+      "de": "Weimarer Verfassung",
+      "en": "Weimar Constitution"
      },
-     "value": 1905
+     "value": 1919
     },
     {
      "name": {
@@ -1974,13 +1704,6 @@
     },
     {
      "name": {
-      "de": "Ende des Zweiten Weltkriegs",
-      "en": "End of World War II"
-     },
-     "value": 1945
-    },
-    {
-     "name": {
       "de": "Börsenkrach in New York",
       "en": "Wall Street Crash"
      },
@@ -1988,10 +1711,45 @@
     },
     {
      "name": {
-      "de": "Weimarer Verfassung",
-      "en": "Weimar Constitution"
+      "de": "Untergang der Titanic",
+      "en": "Sinking of the Titanic"
      },
-     "value": 1919
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Einsteins Spezielle Relativitätstheorie",
+      "en": "Einstein's special relativity"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Erster abendfüllender Tonfilm",
+      "en": "First feature-length sound film"
+     },
+     "value": 1927
+    },
+    {
+     "name": {
+      "de": "Beginn des Zweiten Weltkriegs",
+      "en": "Start of World War II"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Russische Oktoberrevolution",
+      "en": "Russian October Revolution"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Ende des Zweiten Weltkriegs",
+      "en": "End of World War II"
+     },
+     "value": 1945
     }
    ],
    "source": {
@@ -2029,10 +1787,10 @@
    "items": [
     {
      "name": {
-      "de": "Unterzeichnung des Vertrags von Maastricht",
-      "en": "Maastricht Treaty signed"
+      "de": "Unabhängigkeit Indiens",
+      "en": "Independence of India"
      },
-     "value": 1992
+     "value": 1947
     },
     {
      "name": {
@@ -2043,45 +1801,10 @@
     },
     {
      "name": {
-      "de": "Reaktorunglück von Tschernobyl",
-      "en": "Chernobyl disaster"
-     },
-     "value": 1986
-    },
-    {
-     "name": {
       "de": "Kubakrise",
       "en": "Cuban Missile Crisis"
      },
      "value": 1962
-    },
-    {
-     "name": {
-      "de": "Unabhängigkeit Indiens",
-      "en": "Independence of India"
-     },
-     "value": 1947
-    },
-    {
-     "name": {
-      "de": "Start von Sputnik 1",
-      "en": "Launch of Sputnik 1"
-     },
-     "value": 1957
-    },
-    {
-     "name": {
-      "de": "Gründung der Bundesrepublik Deutschland",
-      "en": "Founding of West Germany"
-     },
-     "value": 1949
-    },
-    {
-     "name": {
-      "de": "Fall der Berliner Mauer",
-      "en": "Fall of the Berlin Wall"
-     },
-     "value": 1989
     },
     {
      "name": {
@@ -2092,10 +1815,45 @@
     },
     {
      "name": {
+      "de": "Ende der Sowjetunion",
+      "en": "Dissolution of the Soviet Union"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Reaktorunglück von Tschernobyl",
+      "en": "Chernobyl disaster"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Fall der Berliner Mauer",
+      "en": "Fall of the Berlin Wall"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Start von Sputnik 1",
+      "en": "Launch of Sputnik 1"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
       "de": "Nelson Mandela wird Präsident Südafrikas",
       "en": "Nelson Mandela becomes President of South Africa"
      },
      "value": 1994
+    },
+    {
+     "name": {
+      "de": "Gründung der Bundesrepublik Deutschland",
+      "en": "Founding of West Germany"
+     },
+     "value": 1949
     }
    ],
    "source": {
@@ -2140,52 +1898,10 @@
     },
     {
      "name": {
-      "de": "Erste Mondlandung",
-      "en": "First Moon landing"
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
      },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Fall der Berliner Mauer",
-      "en": "Fall of the Berlin Wall"
-     },
-     "value": 1989
-    },
-    {
-     "name": {
-      "de": "Erstes „Retortenbaby“ geboren",
-      "en": "First IVF baby born"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Gründung der Bundesrepublik Deutschland",
-      "en": "Founding of West Germany"
-     },
-     "value": 1949
-    },
-    {
-     "name": {
-      "de": "Reaktorunglück von Tschernobyl",
-      "en": "Chernobyl disaster"
-     },
-     "value": 1986
-    },
-    {
-     "name": {
-      "de": "Nelson Mandela wird Präsident Südafrikas",
-      "en": "Nelson Mandela becomes President of South Africa"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "Unabhängigkeit Indiens",
-      "en": "Independence of India"
-     },
-     "value": 1947
+     "value": 1948
     },
     {
      "name": {
@@ -2196,10 +1912,45 @@
     },
     {
      "name": {
+      "de": "Deutsche Wiedervereinigung",
+      "en": "German reunification"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela wird Präsident Südafrikas",
+      "en": "Nelson Mandela becomes President of South Africa"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Erste Mondlandung",
+      "en": "First Moon landing"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
       "de": "Start von Sputnik 1",
       "en": "Launch of Sputnik 1"
      },
      "value": 1957
+    },
+    {
+     "name": {
+      "de": "Reaktorunglück von Tschernobyl",
+      "en": "Chernobyl disaster"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Erstes „Retortenbaby“ geboren",
+      "en": "First IVF baby born"
+     },
+     "value": 1978
     }
    ],
    "source": {
@@ -2237,20 +1988,6 @@
    "items": [
     {
      "name": {
-      "de": "Nachweis des Higgs-Bosons",
-      "en": "Discovery of the Higgs boson"
-     },
-     "value": 2012
-    },
-    {
-     "name": {
-      "de": "Angela Merkel wird erste Bundeskanzlerin",
-      "en": "Angela Merkel becomes the first female German chancellor"
-     },
-     "value": 2005
-    },
-    {
-     "name": {
       "de": "Die WHO erklärt COVID-19 zur Pandemie",
       "en": "WHO declares COVID-19 a pandemic"
      },
@@ -2265,27 +2002,6 @@
     },
     {
      "name": {
-      "de": "Euro-Bargeld wird eingeführt",
-      "en": "Euro banknotes and coins introduced"
-     },
-     "value": 2002
-    },
-    {
-     "name": {
-      "de": "Erstes iPhone wird vorgestellt",
-      "en": "First iPhone unveiled"
-     },
-     "value": 2007
-    },
-    {
-     "name": {
-      "de": "Brexit-Referendum",
-      "en": "Brexit referendum"
-     },
-     "value": 2016
-    },
-    {
-     "name": {
       "de": "Landung von Philae auf einem Kometen",
       "en": "Philae lands on a comet"
      },
@@ -2297,6 +2013,41 @@
       "en": "Eyjafjallajökull eruption grounds air traffic"
      },
      "value": 2010
+    },
+    {
+     "name": {
+      "de": "Euro-Bargeld wird eingeführt",
+      "en": "Euro banknotes and coins introduced"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Nachweis des Higgs-Bosons",
+      "en": "Discovery of the Higgs boson"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Erstes iPhone wird vorgestellt",
+      "en": "First iPhone unveiled"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "EU-Osterweiterung um zehn Staaten",
+      "en": "EU enlargement by ten countries"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Brexit-Referendum",
+      "en": "Brexit referendum"
+     },
+     "value": 2016
     }
    ],
    "source": {
@@ -2341,38 +2092,10 @@
     },
     {
      "name": {
-      "de": "Goldene Bulle",
-      "en": "Golden Bull of 1356"
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
      },
-     "value": 1356
-    },
-    {
-     "name": {
-      "de": "Gründung des Deutschen Kaiserreichs",
-      "en": "Founding of the German Empire"
-     },
-     "value": 1871
-    },
-    {
-     "name": {
-      "de": "Westfälischer Frieden",
-      "en": "Peace of Westphalia"
-     },
-     "value": 1648
-    },
-    {
-     "name": {
-      "de": "Einführung der D-Mark",
-      "en": "Introduction of the Deutsche Mark"
-     },
-     "value": 1948
-    },
-    {
-     "name": {
-      "de": "Kaiserkrönung Ottos I.",
-      "en": "Coronation of Otto I"
-     },
-     "value": 962
+     "value": 800
     },
     {
      "name": {
@@ -2390,24 +2113,52 @@
     },
     {
      "name": {
-      "de": "Hambacher Fest",
-      "en": "Hambach Festival"
+      "de": "Märzrevolution",
+      "en": "March Revolution"
      },
-     "value": 1832
+     "value": 1848
     },
     {
      "name": {
-      "de": "Weimarer Verfassung",
-      "en": "Weimar Constitution"
+      "de": "Kaiserkrönung Ottos I.",
+      "en": "Coronation of Otto I"
      },
-     "value": 1919
+     "value": 962
     },
     {
      "name": {
-      "de": "Angela Merkel wird erste Bundeskanzlerin",
-      "en": "Angela Merkel becomes the first female German chancellor"
+      "de": "Erste deutsche Eisenbahn (Nürnberg–Fürth)",
+      "en": "First German railway (Nuremberg–Fürth)"
      },
-     "value": 2005
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "Schlacht auf dem Lechfeld",
+      "en": "Battle of Lechfeld"
+     },
+     "value": 955
+    },
+    {
+     "name": {
+      "de": "Augsburger Religionsfrieden",
+      "en": "Peace of Augsburg"
+     },
+     "value": 1555
+    },
+    {
+     "name": {
+      "de": "Gründung der Bundesrepublik Deutschland",
+      "en": "Founding of West Germany"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
+     },
+     "value": 1895
     },
     {
      "name": {
@@ -2452,24 +2203,10 @@
    "items": [
     {
      "name": {
-      "de": "Goldene Bulle",
-      "en": "Golden Bull of 1356"
-     },
-     "value": 1356
-    },
-    {
-     "name": {
       "de": "Hambacher Fest",
       "en": "Hambach Festival"
      },
      "value": 1832
-    },
-    {
-     "name": {
-      "de": "Deutsche Wiedervereinigung",
-      "en": "German reunification"
-     },
-     "value": 1990
     },
     {
      "name": {
@@ -2480,10 +2217,17 @@
     },
     {
      "name": {
-      "de": "Märzrevolution",
-      "en": "March Revolution"
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
      },
-     "value": 1848
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Deutsche Wiedervereinigung",
+      "en": "German reunification"
+     },
+     "value": 1990
     },
     {
      "name": {
@@ -2494,6 +2238,20 @@
     },
     {
      "name": {
+      "de": "Angela Merkel wird erste Bundeskanzlerin",
+      "en": "Angela Merkel becomes the first female German chancellor"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    },
+    {
+     "name": {
       "de": "Bau der Berliner Mauer",
       "en": "Construction of the Berlin Wall"
      },
@@ -2501,10 +2259,10 @@
     },
     {
      "name": {
-      "de": "Gründung des Deutschen Kaiserreichs",
-      "en": "Founding of the German Empire"
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
      },
-     "value": 1871
+     "value": 1648
     },
     {
      "name": {
@@ -2515,24 +2273,17 @@
     },
     {
      "name": {
-      "de": "Beginn des Dreißigjährigen Krieges",
-      "en": "Start of the Thirty Years' War"
+      "de": "Gründung des Deutschen Kaiserreichs",
+      "en": "Founding of the German Empire"
      },
-     "value": 1618
+     "value": 1871
     },
     {
      "name": {
-      "de": "Röntgen entdeckt die X-Strahlen",
-      "en": "Röntgen discovers X-rays"
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
      },
-     "value": 1895
-    },
-    {
-     "name": {
-      "de": "Luthers 95 Thesen",
-      "en": "Luther's 95 Theses"
-     },
-     "value": 1517
+     "value": 1386
     }
    ],
    "source": {
@@ -2570,24 +2321,10 @@
    "items": [
     {
      "name": {
-      "de": "Goldene Bulle",
-      "en": "Golden Bull of 1356"
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
      },
-     "value": 1356
-    },
-    {
-     "name": {
-      "de": "Luthers 95 Thesen",
-      "en": "Luther's 95 Theses"
-     },
-     "value": 1517
-    },
-    {
-     "name": {
-      "de": "Kaiserkrönung Karls des Großen",
-      "en": "Coronation of Charlemagne"
-     },
-     "value": 800
+     "value": 1648
     },
     {
      "name": {
@@ -2598,17 +2335,24 @@
     },
     {
      "name": {
-      "de": "Beginn des Dreißigjährigen Krieges",
-      "en": "Start of the Thirty Years' War"
-     },
-     "value": 1618
-    },
-    {
-     "name": {
       "de": "Fall der Berliner Mauer",
       "en": "Fall of the Berlin Wall"
      },
      "value": 1989
+    },
+    {
+     "name": {
+      "de": "Augsburger Religionsfrieden",
+      "en": "Peace of Augsburg"
+     },
+     "value": 1555
+    },
+    {
+     "name": {
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
+     },
+     "value": 1948
     },
     {
      "name": {
@@ -2619,31 +2363,31 @@
     },
     {
      "name": {
-      "de": "Varusschlacht",
-      "en": "Battle of the Teutoburg Forest"
+      "de": "Erste deutsche Eisenbahn (Nürnberg–Fürth)",
+      "en": "First German railway (Nuremberg–Fürth)"
      },
-     "value": 9
+     "value": 1835
     },
     {
      "name": {
-      "de": "Röntgen entdeckt die X-Strahlen",
-      "en": "Röntgen discovers X-rays"
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
      },
-     "value": 1895
+     "value": 1618
     },
     {
      "name": {
-      "de": "Gründung des Deutschen Kaiserreichs",
-      "en": "Founding of the German Empire"
+      "de": "Euro-Bargeld wird eingeführt",
+      "en": "Euro banknotes and coins introduced"
      },
-     "value": 1871
+     "value": 2002
     },
     {
      "name": {
-      "de": "Bau der Berliner Mauer",
-      "en": "Construction of the Berlin Wall"
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
      },
-     "value": 1961
+     "value": 1356
     },
     {
      "name": {
@@ -2651,6 +2395,13 @@
       "en": "Hambach Festival"
      },
      "value": 1832
+    },
+    {
+     "name": {
+      "de": "Gründung des Deutschen Kaiserreichs",
+      "en": "Founding of the German Empire"
+     },
+     "value": 1871
     }
    ],
    "source": {
@@ -2688,87 +2439,87 @@
    "items": [
     {
      "name": {
-      "de": "Albrecht Dürer",
-      "en": "Albrecht Dürer"
+      "de": "Konrad Zuse",
+      "en": "Konrad Zuse"
      },
-     "value": 1471
+     "value": 1910
     },
     {
      "name": {
-      "de": "Agatha Christie",
-      "en": "Agatha Christie"
+      "de": "Jacob Grimm",
+      "en": "Jacob Grimm"
      },
-     "value": 1890
+     "value": 1785
     },
     {
      "name": {
-      "de": "Richard Wagner",
-      "en": "Richard Wagner"
+      "de": "John Lennon",
+      "en": "John Lennon"
      },
-     "value": 1813
+     "value": 1940
     },
     {
      "name": {
-      "de": "Immanuel Kant",
-      "en": "Immanuel Kant"
+      "de": "Charlie Chaplin",
+      "en": "Charlie Chaplin"
      },
-     "value": 1724
+     "value": 1889
     },
     {
      "name": {
-      "de": "Carl Benz",
-      "en": "Carl Benz"
-     },
-     "value": 1844
-    },
-    {
-     "name": {
-      "de": "Willy Brandt",
-      "en": "Willy Brandt"
-     },
-     "value": 1913
-    },
-    {
-     "name": {
-      "de": "Vincent van Gogh",
-      "en": "Vincent van Gogh"
-     },
-     "value": 1853
-    },
-    {
-     "name": {
-      "de": "Elisabeth II.",
-      "en": "Elizabeth II"
+      "de": "Marilyn Monroe",
+      "en": "Marilyn Monroe"
      },
      "value": 1926
     },
     {
      "name": {
-      "de": "William Shakespeare",
-      "en": "William Shakespeare"
+      "de": "Karl Marx",
+      "en": "Karl Marx"
      },
-     "value": 1564
+     "value": 1818
     },
     {
      "name": {
-      "de": "Johann Strauss (Sohn)",
-      "en": "Johann Strauss II"
+      "de": "Alfred Nobel",
+      "en": "Alfred Nobel"
      },
-     "value": 1825
+     "value": 1833
     },
     {
      "name": {
-      "de": "Carl Friedrich Gauß",
-      "en": "Carl Friedrich Gauss"
+      "de": "Mark Twain",
+      "en": "Mark Twain"
      },
-     "value": 1777
+     "value": 1835
     },
     {
      "name": {
-      "de": "Isaac Newton",
-      "en": "Isaac Newton"
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
      },
-     "value": 1643
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Thomas Edison",
+      "en": "Thomas Edison"
+     },
+     "value": 1847
+    },
+    {
+     "name": {
+      "de": "Pablo Picasso",
+      "en": "Pablo Picasso"
+     },
+     "value": 1881
+    },
+    {
+     "name": {
+      "de": "Charles Dickens",
+      "en": "Charles Dickens"
+     },
+     "value": 1812
     }
    ],
    "source": {
@@ -2806,31 +2557,24 @@
    "items": [
     {
      "name": {
-      "de": "Johann Sebastian Bach",
-      "en": "Johann Sebastian Bach"
+      "de": "Thomas Mann",
+      "en": "Thomas Mann"
      },
-     "value": 1685
+     "value": 1875
     },
     {
      "name": {
-      "de": "Agatha Christie",
-      "en": "Agatha Christie"
+      "de": "Galileo Galilei",
+      "en": "Galileo Galilei"
      },
-     "value": 1890
+     "value": 1564
     },
     {
      "name": {
-      "de": "Kleopatra VII.",
-      "en": "Cleopatra VII"
+      "de": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
      },
-     "value": -69
-    },
-    {
-     "name": {
-      "de": "Isaac Newton",
-      "en": "Isaac Newton"
-     },
-     "value": 1643
+     "value": 1853
     },
     {
      "name": {
@@ -2841,52 +2585,59 @@
     },
     {
      "name": {
-      "de": "Carl Benz",
-      "en": "Carl Benz"
+      "de": "Ada Lovelace",
+      "en": "Ada Lovelace"
+     },
+     "value": 1815
+    },
+    {
+     "name": {
+      "de": "Sigmund Freud",
+      "en": "Sigmund Freud"
+     },
+     "value": 1856
+    },
+    {
+     "name": {
+      "de": "Abraham Lincoln",
+      "en": "Abraham Lincoln"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Friedrich Schiller",
+      "en": "Friedrich Schiller"
+     },
+     "value": 1759
+    },
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": -356
+    },
+    {
+     "name": {
+      "de": "Queen Victoria",
+      "en": "Queen Victoria"
+     },
+     "value": 1819
+    },
+    {
+     "name": {
+      "de": "Friedrich Nietzsche",
+      "en": "Friedrich Nietzsche"
      },
      "value": 1844
     },
     {
      "name": {
-      "de": "Elvis Presley",
-      "en": "Elvis Presley"
+      "de": "Nelson Mandela",
+      "en": "Nelson Mandela"
      },
-     "value": 1935
-    },
-    {
-     "name": {
-      "de": "Nikolaus Kopernikus",
-      "en": "Nicolaus Copernicus"
-     },
-     "value": 1473
-    },
-    {
-     "name": {
-      "de": "Konrad Zuse",
-      "en": "Konrad Zuse"
-     },
-     "value": 1910
-    },
-    {
-     "name": {
-      "de": "Jacob Grimm",
-      "en": "Jacob Grimm"
-     },
-     "value": 1785
-    },
-    {
-     "name": {
-      "de": "Leo Tolstoi",
-      "en": "Leo Tolstoy"
-     },
-     "value": 1828
-    },
-    {
-     "name": {
-      "de": "Elisabeth II.",
-      "en": "Elizabeth II"
-     },
-     "value": 1926
+     "value": 1918
     }
    ],
    "source": {
@@ -2924,66 +2675,31 @@
    "items": [
     {
      "name": {
-      "de": "Martin Luther",
-      "en": "Martin Luther"
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
      },
-     "value": 1483
+     "value": 1797
     },
     {
      "name": {
-      "de": "Napoleon Bonaparte",
-      "en": "Napoleon Bonaparte"
+      "de": "Stephen Hawking",
+      "en": "Stephen Hawking"
      },
-     "value": 1769
+     "value": 1942
     },
     {
      "name": {
-      "de": "Konrad Adenauer",
-      "en": "Konrad Adenauer"
+      "de": "William Shakespeare",
+      "en": "William Shakespeare"
      },
-     "value": 1876
+     "value": 1564
     },
     {
      "name": {
-      "de": "Freddie Mercury",
-      "en": "Freddie Mercury"
+      "de": "Willy Brandt",
+      "en": "Willy Brandt"
      },
-     "value": 1946
-    },
-    {
-     "name": {
-      "de": "Giuseppe Verdi",
-      "en": "Giuseppe Verdi"
-     },
-     "value": 1813
-    },
-    {
-     "name": {
-      "de": "Martin Luther King",
-      "en": "Martin Luther King Jr."
-     },
-     "value": 1929
-    },
-    {
-     "name": {
-      "de": "Friedrich Schiller",
-      "en": "Friedrich Schiller"
-     },
-     "value": 1759
-    },
-    {
-     "name": {
-      "de": "Leo Tolstoi",
-      "en": "Leo Tolstoy"
-     },
-     "value": 1828
-    },
-    {
-     "name": {
-      "de": "Elisabeth I.",
-      "en": "Elizabeth I"
-     },
-     "value": 1533
+     "value": 1913
     },
     {
      "name": {
@@ -2994,17 +2710,52 @@
     },
     {
      "name": {
-      "de": "Jacob Grimm",
-      "en": "Jacob Grimm"
+      "de": "Richard Wagner",
+      "en": "Richard Wagner"
      },
-     "value": 1785
+     "value": 1813
     },
     {
      "name": {
-      "de": "Frédéric Chopin",
-      "en": "Frédéric Chopin"
+      "de": "Johann Strauss (Sohn)",
+      "en": "Johann Strauss II"
      },
-     "value": 1810
+     "value": 1825
+    },
+    {
+     "name": {
+      "de": "Leo Tolstoi",
+      "en": "Leo Tolstoy"
+     },
+     "value": 1828
+    },
+    {
+     "name": {
+      "de": "Nikolaus Kopernikus",
+      "en": "Nicolaus Copernicus"
+     },
+     "value": 1473
+    },
+    {
+     "name": {
+      "de": "Mahatma Gandhi",
+      "en": "Mahatma Gandhi"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Michelangelo",
+      "en": "Michelangelo"
+     },
+     "value": 1475
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 1926
     }
    ],
    "source": {
@@ -3042,31 +2793,24 @@
    "items": [
     {
      "name": {
-      "de": "Astrid Lindgren",
-      "en": "Astrid Lindgren"
+      "de": "Johann Sebastian Bach",
+      "en": "Johann Sebastian Bach"
+     },
+     "value": 1685
+    },
+    {
+     "name": {
+      "de": "Frida Kahlo",
+      "en": "Frida Kahlo"
      },
      "value": 1907
     },
     {
      "name": {
-      "de": "Ludwig XIV.",
-      "en": "Louis XIV"
+      "de": "Claude Monet",
+      "en": "Claude Monet"
      },
-     "value": 1638
-    },
-    {
-     "name": {
-      "de": "Pablo Picasso",
-      "en": "Pablo Picasso"
-     },
-     "value": 1881
-    },
-    {
-     "name": {
-      "de": "Friedrich Nietzsche",
-      "en": "Friedrich Nietzsche"
-     },
-     "value": 1844
+     "value": 1840
     },
     {
      "name": {
@@ -3077,20 +2821,6 @@
     },
     {
      "name": {
-      "de": "Heinrich VIII.",
-      "en": "Henry VIII"
-     },
-     "value": 1491
-    },
-    {
-     "name": {
-      "de": "Joseph Haydn",
-      "en": "Joseph Haydn"
-     },
-     "value": 1732
-    },
-    {
-     "name": {
       "de": "Nikola Tesla",
       "en": "Nikola Tesla"
      },
@@ -3098,10 +2828,38 @@
     },
     {
      "name": {
-      "de": "Charlie Chaplin",
-      "en": "Charlie Chaplin"
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
      },
-     "value": 1889
+     "value": 1717
+    },
+    {
+     "name": {
+      "de": "Robert Koch",
+      "en": "Robert Koch"
+     },
+     "value": 1843
+    },
+    {
+     "name": {
+      "de": "Konrad Adenauer",
+      "en": "Konrad Adenauer"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Wolfgang Amadeus Mozart",
+      "en": "Wolfgang Amadeus Mozart"
+     },
+     "value": 1756
     },
     {
      "name": {
@@ -3112,17 +2870,10 @@
     },
     {
      "name": {
-      "de": "Rembrandt",
-      "en": "Rembrandt"
+      "de": "Walt Disney",
+      "en": "Walt Disney"
      },
-     "value": 1606
-    },
-    {
-     "name": {
-      "de": "Friedrich der Große",
-      "en": "Frederick the Great"
-     },
-     "value": 1712
+     "value": 1901
     }
    ],
    "source": {
@@ -3160,52 +2911,17 @@
    "items": [
     {
      "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 1732
+    },
+    {
+     "name": {
       "de": "Franz Schubert",
       "en": "Franz Schubert"
      },
      "value": 1797
-    },
-    {
-     "name": {
-      "de": "Frédéric Chopin",
-      "en": "Frédéric Chopin"
-     },
-     "value": 1810
-    },
-    {
-     "name": {
-      "de": "Wolfgang Amadeus Mozart",
-      "en": "Wolfgang Amadeus Mozart"
-     },
-     "value": 1756
-    },
-    {
-     "name": {
-      "de": "Giuseppe Verdi",
-      "en": "Giuseppe Verdi"
-     },
-     "value": 1813
-    },
-    {
-     "name": {
-      "de": "Elvis Presley",
-      "en": "Elvis Presley"
-     },
-     "value": 1935
-    },
-    {
-     "name": {
-      "de": "Antonio Vivaldi",
-      "en": "Antonio Vivaldi"
-     },
-     "value": 1678
-    },
-    {
-     "name": {
-      "de": "Freddie Mercury",
-      "en": "Freddie Mercury"
-     },
-     "value": 1946
     },
     {
      "name": {
@@ -3216,135 +2932,10 @@
     },
     {
      "name": {
-      "de": "Ludwig van Beethoven",
-      "en": "Ludwig van Beethoven"
-     },
-     "value": 1770
-    },
-    {
-     "name": {
-      "de": "Joseph Haydn",
-      "en": "Joseph Haydn"
-     },
-     "value": 1732
-    },
-    {
-     "name": {
       "de": "Michael Jackson",
       "en": "Michael Jackson"
      },
      "value": 1958
-    },
-    {
-     "name": {
-      "de": "Johann Sebastian Bach",
-      "en": "Johann Sebastian Bach"
-     },
-     "value": 1685
-    }
-   ],
-   "source": {
-    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
-    "publisher": "Deutsche Nationalbibliothek",
-    "year": 2024,
-    "url": "https://portal.dnb.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1,
-   "years": true
-  },
-  {
-   "id": "his-born-029",
-   "category": "HISTORY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wann wurde der Musiker bzw. die Musikerin geboren?",
-    "en": "When was the musician born?"
-   },
-   "from": {
-    "de": "früh",
-    "en": "early"
-   },
-   "to": {
-    "de": "spät",
-    "en": "late"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Jahr",
-    "en": "year"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Franz Schubert",
-      "en": "Franz Schubert"
-     },
-     "value": 1797
-    },
-    {
-     "name": {
-      "de": "Richard Wagner",
-      "en": "Richard Wagner"
-     },
-     "value": 1813
-    },
-    {
-     "name": {
-      "de": "Johann Sebastian Bach",
-      "en": "Johann Sebastian Bach"
-     },
-     "value": 1685
-    },
-    {
-     "name": {
-      "de": "Ludwig van Beethoven",
-      "en": "Ludwig van Beethoven"
-     },
-     "value": 1770
-    },
-    {
-     "name": {
-      "de": "Johann Strauss (Sohn)",
-      "en": "Johann Strauss II"
-     },
-     "value": 1825
-    },
-    {
-     "name": {
-      "de": "Elvis Presley",
-      "en": "Elvis Presley"
-     },
-     "value": 1935
-    },
-    {
-     "name": {
-      "de": "Michael Jackson",
-      "en": "Michael Jackson"
-     },
-     "value": 1958
-    },
-    {
-     "name": {
-      "de": "Frédéric Chopin",
-      "en": "Frédéric Chopin"
-     },
-     "value": 1810
-    },
-    {
-     "name": {
-      "de": "Freddie Mercury",
-      "en": "Freddie Mercury"
-     },
-     "value": 1946
-    },
-    {
-     "name": {
-      "de": "Joseph Haydn",
-      "en": "Joseph Haydn"
-     },
-     "value": 1732
     },
     {
      "name": {
@@ -3355,10 +2946,52 @@
     },
     {
      "name": {
+      "de": "Frédéric Chopin",
+      "en": "Frédéric Chopin"
+     },
+     "value": 1810
+    },
+    {
+     "name": {
+      "de": "Ludwig van Beethoven",
+      "en": "Ludwig van Beethoven"
+     },
+     "value": 1770
+    },
+    {
+     "name": {
+      "de": "Freddie Mercury",
+      "en": "Freddie Mercury"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Johann Sebastian Bach",
+      "en": "Johann Sebastian Bach"
+     },
+     "value": 1685
+    },
+    {
+     "name": {
       "de": "Wolfgang Amadeus Mozart",
       "en": "Wolfgang Amadeus Mozart"
      },
      "value": 1756
+    },
+    {
+     "name": {
+      "de": "Richard Wagner",
+      "en": "Richard Wagner"
+     },
+     "value": 1813
+    },
+    {
+     "name": {
+      "de": "Antonio Vivaldi",
+      "en": "Antonio Vivaldi"
+     },
+     "value": 1678
     }
    ],
    "source": {
@@ -3396,10 +3029,10 @@
    "items": [
     {
      "name": {
-      "de": "Albert Einstein",
-      "en": "Albert Einstein"
+      "de": "Carl Friedrich Gauß",
+      "en": "Carl Friedrich Gauss"
      },
-     "value": 1879
+     "value": 1777
     },
     {
      "name": {
@@ -3407,6 +3040,34 @@
       "en": "Stephen Hawking"
      },
      "value": 1942
+    },
+    {
+     "name": {
+      "de": "Marie Curie",
+      "en": "Marie Curie"
+     },
+     "value": 1867
+    },
+    {
+     "name": {
+      "de": "Isaac Newton",
+      "en": "Isaac Newton"
+     },
+     "value": 1643
+    },
+    {
+     "name": {
+      "de": "Charles Darwin",
+      "en": "Charles Darwin"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Albert Einstein",
+      "en": "Albert Einstein"
+     },
+     "value": 1879
     },
     {
      "name": {
@@ -3417,24 +3078,10 @@
     },
     {
      "name": {
-      "de": "Isaac Newton",
-      "en": "Isaac Newton"
+      "de": "Nikola Tesla",
+      "en": "Nikola Tesla"
      },
-     "value": 1643
-    },
-    {
-     "name": {
-      "de": "Johannes Kepler",
-      "en": "Johannes Kepler"
-     },
-     "value": 1571
-    },
-    {
-     "name": {
-      "de": "Charles Darwin",
-      "en": "Charles Darwin"
-     },
-     "value": 1809
+     "value": 1856
     },
     {
      "name": {
@@ -3445,149 +3092,10 @@
     },
     {
      "name": {
-      "de": "Carl Friedrich Gauß",
-      "en": "Carl Friedrich Gauss"
-     },
-     "value": 1777
-    },
-    {
-     "name": {
-      "de": "Galileo Galilei",
-      "en": "Galileo Galilei"
-     },
-     "value": 1564
-    },
-    {
-     "name": {
-      "de": "Nikola Tesla",
-      "en": "Nikola Tesla"
-     },
-     "value": 1856
-    },
-    {
-     "name": {
-      "de": "Marie Curie",
-      "en": "Marie Curie"
-     },
-     "value": 1867
-    },
-    {
-     "name": {
-      "de": "Robert Koch",
-      "en": "Robert Koch"
-     },
-     "value": 1843
-    }
-   ],
-   "source": {
-    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
-    "publisher": "Deutsche Nationalbibliothek",
-    "year": 2024,
-    "url": "https://portal.dnb.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1,
-   "years": true
-  },
-  {
-   "id": "his-born-031",
-   "category": "HISTORY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wann wurde die Forscherin bzw. der Forscher geboren?",
-    "en": "When was the scientist born?"
-   },
-   "from": {
-    "de": "früh",
-    "en": "early"
-   },
-   "to": {
-    "de": "spät",
-    "en": "late"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Jahr",
-    "en": "year"
-   },
-   "items": [
-    {
-     "name": {
       "de": "Johannes Kepler",
       "en": "Johannes Kepler"
      },
      "value": 1571
-    },
-    {
-     "name": {
-      "de": "Marie Curie",
-      "en": "Marie Curie"
-     },
-     "value": 1867
-    },
-    {
-     "name": {
-      "de": "Albert Einstein",
-      "en": "Albert Einstein"
-     },
-     "value": 1879
-    },
-    {
-     "name": {
-      "de": "Ada Lovelace",
-      "en": "Ada Lovelace"
-     },
-     "value": 1815
-    },
-    {
-     "name": {
-      "de": "Robert Koch",
-      "en": "Robert Koch"
-     },
-     "value": 1843
-    },
-    {
-     "name": {
-      "de": "Stephen Hawking",
-      "en": "Stephen Hawking"
-     },
-     "value": 1942
-    },
-    {
-     "name": {
-      "de": "Nikola Tesla",
-      "en": "Nikola Tesla"
-     },
-     "value": 1856
-    },
-    {
-     "name": {
-      "de": "Galileo Galilei",
-      "en": "Galileo Galilei"
-     },
-     "value": 1564
-    },
-    {
-     "name": {
-      "de": "Isaac Newton",
-      "en": "Isaac Newton"
-     },
-     "value": 1643
-    },
-    {
-     "name": {
-      "de": "Nikolaus Kopernikus",
-      "en": "Nicolaus Copernicus"
-     },
-     "value": 1473
-    },
-    {
-     "name": {
-      "de": "Charles Darwin",
-      "en": "Charles Darwin"
-     },
-     "value": 1809
     },
     {
      "name": {
@@ -3595,6 +3103,13 @@
       "en": "Thomas Edison"
      },
      "value": 1847
+    },
+    {
+     "name": {
+      "de": "Nikolaus Kopernikus",
+      "en": "Nicolaus Copernicus"
+     },
+     "value": 1473
     }
    ],
    "source": {
@@ -3632,17 +3147,10 @@
    "items": [
     {
      "name": {
-      "de": "Thomas Mann",
-      "en": "Thomas Mann"
+      "de": "William Shakespeare",
+      "en": "William Shakespeare"
      },
-     "value": 1875
-    },
-    {
-     "name": {
-      "de": "Mark Twain",
-      "en": "Mark Twain"
-     },
-     "value": 1835
+     "value": 1564
     },
     {
      "name": {
@@ -3653,31 +3161,17 @@
     },
     {
      "name": {
-      "de": "William Shakespeare",
-      "en": "William Shakespeare"
-     },
-     "value": 1564
-    },
-    {
-     "name": {
-      "de": "Agatha Christie",
-      "en": "Agatha Christie"
-     },
-     "value": 1890
-    },
-    {
-     "name": {
-      "de": "Jane Austen",
-      "en": "Jane Austen"
-     },
-     "value": 1775
-    },
-    {
-     "name": {
       "de": "Franz Kafka",
       "en": "Franz Kafka"
      },
      "value": 1883
+    },
+    {
+     "name": {
+      "de": "Mark Twain",
+      "en": "Mark Twain"
+     },
+     "value": 1835
     },
     {
      "name": {
@@ -3688,10 +3182,17 @@
     },
     {
      "name": {
-      "de": "Johann Wolfgang von Goethe",
-      "en": "Johann Wolfgang von Goethe"
+      "de": "Astrid Lindgren",
+      "en": "Astrid Lindgren"
      },
-     "value": 1749
+     "value": 1907
+    },
+    {
+     "name": {
+      "de": "Agatha Christie",
+      "en": "Agatha Christie"
+     },
+     "value": 1890
     },
     {
      "name": {
@@ -3702,10 +3203,17 @@
     },
     {
      "name": {
-      "de": "Astrid Lindgren",
-      "en": "Astrid Lindgren"
+      "de": "Johann Wolfgang von Goethe",
+      "en": "Johann Wolfgang von Goethe"
      },
-     "value": 1907
+     "value": 1749
+    },
+    {
+     "name": {
+      "de": "Jane Austen",
+      "en": "Jane Austen"
+     },
+     "value": 1775
     },
     {
      "name": {
@@ -3713,6 +3221,13 @@
       "en": "Charles Dickens"
      },
      "value": 1812
+    },
+    {
+     "name": {
+      "de": "Thomas Mann",
+      "en": "Thomas Mann"
+     },
+     "value": 1875
     }
    ],
    "source": {
@@ -3750,13 +3265,6 @@
    "items": [
     {
      "name": {
-      "de": "Michelangelo",
-      "en": "Michelangelo"
-     },
-     "value": 1475
-    },
-    {
-     "name": {
       "de": "Andy Warhol",
       "en": "Andy Warhol"
      },
@@ -3764,45 +3272,10 @@
     },
     {
      "name": {
-      "de": "Albrecht Dürer",
-      "en": "Albrecht Dürer"
+      "de": "Michelangelo",
+      "en": "Michelangelo"
      },
-     "value": 1471
-    },
-    {
-     "name": {
-      "de": "Salvador Dalí",
-      "en": "Salvador Dalí"
-     },
-     "value": 1904
-    },
-    {
-     "name": {
-      "de": "Rembrandt",
-      "en": "Rembrandt"
-     },
-     "value": 1606
-    },
-    {
-     "name": {
-      "de": "Claude Monet",
-      "en": "Claude Monet"
-     },
-     "value": 1840
-    },
-    {
-     "name": {
-      "de": "Vincent van Gogh",
-      "en": "Vincent van Gogh"
-     },
-     "value": 1853
-    },
-    {
-     "name": {
-      "de": "Leonardo da Vinci",
-      "en": "Leonardo da Vinci"
-     },
-     "value": 1452
+     "value": 1475
     },
     {
      "name": {
@@ -3813,10 +3286,52 @@
     },
     {
      "name": {
+      "de": "Rembrandt",
+      "en": "Rembrandt"
+     },
+     "value": 1606
+    },
+    {
+     "name": {
       "de": "Pablo Picasso",
       "en": "Pablo Picasso"
      },
      "value": 1881
+    },
+    {
+     "name": {
+      "de": "Albrecht Dürer",
+      "en": "Albrecht Dürer"
+     },
+     "value": 1471
+    },
+    {
+     "name": {
+      "de": "Claude Monet",
+      "en": "Claude Monet"
+     },
+     "value": 1840
+    },
+    {
+     "name": {
+      "de": "Leonardo da Vinci",
+      "en": "Leonardo da Vinci"
+     },
+     "value": 1452
+    },
+    {
+     "name": {
+      "de": "Salvador Dalí",
+      "en": "Salvador Dalí"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+     },
+     "value": 1853
     }
    ],
    "source": {
@@ -3854,66 +3369,10 @@
    "items": [
     {
      "name": {
-      "de": "Friedrich der Große",
-      "en": "Frederick the Great"
-     },
-     "value": 1712
-    },
-    {
-     "name": {
-      "de": "Konrad Adenauer",
-      "en": "Konrad Adenauer"
-     },
-     "value": 1876
-    },
-    {
-     "name": {
-      "de": "Queen Victoria",
-      "en": "Queen Victoria"
-     },
-     "value": 1819
-    },
-    {
-     "name": {
-      "de": "Otto von Bismarck",
-      "en": "Otto von Bismarck"
-     },
-     "value": 1815
-    },
-    {
-     "name": {
-      "de": "Julius Caesar",
-      "en": "Julius Caesar"
-     },
-     "value": -100
-    },
-    {
-     "name": {
       "de": "Martin Luther",
       "en": "Martin Luther"
      },
      "value": 1483
-    },
-    {
-     "name": {
-      "de": "Abraham Lincoln",
-      "en": "Abraham Lincoln"
-     },
-     "value": 1809
-    },
-    {
-     "name": {
-      "de": "Maria Theresia",
-      "en": "Maria Theresa"
-     },
-     "value": 1717
-    },
-    {
-     "name": {
-      "de": "Napoleon Bonaparte",
-      "en": "Napoleon Bonaparte"
-     },
-     "value": 1769
     },
     {
      "name": {
@@ -3924,10 +3383,52 @@
     },
     {
      "name": {
-      "de": "Willy Brandt",
-      "en": "Willy Brandt"
+      "de": "Mahatma Gandhi",
+      "en": "Mahatma Gandhi"
      },
-     "value": 1913
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Ludwig XIV.",
+      "en": "Louis XIV"
+     },
+     "value": 1638
+    },
+    {
+     "name": {
+      "de": "Queen Victoria",
+      "en": "Queen Victoria"
+     },
+     "value": 1819
+    },
+    {
+     "name": {
+      "de": "Konrad Adenauer",
+      "en": "Konrad Adenauer"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Abraham Lincoln",
+      "en": "Abraham Lincoln"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Martin Luther King",
+      "en": "Martin Luther King Jr."
+     },
+     "value": 1929
     },
     {
      "name": {
@@ -3935,6 +3436,20 @@
       "en": "Cleopatra VII"
      },
      "value": -69
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela",
+      "en": "Nelson Mandela"
+     },
+     "value": 1918
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 1717
     }
    ],
    "source": {
@@ -3972,10 +3487,52 @@
    "items": [
     {
      "name": {
-      "de": "Elisabeth II.",
-      "en": "Elizabeth II"
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
      },
-     "value": 1926
+     "value": -356
+    },
+    {
+     "name": {
+      "de": "Willy Brandt",
+      "en": "Willy Brandt"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Elisabeth I.",
+      "en": "Elizabeth I"
+     },
+     "value": 1533
+    },
+    {
+     "name": {
+      "de": "Friedrich der Große",
+      "en": "Frederick the Great"
+     },
+     "value": 1712
+    },
+    {
+     "name": {
+      "de": "Julius Caesar",
+      "en": "Julius Caesar"
+     },
+     "value": -100
+    },
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Otto von Bismarck",
+      "en": "Otto von Bismarck"
+     },
+     "value": 1815
     },
     {
      "name": {
@@ -3986,6 +3543,13 @@
     },
     {
      "name": {
+      "de": "Ludwig XIV.",
+      "en": "Louis XIV"
+     },
+     "value": 1638
+    },
+    {
+     "name": {
       "de": "Queen Victoria",
       "en": "Queen Victoria"
      },
@@ -3993,24 +3557,10 @@
     },
     {
      "name": {
-      "de": "Alexander der Große",
-      "en": "Alexander the Great"
+      "de": "Konrad Adenauer",
+      "en": "Konrad Adenauer"
      },
-     "value": -356
-    },
-    {
-     "name": {
-      "de": "Napoleon Bonaparte",
-      "en": "Napoleon Bonaparte"
-     },
-     "value": 1769
-    },
-    {
-     "name": {
-      "de": "Maria Theresia",
-      "en": "Maria Theresa"
-     },
-     "value": 1717
+     "value": 1876
     },
     {
      "name": {
@@ -4018,41 +3568,6 @@
       "en": "Martin Luther"
      },
      "value": 1483
-    },
-    {
-     "name": {
-      "de": "Martin Luther King",
-      "en": "Martin Luther King Jr."
-     },
-     "value": 1929
-    },
-    {
-     "name": {
-      "de": "Mahatma Gandhi",
-      "en": "Mahatma Gandhi"
-     },
-     "value": 1869
-    },
-    {
-     "name": {
-      "de": "Nelson Mandela",
-      "en": "Nelson Mandela"
-     },
-     "value": 1918
-    },
-    {
-     "name": {
-      "de": "Kleopatra VII.",
-      "en": "Cleopatra VII"
-     },
-     "value": -69
-    },
-    {
-     "name": {
-      "de": "Otto von Bismarck",
-      "en": "Otto von Bismarck"
-     },
-     "value": 1815
     }
    ],
    "source": {
@@ -4090,59 +3605,17 @@
    "items": [
     {
      "name": {
+      "de": "Konrad Zuse",
+      "en": "Konrad Zuse"
+     },
+     "value": 1910
+    },
+    {
+     "name": {
       "de": "Karl Marx",
       "en": "Karl Marx"
      },
      "value": 1818
-    },
-    {
-     "name": {
-      "de": "Walt Disney",
-      "en": "Walt Disney"
-     },
-     "value": 1901
-    },
-    {
-     "name": {
-      "de": "Charlie Chaplin",
-      "en": "Charlie Chaplin"
-     },
-     "value": 1889
-    },
-    {
-     "name": {
-      "de": "Steve Jobs",
-      "en": "Steve Jobs"
-     },
-     "value": 1955
-    },
-    {
-     "name": {
-      "de": "Marilyn Monroe",
-      "en": "Marilyn Monroe"
-     },
-     "value": 1926
-    },
-    {
-     "name": {
-      "de": "Otto Lilienthal",
-      "en": "Otto Lilienthal"
-     },
-     "value": 1848
-    },
-    {
-     "name": {
-      "de": "Immanuel Kant",
-      "en": "Immanuel Kant"
-     },
-     "value": 1724
-    },
-    {
-     "name": {
-      "de": "Alfred Hitchcock",
-      "en": "Alfred Hitchcock"
-     },
-     "value": 1899
     },
     {
      "name": {
@@ -4153,17 +3626,10 @@
     },
     {
      "name": {
-      "de": "Konrad Zuse",
-      "en": "Konrad Zuse"
+      "de": "Otto Lilienthal",
+      "en": "Otto Lilienthal"
      },
-     "value": 1910
-    },
-    {
-     "name": {
-      "de": "Alfred Nobel",
-      "en": "Alfred Nobel"
-     },
-     "value": 1833
+     "value": 1848
     },
     {
      "name": {
@@ -4171,6 +3637,55 @@
       "en": "Sigmund Freud"
      },
      "value": 1856
+    },
+    {
+     "name": {
+      "de": "Immanuel Kant",
+      "en": "Immanuel Kant"
+     },
+     "value": 1724
+    },
+    {
+     "name": {
+      "de": "Charlie Chaplin",
+      "en": "Charlie Chaplin"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Alfred Hitchcock",
+      "en": "Alfred Hitchcock"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Walt Disney",
+      "en": "Walt Disney"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Steve Jobs",
+      "en": "Steve Jobs"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Rudolf Diesel",
+      "en": "Rudolf Diesel"
+     },
+     "value": 1858
+    },
+    {
+     "name": {
+      "de": "Marilyn Monroe",
+      "en": "Marilyn Monroe"
+     },
+     "value": 1926
     }
    ],
    "source": {
@@ -4208,38 +3723,17 @@
    "items": [
     {
      "name": {
-      "de": "Schiefer Turm von Pisa",
-      "en": "Leaning Tower of Pisa"
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
      },
-     "value": 1372
+     "value": 1889
     },
     {
      "name": {
-      "de": "Elizabeth Tower (Big Ben)",
-      "en": "Elizabeth Tower (Big Ben)"
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
      },
-     "value": 1859
-    },
-    {
-     "name": {
-      "de": "Burj Khalifa",
-      "en": "Burj Khalifa"
-     },
-     "value": 2010
-    },
-    {
-     "name": {
-      "de": "Hagia Sophia",
-      "en": "Hagia Sophia"
-     },
-     "value": 537
-    },
-    {
-     "name": {
-      "de": "Brandenburger Tor",
-      "en": "Brandenburg Gate"
-     },
-     "value": 1791
+     "value": 2017
     },
     {
      "name": {
@@ -4250,39 +3744,10 @@
     },
     {
      "name": {
-      "de": "Schloss Versailles (Hauptbau)",
-      "en": "Palace of Versailles (main building)"
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
      },
-     "value": 1682
-    },
-    {
-     "name": {
-      "de": "Tower Bridge",
-      "en": "Tower Bridge"
-     },
-     "value": 1894
-    },
-    {
-     "name": {
-      "de": "Taj Mahal",
-      "en": "Taj Mahal"
-     },
-     "value": 1653,
-     "valueNote": {
-      "de": "Hauptarbeiten bis ca. 1653",
-      "en": "main works until approx. 1653"
-     }
-    },
-    {
-     "name": {
-      "de": "Cheops-Pyramide",
-      "en": "Great Pyramid of Giza"
-     },
-     "value": -2560,
-     "valueNote": {
-      "de": "ca. (Jahr nicht exakt überliefert)",
-      "en": "approx. (year not known exactly)"
-     }
+     "value": 1969
     },
     {
      "name": {
@@ -4293,10 +3758,52 @@
     },
     {
      "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 1372
+    },
+    {
+     "name": {
       "de": "Notre-Dame de Paris",
       "en": "Notre-Dame de Paris"
      },
      "value": 1345
+    },
+    {
+     "name": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue",
+      "en": "Statue of Liberty"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Petersdom",
+      "en": "St. Peter's Basilica"
+     },
+     "value": 1626
+    },
+    {
+     "name": {
+      "de": "CN Tower",
+      "en": "CN Tower"
+     },
+     "value": 1976
     }
    ],
    "source": {
@@ -4334,10 +3841,10 @@
    "items": [
     {
      "name": {
-      "de": "Berliner Fernsehturm",
-      "en": "Berlin TV Tower"
+      "de": "Parthenon",
+      "en": "Parthenon"
      },
-     "value": 1969
+     "value": -432
     },
     {
      "name": {
@@ -4348,38 +3855,24 @@
     },
     {
      "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 1880
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia",
+      "en": "Hagia Sophia"
+     },
+     "value": 537
+    },
+    {
+     "name": {
       "de": "Elizabeth Tower (Big Ben)",
       "en": "Elizabeth Tower (Big Ben)"
      },
      "value": 1859
-    },
-    {
-     "name": {
-      "de": "Elbphilharmonie",
-      "en": "Elbphilharmonie"
-     },
-     "value": 2017
-    },
-    {
-     "name": {
-      "de": "Ulmer Münster (Turm)",
-      "en": "Ulm Minster (spire)"
-     },
-     "value": 1890
-    },
-    {
-     "name": {
-      "de": "Schiefer Turm von Pisa",
-      "en": "Leaning Tower of Pisa"
-     },
-     "value": 1372
-    },
-    {
-     "name": {
-      "de": "Kolosseum",
-      "en": "Colosseum"
-     },
-     "value": 80
     },
     {
      "name": {
@@ -4394,6 +3887,31 @@
     },
     {
      "name": {
+      "de": "Schloss Versailles (Hauptbau)",
+      "en": "Palace of Versailles (main building)"
+     },
+     "value": 1682
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
       "de": "Oper von Sydney",
       "en": "Sydney Opera House"
      },
@@ -4401,24 +3919,17 @@
     },
     {
      "name": {
-      "de": "Parthenon",
-      "en": "Parthenon"
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
      },
-     "value": -432
+     "value": 1791
     },
     {
      "name": {
-      "de": "Tower Bridge",
-      "en": "Tower Bridge"
+      "de": "Ulmer Münster (Turm)",
+      "en": "Ulm Minster (spire)"
      },
-     "value": 1894
-    },
-    {
-     "name": {
-      "de": "Freiheitsstatue",
-      "en": "Statue of Liberty"
-     },
-     "value": 1886
+     "value": 1890
     }
    ],
    "source": {
@@ -4456,42 +3967,21 @@
    "items": [
     {
      "name": {
-      "de": "Tower Bridge",
-      "en": "Tower Bridge"
+      "de": "Chrysler Building",
+      "en": "Chrysler Building"
      },
-     "value": 1894
+     "value": 1930
     },
     {
      "name": {
-      "de": "Notre-Dame de Paris",
-      "en": "Notre-Dame de Paris"
+      "de": "Taj Mahal",
+      "en": "Taj Mahal"
      },
-     "value": 1345
-    },
-    {
-     "name": {
-      "de": "Cheops-Pyramide",
-      "en": "Great Pyramid of Giza"
-     },
-     "value": -2560,
+     "value": 1653,
      "valueNote": {
-      "de": "ca. (Jahr nicht exakt überliefert)",
-      "en": "approx. (year not known exactly)"
+      "de": "Hauptarbeiten bis ca. 1653",
+      "en": "main works until approx. 1653"
      }
-    },
-    {
-     "name": {
-      "de": "Berliner Fernsehturm",
-      "en": "Berlin TV Tower"
-     },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Petersdom",
-      "en": "St. Peter's Basilica"
-     },
-     "value": 1626
     },
     {
      "name": {
@@ -4502,38 +3992,24 @@
     },
     {
      "name": {
-      "de": "Elizabeth Tower (Big Ben)",
-      "en": "Elizabeth Tower (Big Ben)"
+      "de": "Schloss Versailles (Hauptbau)",
+      "en": "Palace of Versailles (main building)"
      },
-     "value": 1859
+     "value": 1682
     },
     {
      "name": {
-      "de": "Chrysler Building",
-      "en": "Chrysler Building"
+      "de": "CN Tower",
+      "en": "CN Tower"
      },
-     "value": 1930
+     "value": 1976
     },
     {
      "name": {
-      "de": "Atomium",
-      "en": "Atomium"
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
      },
-     "value": 1958
-    },
-    {
-     "name": {
-      "de": "Kolosseum",
-      "en": "Colosseum"
-     },
-     "value": 80
-    },
-    {
-     "name": {
-      "de": "Brandenburger Tor",
-      "en": "Brandenburg Gate"
-     },
-     "value": 1791
+     "value": 1372
     },
     {
      "name": {
@@ -4541,6 +4017,41 @@
       "en": "Burj Khalifa"
      },
      "value": 2010
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Petersdom",
+      "en": "St. Peter's Basilica"
+     },
+     "value": 1626
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris",
+      "en": "Notre-Dame de Paris"
+     },
+     "value": 1345
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 2017
     }
    ],
    "source": {
@@ -4578,13 +4089,6 @@
    "items": [
     {
      "name": {
-      "de": "Berliner Mauer (Bestehen)",
-      "en": "Berlin Wall (existence)"
-     },
-     "value": 28
-    },
-    {
-     "name": {
       "de": "Regentschaft von Queen Victoria",
       "en": "Reign of Queen Victoria"
      },
@@ -4592,38 +4096,10 @@
     },
     {
      "name": {
-      "de": "Römische Republik (509–27 v. Chr.)",
-      "en": "Roman Republic (509–27 BC)"
-     },
-     "value": 482
-    },
-    {
-     "name": {
-      "de": "Zweiter Weltkrieg",
-      "en": "World War II"
-     },
-     "value": 6
-    },
-    {
-     "name": {
-      "de": "Kanzlerschaft Helmut Kohls",
-      "en": "Helmut Kohl's chancellorship"
-     },
-     "value": 16
-    },
-    {
-     "name": {
-      "de": "Weimarer Republik",
-      "en": "Weimar Republic"
+      "de": "Kanzlerschaft Konrad Adenauers",
+      "en": "Konrad Adenauer's chancellorship"
      },
      "value": 14
-    },
-    {
-     "name": {
-      "de": "Regentschaft von Elisabeth II.",
-      "en": "Reign of Elizabeth II"
-     },
-     "value": 70
     },
     {
      "name": {
@@ -4634,17 +4110,31 @@
     },
     {
      "name": {
-      "de": "Amerikanischer Bürgerkrieg",
-      "en": "American Civil War"
+      "de": "Römische Republik (509–27 v. Chr.)",
+      "en": "Roman Republic (509–27 BC)"
      },
-     "value": 4
+     "value": 482
     },
     {
      "name": {
-      "de": "Siebenjähriger Krieg",
-      "en": "Seven Years' War"
+      "de": "Regentschaft von Elisabeth II.",
+      "en": "Reign of Elizabeth II"
      },
-     "value": 7
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Hundertjähriger Krieg",
+      "en": "Hundred Years' War"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Kanzlerschaft Helmut Kohls",
+      "en": "Helmut Kohl's chancellorship"
+     },
+     "value": 16
     },
     {
      "name": {
@@ -4655,10 +4145,31 @@
     },
     {
      "name": {
-      "de": "Hundertjähriger Krieg",
-      "en": "Hundred Years' War"
+      "de": "Dreißigjähriger Krieg",
+      "en": "Thirty Years' War"
      },
-     "value": 116
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Heiliges Römisches Reich (962–1806)",
+      "en": "Holy Roman Empire (962–1806)"
+     },
+     "value": 844
+    },
+    {
+     "name": {
+      "de": "Siebenjähriger Krieg",
+      "en": "Seven Years' War"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Amerikanischer Bürgerkrieg",
+      "en": "American Civil War"
+     },
+     "value": 4
     }
    ],
    "source": {
@@ -4695,17 +4206,10 @@
    "items": [
     {
      "name": {
-      "de": "Siebenjähriger Krieg",
-      "en": "Seven Years' War"
+      "de": "Deutsches Kaiserreich (1871–1918)",
+      "en": "German Empire (1871–1918)"
      },
-     "value": 7
-    },
-    {
-     "name": {
-      "de": "Regentschaft von Queen Victoria",
-      "en": "Reign of Queen Victoria"
-     },
-     "value": 63
+     "value": 47
     },
     {
      "name": {
@@ -4716,6 +4220,13 @@
     },
     {
      "name": {
+      "de": "Berliner Mauer (Bestehen)",
+      "en": "Berlin Wall (existence)"
+     },
+     "value": 28
+    },
+    {
+     "name": {
       "de": "Erster Weltkrieg",
       "en": "World War I"
      },
@@ -4723,24 +4234,10 @@
     },
     {
      "name": {
-      "de": "Römische Republik (509–27 v. Chr.)",
-      "en": "Roman Republic (509–27 BC)"
+      "de": "Zweiter Weltkrieg",
+      "en": "World War II"
      },
-     "value": 482
-    },
-    {
-     "name": {
-      "de": "Deutsches Kaiserreich (1871–1918)",
-      "en": "German Empire (1871–1918)"
-     },
-     "value": 47
-    },
-    {
-     "name": {
-      "de": "Dreißigjähriger Krieg",
-      "en": "Thirty Years' War"
-     },
-     "value": 30
+     "value": 6
     },
     {
      "name": {
@@ -4751,10 +4248,2485 @@
     },
     {
      "name": {
+      "de": "DDR",
+      "en": "East Germany (GDR)"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Siebenjähriger Krieg",
+      "en": "Seven Years' War"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Hundertjähriger Krieg",
+      "en": "Hundred Years' War"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Kanzlerschaft Helmut Kohls",
+      "en": "Helmut Kohl's chancellorship"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Römische Republik (509–27 v. Chr.)",
+      "en": "Roman Republic (509–27 BC)"
+     },
+     "value": 482
+    },
+    {
+     "name": {
       "de": "Byzantinisches Reich (395–1453)",
       "en": "Byzantine Empire (395–1453)"
      },
      "value": 1058
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "his-anc-010-x01",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es in der Antike?",
+    "en": "When did it happen in antiquity?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Codex Hammurapi entsteht",
+      "en": "Code of Hammurabi written"
+     },
+     "value": -1754,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Erste überlieferte Olympische Spiele",
+      "en": "First recorded Olympic Games"
+     },
+     "value": -776
+    },
+    {
+     "name": {
+      "de": "Tod des Sokrates",
+      "en": "Death of Socrates"
+     },
+     "value": -399
+    },
+    {
+     "name": {
+      "de": "Hannibal überquert die Alpen",
+      "en": "Hannibal crosses the Alps"
+     },
+     "value": -218
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Baubeginn des Hadrianswalls",
+      "en": "Construction of Hadrian's Wall begins"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Tod Alexanders des Großen",
+      "en": "Death of Alexander the Great"
+     },
+     "value": -323
+    },
+    {
+     "name": {
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
+     },
+     "value": -753
+    },
+    {
+     "name": {
+      "de": "Mailänder Toleranzedikt",
+      "en": "Edict of Milan"
+     },
+     "value": 313
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-anc-010-x02",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es in der Antike?",
+    "en": "When did it happen in antiquity?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tod Kleopatras",
+      "en": "Death of Cleopatra"
+     },
+     "value": -30
+    },
+    {
+     "name": {
+      "de": "Vesuv begräbt Pompeji",
+      "en": "Vesuvius buries Pompeii"
+     },
+     "value": 79
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Codex Hammurapi entsteht",
+      "en": "Code of Hammurabi written"
+     },
+     "value": -1754,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Ende des Weströmischen Reiches",
+      "en": "End of the Western Roman Empire"
+     },
+     "value": 476
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
+     },
+     "value": -753
+    },
+    {
+     "name": {
+      "de": "Tod des Sokrates",
+      "en": "Death of Socrates"
+     },
+     "value": -399
+    },
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
+    },
+    {
+     "name": {
+      "de": "Baubeginn des Hadrianswalls",
+      "en": "Construction of Hadrian's Wall begins"
+     },
+     "value": 122
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-anc-010-x03",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es in der Antike?",
+    "en": "When did it happen in antiquity?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bau der Cheops-Pyramide vollendet",
+      "en": "Great Pyramid of Giza completed"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Marathon",
+      "en": "Battle of Marathon"
+     },
+     "value": -490
+    },
+    {
+     "name": {
+      "de": "Mailänder Toleranzedikt",
+      "en": "Edict of Milan"
+     },
+     "value": 313
+    },
+    {
+     "name": {
+      "de": "Qin Shihuangdi einigt China",
+      "en": "Qin Shi Huang unifies China"
+     },
+     "value": -221
+    },
+    {
+     "name": {
+      "de": "Tod Kleopatras",
+      "en": "Death of Cleopatra"
+     },
+     "value": -30
+    },
+    {
+     "name": {
+      "de": "Tod des Sokrates",
+      "en": "Death of Socrates"
+     },
+     "value": -399
+    },
+    {
+     "name": {
+      "de": "Vesuv begräbt Pompeji",
+      "en": "Vesuvius buries Pompeii"
+     },
+     "value": 79
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-anc-010-x04",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es in der Antike?",
+    "en": "When did it happen in antiquity?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
+    },
+    {
+     "name": {
+      "de": "Codex Hammurapi entsteht",
+      "en": "Code of Hammurabi written"
+     },
+     "value": -1754,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Vesuv begräbt Pompeji",
+      "en": "Vesuvius buries Pompeii"
+     },
+     "value": 79
+    },
+    {
+     "name": {
+      "de": "Erste überlieferte Olympische Spiele",
+      "en": "First recorded Olympic Games"
+     },
+     "value": -776
+    },
+    {
+     "name": {
+      "de": "Bau der Cheops-Pyramide vollendet",
+      "en": "Great Pyramid of Giza completed"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Tod Alexanders des Großen",
+      "en": "Death of Alexander the Great"
+     },
+     "value": -323
+    },
+    {
+     "name": {
+      "de": "Qin Shihuangdi einigt China",
+      "en": "Qin Shi Huang unifies China"
+     },
+     "value": -221
+    },
+    {
+     "name": {
+      "de": "Mailänder Toleranzedikt",
+      "en": "Edict of Milan"
+     },
+     "value": 313
+    },
+    {
+     "name": {
+      "de": "Tod Kleopatras",
+      "en": "Death of Cleopatra"
+     },
+     "value": -30
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-c21-020-x01",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es im 21. Jahrhundert?",
+    "en": "When did it happen in the 21st century?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erstes Foto eines Schwarzen Lochs",
+      "en": "First image of a black hole"
+     },
+     "value": 2019
+    },
+    {
+     "name": {
+      "de": "Angela Merkel wird erste Bundeskanzlerin",
+      "en": "Angela Merkel becomes the first female German chancellor"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Landung von Philae auf einem Kometen",
+      "en": "Philae lands on a comet"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Pleite der Bank Lehman Brothers",
+      "en": "Collapse of Lehman Brothers"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Tod von Königin Elisabeth II.",
+      "en": "Death of Queen Elizabeth II"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Brexit-Referendum",
+      "en": "Brexit referendum"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Gründung der Wikipedia",
+      "en": "Wikipedia founded"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Ausbruch des Eyjafjallajökull legt den Flugverkehr lahm",
+      "en": "Eyjafjallajökull eruption grounds air traffic"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Nachweis des Higgs-Bosons",
+      "en": "Discovery of the Higgs boson"
+     },
+     "value": 2012
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-c21-020-x02",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es im 21. Jahrhundert?",
+    "en": "When did it happen in the 21st century?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Start des James-Webb-Teleskops",
+      "en": "Launch of the James Webb Space Telescope"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "EU-Osterweiterung um zehn Staaten",
+      "en": "EU enlargement by ten countries"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Brexit-Referendum",
+      "en": "Brexit referendum"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Erstes Foto eines Schwarzen Lochs",
+      "en": "First image of a black hole"
+     },
+     "value": 2019
+    },
+    {
+     "name": {
+      "de": "Nachweis des Higgs-Bosons",
+      "en": "Discovery of the Higgs boson"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Gründung der Wikipedia",
+      "en": "Wikipedia founded"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Erstes iPhone wird vorgestellt",
+      "en": "First iPhone unveiled"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Ausbruch des Eyjafjallajökull legt den Flugverkehr lahm",
+      "en": "Eyjafjallajökull eruption grounds air traffic"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Landung von Philae auf einem Kometen",
+      "en": "Philae lands on a comet"
+     },
+     "value": 2014
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-de-021-x01",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es in der deutschen Geschichte?",
+    "en": "When did it happen in German history?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Märzrevolution",
+      "en": "March Revolution"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Weimarer Verfassung",
+      "en": "Weimar Constitution"
+     },
+     "value": 1919
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    },
+    {
+     "name": {
+      "de": "Bau der Berliner Mauer",
+      "en": "Construction of the Berlin Wall"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Gründung der Bundesrepublik Deutschland",
+      "en": "Founding of West Germany"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Ottos I.",
+      "en": "Coronation of Otto I"
+     },
+     "value": 962
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Deutsche Wiedervereinigung",
+      "en": "German reunification"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
+     },
+     "value": 1895
+    }
+   ],
+   "source": {
+    "title": "Chronik der deutschen Geschichte (LeMO – Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum / Haus der Geschichte",
+    "year": 2024,
+    "url": "https://www.dhm.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-de-021-x02",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es in der deutschen Geschichte?",
+    "en": "When did it happen in German history?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
+     },
+     "value": 1648
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    },
+    {
+     "name": {
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
+     },
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Erste deutsche Eisenbahn (Nürnberg–Fürth)",
+      "en": "First German railway (Nuremberg–Fürth)"
+     },
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "Gründung des Deutschen Kaiserreichs",
+      "en": "Founding of the German Empire"
+     },
+     "value": 1871
+    },
+    {
+     "name": {
+      "de": "Augsburger Religionsfrieden",
+      "en": "Peace of Augsburg"
+     },
+     "value": 1555
+    },
+    {
+     "name": {
+      "de": "Gründung der Bundesrepublik Deutschland",
+      "en": "Founding of West Germany"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Deutsche Wiedervereinigung",
+      "en": "German reunification"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
+     },
+     "value": 1386
+    },
+    {
+     "name": {
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
+     },
+     "value": 1895
+    }
+   ],
+   "source": {
+    "title": "Chronik der deutschen Geschichte (LeMO – Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum / Haus der Geschichte",
+    "year": 2024,
+    "url": "https://www.dhm.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-de-021-x03",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es in der deutschen Geschichte?",
+    "en": "When did it happen in German history?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Weimarer Verfassung",
+      "en": "Weimar Constitution"
+     },
+     "value": 1919
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Ottos I.",
+      "en": "Coronation of Otto I"
+     },
+     "value": 962
+    },
+    {
+     "name": {
+      "de": "Angela Merkel wird erste Bundeskanzlerin",
+      "en": "Angela Merkel becomes the first female German chancellor"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Schlacht auf dem Lechfeld",
+      "en": "Battle of Lechfeld"
+     },
+     "value": 955
+    },
+    {
+     "name": {
+      "de": "Euro-Bargeld wird eingeführt",
+      "en": "Euro banknotes and coins introduced"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Bau der Berliner Mauer",
+      "en": "Construction of the Berlin Wall"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Märzrevolution",
+      "en": "March Revolution"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
+     },
+     "value": 1948
+    }
+   ],
+   "source": {
+    "title": "Chronik der deutschen Geschichte (LeMO – Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum / Haus der Geschichte",
+    "year": 2024,
+    "url": "https://www.dhm.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-de-021-x04",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es in der deutschen Geschichte?",
+    "en": "When did it happen in German history?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fall der Berliner Mauer",
+      "en": "Fall of the Berlin Wall"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Hambacher Fest",
+      "en": "Hambach Festival"
+     },
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
+     },
+     "value": 1618
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
+     },
+     "value": 1648
+    },
+    {
+     "name": {
+      "de": "Schlacht auf dem Lechfeld",
+      "en": "Battle of Lechfeld"
+     },
+     "value": 955
+    },
+    {
+     "name": {
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Euro-Bargeld wird eingeführt",
+      "en": "Euro banknotes and coins introduced"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Weimarer Verfassung",
+      "en": "Weimar Constitution"
+     },
+     "value": 1919
+    }
+   ],
+   "source": {
+    "title": "Chronik der deutschen Geschichte (LeMO – Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum / Haus der Geschichte",
+    "year": 2024,
+    "url": "https://www.dhm.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-024-x01",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde die Person geboren?",
+    "en": "In which year was the person born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Steve Jobs",
+      "en": "Steve Jobs"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Immanuel Kant",
+      "en": "Immanuel Kant"
+     },
+     "value": 1724
+    },
+    {
+     "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 1732
+    },
+    {
+     "name": {
+      "de": "Andy Warhol",
+      "en": "Andy Warhol"
+     },
+     "value": 1928
+    },
+    {
+     "name": {
+      "de": "Alexander von Humboldt",
+      "en": "Alexander von Humboldt"
+     },
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Martin Luther",
+      "en": "Martin Luther"
+     },
+     "value": 1483
+    },
+    {
+     "name": {
+      "de": "Julius Caesar",
+      "en": "Julius Caesar"
+     },
+     "value": -100
+    },
+    {
+     "name": {
+      "de": "Ludwig XIV.",
+      "en": "Louis XIV"
+     },
+     "value": 1638
+    },
+    {
+     "name": {
+      "de": "Jane Austen",
+      "en": "Jane Austen"
+     },
+     "value": 1775
+    },
+    {
+     "name": {
+      "de": "Johann Wolfgang von Goethe",
+      "en": "Johann Wolfgang von Goethe"
+     },
+     "value": 1749
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-024-x02",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr wurde die Person geboren?",
+    "en": "In which year was the person born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Astrid Lindgren",
+      "en": "Astrid Lindgren"
+     },
+     "value": 1907
+    },
+    {
+     "name": {
+      "de": "Martin Luther King",
+      "en": "Martin Luther King Jr."
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Johannes Kepler",
+      "en": "Johannes Kepler"
+     },
+     "value": 1571
+    },
+    {
+     "name": {
+      "de": "Charles Darwin",
+      "en": "Charles Darwin"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Isaac Newton",
+      "en": "Isaac Newton"
+     },
+     "value": 1643
+    },
+    {
+     "name": {
+      "de": "Friedrich der Große",
+      "en": "Frederick the Great"
+     },
+     "value": 1712
+    },
+    {
+     "name": {
+      "de": "Heinrich VIII.",
+      "en": "Henry VIII"
+     },
+     "value": 1491
+    },
+    {
+     "name": {
+      "de": "Rudolf Diesel",
+      "en": "Rudolf Diesel"
+     },
+     "value": 1858
+    },
+    {
+     "name": {
+      "de": "Freddie Mercury",
+      "en": "Freddie Mercury"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Franz Kafka",
+      "en": "Franz Kafka"
+     },
+     "value": 1883
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-024-x03",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde die Person geboren?",
+    "en": "In which year was the person born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Frédéric Chopin",
+      "en": "Frédéric Chopin"
+     },
+     "value": 1810
+    },
+    {
+     "name": {
+      "de": "Carl Benz",
+      "en": "Carl Benz"
+     },
+     "value": 1844
+    },
+    {
+     "name": {
+      "de": "Agatha Christie",
+      "en": "Agatha Christie"
+     },
+     "value": 1890
+    },
+    {
+     "name": {
+      "de": "Rembrandt",
+      "en": "Rembrandt"
+     },
+     "value": 1606
+    },
+    {
+     "name": {
+      "de": "Albert Einstein",
+      "en": "Albert Einstein"
+     },
+     "value": 1879
+    },
+    {
+     "name": {
+      "de": "Carl Friedrich Gauß",
+      "en": "Carl Friedrich Gauss"
+     },
+     "value": 1777
+    },
+    {
+     "name": {
+      "de": "Elvis Presley",
+      "en": "Elvis Presley"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Albrecht Dürer",
+      "en": "Albrecht Dürer"
+     },
+     "value": 1471
+    },
+    {
+     "name": {
+      "de": "Ludwig van Beethoven",
+      "en": "Ludwig van Beethoven"
+     },
+     "value": 1770
+    },
+    {
+     "name": {
+      "de": "Otto Lilienthal",
+      "en": "Otto Lilienthal"
+     },
+     "value": 1848
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-024-x04",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde die Person geboren?",
+    "en": "In which year was the person born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Otto von Bismarck",
+      "en": "Otto von Bismarck"
+     },
+     "value": 1815
+    },
+    {
+     "name": {
+      "de": "Michael Jackson",
+      "en": "Michael Jackson"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Leonardo da Vinci",
+      "en": "Leonardo da Vinci"
+     },
+     "value": 1452
+    },
+    {
+     "name": {
+      "de": "Giuseppe Verdi",
+      "en": "Giuseppe Verdi"
+     },
+     "value": 1813
+    },
+    {
+     "name": {
+      "de": "Elisabeth I.",
+      "en": "Elizabeth I"
+     },
+     "value": 1533
+    },
+    {
+     "name": {
+      "de": "Kleopatra VII.",
+      "en": "Cleopatra VII"
+     },
+     "value": -69
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 1717
+    },
+    {
+     "name": {
+      "de": "Alfred Hitchcock",
+      "en": "Alfred Hitchcock"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Charles Darwin",
+      "en": "Charles Darwin"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Stephen Hawking",
+      "en": "Stephen Hawking"
+     },
+     "value": 1942
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-034-x01",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde die Herrscherin bzw. der Politiker geboren?",
+    "en": "When was the ruler or politician born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Kleopatra VII.",
+      "en": "Cleopatra VII"
+     },
+     "value": -69
+    },
+    {
+     "name": {
+      "de": "Mahatma Gandhi",
+      "en": "Mahatma Gandhi"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Abraham Lincoln",
+      "en": "Abraham Lincoln"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Friedrich der Große",
+      "en": "Frederick the Great"
+     },
+     "value": 1712
+    },
+    {
+     "name": {
+      "de": "Martin Luther King",
+      "en": "Martin Luther King Jr."
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Elisabeth I.",
+      "en": "Elizabeth I"
+     },
+     "value": 1533
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 1926
+    },
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": -356
+    },
+    {
+     "name": {
+      "de": "Julius Caesar",
+      "en": "Julius Caesar"
+     },
+     "value": -100
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-034-x02",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde die Herrscherin bzw. der Politiker geboren?",
+    "en": "When was the ruler or politician born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Otto von Bismarck",
+      "en": "Otto von Bismarck"
+     },
+     "value": 1815
+    },
+    {
+     "name": {
+      "de": "Heinrich VIII.",
+      "en": "Henry VIII"
+     },
+     "value": 1491
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela",
+      "en": "Nelson Mandela"
+     },
+     "value": 1918
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 1717
+    },
+    {
+     "name": {
+      "de": "Willy Brandt",
+      "en": "Willy Brandt"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Martin Luther King",
+      "en": "Martin Luther King Jr."
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Queen Victoria",
+      "en": "Queen Victoria"
+     },
+     "value": 1819
+    },
+    {
+     "name": {
+      "de": "Friedrich der Große",
+      "en": "Frederick the Great"
+     },
+     "value": 1712
+    },
+    {
+     "name": {
+      "de": "Abraham Lincoln",
+      "en": "Abraham Lincoln"
+     },
+     "value": 1809
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-034-x03",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde die Herrscherin bzw. der Politiker geboren?",
+    "en": "When was the ruler or politician born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": -356
+    },
+    {
+     "name": {
+      "de": "Willy Brandt",
+      "en": "Willy Brandt"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Kleopatra VII.",
+      "en": "Cleopatra VII"
+     },
+     "value": -69
+    },
+    {
+     "name": {
+      "de": "Julius Caesar",
+      "en": "Julius Caesar"
+     },
+     "value": -100
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela",
+      "en": "Nelson Mandela"
+     },
+     "value": 1918
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 1926
+    },
+    {
+     "name": {
+      "de": "Mahatma Gandhi",
+      "en": "Mahatma Gandhi"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Heinrich VIII.",
+      "en": "Henry VIII"
+     },
+     "value": 1491
+    },
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Martin Luther",
+      "en": "Martin Luther"
+     },
+     "value": 1483
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-034-x04",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde die Herrscherin bzw. der Politiker geboren?",
+    "en": "When was the ruler or politician born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elisabeth I.",
+      "en": "Elizabeth I"
+     },
+     "value": 1533
+    },
+    {
+     "name": {
+      "de": "Konrad Adenauer",
+      "en": "Konrad Adenauer"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 1717
+    },
+    {
+     "name": {
+      "de": "Ludwig XIV.",
+      "en": "Louis XIV"
+     },
+     "value": 1638
+    },
+    {
+     "name": {
+      "de": "Otto von Bismarck",
+      "en": "Otto von Bismarck"
+     },
+     "value": 1815
+    },
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Martin Luther King",
+      "en": "Martin Luther King Jr."
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Friedrich der Große",
+      "en": "Frederick the Great"
+     },
+     "value": 1712
+    },
+    {
+     "name": {
+      "de": "Kleopatra VII.",
+      "en": "Cleopatra VII"
+     },
+     "value": -69
+    },
+    {
+     "name": {
+      "de": "Mahatma Gandhi",
+      "en": "Mahatma Gandhi"
+     },
+     "value": 1869
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-build-037-x01",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Bauwerk fertiggestellt?",
+    "en": "When was the structure completed?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Atomium",
+      "en": "Atomium"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster (Turm)",
+      "en": "Ulm Minster (spire)"
+     },
+     "value": 1890
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia",
+      "en": "Hagia Sophia"
+     },
+     "value": 537
+    },
+    {
+     "name": {
+      "de": "Chrysler Building",
+      "en": "Chrysler Building"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 1880
+    },
+    {
+     "name": {
+      "de": "Oper von Sydney",
+      "en": "Sydney Opera House"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 1791
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Bauwerken (Fertigstellung/Eröffnung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-build-037-x02",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Bauwerk fertiggestellt?",
+    "en": "When was the structure completed?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1931
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue",
+      "en": "Statue of Liberty"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Atomium",
+      "en": "Atomium"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia",
+      "en": "Hagia Sophia"
+     },
+     "value": 537
+    },
+    {
+     "name": {
+      "de": "Oper von Sydney",
+      "en": "Sydney Opera House"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Bauwerken (Fertigstellung/Eröffnung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-build-037-x03",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde das Bauwerk fertiggestellt?",
+    "en": "When was the structure completed?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1931
+    },
+    {
+     "name": {
+      "de": "Parthenon",
+      "en": "Parthenon"
+     },
+     "value": -432
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 1880
+    },
+    {
+     "name": {
+      "de": "Schloss Versailles (Hauptbau)",
+      "en": "Palace of Versailles (main building)"
+     },
+     "value": 1682
+    },
+    {
+     "name": {
+      "de": "Taj Mahal",
+      "en": "Taj Mahal"
+     },
+     "value": 1653,
+     "valueNote": {
+      "de": "Hauptarbeiten bis ca. 1653",
+      "en": "main works until approx. 1653"
+     }
+    },
+    {
+     "name": {
+      "de": "Petersdom",
+      "en": "St. Peter's Basilica"
+     },
+     "value": 1626
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 1372
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Bauwerken (Fertigstellung/Eröffnung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-build-037-x04",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Bauwerk fertiggestellt?",
+    "en": "When was the structure completed?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 1372
+    },
+    {
+     "name": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Chrysler Building",
+      "en": "Chrysler Building"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Parthenon",
+      "en": "Parthenon"
+     },
+     "value": -432
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris",
+      "en": "Notre-Dame de Paris"
+     },
+     "value": 1345
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 1880
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Bauwerken (Fertigstellung/Eröffnung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-build-037-x05",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde das Bauwerk fertiggestellt?",
+    "en": "When was the structure completed?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ulmer Münster (Turm)",
+      "en": "Ulm Minster (spire)"
+     },
+     "value": 1890
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "CN Tower",
+      "en": "CN Tower"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue",
+      "en": "Statue of Liberty"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Schloss Versailles (Hauptbau)",
+      "en": "Palace of Versailles (main building)"
+     },
+     "value": 1682
+    },
+    {
+     "name": {
+      "de": "Oper von Sydney",
+      "en": "Sydney Opera House"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1931
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Bauwerken (Fertigstellung/Eröffnung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-dur-040-x01",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Jahre dauerte es?",
+    "en": "How many years did it last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weimarer Republik",
+      "en": "Weimar Republic"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Dreißigjähriger Krieg",
+      "en": "Thirty Years' War"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Amerikanischer Bürgerkrieg",
+      "en": "American Civil War"
+     },
+     "value": 4
     },
     {
      "name": {
@@ -4765,10 +6737,24 @@
     },
     {
      "name": {
-      "de": "DDR",
-      "en": "East Germany (GDR)"
+      "de": "Regentschaft von Ludwig XIV.",
+      "en": "Reign of Louis XIV"
      },
-     "value": 41
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Deutsches Kaiserreich (1871–1918)",
+      "en": "German Empire (1871–1918)"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Queen Victoria",
+      "en": "Reign of Queen Victoria"
+     },
+     "value": 63
     },
     {
      "name": {
@@ -4776,6 +6762,301 @@
       "en": "World War II"
      },
      "value": 6
+    },
+    {
+     "name": {
+      "de": "Kanzlerschaft Helmut Kohls",
+      "en": "Helmut Kohl's chancellorship"
+     },
+     "value": 16
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "his-dur-040-x02",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Jahre dauerte es?",
+    "en": "How many years did it last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Berliner Mauer (Bestehen)",
+      "en": "Berlin Wall (existence)"
+     },
+     "value": 28
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Elisabeth II.",
+      "en": "Reign of Elizabeth II"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Erster Weltkrieg",
+      "en": "World War I"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Kanzlerschaft Konrad Adenauers",
+      "en": "Konrad Adenauer's chancellorship"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Zweiter Weltkrieg",
+      "en": "World War II"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Queen Victoria",
+      "en": "Reign of Queen Victoria"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Deutsches Kaiserreich (1871–1918)",
+      "en": "German Empire (1871–1918)"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "DDR",
+      "en": "East Germany (GDR)"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Heiliges Römisches Reich (962–1806)",
+      "en": "Holy Roman Empire (962–1806)"
+     },
+     "value": 844
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "his-dur-040-x03",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Jahre dauerte es?",
+    "en": "How many years did it last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zweiter Weltkrieg",
+      "en": "World War II"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Byzantinisches Reich (395–1453)",
+      "en": "Byzantine Empire (395–1453)"
+     },
+     "value": 1058
+    },
+    {
+     "name": {
+      "de": "Erster Weltkrieg",
+      "en": "World War I"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Hundertjähriger Krieg",
+      "en": "Hundred Years' War"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Dreißigjähriger Krieg",
+      "en": "Thirty Years' War"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Kanzlerschaft Konrad Adenauers",
+      "en": "Konrad Adenauer's chancellorship"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Deutsches Kaiserreich (1871–1918)",
+      "en": "German Empire (1871–1918)"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Elisabeth II.",
+      "en": "Reign of Elizabeth II"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Queen Victoria",
+      "en": "Reign of Queen Victoria"
+     },
+     "value": 63
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "his-dur-040-x04",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Jahre dauerte es?",
+    "en": "How many years did it last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Heiliges Römisches Reich (962–1806)",
+      "en": "Holy Roman Empire (962–1806)"
+     },
+     "value": 844
+    },
+    {
+     "name": {
+      "de": "Deutsches Kaiserreich (1871–1918)",
+      "en": "German Empire (1871–1918)"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Römische Republik (509–27 v. Chr.)",
+      "en": "Roman Republic (509–27 BC)"
+     },
+     "value": 482
+    },
+    {
+     "name": {
+      "de": "Kanzlerschaft Konrad Adenauers",
+      "en": "Konrad Adenauer's chancellorship"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Dreißigjähriger Krieg",
+      "en": "Thirty Years' War"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Kanzlerschaft Helmut Kohls",
+      "en": "Helmut Kohl's chancellorship"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Erster Weltkrieg",
+      "en": "World War I"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Zweiter Weltkrieg",
+      "en": "World War II"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Hundertjähriger Krieg",
+      "en": "Hundred Years' War"
+     },
+     "value": 116
     }
    ],
    "source": {

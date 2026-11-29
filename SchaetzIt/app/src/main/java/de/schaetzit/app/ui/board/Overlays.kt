@@ -62,6 +62,17 @@ import de.schaetzit.app.ui.components.GlossyButton
 import de.schaetzit.app.ui.components.Panel
 import de.schaetzit.app.ui.components.SymbolBadge
 import de.schaetzit.app.ui.theme.LocalLang
+import de.schaetzit.app.ui.theme.LocalAnim
+import de.schaetzit.app.ui.theme.LocalLook
+import de.schaetzit.app.data.DesignStyle
+import de.schaetzit.app.ui.components.BlockView
+import de.schaetzit.core.engine.SortPlanner
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.snap
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.foundation.layout.offset
+import kotlin.math.cos
 import de.schaetzit.app.ui.theme.LocalPalette
 import de.schaetzit.app.ui.theme.LocalReduceMotion
 import de.schaetzit.app.ui.theme.Type
@@ -195,11 +206,15 @@ fun SecretPeek(doubted: Player, q: Question, colors: List<Int>, revealed: Int, o
 @Composable
 fun PlayerSwitchBanner(player: Player, modifier: Modifier = Modifier) {
     val reduce = LocalReduceMotion.current
+    val anim = LocalAnim.current
     val a = remember(player.id) { Animatable(if (reduce) 1f else 0f) }
-    LaunchedEffect(player.id) { a.animateTo(1f, spring(0.55f, 260f)) }
+    LaunchedEffect(player.id) { a.animateTo(1f, if (anim.rich) spring(0.45f, 220f * anim.s.speed) else spring(0.6f, 260f * anim.s.speed)) }
     val c = playerColor(player.color)
     Row(
-        modifier.graphicsLayer { translationX = (1f - a.value) * -600f; alpha = a.value.coerceIn(0f, 1f) }
+        modifier.graphicsLayer {
+            translationX = (1f - a.value) * -600f; alpha = a.value.coerceIn(0f, 1f)
+            if (anim.rich) { rotationZ = (1f - a.value) * -8f; val sc = 0.85f + 0.15f * a.value; scaleX = sc; scaleY = sc }
+        }
             .clip(RoundedCornerShape(22.dp)).background(c).padding(horizontal = 14.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -266,7 +281,10 @@ fun DoubtDrama(doubter: Player, doubted: Player, orderWasCorrect: Boolean, final
 
 /** Card pulled out of the holder: correct order with values. */
 @Composable
-fun RoundSummary(q: Question, colors: List<Int>, roundNumber: Int, totalRounds: Int, roundPoints: List<Pair<Player, Int>>, onNext: () -> Unit, nextLabel: String) {
+fun RoundSummary(
+    q: Question, colors: List<Int>, roundNumber: Int, totalRounds: Int, roundPoints: List<Pair<Player, Int>>, onNext: () -> Unit, nextLabel: String,
+    playerRow: List<Int> = emptyList(), autoSort: Boolean = false, sortAnimation: Boolean = true, stepMillis: Int = 380,
+) {
     val p = LocalPalette.current
     val lang = LocalLang.current
     Box(Modifier.fillMaxSize()) {
@@ -276,6 +294,7 @@ fun RoundSummary(q: Question, colors: List<Int>, roundNumber: Int, totalRounds: 
                 Text(q.question.get(lang), style = Type.heading, color = p.onSurface)
                 Text(q.from.get(lang) + " ➜ " + q.to.get(lang), style = Type.small, color = p.muted)
                 Spacer(Modifier.height(8.dp))
+                if (colors.size == 9 && playerRow.size >= 2) SortedRow(q, colors, playerRow, autoSort, sortAnimation, stepMillis)
                 Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
                     q.correctOrder(q.items.indices.toList()).forEachIndexed { rank, item ->
                         Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -310,6 +329,46 @@ fun RoundSummary(q: Question, colors: List<Int>, roundNumber: Int, totalRounds: 
     }
 }
 
+/**
+ * The row of blocks as it lay on the arrow field. With automatic sorting the blocks then glide one
+ * after another into the correct order (the card is already revealed, so this decides nothing).
+ */
+@Composable
+fun SortedRow(q: Question, colors: List<Int>, playerRow: List<Int>, autoSort: Boolean, sortAnimation: Boolean, stepMillis: Int) {
+    val p = LocalPalette.current
+    val anim = LocalAnim.current
+    val order = remember(playerRow) { mutableStateListOf<Int>().apply { addAll(playerRow) } }
+    val correct = remember(playerRow) { q.correctOrder(playerRow) }
+    var done by remember(playerRow) { mutableStateOf(!autoSort) }
+    LaunchedEffect(playerRow, autoSort) {
+        if (!autoSort) return@LaunchedEffect
+        delay(if (sortAnimation && anim.sorting) 600L else 0L)
+        for ((item, idx) in SortPlanner.plan(playerRow, correct)) {
+            order.remove(item); order.add(idx, item)
+            if (sortAnimation && anim.sorting) delay(stepMillis.toLong())
+        }
+        done = true
+    }
+    val wasRight = q.isCorrect(playerRow)
+    Text(
+        when {
+            wasRight -> tr("Eure Reihe war richtig!", "Your row was correct!")
+            autoSort && !done -> tr("Eure Reihe – wird sortiert …", "Your row – sorting …")
+            autoSort -> tr("Richtig sortiert:", "Sorted correctly:")
+            else -> tr("Eure Reihe:", "Your row:")
+        }, style = Type.smallBold, color = if (wasRight) p.good else p.muted,
+    )
+    BoxWithConstraints(Modifier.fillMaxWidth().height(44.dp)) {
+        val slot = maxWidth / playerRow.size
+        playerRow.forEach { item ->
+            val x by animateDpAsState(slot * order.indexOf(item), if (sortAnimation && anim.sorting) spring(0.62f, 260f * anim.s.speed) else snap(), label = "sort$item")
+            val moved = order.indexOf(item) != playerRow.indexOf(item)
+            BlockView(BlockColor.entries[colors[item]], minOf(slot - 4.dp, 38.dp), Modifier.offset(x = x + 2.dp, y = if (moved && !done) (-4).dp else 0.dp), lifted = moved && !done)
+        }
+    }
+    Spacer(Modifier.height(6.dp))
+}
+
 /** Award ceremony podium. */
 @Composable
 fun Podium(ranking: List<Triple<Int, Player, Int>>, modifier: Modifier = Modifier) {
@@ -336,22 +395,67 @@ fun Podium(ranking: List<Triple<Int, Player, Int>>, modifier: Modifier = Modifie
     }
 }
 
-/** Confetti particles (limited count for performance, off with reduced motion). */
+/**
+ * Celebration particles, styled per design world: colourful confetti (Party), soft glowing bokeh
+ * (Glass) or black/white squares with a red accent (Minimal). Count follows the animation level;
+ * nothing is drawn when particles are switched off.
+ */
 @Composable
 fun Confetti(modifier: Modifier = Modifier, particles: Int = 90) {
-    if (LocalReduceMotion.current) return
+    val anim = LocalAnim.current
+    val look = LocalLook.current
+    val p = LocalPalette.current
+    val n = anim.particleCount(particles)
+    if (n == 0) return
     val t = rememberInfiniteTransition(label = "confetti")
-    val time by t.animateFloat(0f, 1f, infiniteRepeatable(tween(4000, easing = LinearEasing)), label = "t")
-    val parts = remember(particles) {
+    val time by t.animateFloat(0f, 1f, infiniteRepeatable(tween((4000 / anim.s.speed).toInt(), easing = LinearEasing)), label = "t")
+    val parts = remember(n) {
         val r = Random(42)
-        List(particles) { floatArrayOf(r.nextFloat(), r.nextFloat(), 0.4f + r.nextFloat() * 0.8f, r.nextFloat() * 6.28f, r.nextInt(6).toFloat()) }
+        List(n) { floatArrayOf(r.nextFloat(), r.nextFloat(), 0.4f + r.nextFloat() * 0.8f, r.nextFloat() * 6.28f, r.nextInt(6).toFloat()) }
     }
-    val colors = remember { listOf(Color(0xFFFF5A5F), Color(0xFFFFC93C), Color(0xFF2EC4B6), Color(0xFF3FA7FF), Color(0xFF8E6CFF), Color(0xFFFF6FC8)) }
+    val colors = when (look.style) {
+        DesignStyle.PARTY -> listOf(Color(0xFFFF5A5F), Color(0xFFFFC93C), Color(0xFF2EC4B6), Color(0xFF3FA7FF), Color(0xFF8E6CFF), Color(0xFFFF6FC8))
+        DesignStyle.GLASS -> listOf(Color.White, p.accent, Color.White, lerp(p.accent, Color.White, 0.5f), Color.White, p.glow2)
+        DesignStyle.MINIMAL -> listOf(p.onSurface, p.onSurface, p.muted, p.onSurface, p.accent2, p.muted)
+    }
     Canvas(modifier.fillMaxSize()) {
         parts.forEach { pt ->
-            val y = ((pt[1] + time * pt[2]) % 1f) * size.height * 1.1f - size.height * 0.05f
-            val x = pt[0] * size.width + sin(time * 6.28f * 2 + pt[3]) * 30f
-            rotate(time * 720f * pt[2] + pt[3] * 57f, Offset(x, y)) { drawRect(colors[pt[4].toInt()], Offset(x - 6f, y - 3f), Size(12f, 6f)) }
+            when (look.style) {
+                DesignStyle.GLASS -> { // rising soft bubbles of light
+                    val y = size.height * 1.05f - ((pt[1] + time * pt[2] * 0.6f) % 1f) * size.height * 1.1f
+                    val x = pt[0] * size.width + sin(time * 6.28f + pt[3]) * 18f
+                    val rr = (6f + pt[2] * 14f) * density / 2f
+                    drawCircle(Brush.radialGradient(listOf(colors[pt[4].toInt()].copy(alpha = 0.55f), Color.Transparent), Offset(x, y), rr * 1.8f), rr * 1.8f, Offset(x, y))
+                }
+                DesignStyle.MINIMAL -> { // straight falling dots and squares
+                    val y = ((pt[1] + time * pt[2]) % 1f) * size.height * 1.1f - size.height * 0.05f
+                    val x = pt[0] * size.width
+                    val sz = 3f * density
+                    if (pt[4].toInt() % 2 == 0) drawCircle(colors[pt[4].toInt()], sz, Offset(x, y)) else drawRect(colors[pt[4].toInt()], Offset(x - sz, y - sz), Size(sz * 2, sz * 2))
+                }
+                DesignStyle.PARTY -> {
+                    val y = ((pt[1] + time * pt[2]) % 1f) * size.height * 1.1f - size.height * 0.05f
+                    val x = pt[0] * size.width + sin(time * 6.28f * 2 + pt[3]) * 30f
+                    rotate(time * 720f * pt[2] + pt[3] * 57f, Offset(x, y)) { drawRect(colors[pt[4].toInt()], Offset(x - 6f, y - 3f), Size(12f, 6f)) }
+                }
+            }
+        }
+    }
+}
+
+/** Defeat: the heading sinks and wobbles while grey drops fall (setting "Siegereffekte"). */
+@Composable
+fun DefeatEffect(modifier: Modifier = Modifier) {
+    val anim = LocalAnim.current
+    val p = LocalPalette.current
+    if (!anim.victory || anim.reduced) return
+    val t = rememberInfiniteTransition(label = "defeat")
+    val time by t.animateFloat(0f, 1f, infiniteRepeatable(tween((5000 / anim.s.speed).toInt(), easing = LinearEasing)), label = "t")
+    val drops = remember { val r = Random(9); List(anim.particleCount(30).coerceAtLeast(12)) { floatArrayOf(r.nextFloat(), r.nextFloat(), 0.5f + r.nextFloat()) } }
+    Canvas(modifier.fillMaxSize()) {
+        drops.forEach { d ->
+            val y = ((d[1] + time * d[2]) % 1f) * size.height
+            drawLine(p.muted.copy(alpha = 0.35f), Offset(d[0] * size.width, y), Offset(d[0] * size.width, y + 14f * density), 2f * density)
         }
     }
 }
@@ -361,9 +465,25 @@ fun Confetti(modifier: Modifier = Modifier, particles: Int = 90) {
 fun ScorePop(delta: Int, modifier: Modifier = Modifier) {
     val p = LocalPalette.current
     val a = remember { Animatable(0f) }
-    LaunchedEffect(Unit) { a.animateTo(1f, tween(1300)) }
-    Text((if (delta > 0) "+" else "") + delta, style = Type.title, color = if (delta >= 0) p.good else p.bad,
-        modifier = modifier.graphicsLayer { translationY = 80f * (1f - a.value) - 30f; alpha = 1f - a.value * a.value; scaleX = 1.4f - 0.4f * a.value; scaleY = 1.4f - 0.4f * a.value })
+    val anim = LocalAnim.current
+    LaunchedEffect(Unit) { a.animateTo(1f, tween(anim.ms(1300))) }
+    Box(modifier) {
+        // sparkles around big gains (RICH and MAX)
+        if (anim.rich && delta > 0 && anim.particles) Canvas(Modifier.size(60.dp).align(Alignment.Center)) {
+            for (k in 0 until 8) {
+                val ang = k * 0.785f
+                val r = size.minDimension * (0.2f + 0.45f * a.value)
+                drawCircle(p.good.copy(alpha = (1f - a.value)), 3f * density * (1f - a.value) + 1f, center + Offset(cos(ang) * r, sin(ang) * r))
+            }
+        }
+        Text((if (delta > 0) "+" else "") + delta, style = Type.title, color = if (delta >= 0) p.good else p.bad,
+            modifier = Modifier.align(Alignment.Center).graphicsLayer {
+                // arc: up and slightly sideways, then fade
+                translationY = 80f * (1f - a.value) - 30f - (if (anim.rich) 40f * sin(a.value * 3.14f) else 0f)
+                translationX = if (anim.rich) 18f * a.value else 0f
+                alpha = 1f - a.value * a.value; scaleX = 1.4f - 0.4f * a.value; scaleY = 1.4f - 0.4f * a.value
+            })
+    }
 }
 
 /** Speech bubble of a computer player. */

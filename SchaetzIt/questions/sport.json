@@ -25,10 +25,17 @@
    "items": [
     {
      "name": {
-      "de": "Wasserball (Herren)",
-      "en": "Water polo ball (men)"
+      "de": "Billardkugel",
+      "en": "Pool ball"
      },
-     "value": 22.0
+     "value": 5.72
+    },
+    {
+     "name": {
+      "de": "Boule-Kugel (typisch)",
+      "en": "Boules ball (typical)"
+     },
+     "value": 7.5
     },
     {
      "name": {
@@ -39,17 +46,17 @@
     },
     {
      "name": {
-      "de": "Billardkugel",
-      "en": "Pool ball"
+      "de": "Gymnastikball (Größe M)",
+      "en": "Exercise ball (size M)"
      },
-     "value": 5.72
+     "value": 65
     },
     {
      "name": {
-      "de": "Baseball",
-      "en": "Baseball"
+      "de": "Fußball",
+      "en": "Football (soccer)"
      },
-     "value": 7.4
+     "value": 22
     },
     {
      "name": {
@@ -60,10 +67,10 @@
     },
     {
      "name": {
-      "de": "Basketball",
-      "en": "Basketball"
+      "de": "Medizinball (3 kg, typisch)",
+      "en": "Medicine ball (3 kg, typical)"
      },
-     "value": 24.3
+     "value": 30
     },
     {
      "name": {
@@ -74,24 +81,17 @@
     },
     {
      "name": {
+      "de": "Basketball",
+      "en": "Basketball"
+     },
+     "value": 24.3
+    },
+    {
+     "name": {
       "de": "Tennisball",
       "en": "Tennis ball"
      },
      "value": 6.7
-    },
-    {
-     "name": {
-      "de": "Medizinball (3 kg, typisch)",
-      "en": "Medicine ball (3 kg, typical)"
-     },
-     "value": 30
-    },
-    {
-     "name": {
-      "de": "Gymnastikball (Größe M)",
-      "en": "Exercise ball (size M)"
-     },
-     "value": 65
     }
    ],
    "source": {
@@ -128,34 +128,6 @@
    "items": [
     {
      "name": {
-      "de": "Medizinball (3 kg, typisch)",
-      "en": "Medicine ball (3 kg, typical)"
-     },
-     "value": 30
-    },
-    {
-     "name": {
-      "de": "Boule-Kugel (typisch)",
-      "en": "Boules ball (typical)"
-     },
-     "value": 7.5
-    },
-    {
-     "name": {
-      "de": "Fußball",
-      "en": "Football (soccer)"
-     },
-     "value": 22
-    },
-    {
-     "name": {
-      "de": "Murmel (typisch)",
-      "en": "Marble (typical)"
-     },
-     "value": 1.6
-    },
-    {
-     "name": {
       "de": "Tischtennisball",
       "en": "Table tennis ball"
      },
@@ -163,24 +135,10 @@
     },
     {
      "name": {
-      "de": "Tennisball",
-      "en": "Tennis ball"
+      "de": "Baseball",
+      "en": "Baseball"
      },
-     "value": 6.7
-    },
-    {
-     "name": {
-      "de": "Handball (Herren)",
-      "en": "Handball (men)"
-     },
-     "value": 18.8
-    },
-    {
-     "name": {
-      "de": "Basketball",
-      "en": "Basketball"
-     },
-     "value": 24.3
+     "value": 7.4
     },
     {
      "name": {
@@ -191,57 +149,10 @@
     },
     {
      "name": {
-      "de": "Billardkugel",
-      "en": "Pool ball"
+      "de": "Wasserball (Herren)",
+      "en": "Water polo ball (men)"
      },
-     "value": 5.72
-    }
-   ],
-   "source": {
-    "title": "Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics)",
-    "publisher": "Internationale Sportverbände",
-    "year": 2024,
-    "url": "https://www.worldathletics.org/about-iaaf/documents/book-of-rules",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "spo-diam-003",
-   "category": "SPORT",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie groß ist der Durchmesser?",
-    "en": "How large is the diameter?"
-   },
-   "from": {
-    "de": "klein",
-    "en": "small"
-   },
-   "to": {
-    "de": "groß",
-    "en": "big"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "cm",
-    "en": "cm"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Eishockey-Puck",
-      "en": "Ice hockey puck"
-     },
-     "value": 7.62
-    },
-    {
-     "name": {
-      "de": "Handball (Herren)",
-      "en": "Handball (men)"
-     },
-     "value": 18.8
+     "value": 22.0
     },
     {
      "name": {
@@ -249,34 +160,6 @@
       "en": "Basketball"
      },
      "value": 24.3
-    },
-    {
-     "name": {
-      "de": "Gymnastikball (Größe M)",
-      "en": "Exercise ball (size M)"
-     },
-     "value": 65
-    },
-    {
-     "name": {
-      "de": "Murmel (typisch)",
-      "en": "Marble (typical)"
-     },
-     "value": 1.6
-    },
-    {
-     "name": {
-      "de": "Squashball",
-      "en": "Squash ball"
-     },
-     "value": 4.0
-    },
-    {
-     "name": {
-      "de": "Fußball",
-      "en": "Football (soccer)"
-     },
-     "value": 22
     },
     {
      "name": {
@@ -291,6 +174,13 @@
       "en": "Tennis ball"
      },
      "value": 6.7
+    },
+    {
+     "name": {
+      "de": "Handball (Herren)",
+      "en": "Handball (men)"
+     },
+     "value": 18.8
     },
     {
      "name": {
@@ -334,38 +224,31 @@
    "items": [
     {
      "name": {
-      "de": "Federball",
-      "en": "Shuttlecock"
+      "de": "Golfball",
+      "en": "Golf ball"
      },
-     "value": 5.0
+     "value": 45.9
     },
     {
      "name": {
-      "de": "Kugel (Frauen)",
-      "en": "Shot (women)"
-     },
-     "value": 4000
-    },
-    {
-     "name": {
-      "de": "Bowlingkugel (max.)",
-      "en": "Bowling ball (max.)"
+      "de": "Kugel (Männer)",
+      "en": "Shot (men)"
      },
      "value": 7260
     },
     {
      "name": {
-      "de": "Volleyball",
-      "en": "Volleyball"
+      "de": "Squashball",
+      "en": "Squash ball"
      },
-     "value": 270
+     "value": 24
     },
     {
      "name": {
-      "de": "Diskus (Männer)",
-      "en": "Discus (men)"
+      "de": "Federball",
+      "en": "Shuttlecock"
      },
-     "value": 2000
+     "value": 5.0
     },
     {
      "name": {
@@ -376,17 +259,31 @@
     },
     {
      "name": {
-      "de": "Tennisball",
-      "en": "Tennis ball"
+      "de": "Kugel (Frauen)",
+      "en": "Shot (women)"
      },
-     "value": 58
+     "value": 4000
     },
     {
      "name": {
-      "de": "Golfball",
-      "en": "Golf ball"
+      "de": "Tischtennisball",
+      "en": "Table tennis ball"
      },
-     "value": 45.9
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Speer (Männer)",
+      "en": "Javelin (men)"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Volleyball",
+      "en": "Volleyball"
+     },
+     "value": 270
     },
     {
      "name": {
@@ -397,24 +294,17 @@
     },
     {
      "name": {
-      "de": "Eishockey-Puck",
-      "en": "Ice hockey puck"
-     },
-     "value": 170
-    },
-    {
-     "name": {
-      "de": "Fußball",
-      "en": "Football (soccer)"
-     },
-     "value": 430
-    },
-    {
-     "name": {
       "de": "Curlingstein",
       "en": "Curling stone"
      },
      "value": 19000
+    },
+    {
+     "name": {
+      "de": "Tennisball",
+      "en": "Tennis ball"
+     },
+     "value": 58
     }
    ],
    "source": {
@@ -451,20 +341,6 @@
    "items": [
     {
      "name": {
-      "de": "Golfball",
-      "en": "Golf ball"
-     },
-     "value": 45.9
-    },
-    {
-     "name": {
-      "de": "Tischtennisball",
-      "en": "Table tennis ball"
-     },
-     "value": 2.7
-    },
-    {
-     "name": {
       "de": "Fußball",
       "en": "Football (soccer)"
      },
@@ -472,17 +348,17 @@
     },
     {
      "name": {
-      "de": "Federball",
-      "en": "Shuttlecock"
+      "de": "Diskus (Männer)",
+      "en": "Discus (men)"
      },
-     "value": 5.0
+     "value": 2000
     },
     {
      "name": {
-      "de": "Basketball",
-      "en": "Basketball"
+      "de": "Eishockey-Puck",
+      "en": "Ice hockey puck"
      },
-     "value": 600
+     "value": 170
     },
     {
      "name": {
@@ -493,10 +369,24 @@
     },
     {
      "name": {
-      "de": "Speer (Männer)",
-      "en": "Javelin (men)"
+      "de": "Golfball",
+      "en": "Golf ball"
      },
-     "value": 800
+     "value": 45.9
+    },
+    {
+     "name": {
+      "de": "Squashball",
+      "en": "Squash ball"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Basketball",
+      "en": "Basketball"
+     },
+     "value": 600
     },
     {
      "name": {
@@ -507,24 +397,10 @@
     },
     {
      "name": {
-      "de": "Baseball",
-      "en": "Baseball"
+      "de": "Tischtennisball",
+      "en": "Table tennis ball"
      },
-     "value": 145
-    },
-    {
-     "name": {
-      "de": "Kugel (Frauen)",
-      "en": "Shot (women)"
-     },
-     "value": 4000
-    },
-    {
-     "name": {
-      "de": "Eishockey-Puck",
-      "en": "Ice hockey puck"
-     },
-     "value": 170
+     "value": 2.7
     },
     {
      "name": {
@@ -568,6 +444,41 @@
    "items": [
     {
      "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Kugel (Frauen)",
+      "en": "Shot (women)"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Baseball",
+      "en": "Baseball"
+     },
+     "value": 145
+    },
+    {
+     "name": {
+      "de": "Speer (Männer)",
+      "en": "Javelin (men)"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Volleyball",
+      "en": "Volleyball"
+     },
+     "value": 270
+    },
+    {
+     "name": {
       "de": "Federball",
       "en": "Shuttlecock"
      },
@@ -589,38 +500,10 @@
     },
     {
      "name": {
-      "de": "Fußball",
-      "en": "Football (soccer)"
+      "de": "Diskus (Männer)",
+      "en": "Discus (men)"
      },
-     "value": 430
-    },
-    {
-     "name": {
-      "de": "Curlingstein",
-      "en": "Curling stone"
-     },
-     "value": 19000
-    },
-    {
-     "name": {
-      "de": "Baseball",
-      "en": "Baseball"
-     },
-     "value": 145
-    },
-    {
-     "name": {
-      "de": "Squashball",
-      "en": "Squash ball"
-     },
-     "value": 24
-    },
-    {
-     "name": {
-      "de": "Tischtennisball",
-      "en": "Table tennis ball"
-     },
-     "value": 2.7
+     "value": 2000
     },
     {
      "name": {
@@ -628,27 +511,6 @@
       "en": "Tennis ball"
      },
      "value": 58
-    },
-    {
-     "name": {
-      "de": "Golfball",
-      "en": "Golf ball"
-     },
-     "value": 45.9
-    },
-    {
-     "name": {
-      "de": "Basketball",
-      "en": "Basketball"
-     },
-     "value": 600
-    },
-    {
-     "name": {
-      "de": "Kugel (Frauen)",
-      "en": "Shot (women)"
-     },
-     "value": 4000
     }
    ],
    "source": {
@@ -685,52 +547,10 @@
    "items": [
     {
      "name": {
-      "de": "Mexiko-Stadt",
-      "en": "Mexico City"
+      "de": "Berlin",
+      "en": "Berlin"
      },
-     "value": 1968
-    },
-    {
-     "name": {
-      "de": "St. Louis",
-      "en": "St. Louis"
-     },
-     "value": 1904
-    },
-    {
-     "name": {
-      "de": "Peking (Sommerspiele)",
-      "en": "Beijing (Summer Games)"
-     },
-     "value": 2008
-    },
-    {
-     "name": {
-      "de": "Helsinki",
-      "en": "Helsinki"
-     },
-     "value": 1952
-    },
-    {
-     "name": {
-      "de": "München",
-      "en": "Munich"
-     },
-     "value": 1972
-    },
-    {
-     "name": {
-      "de": "Rom",
-      "en": "Rome"
-     },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "Rio de Janeiro",
-      "en": "Rio de Janeiro"
-     },
-     "value": 2016
+     "value": 1936
     },
     {
      "name": {
@@ -741,24 +561,38 @@
     },
     {
      "name": {
-      "de": "Berlin",
-      "en": "Berlin"
+      "de": "Moskau",
+      "en": "Moscow"
      },
-     "value": 1936
+     "value": 1980
     },
     {
      "name": {
-      "de": "Seoul",
-      "en": "Seoul"
+      "de": "Rom",
+      "en": "Rome"
      },
-     "value": 1988
+     "value": 1960
     },
     {
      "name": {
-      "de": "Atlanta",
-      "en": "Atlanta"
+      "de": "Montreal",
+      "en": "Montreal"
      },
-     "value": 1996
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Rio de Janeiro",
+      "en": "Rio de Janeiro"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Antwerpen",
+      "en": "Antwerp"
+     },
+     "value": 1920
     },
     {
      "name": {
@@ -766,6 +600,34 @@
       "en": "Amsterdam"
      },
      "value": 1928
+    },
+    {
+     "name": {
+      "de": "St. Louis",
+      "en": "St. Louis"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Barcelona",
+      "en": "Barcelona"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Sydney",
+      "en": "Sydney"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Seoul",
+      "en": "Seoul"
+     },
+     "value": 1988
     }
    ],
    "source": {
@@ -803,10 +665,24 @@
    "items": [
     {
      "name": {
-      "de": "St. Louis",
-      "en": "St. Louis"
+      "de": "Helsinki",
+      "en": "Helsinki"
      },
-     "value": 1904
+     "value": 1952
+    },
+    {
+     "name": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Peking (Sommerspiele)",
+      "en": "Beijing (Summer Games)"
+     },
+     "value": 2008
     },
     {
      "name": {
@@ -814,6 +690,20 @@
       "en": "Munich"
      },
      "value": 1972
+    },
+    {
+     "name": {
+      "de": "Atlanta",
+      "en": "Atlanta"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Antwerpen",
+      "en": "Antwerp"
+     },
+     "value": 1920
     },
     {
      "name": {
@@ -831,59 +721,17 @@
     },
     {
      "name": {
-      "de": "Atlanta",
-      "en": "Atlanta"
+      "de": "Melbourne",
+      "en": "Melbourne"
      },
-     "value": 1996
+     "value": 1956
     },
     {
      "name": {
-      "de": "Mexiko-Stadt",
-      "en": "Mexico City"
+      "de": "St. Louis",
+      "en": "St. Louis"
      },
-     "value": 1968
-    },
-    {
-     "name": {
-      "de": "Antwerpen",
-      "en": "Antwerp"
-     },
-     "value": 1920
-    },
-    {
-     "name": {
-      "de": "Moskau",
-      "en": "Moscow"
-     },
-     "value": 1980
-    },
-    {
-     "name": {
-      "de": "Rio de Janeiro",
-      "en": "Rio de Janeiro"
-     },
-     "value": 2016
-    },
-    {
-     "name": {
-      "de": "Helsinki",
-      "en": "Helsinki"
-     },
-     "value": 1952
-    },
-    {
-     "name": {
-      "de": "Rom",
-      "en": "Rome"
-     },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "Sydney",
-      "en": "Sydney"
-     },
-     "value": 2000
+     "value": 1904
     }
    ],
    "source": {
@@ -921,73 +769,10 @@
    "items": [
     {
      "name": {
-      "de": "Peking (Sommerspiele)",
-      "en": "Beijing (Summer Games)"
-     },
-     "value": 2008
-    },
-    {
-     "name": {
-      "de": "Melbourne",
-      "en": "Melbourne"
-     },
-     "value": 1956
-    },
-    {
-     "name": {
-      "de": "Atlanta",
-      "en": "Atlanta"
-     },
-     "value": 1996
-    },
-    {
-     "name": {
-      "de": "Sydney",
-      "en": "Sydney"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
-      "de": "Montreal",
-      "en": "Montreal"
-     },
-     "value": 1976
-    },
-    {
-     "name": {
-      "de": "Helsinki",
-      "en": "Helsinki"
-     },
-     "value": 1952
-    },
-    {
-     "name": {
-      "de": "Antwerpen",
-      "en": "Antwerp"
-     },
-     "value": 1920
-    },
-    {
-     "name": {
       "de": "Rio de Janeiro",
       "en": "Rio de Janeiro"
      },
      "value": 2016
-    },
-    {
-     "name": {
-      "de": "München",
-      "en": "Munich"
-     },
-     "value": 1972
-    },
-    {
-     "name": {
-      "de": "Rom",
-      "en": "Rome"
-     },
-     "value": 1960
     },
     {
      "name": {
@@ -998,10 +783,59 @@
     },
     {
      "name": {
+      "de": "Barcelona",
+      "en": "Barcelona"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Atlanta",
+      "en": "Atlanta"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "München",
+      "en": "Munich"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Helsinki",
+      "en": "Helsinki"
+     },
+     "value": 1952
+    },
+    {
+     "name": {
       "de": "Berlin",
       "en": "Berlin"
      },
      "value": 1936
+    },
+    {
+     "name": {
+      "de": "Rom",
+      "en": "Rome"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Peking (Sommerspiele)",
+      "en": "Beijing (Summer Games)"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Moskau",
+      "en": "Moscow"
+     },
+     "value": 1980
     }
    ],
    "source": {
@@ -1039,6 +873,13 @@
    "items": [
     {
      "name": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
       "de": "St. Louis",
       "en": "St. Louis"
      },
@@ -1046,38 +887,10 @@
     },
     {
      "name": {
-      "de": "Montreal",
-      "en": "Montreal"
+      "de": "Atlanta",
+      "en": "Atlanta"
      },
-     "value": 1976
-    },
-    {
-     "name": {
-      "de": "Rom",
-      "en": "Rome"
-     },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "Antwerpen",
-      "en": "Antwerp"
-     },
-     "value": 1920
-    },
-    {
-     "name": {
-      "de": "Sydney",
-      "en": "Sydney"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
-      "de": "Helsinki",
-      "en": "Helsinki"
-     },
-     "value": 1952
+     "value": 1996
     },
     {
      "name": {
@@ -1088,38 +901,38 @@
     },
     {
      "name": {
-      "de": "München",
-      "en": "Munich"
+      "de": "Montreal",
+      "en": "Montreal"
      },
-     "value": 1972
+     "value": 1976
     },
     {
      "name": {
-      "de": "Barcelona",
-      "en": "Barcelona"
+      "de": "Melbourne",
+      "en": "Melbourne"
      },
-     "value": 1992
+     "value": 1956
     },
     {
      "name": {
-      "de": "Seoul",
-      "en": "Seoul"
+      "de": "Helsinki",
+      "en": "Helsinki"
      },
-     "value": 1988
+     "value": 1952
     },
     {
      "name": {
-      "de": "Moskau",
-      "en": "Moscow"
+      "de": "Rom",
+      "en": "Rome"
      },
-     "value": 1980
+     "value": 1960
     },
     {
      "name": {
-      "de": "Amsterdam",
-      "en": "Amsterdam"
+      "de": "Sydney",
+      "en": "Sydney"
      },
-     "value": 1928
+     "value": 2000
     }
    ],
    "source": {
@@ -1157,10 +970,24 @@
    "items": [
     {
      "name": {
-      "de": "Albertville",
-      "en": "Albertville"
+      "de": "Sapporo",
+      "en": "Sapporo"
      },
-     "value": 1992
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Vancouver",
+      "en": "Vancouver"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Peking (Winterspiele)",
+      "en": "Beijing (Winter Games)"
+     },
+     "value": 2022
     },
     {
      "name": {
@@ -1171,31 +998,10 @@
     },
     {
      "name": {
-      "de": "Pyeongchang",
-      "en": "Pyeongchang"
+      "de": "Sarajevo",
+      "en": "Sarajevo"
      },
-     "value": 2018
-    },
-    {
-     "name": {
-      "de": "Sapporo",
-      "en": "Sapporo"
-     },
-     "value": 1972
-    },
-    {
-     "name": {
-      "de": "Squaw Valley",
-      "en": "Squaw Valley"
-     },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "Chamonix",
-      "en": "Chamonix"
-     },
-     "value": 1924
+     "value": 1984
     },
     {
      "name": {
@@ -1213,17 +1019,31 @@
     },
     {
      "name": {
-      "de": "Vancouver",
-      "en": "Vancouver"
+      "de": "Albertville",
+      "en": "Albertville"
      },
-     "value": 2010
+     "value": 1992
     },
     {
      "name": {
-      "de": "Salt Lake City",
-      "en": "Salt Lake City"
+      "de": "Pyeongchang",
+      "en": "Pyeongchang"
      },
-     "value": 2002
+     "value": 2018
+    },
+    {
+     "name": {
+      "de": "Grenoble",
+      "en": "Grenoble"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Squaw Valley",
+      "en": "Squaw Valley"
+     },
+     "value": 1960
     },
     {
      "name": {
@@ -1231,13 +1051,6 @@
       "en": "Turin"
      },
      "value": 2006
-    },
-    {
-     "name": {
-      "de": "Calgary",
-      "en": "Calgary"
-     },
-     "value": 1988
     }
    ],
    "source": {
@@ -1275,6 +1088,20 @@
    "items": [
     {
      "name": {
+      "de": "Oslo",
+      "en": "Oslo"
+     },
+     "value": 1952
+    },
+    {
+     "name": {
+      "de": "Lillehammer",
+      "en": "Lillehammer"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
       "de": "Calgary",
       "en": "Calgary"
      },
@@ -1282,24 +1109,17 @@
     },
     {
      "name": {
-      "de": "Salt Lake City",
-      "en": "Salt Lake City"
-     },
-     "value": 2002
-    },
-    {
-     "name": {
-      "de": "Turin",
-      "en": "Turin"
-     },
-     "value": 2006
-    },
-    {
-     "name": {
       "de": "Chamonix",
       "en": "Chamonix"
      },
      "value": 1924
+    },
+    {
+     "name": {
+      "de": "Salt Lake City",
+      "en": "Salt Lake City"
+     },
+     "value": 2002
     },
     {
      "name": {
@@ -1317,34 +1137,6 @@
     },
     {
      "name": {
-      "de": "Garmisch-Partenkirchen",
-      "en": "Garmisch-Partenkirchen"
-     },
-     "value": 1936
-    },
-    {
-     "name": {
-      "de": "Albertville",
-      "en": "Albertville"
-     },
-     "value": 1992
-    },
-    {
-     "name": {
-      "de": "Oslo",
-      "en": "Oslo"
-     },
-     "value": 1952
-    },
-    {
-     "name": {
-      "de": "Lillehammer",
-      "en": "Lillehammer"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
       "de": "Peking (Winterspiele)",
       "en": "Beijing (Winter Games)"
      },
@@ -1352,10 +1144,17 @@
     },
     {
      "name": {
-      "de": "Pyeongchang",
-      "en": "Pyeongchang"
+      "de": "Grenoble",
+      "en": "Grenoble"
      },
-     "value": 2018
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Vancouver",
+      "en": "Vancouver"
+     },
+     "value": 2010
     }
    ],
    "source": {
@@ -1393,31 +1192,17 @@
    "items": [
     {
      "name": {
-      "de": "Salt Lake City",
-      "en": "Salt Lake City"
-     },
-     "value": 2002
-    },
-    {
-     "name": {
-      "de": "Sarajevo",
-      "en": "Sarajevo"
-     },
-     "value": 1984
-    },
-    {
-     "name": {
-      "de": "Squaw Valley",
-      "en": "Squaw Valley"
-     },
-     "value": 1960
-    },
-    {
-     "name": {
       "de": "Nagano",
       "en": "Nagano"
      },
      "value": 1998
+    },
+    {
+     "name": {
+      "de": "Chamonix",
+      "en": "Chamonix"
+     },
+     "value": 1924
     },
     {
      "name": {
@@ -1428,6 +1213,27 @@
     },
     {
      "name": {
+      "de": "Garmisch-Partenkirchen",
+      "en": "Garmisch-Partenkirchen"
+     },
+     "value": 1936
+    },
+    {
+     "name": {
+      "de": "Pyeongchang",
+      "en": "Pyeongchang"
+     },
+     "value": 2018
+    },
+    {
+     "name": {
+      "de": "Sapporo",
+      "en": "Sapporo"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
       "de": "Turin",
       "en": "Turin"
      },
@@ -1435,24 +1241,10 @@
     },
     {
      "name": {
-      "de": "Vancouver",
-      "en": "Vancouver"
+      "de": "Oslo",
+      "en": "Oslo"
      },
-     "value": 2010
-    },
-    {
-     "name": {
-      "de": "Sotschi",
-      "en": "Sochi"
-     },
-     "value": 2014
-    },
-    {
-     "name": {
-      "de": "Peking (Winterspiele)",
-      "en": "Beijing (Winter Games)"
-     },
-     "value": 2022
+     "value": 1952
     },
     {
      "name": {
@@ -1460,13 +1252,6 @@
       "en": "Calgary"
      },
      "value": 1988
-    },
-    {
-     "name": {
-      "de": "Grenoble",
-      "en": "Grenoble"
-     },
-     "value": 1968
     },
     {
      "name": {
@@ -1511,6 +1296,13 @@
    "items": [
     {
      "name": {
+      "de": "Tennisplatz (Länge)",
+      "en": "Tennis court (length)"
+     },
+     "value": 23.77
+    },
+    {
+     "name": {
       "de": "Golfloch (Durchmesser)",
       "en": "Golf hole (diameter)"
      },
@@ -1518,10 +1310,10 @@
     },
     {
      "name": {
-      "de": "Olympisches Schwimmbecken",
-      "en": "Olympic swimming pool"
+      "de": "Tischtennisplatte (Länge)",
+      "en": "Table tennis table (length)"
      },
-     "value": 50
+     "value": 2.74
     },
     {
      "name": {
@@ -1532,10 +1324,45 @@
     },
     {
      "name": {
+      "de": "Volleyballfeld (Länge)",
+      "en": "Volleyball court (length)"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Abwurflinie beim Darts",
+      "en": "Darts throwing distance"
+     },
+     "value": 2.37
+    },
+    {
+     "name": {
+      "de": "Eishockeyfeld (Länge)",
+      "en": "Ice hockey rink (length)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Marathon",
+      "en": "Marathon"
+     },
+     "value": 42195
+    },
+    {
+     "name": {
       "de": "Freiwurflinie Basketball (Abstand zum Korb, ca.)",
       "en": "Basketball free-throw line (distance, approx.)"
      },
      "value": 4.6
+    },
+    {
+     "name": {
+      "de": "Olympisches Schwimmbecken",
+      "en": "Olympic swimming pool"
+     },
+     "value": 50
     },
     {
      "name": {
@@ -1550,48 +1377,6 @@
       "en": "One lap of the running track"
      },
      "value": 400
-    },
-    {
-     "name": {
-      "de": "Tischtennisplatte (Länge)",
-      "en": "Table tennis table (length)"
-     },
-     "value": 2.74
-    },
-    {
-     "name": {
-      "de": "American-Football-Feld (mit Endzonen)",
-      "en": "American football field (incl. end zones)"
-     },
-     "value": 109.7
-    },
-    {
-     "name": {
-      "de": "Halbmarathon",
-      "en": "Half marathon"
-     },
-     "value": 21097.5
-    },
-    {
-     "name": {
-      "de": "Abwurflinie beim Darts",
-      "en": "Darts throwing distance"
-     },
-     "value": 2.37
-    },
-    {
-     "name": {
-      "de": "Marathon",
-      "en": "Marathon"
-     },
-     "value": 42195
-    },
-    {
-     "name": {
-      "de": "Volleyballfeld (Länge)",
-      "en": "Volleyball court (length)"
-     },
-     "value": 18
     }
    ],
    "source": {
@@ -1628,41 +1413,6 @@
    "items": [
     {
      "name": {
-      "de": "Badmintonfeld (Länge)",
-      "en": "Badminton court (length)"
-     },
-     "value": 13.4
-    },
-    {
-     "name": {
-      "de": "Abwurflinie beim Darts",
-      "en": "Darts throwing distance"
-     },
-     "value": 2.37
-    },
-    {
-     "name": {
-      "de": "Volleyballfeld (Länge)",
-      "en": "Volleyball court (length)"
-     },
-     "value": 18
-    },
-    {
-     "name": {
-      "de": "Eine Runde auf der Laufbahn",
-      "en": "One lap of the running track"
-     },
-     "value": 400
-    },
-    {
-     "name": {
-      "de": "Basketballfeld (Länge)",
-      "en": "Basketball court (length)"
-     },
-     "value": 28
-    },
-    {
-     "name": {
       "de": "Halbmarathon",
       "en": "Half marathon"
      },
@@ -1677,24 +1427,17 @@
     },
     {
      "name": {
-      "de": "Eishockeyfeld (Länge)",
-      "en": "Ice hockey rink (length)"
+      "de": "Basketballfeld (Länge)",
+      "en": "Basketball court (length)"
      },
-     "value": 60
+     "value": 28
     },
     {
      "name": {
-      "de": "Marathon",
-      "en": "Marathon"
+      "de": "Badmintonfeld (Länge)",
+      "en": "Badminton court (length)"
      },
-     "value": 42195
-    },
-    {
-     "name": {
-      "de": "Abstand Elfmeterpunkt–Tor",
-      "en": "Penalty spot to goal"
-     },
-     "value": 11
+     "value": 13.4
     },
     {
      "name": {
@@ -1705,10 +1448,31 @@
     },
     {
      "name": {
+      "de": "Eine Runde auf der Laufbahn",
+      "en": "One lap of the running track"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Tennisplatz (Länge)",
+      "en": "Tennis court (length)"
+     },
+     "value": 23.77
+    },
+    {
+     "name": {
       "de": "American-Football-Feld (mit Endzonen)",
       "en": "American football field (incl. end zones)"
      },
      "value": 109.7
+    },
+    {
+     "name": {
+      "de": "Volleyballfeld (Länge)",
+      "en": "Volleyball court (length)"
+     },
+     "value": 18
     }
    ],
    "source": {
@@ -1745,45 +1509,10 @@
    "items": [
     {
      "name": {
-      "de": "Tennisplatz (Länge)",
-      "en": "Tennis court (length)"
-     },
-     "value": 23.77
-    },
-    {
-     "name": {
-      "de": "Tischtennisplatte (Länge)",
-      "en": "Table tennis table (length)"
-     },
-     "value": 2.74
-    },
-    {
-     "name": {
-      "de": "Abstand Elfmeterpunkt–Tor",
-      "en": "Penalty spot to goal"
-     },
-     "value": 11
-    },
-    {
-     "name": {
       "de": "American-Football-Feld (mit Endzonen)",
       "en": "American football field (incl. end zones)"
      },
      "value": 109.7
-    },
-    {
-     "name": {
-      "de": "Marathon",
-      "en": "Marathon"
-     },
-     "value": 42195
-    },
-    {
-     "name": {
-      "de": "Freiwurflinie Basketball (Abstand zum Korb, ca.)",
-      "en": "Basketball free-throw line (distance, approx.)"
-     },
-     "value": 4.6
     },
     {
      "name": {
@@ -1794,10 +1523,10 @@
     },
     {
      "name": {
-      "de": "Basketballfeld (Länge)",
-      "en": "Basketball court (length)"
+      "de": "Badmintonfeld (Länge)",
+      "en": "Badminton court (length)"
      },
-     "value": 28
+     "value": 13.4
     },
     {
      "name": {
@@ -1808,17 +1537,24 @@
     },
     {
      "name": {
-      "de": "Abwurflinie beim Darts",
-      "en": "Darts throwing distance"
+      "de": "Marathon",
+      "en": "Marathon"
      },
-     "value": 2.37
+     "value": 42195
     },
     {
      "name": {
-      "de": "Badmintonfeld (Länge)",
-      "en": "Badminton court (length)"
+      "de": "Abstand Elfmeterpunkt–Tor",
+      "en": "Penalty spot to goal"
      },
-     "value": 13.4
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Tischtennisplatte (Länge)",
+      "en": "Table tennis table (length)"
+     },
+     "value": 2.74
     },
     {
      "name": {
@@ -1826,6 +1562,13 @@
       "en": "Volleyball court (length)"
      },
      "value": 18
+    },
+    {
+     "name": {
+      "de": "Tennisplatz (Länge)",
+      "en": "Tennis court (length)"
+     },
+     "value": 23.77
     }
    ],
    "source": {
@@ -1862,59 +1605,10 @@
    "items": [
     {
      "name": {
-      "de": "Fußball",
-      "en": "Football (soccer)"
-     },
-     "value": 11
-    },
-    {
-     "name": {
-      "de": "Handball",
-      "en": "Handball"
-     },
-     "value": 7
-    },
-    {
-     "name": {
-      "de": "Baseball",
-      "en": "Baseball"
-     },
-     "value": 9
-    },
-    {
-     "name": {
-      "de": "Polo",
-      "en": "Polo"
-     },
-     "value": 4
-    },
-    {
-     "name": {
       "de": "Volleyball",
       "en": "Volleyball"
      },
      "value": 6
-    },
-    {
-     "name": {
-      "de": "Australian Football",
-      "en": "Australian rules football"
-     },
-     "value": 18
-    },
-    {
-     "name": {
-      "de": "Rugby League",
-      "en": "Rugby league"
-     },
-     "value": 13
-    },
-    {
-     "name": {
-      "de": "Basketball",
-      "en": "Basketball"
-     },
-     "value": 5
     },
     {
      "name": {
@@ -1925,6 +1619,34 @@
     },
     {
      "name": {
+      "de": "Rugby League",
+      "en": "Rugby league"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Baseball",
+      "en": "Baseball"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Australian Football",
+      "en": "Australian rules football"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 11
+    },
+    {
+     "name": {
       "de": "Rugby Union",
       "en": "Rugby union"
      },
@@ -1932,10 +1654,31 @@
     },
     {
      "name": {
+      "de": "Polo",
+      "en": "Polo"
+     },
+     "value": 4
+    },
+    {
+     "name": {
       "de": "Tennis (Einzel)",
       "en": "Tennis (singles)"
      },
      "value": 1
+    },
+    {
+     "name": {
+      "de": "Handball",
+      "en": "Handball"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Basketball",
+      "en": "Basketball"
+     },
+     "value": 5
     }
    ],
    "source": {
@@ -1972,137 +1715,6 @@
    "items": [
     {
      "name": {
-      "de": "800 m (Männer)",
-      "en": "800 m (men)"
-     },
-     "value": 100.91
-    },
-    {
-     "name": {
-      "de": "100 m (Männer)",
-      "en": "100 m (men)"
-     },
-     "value": 9.58
-    },
-    {
-     "name": {
-      "de": "800 m (Frauen)",
-      "en": "800 m (women)"
-     },
-     "value": 113.28
-    },
-    {
-     "name": {
-      "de": "Marathon (Männer)",
-      "en": "Marathon (men)"
-     },
-     "value": 7235
-    },
-    {
-     "name": {
-      "de": "200 m (Männer)",
-      "en": "200 m (men)"
-     },
-     "value": 19.19
-    },
-    {
-     "name": {
-      "de": "1500 m (Männer)",
-      "en": "1500 m (men)"
-     },
-     "value": 206.0
-    },
-    {
-     "name": {
-      "de": "5000 m (Männer)",
-      "en": "5000 m (men)"
-     },
-     "value": 755.36
-    },
-    {
-     "name": {
-      "de": "400 m (Frauen)",
-      "en": "400 m (women)"
-     },
-     "value": 47.6
-    },
-    {
-     "name": {
-      "de": "200 m (Frauen)",
-      "en": "200 m (women)"
-     },
-     "value": 21.34
-    },
-    {
-     "name": {
-      "de": "110 m Hürden (Männer)",
-      "en": "110 m hurdles (men)"
-     },
-     "value": 12.8
-    },
-    {
-     "name": {
-      "de": "400 m (Männer)",
-      "en": "400 m (men)"
-     },
-     "value": 43.03
-    },
-    {
-     "name": {
-      "de": "100 m (Frauen)",
-      "en": "100 m (women)"
-     },
-     "value": 10.49
-    }
-   ],
-   "source": {
-    "title": "World Records (Stand 2024)",
-    "publisher": "World Athletics",
-    "year": 2024,
-    "url": "https://worldathletics.org/records/by-category/world-records",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "spo-run-019",
-   "category": "SPORT",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie lange dauert der Weltrekord?",
-    "en": "How long is the world record time?"
-   },
-   "from": {
-    "de": "kurz",
-    "en": "short"
-   },
-   "to": {
-    "de": "lang",
-    "en": "long"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Sekunden",
-    "en": "seconds"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Marathon (Männer)",
-      "en": "Marathon (men)"
-     },
-     "value": 7235
-    },
-    {
-     "name": {
-      "de": "200 m (Frauen)",
-      "en": "200 m (women)"
-     },
-     "value": 21.34
-    },
-    {
-     "name": {
       "de": "10 000 m (Männer)",
       "en": "10,000 m (men)"
      },
@@ -2117,6 +1729,13 @@
     },
     {
      "name": {
+      "de": "1500 m (Männer)",
+      "en": "1500 m (men)"
+     },
+     "value": 206.0
+    },
+    {
+     "name": {
       "de": "400 m (Frauen)",
       "en": "400 m (women)"
      },
@@ -2124,17 +1743,31 @@
     },
     {
      "name": {
-      "de": "5000 m (Männer)",
-      "en": "5000 m (men)"
+      "de": "110 m Hürden (Männer)",
+      "en": "110 m hurdles (men)"
      },
-     "value": 755.36
+     "value": 12.8
     },
     {
      "name": {
-      "de": "100 m (Frauen)",
-      "en": "100 m (women)"
+      "de": "200 m (Frauen)",
+      "en": "200 m (women)"
      },
-     "value": 10.49
+     "value": 21.34
+    },
+    {
+     "name": {
+      "de": "800 m (Frauen)",
+      "en": "800 m (women)"
+     },
+     "value": 113.28
+    },
+    {
+     "name": {
+      "de": "100 m (Männer)",
+      "en": "100 m (men)"
+     },
+     "value": 9.58
     },
     {
      "name": {
@@ -2152,24 +1785,17 @@
     },
     {
      "name": {
-      "de": "100 m (Männer)",
-      "en": "100 m (men)"
+      "de": "100 m (Frauen)",
+      "en": "100 m (women)"
      },
-     "value": 9.58
+     "value": 10.49
     },
     {
      "name": {
-      "de": "110 m Hürden (Männer)",
-      "en": "110 m hurdles (men)"
+      "de": "5000 m (Männer)",
+      "en": "5000 m (men)"
      },
-     "value": 12.8
-    },
-    {
-     "name": {
-      "de": "800 m (Frauen)",
-      "en": "800 m (women)"
-     },
-     "value": 113.28
+     "value": 755.36
     }
    ],
    "source": {
@@ -2206,17 +1832,24 @@
    "items": [
     {
      "name": {
+      "de": "Speerwurf (Männer)",
+      "en": "Javelin (men)"
+     },
+     "value": 98.48
+    },
+    {
+     "name": {
+      "de": "Kugelstoßen (Frauen)",
+      "en": "Shot put (women)"
+     },
+     "value": 22.63
+    },
+    {
+     "name": {
       "de": "Weitsprung (Frauen)",
       "en": "Long jump (women)"
      },
      "value": 7.52
-    },
-    {
-     "name": {
-      "de": "Hochsprung (Männer)",
-      "en": "High jump (men)"
-     },
-     "value": 2.45
     },
     {
      "name": {
@@ -2227,109 +1860,6 @@
     },
     {
      "name": {
-      "de": "Dreisprung (Männer)",
-      "en": "Triple jump (men)"
-     },
-     "value": 18.29
-    },
-    {
-     "name": {
-      "de": "Kugelstoßen (Frauen)",
-      "en": "Shot put (women)"
-     },
-     "value": 22.63
-    },
-    {
-     "name": {
-      "de": "Speerwurf (Frauen)",
-      "en": "Javelin (women)"
-     },
-     "value": 72.28
-    },
-    {
-     "name": {
-      "de": "Dreisprung (Frauen)",
-      "en": "Triple jump (women)"
-     },
-     "value": 15.74
-    },
-    {
-     "name": {
-      "de": "Speerwurf (Männer)",
-      "en": "Javelin (men)"
-     },
-     "value": 98.48
-    },
-    {
-     "name": {
-      "de": "Weitsprung (Männer)",
-      "en": "Long jump (men)"
-     },
-     "value": 8.95
-    }
-   ],
-   "source": {
-    "title": "World Records (Stand 2024)",
-    "publisher": "World Athletics",
-    "year": 2024,
-    "url": "https://worldathletics.org/records/by-category/world-records",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "spo-field-021",
-   "category": "SPORT",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie weit bzw. hoch ist der Weltrekord?",
-    "en": "How far or high is the world record?"
-   },
-   "from": {
-    "de": "kurz",
-    "en": "short"
-   },
-   "to": {
-    "de": "lang",
-    "en": "long"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "m",
-    "en": "m"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Kugelstoßen (Frauen)",
-      "en": "Shot put (women)"
-     },
-     "value": 22.63
-    },
-    {
-     "name": {
-      "de": "Speerwurf (Männer)",
-      "en": "Javelin (men)"
-     },
-     "value": 98.48
-    },
-    {
-     "name": {
-      "de": "Dreisprung (Frauen)",
-      "en": "Triple jump (women)"
-     },
-     "value": 15.74
-    },
-    {
-     "name": {
-      "de": "Weitsprung (Männer)",
-      "en": "Long jump (men)"
-     },
-     "value": 8.95
-    },
-    {
-     "name": {
       "de": "Hochsprung (Männer)",
       "en": "High jump (men)"
      },
@@ -2337,88 +1867,6 @@
     },
     {
      "name": {
-      "de": "Speerwurf (Frauen)",
-      "en": "Javelin (women)"
-     },
-     "value": 72.28
-    },
-    {
-     "name": {
-      "de": "Hammerwurf (Männer)",
-      "en": "Hammer (men)"
-     },
-     "value": 86.74
-    },
-    {
-     "name": {
-      "de": "Weitsprung (Frauen)",
-      "en": "Long jump (women)"
-     },
-     "value": 7.52
-    },
-    {
-     "name": {
-      "de": "Dreisprung (Männer)",
-      "en": "Triple jump (men)"
-     },
-     "value": 18.29
-    }
-   ],
-   "source": {
-    "title": "World Records (Stand 2024)",
-    "publisher": "World Athletics",
-    "year": 2024,
-    "url": "https://worldathletics.org/records/by-category/world-records",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "spo-field-022",
-   "category": "SPORT",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie weit bzw. hoch ist der Weltrekord?",
-    "en": "How far or high is the world record?"
-   },
-   "from": {
-    "de": "kurz",
-    "en": "short"
-   },
-   "to": {
-    "de": "lang",
-    "en": "long"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "m",
-    "en": "m"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Hammerwurf (Männer)",
-      "en": "Hammer (men)"
-     },
-     "value": 86.74
-    },
-    {
-     "name": {
-      "de": "Weitsprung (Frauen)",
-      "en": "Long jump (women)"
-     },
-     "value": 7.52
-    },
-    {
-     "name": {
-      "de": "Diskuswurf (Frauen)",
-      "en": "Discus (women)"
-     },
-     "value": 76.8
-    },
-    {
-     "name": {
       "de": "Weitsprung (Männer)",
       "en": "Long jump (men)"
      },
@@ -2433,31 +1881,17 @@
     },
     {
      "name": {
-      "de": "Hochsprung (Männer)",
-      "en": "High jump (men)"
-     },
-     "value": 2.45
-    },
-    {
-     "name": {
-      "de": "Speerwurf (Männer)",
-      "en": "Javelin (men)"
-     },
-     "value": 98.48
-    },
-    {
-     "name": {
-      "de": "Kugelstoßen (Frauen)",
-      "en": "Shot put (women)"
-     },
-     "value": 22.63
-    },
-    {
-     "name": {
       "de": "Dreisprung (Frauen)",
       "en": "Triple jump (women)"
      },
      "value": 15.74
+    },
+    {
+     "name": {
+      "de": "Speerwurf (Frauen)",
+      "en": "Javelin (women)"
+     },
+     "value": 72.28
     }
    ],
    "source": {
@@ -2494,52 +1928,17 @@
    "items": [
     {
      "name": {
-      "de": "Erste Formel-1-Weltmeisterschaft",
-      "en": "First Formula 1 World Championship"
+      "de": "Erster New-York-Marathon",
+      "en": "First New York City Marathon"
      },
-     "value": 1950
+     "value": 1970
     },
     {
      "name": {
-      "de": "Erste Paralympische Spiele",
-      "en": "First Paralympic Games"
+      "de": "Volleyball erfunden",
+      "en": "Volleyball invented"
      },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "Erster Ironman auf Hawaii",
-      "en": "First Ironman in Hawaii"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "NBA gegründet (als BAA)",
-      "en": "NBA founded (as BAA)"
-     },
-     "value": 1946
-    },
-    {
-     "name": {
-      "de": "Erster Super Bowl",
-      "en": "First Super Bowl"
-     },
-     "value": 1967
-    },
-    {
-     "name": {
-      "de": "Erste Fußball-Weltmeisterschaft",
-      "en": "First FIFA World Cup"
-     },
-     "value": 1930
-    },
-    {
-     "name": {
-      "de": "DFB gegründet",
-      "en": "German Football Association founded"
-     },
-     "value": 1900
+     "value": 1895
     },
     {
      "name": {
@@ -2550,10 +1949,38 @@
     },
     {
      "name": {
-      "de": "IOC gegründet",
-      "en": "IOC founded"
+      "de": "Erster Ironman auf Hawaii",
+      "en": "First Ironman in Hawaii"
      },
-     "value": 1894
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Borussia Dortmund gegründet",
+      "en": "Borussia Dortmund founded"
+     },
+     "value": 1909
+    },
+    {
+     "name": {
+      "de": "Basketball erfunden",
+      "en": "Basketball invented"
+     },
+     "value": 1891
+    },
+    {
+     "name": {
+      "de": "DFB gegründet",
+      "en": "German Football Association founded"
+     },
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "Erste Formel-1-Weltmeisterschaft",
+      "en": "First Formula 1 World Championship"
+     },
+     "value": 1950
     },
     {
      "name": {
@@ -2564,17 +1991,24 @@
     },
     {
      "name": {
-      "de": "Erste Olympische Spiele der Neuzeit",
-      "en": "First modern Olympic Games"
+      "de": "Erste Tour de France",
+      "en": "First Tour de France"
      },
-     "value": 1896
+     "value": 1903
     },
     {
      "name": {
-      "de": "Fußball-Bundesliga startet",
-      "en": "Bundesliga begins"
+      "de": "Erster Super Bowl",
+      "en": "First Super Bowl"
      },
-     "value": 1963
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Europapokal der Landesmeister startet",
+      "en": "European Cup begins"
+     },
+     "value": 1955
     }
    ],
    "source": {
@@ -2612,13 +2046,6 @@
    "items": [
     {
      "name": {
-      "de": "Erste Fußball-Weltmeisterschaft",
-      "en": "First FIFA World Cup"
-     },
-     "value": 1930
-    },
-    {
-     "name": {
       "de": "Fußball-Bundesliga startet",
       "en": "Bundesliga begins"
      },
@@ -2626,59 +2053,10 @@
     },
     {
      "name": {
-      "de": "Erster Berlin-Marathon",
-      "en": "First Berlin Marathon"
+      "de": "Erste Fußball-Weltmeisterschaft",
+      "en": "First FIFA World Cup"
      },
-     "value": 1974
-    },
-    {
-     "name": {
-      "de": "Erste Formel-1-Weltmeisterschaft",
-      "en": "First Formula 1 World Championship"
-     },
-     "value": 1950
-    },
-    {
-     "name": {
-      "de": "Erste Paralympische Spiele",
-      "en": "First Paralympic Games"
-     },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "NBA gegründet (als BAA)",
-      "en": "NBA founded (as BAA)"
-     },
-     "value": 1946
-    },
-    {
-     "name": {
-      "de": "Volleyball erfunden",
-      "en": "Volleyball invented"
-     },
-     "value": 1895
-    },
-    {
-     "name": {
-      "de": "FIFA gegründet",
-      "en": "FIFA founded"
-     },
-     "value": 1904
-    },
-    {
-     "name": {
-      "de": "Borussia Dortmund gegründet",
-      "en": "Borussia Dortmund founded"
-     },
-     "value": 1909
-    },
-    {
-     "name": {
-      "de": "Basketball erfunden",
-      "en": "Basketball invented"
-     },
-     "value": 1891
+     "value": 1930
     },
     {
      "name": {
@@ -2689,10 +2067,66 @@
     },
     {
      "name": {
+      "de": "NBA gegründet (als BAA)",
+      "en": "NBA founded (as BAA)"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "IOC gegründet",
+      "en": "IOC founded"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "FIFA gegründet",
+      "en": "FIFA founded"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Erste Olympische Spiele der Neuzeit",
+      "en": "First modern Olympic Games"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Erste Paralympische Spiele",
+      "en": "First Paralympic Games"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Erste Formel-1-Weltmeisterschaft",
+      "en": "First Formula 1 World Championship"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
       "de": "Europapokal der Landesmeister startet",
       "en": "European Cup begins"
      },
      "value": 1955
+    },
+    {
+     "name": {
+      "de": "Erster Super Bowl",
+      "en": "First Super Bowl"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Basketball erfunden",
+      "en": "Basketball invented"
+     },
+     "value": 1891
     }
    ],
    "source": {
@@ -2730,73 +2164,10 @@
    "items": [
     {
      "name": {
-      "de": "Erster Super Bowl",
-      "en": "First Super Bowl"
+      "de": "Europapokal der Landesmeister startet",
+      "en": "European Cup begins"
      },
-     "value": 1967
-    },
-    {
-     "name": {
-      "de": "NBA gegründet (als BAA)",
-      "en": "NBA founded (as BAA)"
-     },
-     "value": 1946
-    },
-    {
-     "name": {
-      "de": "Erste Tour de France",
-      "en": "First Tour de France"
-     },
-     "value": 1903
-    },
-    {
-     "name": {
-      "de": "Erster Ironman auf Hawaii",
-      "en": "First Ironman in Hawaii"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Erste Fußball-Weltmeisterschaft",
-      "en": "First FIFA World Cup"
-     },
-     "value": 1930
-    },
-    {
-     "name": {
-      "de": "Fußball-Bundesliga startet",
-      "en": "Bundesliga begins"
-     },
-     "value": 1963
-    },
-    {
-     "name": {
-      "de": "Erster New-York-Marathon",
-      "en": "First New York City Marathon"
-     },
-     "value": 1970
-    },
-    {
-     "name": {
-      "de": "Basketball erfunden",
-      "en": "Basketball invented"
-     },
-     "value": 1891
-    },
-    {
-     "name": {
-      "de": "Erster Berlin-Marathon",
-      "en": "First Berlin Marathon"
-     },
-     "value": 1974
-    },
-    {
-     "name": {
-      "de": "Borussia Dortmund gegründet",
-      "en": "Borussia Dortmund founded"
-     },
-     "value": 1909
+     "value": 1955
     },
     {
      "name": {
@@ -2811,6 +2182,62 @@
       "en": "First Wimbledon tournament"
      },
      "value": 1877
+    },
+    {
+     "name": {
+      "de": "Volleyball erfunden",
+      "en": "Volleyball invented"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Erster New-York-Marathon",
+      "en": "First New York City Marathon"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Erste Fußball-Weltmeisterschaft",
+      "en": "First FIFA World Cup"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Erster Berlin-Marathon",
+      "en": "First Berlin Marathon"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "FIFA gegründet",
+      "en": "FIFA founded"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Hamburger SV gegründet",
+      "en": "Hamburger SV founded"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "Erster Ironman auf Hawaii",
+      "en": "First Ironman in Hawaii"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "NBA gegründet (als BAA)",
+      "en": "NBA founded (as BAA)"
+     },
+     "value": 1946
     }
    ],
    "source": {
@@ -2848,13 +2275,6 @@
    "items": [
     {
      "name": {
-      "de": "FIFA gegründet",
-      "en": "FIFA founded"
-     },
-     "value": 1904
-    },
-    {
-     "name": {
       "de": "IOC gegründet",
       "en": "IOC founded"
      },
@@ -2862,24 +2282,10 @@
     },
     {
      "name": {
-      "de": "Fußball-Bundesliga startet",
-      "en": "Bundesliga begins"
+      "de": "Erste Tour de France",
+      "en": "First Tour de France"
      },
-     "value": 1963
-    },
-    {
-     "name": {
-      "de": "Erste Fußball-Weltmeisterschaft",
-      "en": "First FIFA World Cup"
-     },
-     "value": 1930
-    },
-    {
-     "name": {
-      "de": "Basketball erfunden",
-      "en": "Basketball invented"
-     },
-     "value": 1891
+     "value": 1903
     },
     {
      "name": {
@@ -2890,24 +2296,17 @@
     },
     {
      "name": {
-      "de": "Erstes Wimbledon-Turnier",
-      "en": "First Wimbledon tournament"
-     },
-     "value": 1877
-    },
-    {
-     "name": {
-      "de": "Europapokal der Landesmeister startet",
-      "en": "European Cup begins"
-     },
-     "value": 1955
-    },
-    {
-     "name": {
       "de": "Borussia Dortmund gegründet",
       "en": "Borussia Dortmund founded"
      },
      "value": 1909
+    },
+    {
+     "name": {
+      "de": "Fußball-Bundesliga startet",
+      "en": "Bundesliga begins"
+     },
+     "value": 1963
     },
     {
      "name": {
@@ -2918,17 +2317,31 @@
     },
     {
      "name": {
-      "de": "Erster New-York-Marathon",
-      "en": "First New York City Marathon"
+      "de": "Erster Ironman auf Hawaii",
+      "en": "First Ironman in Hawaii"
      },
-     "value": 1970
+     "value": 1978
     },
     {
      "name": {
-      "de": "Erste Formel-1-Weltmeisterschaft",
-      "en": "First Formula 1 World Championship"
+      "de": "Erste Paralympische Spiele",
+      "en": "First Paralympic Games"
      },
-     "value": 1950
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Hamburger SV gegründet",
+      "en": "Hamburger SV founded"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "Erstes Wimbledon-Turnier",
+      "en": "First Wimbledon tournament"
+     },
+     "value": 1877
     }
    ],
    "source": {
@@ -2966,41 +2379,6 @@
    "items": [
     {
      "name": {
-      "de": "Italien wird zum dritten Mal Weltmeister",
-      "en": "Italy win their third title"
-     },
-     "value": 1982
-    },
-    {
-     "name": {
-      "de": "Argentinien gewinnt den ersten Titel",
-      "en": "Argentina win their first title"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Spanien wird erstmals Weltmeister",
-      "en": "Spain become world champions for the first time"
-     },
-     "value": 2010
-    },
-    {
-     "name": {
-      "de": "„Wunder von Bern“: Deutschland Weltmeister",
-      "en": "\"Miracle of Bern\": Germany world champions"
-     },
-     "value": 1954
-    },
-    {
-     "name": {
-      "de": "Deutschland gewinnt in Rio",
-      "en": "Germany win in Rio"
-     },
-     "value": 2014
-    },
-    {
-     "name": {
       "de": "Maradona führt Argentinien zum Titel",
       "en": "Maradona leads Argentina to the title"
      },
@@ -3008,31 +2386,10 @@
     },
     {
      "name": {
-      "de": "Frankreich gewinnt den ersten Titel",
-      "en": "France win their first title"
+      "de": "Argentinien gewinnt den ersten Titel",
+      "en": "Argentina win their first title"
      },
-     "value": 1998
-    },
-    {
-     "name": {
-      "de": "Uruguay wird erster Weltmeister",
-      "en": "Uruguay become the first world champions"
-     },
-     "value": 1930
-    },
-    {
-     "name": {
-      "de": "Deutschland gewinnt in Rom",
-      "en": "Germany win in Rome"
-     },
-     "value": 1990
-    },
-    {
-     "name": {
-      "de": "England wird Weltmeister",
-      "en": "England become world champions"
-     },
-     "value": 1966
+     "value": 1978
     },
     {
      "name": {
@@ -3047,6 +2404,62 @@
       "en": "Brazil win their fifth title"
      },
      "value": 2002
+    },
+    {
+     "name": {
+      "de": "Uruguay wird erster Weltmeister",
+      "en": "Uruguay become the first world champions"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt in Rio",
+      "en": "Germany win in Rio"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt in Rom",
+      "en": "Germany win in Rome"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Argentinien gewinnt in Katar",
+      "en": "Argentina win in Qatar"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Frankreich wird in Russland Weltmeister",
+      "en": "France win in Russia"
+     },
+     "value": 2018
+    },
+    {
+     "name": {
+      "de": "England wird Weltmeister",
+      "en": "England become world champions"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "„Wunder von Bern“: Deutschland Weltmeister",
+      "en": "\"Miracle of Bern\": Germany world champions"
+     },
+     "value": 1954
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt im eigenen Land",
+      "en": "Germany win on home soil"
+     },
+     "value": 1974
     }
    ],
    "source": {
@@ -3084,24 +2497,10 @@
    "items": [
     {
      "name": {
-      "de": "Maradona führt Argentinien zum Titel",
-      "en": "Maradona leads Argentina to the title"
+      "de": "Spanien wird erstmals Weltmeister",
+      "en": "Spain become world champions for the first time"
      },
-     "value": 1986
-    },
-    {
-     "name": {
-      "de": "Uruguay wird erster Weltmeister",
-      "en": "Uruguay become the first world champions"
-     },
-     "value": 1930
-    },
-    {
-     "name": {
-      "de": "Deutschland gewinnt im eigenen Land",
-      "en": "Germany win on home soil"
-     },
-     "value": 1974
+     "value": 2010
     },
     {
      "name": {
@@ -3112,45 +2511,24 @@
     },
     {
      "name": {
+      "de": "Brasilien gewinnt den ersten Titel",
+      "en": "Brazil win their first title"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Frankreich gewinnt den ersten Titel",
+      "en": "France win their first title"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
       "de": "Brasilien gewinnt den fünften Titel",
       "en": "Brazil win their fifth title"
      },
      "value": 2002
-    },
-    {
-     "name": {
-      "de": "Argentinien gewinnt in Katar",
-      "en": "Argentina win in Qatar"
-     },
-     "value": 2022
-    },
-    {
-     "name": {
-      "de": "Deutschland gewinnt in Rom",
-      "en": "Germany win in Rome"
-     },
-     "value": 1990
-    },
-    {
-     "name": {
-      "de": "Italien gewinnt den ersten Titel",
-      "en": "Italy win their first title"
-     },
-     "value": 1934
-    },
-    {
-     "name": {
-      "de": "England wird Weltmeister",
-      "en": "England become world champions"
-     },
-     "value": 1966
-    },
-    {
-     "name": {
-      "de": "„Wunder von Bern“: Deutschland Weltmeister",
-      "en": "\"Miracle of Bern\": Germany world champions"
-     },
-     "value": 1954
     },
     {
      "name": {
@@ -3161,10 +2539,31 @@
     },
     {
      "name": {
-      "de": "Brasilien gewinnt den ersten Titel",
-      "en": "Brazil win their first title"
+      "de": "Italien gewinnt den ersten Titel",
+      "en": "Italy win their first title"
      },
-     "value": 1958
+     "value": 1934
+    },
+    {
+     "name": {
+      "de": "„Wunder von Bern“: Deutschland Weltmeister",
+      "en": "\"Miracle of Bern\": Germany world champions"
+     },
+     "value": 1954
+    },
+    {
+     "name": {
+      "de": "Uruguay wird erster Weltmeister",
+      "en": "Uruguay become the first world champions"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Argentinien gewinnt in Katar",
+      "en": "Argentina win in Qatar"
+     },
+     "value": 2022
     }
    ],
    "source": {
@@ -3202,66 +2601,10 @@
    "items": [
     {
      "name": {
-      "de": "Italien gewinnt den ersten Titel",
-      "en": "Italy win their first title"
-     },
-     "value": 1934
-    },
-    {
-     "name": {
-      "de": "Frankreich wird in Russland Weltmeister",
-      "en": "France win in Russia"
-     },
-     "value": 2018
-    },
-    {
-     "name": {
       "de": "Spanien wird erstmals Weltmeister",
       "en": "Spain become world champions for the first time"
      },
      "value": 2010
-    },
-    {
-     "name": {
-      "de": "England wird Weltmeister",
-      "en": "England become world champions"
-     },
-     "value": 1966
-    },
-    {
-     "name": {
-      "de": "Brasilien gewinnt den ersten Titel",
-      "en": "Brazil win their first title"
-     },
-     "value": 1958
-    },
-    {
-     "name": {
-      "de": "Argentinien gewinnt den ersten Titel",
-      "en": "Argentina win their first title"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Deutschland gewinnt in Rom",
-      "en": "Germany win in Rome"
-     },
-     "value": 1990
-    },
-    {
-     "name": {
-      "de": "Deutschland gewinnt im eigenen Land",
-      "en": "Germany win on home soil"
-     },
-     "value": 1974
-    },
-    {
-     "name": {
-      "de": "Argentinien gewinnt in Katar",
-      "en": "Argentina win in Qatar"
-     },
-     "value": 2022
     },
     {
      "name": {
@@ -3272,6 +2615,13 @@
     },
     {
      "name": {
+      "de": "England wird Weltmeister",
+      "en": "England become world champions"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
       "de": "Maradona führt Argentinien zum Titel",
       "en": "Maradona leads Argentina to the title"
      },
@@ -3279,10 +2629,45 @@
     },
     {
      "name": {
-      "de": "Brasilien gewinnt den fünften Titel",
-      "en": "Brazil win their fifth title"
+      "de": "Frankreich gewinnt den ersten Titel",
+      "en": "France win their first title"
      },
-     "value": 2002
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Brasilien gewinnt den ersten Titel",
+      "en": "Brazil win their first title"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt im eigenen Land",
+      "en": "Germany win on home soil"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Frankreich wird in Russland Weltmeister",
+      "en": "France win in Russia"
+     },
+     "value": 2018
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt in Rom",
+      "en": "Germany win in Rome"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt in Rio",
+      "en": "Germany win in Rio"
+     },
+     "value": 2014
     }
    ],
    "source": {
@@ -3320,10 +2705,10 @@
    "items": [
     {
      "name": {
-      "de": "Volksparkstadion (Hamburg)",
-      "en": "Volksparkstadion (Hamburg)"
+      "de": "Wildparkstadion (Karlsruhe)",
+      "en": "Wildparkstadion (Karlsruhe)"
      },
-     "value": 57000
+     "value": 34302
     },
     {
      "name": {
@@ -3334,38 +2719,24 @@
     },
     {
      "name": {
-      "de": "Stadion An der Alten Försterei (Berlin)",
-      "en": "Stadion An der Alten Försterei (Berlin)"
+      "de": "Maracanã (Rio de Janeiro)",
+      "en": "Maracanã (Rio de Janeiro)"
      },
-     "value": 22012
+     "value": 78838
     },
     {
      "name": {
-      "de": "Melbourne Cricket Ground",
-      "en": "Melbourne Cricket Ground"
+      "de": "Volksparkstadion (Hamburg)",
+      "en": "Volksparkstadion (Hamburg)"
      },
-     "value": 100024
+     "value": 57000
     },
     {
      "name": {
-      "de": "Millerntor-Stadion (Hamburg)",
-      "en": "Millerntor Stadium (Hamburg)"
+      "de": "Michigan Stadium",
+      "en": "Michigan Stadium"
      },
-     "value": 29546
-    },
-    {
-     "name": {
-      "de": "Signal Iduna Park (Dortmund)",
-      "en": "Signal Iduna Park (Dortmund)"
-     },
-     "value": 81365
-    },
-    {
-     "name": {
-      "de": "Narendra-Modi-Stadion (Ahmedabad)",
-      "en": "Narendra Modi Stadium (Ahmedabad)"
-     },
-     "value": 132000
+     "value": 107601
     },
     {
      "name": {
@@ -3376,10 +2747,24 @@
     },
     {
      "name": {
-      "de": "Wildparkstadion (Karlsruhe)",
-      "en": "Wildparkstadion (Karlsruhe)"
+      "de": "Millerntor-Stadion (Hamburg)",
+      "en": "Millerntor Stadium (Hamburg)"
      },
-     "value": 34302
+     "value": 29546
+    },
+    {
+     "name": {
+      "de": "Stadion An der Alten Försterei (Berlin)",
+      "en": "Stadion An der Alten Försterei (Berlin)"
+     },
+     "value": 22012
+    },
+    {
+     "name": {
+      "de": "Narendra-Modi-Stadion (Ahmedabad)",
+      "en": "Narendra Modi Stadium (Ahmedabad)"
+     },
+     "value": 132000
     }
    ],
    "source": {
@@ -3416,6 +2801,20 @@
    "items": [
     {
      "name": {
+      "de": "Olympischer Triathlon: Schwimmstrecke",
+      "en": "Olympic triathlon: swim leg"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Eine Stadionrunde",
+      "en": "One stadium lap"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
       "de": "Paris–Roubaix (ca.)",
       "en": "Paris–Roubaix (approx.)"
      },
@@ -3423,10 +2822,17 @@
     },
     {
      "name": {
-      "de": "Ironman: Schwimmstrecke",
-      "en": "Ironman: swim leg"
+      "de": "Ironman: Radstrecke",
+      "en": "Ironman: bike leg"
      },
-     "value": 3.86
+     "value": 180.25
+    },
+    {
+     "name": {
+      "de": "Halbmarathon",
+      "en": "Half marathon"
+     },
+     "value": 21.0975
     },
     {
      "name": {
@@ -3437,106 +2843,10 @@
     },
     {
      "name": {
-      "de": "Skilanglauf: längste olympische Strecke",
-      "en": "Cross-country skiing: longest Olympic distance"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Tour de France (Gesamtstrecke, ca.)",
-      "en": "Tour de France (total distance, approx.)"
-     },
-     "value": 3400
-    },
-    {
-     "name": {
-      "de": "Eine Stadionrunde",
-      "en": "One stadium lap"
-     },
-     "value": 0.4
-    },
-    {
-     "name": {
-      "de": "Halbmarathon",
-      "en": "Half marathon"
-     },
-     "value": 21.0975
-    },
-    {
-     "name": {
-      "de": "10-km-Volkslauf",
-      "en": "10 km fun run"
-     },
-     "value": 10
-    },
-    {
-     "name": {
       "de": "Rennsteiglauf (Supermarathon, ca.)",
       "en": "Rennsteiglauf (ultra, approx.)"
      },
      "value": 73.5
-    },
-    {
-     "name": {
-      "de": "Ironman: Radstrecke",
-      "en": "Ironman: bike leg"
-     },
-     "value": 180.25
-    },
-    {
-     "name": {
-      "de": "Olympischer Triathlon: Schwimmstrecke",
-      "en": "Olympic triathlon: swim leg"
-     },
-     "value": 1.5
-    }
-   ],
-   "source": {
-    "title": "Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics)",
-    "publisher": "Internationale Sportverbände",
-    "year": 2024,
-    "url": "https://www.worldathletics.org/about-iaaf/documents/book-of-rules",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "spo-race-032",
-   "category": "SPORT",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie lang ist die Wettkampfstrecke?",
-    "en": "How long is the race distance?"
-   },
-   "from": {
-    "de": "kurz",
-    "en": "short"
-   },
-   "to": {
-    "de": "lang",
-    "en": "long"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km",
-    "en": "km"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Halbmarathon",
-      "en": "Half marathon"
-     },
-     "value": 21.0975
-    },
-    {
-     "name": {
-      "de": "Tour de France (Gesamtstrecke, ca.)",
-      "en": "Tour de France (total distance, approx.)"
-     },
-     "value": 3400
     },
     {
      "name": {
@@ -3547,130 +2857,6 @@
     },
     {
      "name": {
-      "de": "10-km-Volkslauf",
-      "en": "10 km fun run"
-     },
-     "value": 10
-    },
-    {
-     "name": {
-      "de": "Rennsteiglauf (Supermarathon, ca.)",
-      "en": "Rennsteiglauf (ultra, approx.)"
-     },
-     "value": 73.5
-    },
-    {
-     "name": {
-      "de": "Skilanglauf: längste olympische Strecke",
-      "en": "Cross-country skiing: longest Olympic distance"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Ironman: Radstrecke",
-      "en": "Ironman: bike leg"
-     },
-     "value": 180.25
-    },
-    {
-     "name": {
-      "de": "Olympischer Triathlon: Radstrecke",
-      "en": "Olympic triathlon: bike leg"
-     },
-     "value": 40
-    },
-    {
-     "name": {
-      "de": "Eine Stadionrunde",
-      "en": "One stadium lap"
-     },
-     "value": 0.4
-    },
-    {
-     "name": {
-      "de": "Paris–Roubaix (ca.)",
-      "en": "Paris–Roubaix (approx.)"
-     },
-     "value": 260
-    },
-    {
-     "name": {
-      "de": "Olympischer Triathlon: Schwimmstrecke",
-      "en": "Olympic triathlon: swim leg"
-     },
-     "value": 1.5
-    }
-   ],
-   "source": {
-    "title": "Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics)",
-    "publisher": "Internationale Sportverbände",
-    "year": 2024,
-    "url": "https://www.worldathletics.org/about-iaaf/documents/book-of-rules",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "spo-race-033",
-   "category": "SPORT",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie lang ist die Wettkampfstrecke?",
-    "en": "How long is the race distance?"
-   },
-   "from": {
-    "de": "kurz",
-    "en": "short"
-   },
-   "to": {
-    "de": "lang",
-    "en": "long"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km",
-    "en": "km"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Marathon",
-      "en": "Marathon"
-     },
-     "value": 42.195
-    },
-    {
-     "name": {
-      "de": "Olympischer Triathlon: Schwimmstrecke",
-      "en": "Olympic triathlon: swim leg"
-     },
-     "value": 1.5
-    },
-    {
-     "name": {
-      "de": "Eine Stadionrunde",
-      "en": "One stadium lap"
-     },
-     "value": 0.4
-    },
-    {
-     "name": {
-      "de": "Paris–Roubaix (ca.)",
-      "en": "Paris–Roubaix (approx.)"
-     },
-     "value": 260
-    },
-    {
-     "name": {
-      "de": "10-km-Volkslauf",
-      "en": "10 km fun run"
-     },
-     "value": 10
-    },
-    {
-     "name": {
       "de": "Tour de France (Gesamtstrecke, ca.)",
       "en": "Tour de France (total distance, approx.)"
      },
@@ -3678,13 +2864,6 @@
     },
     {
      "name": {
-      "de": "Halbmarathon",
-      "en": "Half marathon"
-     },
-     "value": 21.0975
-    },
-    {
-     "name": {
       "de": "Skilanglauf: längste olympische Strecke",
       "en": "Cross-country skiing: longest Olympic distance"
      },
@@ -3692,17 +2871,10 @@
     },
     {
      "name": {
-      "de": "Ironman: Radstrecke",
-      "en": "Ironman: bike leg"
+      "de": "10-km-Volkslauf",
+      "en": "10 km fun run"
      },
-     "value": 180.25
-    },
-    {
-     "name": {
-      "de": "Rennsteiglauf (Supermarathon, ca.)",
-      "en": "Rennsteiglauf (ultra, approx.)"
-     },
-     "value": 73.5
+     "value": 10
     }
    ],
    "source": {
@@ -3739,116 +2911,6 @@
    "items": [
     {
      "name": {
-      "de": "Volleyballnetz (Frauen)",
-      "en": "Volleyball net (women)"
-     },
-     "value": 2.24
-    },
-    {
-     "name": {
-      "de": "Tennisnetz (Mitte)",
-      "en": "Tennis net (centre)"
-     },
-     "value": 0.914
-    },
-    {
-     "name": {
-      "de": "Schwebebalken (Turnen)",
-      "en": "Balance beam (gymnastics)"
-     },
-     "value": 1.25
-    },
-    {
-     "name": {
-      "de": "Tischtennisnetz",
-      "en": "Table tennis net"
-     },
-     "value": 0.1525
-    },
-    {
-     "name": {
-      "de": "Reck (Turnen)",
-      "en": "High bar (gymnastics)"
-     },
-     "value": 2.8
-    },
-    {
-     "name": {
-      "de": "Handballtor",
-      "en": "Handball goal"
-     },
-     "value": 2.0
-    },
-    {
-     "name": {
-      "de": "Basketballkorb",
-      "en": "Basketball hoop"
-     },
-     "value": 3.05
-    },
-    {
-     "name": {
-      "de": "Hürde (110 m Hürden)",
-      "en": "Hurdle (110 m hurdles)"
-     },
-     "value": 1.067
-    },
-    {
-     "name": {
-      "de": "Sprungturm (Turmspringen)",
-      "en": "Diving platform"
-     },
-     "value": 10
-    },
-    {
-     "name": {
-      "de": "Badmintonnetz (Mitte)",
-      "en": "Badminton net (centre)"
-     },
-     "value": 1.524
-    }
-   ],
-   "source": {
-    "title": "Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics)",
-    "publisher": "Internationale Sportverbände",
-    "year": 2024,
-    "url": "https://www.worldathletics.org/about-iaaf/documents/book-of-rules",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "spo-height-035",
-   "category": "SPORT",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie hoch ist es?",
-    "en": "How high is it?"
-   },
-   "from": {
-    "de": "niedrig",
-    "en": "low"
-   },
-   "to": {
-    "de": "hoch",
-    "en": "high"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "m",
-    "en": "m"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Tischtennisnetz",
-      "en": "Table tennis net"
-     },
-     "value": 0.1525
-    },
-    {
-     "name": {
       "de": "Volleyballnetz (Männer)",
       "en": "Volleyball net (men)"
      },
@@ -3856,17 +2918,17 @@
     },
     {
      "name": {
-      "de": "Basketballkorb",
-      "en": "Basketball hoop"
+      "de": "Tischtennisnetz",
+      "en": "Table tennis net"
      },
-     "value": 3.05
+     "value": 0.1525
     },
     {
      "name": {
-      "de": "Badmintonnetz (Mitte)",
-      "en": "Badminton net (centre)"
+      "de": "Tennisnetz (Mitte)",
+      "en": "Tennis net (centre)"
      },
-     "value": 1.524
+     "value": 0.914
     },
     {
      "name": {
@@ -3874,20 +2936,6 @@
       "en": "Hurdle (110 m hurdles)"
      },
      "value": 1.067
-    },
-    {
-     "name": {
-      "de": "Handballtor",
-      "en": "Handball goal"
-     },
-     "value": 2.0
-    },
-    {
-     "name": {
-      "de": "Reck (Turnen)",
-      "en": "High bar (gymnastics)"
-     },
-     "value": 2.8
     },
     {
      "name": {
@@ -3905,10 +2953,31 @@
     },
     {
      "name": {
-      "de": "Tennisnetz (Mitte)",
-      "en": "Tennis net (centre)"
+      "de": "Badmintonnetz (Mitte)",
+      "en": "Badminton net (centre)"
      },
-     "value": 0.914
+     "value": 1.524
+    },
+    {
+     "name": {
+      "de": "Basketballkorb",
+      "en": "Basketball hoop"
+     },
+     "value": 3.05
+    },
+    {
+     "name": {
+      "de": "Reck (Turnen)",
+      "en": "High bar (gymnastics)"
+     },
+     "value": 2.8
+    },
+    {
+     "name": {
+      "de": "Handballtor",
+      "en": "Handball goal"
+     },
+     "value": 2.0
     }
    ],
    "source": {
@@ -3945,59 +3014,31 @@
    "items": [
     {
      "name": {
+      "de": "Simone Biles",
+      "en": "Simone Biles"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Lionel Messi",
+      "en": "Lionel Messi"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Michael Jordan",
+      "en": "Michael Jordan"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
       "de": "Tiger Woods",
       "en": "Tiger Woods"
      },
      "value": 1975
-    },
-    {
-     "name": {
-      "de": "Usain Bolt",
-      "en": "Usain Bolt"
-     },
-     "value": 1986
-    },
-    {
-     "name": {
-      "de": "Babe Ruth",
-      "en": "Babe Ruth"
-     },
-     "value": 1895
-    },
-    {
-     "name": {
-      "de": "Dirk Nowitzki",
-      "en": "Dirk Nowitzki"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Roger Federer",
-      "en": "Roger Federer"
-     },
-     "value": 1981
-    },
-    {
-     "name": {
-      "de": "Boris Becker",
-      "en": "Boris Becker"
-     },
-     "value": 1967
-    },
-    {
-     "name": {
-      "de": "Steffi Graf",
-      "en": "Steffi Graf"
-     },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Max Schmeling",
-      "en": "Max Schmeling"
-     },
-     "value": 1905
     },
     {
      "name": {
@@ -4008,10 +3049,17 @@
     },
     {
      "name": {
-      "de": "Katarina Witt",
-      "en": "Katarina Witt"
+      "de": "Babe Ruth",
+      "en": "Babe Ruth"
      },
-     "value": 1965
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Max Schmeling",
+      "en": "Max Schmeling"
+     },
+     "value": 1905
     },
     {
      "name": {
@@ -4022,10 +3070,31 @@
     },
     {
      "name": {
-      "de": "Diego Maradona",
-      "en": "Diego Maradona"
+      "de": "Muhammad Ali",
+      "en": "Muhammad Ali"
      },
-     "value": 1960
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Jesse Owens",
+      "en": "Jesse Owens"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Boris Becker",
+      "en": "Boris Becker"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Katarina Witt",
+      "en": "Katarina Witt"
+     },
+     "value": 1965
     }
    ],
    "source": {
@@ -4063,31 +3132,10 @@
    "items": [
     {
      "name": {
-      "de": "Michael Jordan",
-      "en": "Michael Jordan"
+      "de": "Roger Federer",
+      "en": "Roger Federer"
      },
-     "value": 1963
-    },
-    {
-     "name": {
-      "de": "Usain Bolt",
-      "en": "Usain Bolt"
-     },
-     "value": 1986
-    },
-    {
-     "name": {
-      "de": "Babe Ruth",
-      "en": "Babe Ruth"
-     },
-     "value": 1895
-    },
-    {
-     "name": {
-      "de": "Jesse Owens",
-      "en": "Jesse Owens"
-     },
-     "value": 1913
+     "value": 1981
     },
     {
      "name": {
@@ -4098,31 +3146,17 @@
     },
     {
      "name": {
-      "de": "Tiger Woods",
-      "en": "Tiger Woods"
+      "de": "Steffi Graf",
+      "en": "Steffi Graf"
      },
-     "value": 1975
+     "value": 1969
     },
     {
      "name": {
-      "de": "Muhammad Ali",
-      "en": "Muhammad Ali"
+      "de": "Pelé",
+      "en": "Pelé"
      },
-     "value": 1942
-    },
-    {
-     "name": {
-      "de": "Simone Biles",
-      "en": "Simone Biles"
-     },
-     "value": 1997
-    },
-    {
-     "name": {
-      "de": "Max Schmeling",
-      "en": "Max Schmeling"
-     },
-     "value": 1905
+     "value": 1940
     },
     {
      "name": {
@@ -4133,17 +3167,52 @@
     },
     {
      "name": {
-      "de": "Roger Federer",
-      "en": "Roger Federer"
+      "de": "Usain Bolt",
+      "en": "Usain Bolt"
      },
-     "value": 1981
+     "value": 1986
     },
     {
      "name": {
-      "de": "Pelé",
-      "en": "Pelé"
+      "de": "Kylian Mbappé",
+      "en": "Kylian Mbappé"
      },
-     "value": 1940
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Franz Beckenbauer",
+      "en": "Franz Beckenbauer"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Uwe Seeler",
+      "en": "Uwe Seeler"
+     },
+     "value": 1936
+    },
+    {
+     "name": {
+      "de": "Katarina Witt",
+      "en": "Katarina Witt"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Boris Becker",
+      "en": "Boris Becker"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Michael Jordan",
+      "en": "Michael Jordan"
+     },
+     "value": 1963
     }
    ],
    "source": {
@@ -4188,10 +3257,10 @@
     },
     {
      "name": {
-      "de": "Uwe Seeler",
-      "en": "Uwe Seeler"
+      "de": "Pelé",
+      "en": "Pelé"
      },
-     "value": 1936
+     "value": 1940
     },
     {
      "name": {
@@ -4202,52 +3271,17 @@
     },
     {
      "name": {
-      "de": "Babe Ruth",
-      "en": "Babe Ruth"
+      "de": "Diego Maradona",
+      "en": "Diego Maradona"
      },
-     "value": 1895
+     "value": 1960
     },
     {
      "name": {
-      "de": "Lionel Messi",
-      "en": "Lionel Messi"
+      "de": "Steffi Graf",
+      "en": "Steffi Graf"
      },
-     "value": 1987
-    },
-    {
-     "name": {
-      "de": "Pelé",
-      "en": "Pelé"
-     },
-     "value": 1940
-    },
-    {
-     "name": {
-      "de": "Franz Beckenbauer",
-      "en": "Franz Beckenbauer"
-     },
-     "value": 1945
-    },
-    {
-     "name": {
-      "de": "Roger Federer",
-      "en": "Roger Federer"
-     },
-     "value": 1981
-    },
-    {
-     "name": {
-      "de": "Dirk Nowitzki",
-      "en": "Dirk Nowitzki"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Max Schmeling",
-      "en": "Max Schmeling"
-     },
-     "value": 1905
+     "value": 1969
     },
     {
      "name": {
@@ -4258,10 +3292,31 @@
     },
     {
      "name": {
-      "de": "Diego Maradona",
-      "en": "Diego Maradona"
+      "de": "Muhammad Ali",
+      "en": "Muhammad Ali"
      },
-     "value": 1960
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Lionel Messi",
+      "en": "Lionel Messi"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Babe Ruth",
+      "en": "Babe Ruth"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Dirk Nowitzki",
+      "en": "Dirk Nowitzki"
+     },
+     "value": 1978
     }
    ],
    "source": {
@@ -4299,66 +3354,10 @@
    "items": [
     {
      "name": {
-      "de": "Pelé",
-      "en": "Pelé"
+      "de": "Usain Bolt",
+      "en": "Usain Bolt"
      },
-     "value": 1940
-    },
-    {
-     "name": {
-      "de": "Cristiano Ronaldo",
-      "en": "Cristiano Ronaldo"
-     },
-     "value": 1985
-    },
-    {
-     "name": {
-      "de": "Muhammad Ali",
-      "en": "Muhammad Ali"
-     },
-     "value": 1942
-    },
-    {
-     "name": {
-      "de": "Boris Becker",
-      "en": "Boris Becker"
-     },
-     "value": 1967
-    },
-    {
-     "name": {
-      "de": "Michael Jordan",
-      "en": "Michael Jordan"
-     },
-     "value": 1963
-    },
-    {
-     "name": {
-      "de": "Tiger Woods",
-      "en": "Tiger Woods"
-     },
-     "value": 1975
-    },
-    {
-     "name": {
-      "de": "Uwe Seeler",
-      "en": "Uwe Seeler"
-     },
-     "value": 1936
-    },
-    {
-     "name": {
-      "de": "Lionel Messi",
-      "en": "Lionel Messi"
-     },
-     "value": 1987
-    },
-    {
-     "name": {
-      "de": "Simone Biles",
-      "en": "Simone Biles"
-     },
-     "value": 1997
+     "value": 1986
     },
     {
      "name": {
@@ -4369,17 +3368,52 @@
     },
     {
      "name": {
-      "de": "Dirk Nowitzki",
-      "en": "Dirk Nowitzki"
+      "de": "Muhammad Ali",
+      "en": "Muhammad Ali"
      },
-     "value": 1978
+     "value": 1942
     },
     {
      "name": {
-      "de": "Franz Beckenbauer",
-      "en": "Franz Beckenbauer"
+      "de": "Max Schmeling",
+      "en": "Max Schmeling"
      },
-     "value": 1945
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Jesse Owens",
+      "en": "Jesse Owens"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Tiger Woods",
+      "en": "Tiger Woods"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Roger Federer",
+      "en": "Roger Federer"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Babe Ruth",
+      "en": "Babe Ruth"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Diego Maradona",
+      "en": "Diego Maradona"
+     },
+     "value": 1960
     }
    ],
    "source": {
@@ -4417,52 +3451,10 @@
    "items": [
     {
      "name": {
-      "de": "Fußball-Schuss (Rekord, ca.)",
-      "en": "Football shot (record, approx.)"
+      "de": "Ski-Abfahrt (Weltcup-Rekord, ca.)",
+      "en": "Downhill skiing (World Cup record, approx.)"
      },
-     "value": 211
-    },
-    {
-     "name": {
-      "de": "Skispringer im Anlauf (ca.)",
-      "en": "Ski jumper on the in-run (approx.)"
-     },
-     "value": 95
-    },
-    {
-     "name": {
-      "de": "Badminton-Smash (Rekord)",
-      "en": "Badminton smash (record)"
-     },
-     "value": 565
-    },
-    {
-     "name": {
-      "de": "Eishockey-Schlagschuss (Rekord)",
-      "en": "Ice hockey slapshot (record)"
-     },
-     "value": 175.7
-    },
-    {
-     "name": {
-      "de": "Marathon-Weltrekord (Schnitt)",
-      "en": "Marathon world record (average pace)"
-     },
-     "value": 21.0
-    },
-    {
-     "name": {
-      "de": "Speedski (Rekord)",
-      "en": "Speed skiing (record)"
-     },
-     "value": 255
-    },
-    {
-     "name": {
-      "de": "Pelota-Ball (Rekord)",
-      "en": "Pelota ball (record)"
-     },
-     "value": 302
+     "value": 161.9
     },
     {
      "name": {
@@ -4470,53 +3462,6 @@
       "en": "Swimming (50 m freestyle, world-record average)"
      },
      "value": 8.6
-    },
-    {
-     "name": {
-      "de": "Usain Bolt (Spitzentempo)",
-      "en": "Usain Bolt (top speed)"
-     },
-     "value": 44.7
-    }
-   ],
-   "source": {
-    "title": "Guinness World Records – sports speed records",
-    "publisher": "Guinness World Records",
-    "year": 2024,
-    "url": "https://www.guinnessworldrecords.com/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "spo-speed-041",
-   "category": "SPORT",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie schnell ist es?",
-    "en": "How fast is it?"
-   },
-   "from": {
-    "de": "langsam",
-    "en": "slow"
-   },
-   "to": {
-    "de": "schnell",
-    "en": "fast"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km/h",
-    "en": "km/h"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Eishockey-Schlagschuss (Rekord)",
-      "en": "Ice hockey slapshot (record)"
-     },
-     "value": 175.7
     },
     {
      "name": {
@@ -4534,27 +3479,6 @@
     },
     {
      "name": {
-      "de": "Skispringer im Anlauf (ca.)",
-      "en": "Ski jumper on the in-run (approx.)"
-     },
-     "value": 95
-    },
-    {
-     "name": {
-      "de": "Schwimmen (50 m Freistil, Weltrekord-Schnitt)",
-      "en": "Swimming (50 m freestyle, world-record average)"
-     },
-     "value": 8.6
-    },
-    {
-     "name": {
-      "de": "Marathon-Weltrekord (Schnitt)",
-      "en": "Marathon world record (average pace)"
-     },
-     "value": 21.0
-    },
-    {
-     "name": {
       "de": "Pelota-Ball (Rekord)",
       "en": "Pelota ball (record)"
      },
@@ -4566,6 +3490,20 @@
       "en": "Usain Bolt (top speed)"
      },
      "value": 44.7
+    },
+    {
+     "name": {
+      "de": "Marathon-Weltrekord (Schnitt)",
+      "en": "Marathon world record (average pace)"
+     },
+     "value": 21.0
+    },
+    {
+     "name": {
+      "de": "Skispringer im Anlauf (ca.)",
+      "en": "Ski jumper on the in-run (approx.)"
+     },
+     "value": 95
     },
     {
      "name": {
@@ -4584,6 +3522,2199 @@
    },
    "verification": "needs-review",
    "version": 1
+  },
+  {
+   "id": "spo-x-clubs-001",
+   "category": "SPORT",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde der Fußballverein gegründet?",
+    "en": "In which year was the football club founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "1. FC Union Berlin",
+      "en": "1. FC Union Berlin"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "FC Barcelona",
+      "en": "FC Barcelona"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Real Madrid",
+      "en": "Real Madrid"
+     },
+     "value": 1902
+    },
+    {
+     "name": {
+      "de": "Manchester United",
+      "en": "Manchester United"
+     },
+     "value": 1878
+    },
+    {
+     "name": {
+      "de": "Borussia Dortmund",
+      "en": "Borussia Dortmund"
+     },
+     "value": 1909
+    },
+    {
+     "name": {
+      "de": "Chelsea FC",
+      "en": "Chelsea FC"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "VfL Wolfsburg",
+      "en": "VfL Wolfsburg"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "VfB Stuttgart",
+      "en": "VfB Stuttgart"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "1. FC Köln",
+      "en": "1. FC Köln"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Juventus Turin",
+      "en": "Juventus"
+     },
+     "value": 1897
+    }
+   ],
+   "source": {
+    "title": "Vereinschroniken (Gründungsdaten)",
+    "publisher": "Vereine, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.dfb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-x-clubs-002",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde der Fußballverein gegründet?",
+    "en": "In which year was the football club founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Arsenal",
+      "en": "Arsenal"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "FC Bayern München",
+      "en": "FC Bayern Munich"
+     },
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "RB Leipzig",
+      "en": "RB Leipzig"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "FC Schalke 04",
+      "en": "FC Schalke 04"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Liverpool FC",
+      "en": "Liverpool FC"
+     },
+     "value": 1892
+    },
+    {
+     "name": {
+      "de": "FC St. Pauli",
+      "en": "FC St. Pauli"
+     },
+     "value": 1910
+    },
+    {
+     "name": {
+      "de": "VfL Wolfsburg",
+      "en": "VfL Wolfsburg"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Manchester United",
+      "en": "Manchester United"
+     },
+     "value": 1878
+    },
+    {
+     "name": {
+      "de": "Real Madrid",
+      "en": "Real Madrid"
+     },
+     "value": 1902
+    },
+    {
+     "name": {
+      "de": "1. FC Union Berlin",
+      "en": "1. FC Union Berlin"
+     },
+     "value": 1966
+    }
+   ],
+   "source": {
+    "title": "Vereinschroniken (Gründungsdaten)",
+    "publisher": "Vereine, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.dfb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-x-clubs-003",
+   "category": "SPORT",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr wurde der Fußballverein gegründet?",
+    "en": "In which year was the football club founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hertha BSC",
+      "en": "Hertha BSC"
+     },
+     "value": 1892
+    },
+    {
+     "name": {
+      "de": "Hamburger SV",
+      "en": "Hamburger SV"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "FC Schalke 04",
+      "en": "FC Schalke 04"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "FC Bayern München",
+      "en": "FC Bayern Munich"
+     },
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "FC St. Pauli",
+      "en": "FC St. Pauli"
+     },
+     "value": 1910
+    },
+    {
+     "name": {
+      "de": "RB Leipzig",
+      "en": "RB Leipzig"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Juventus Turin",
+      "en": "Juventus"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "1. FC Köln",
+      "en": "1. FC Köln"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "VfL Wolfsburg",
+      "en": "VfL Wolfsburg"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Manchester United",
+      "en": "Manchester United"
+     },
+     "value": 1878
+    }
+   ],
+   "source": {
+    "title": "Vereinschroniken (Gründungsdaten)",
+    "publisher": "Vereine, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.dfb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-diam-001-x01",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist der Durchmesser?",
+    "en": "How large is the diameter?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Golfball",
+      "en": "Golf ball"
+     },
+     "value": 4.27
+    },
+    {
+     "name": {
+      "de": "Eishockey-Puck",
+      "en": "Ice hockey puck"
+     },
+     "value": 7.62
+    },
+    {
+     "name": {
+      "de": "Wasserball (Herren)",
+      "en": "Water polo ball (men)"
+     },
+     "value": 22.0
+    },
+    {
+     "name": {
+      "de": "Murmel (typisch)",
+      "en": "Marble (typical)"
+     },
+     "value": 1.6
+    },
+    {
+     "name": {
+      "de": "Tennisball",
+      "en": "Tennis ball"
+     },
+     "value": 6.7
+    },
+    {
+     "name": {
+      "de": "Gymnastikball (Größe M)",
+      "en": "Exercise ball (size M)"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Basketball",
+      "en": "Basketball"
+     },
+     "value": 24.3
+    },
+    {
+     "name": {
+      "de": "Billardkugel",
+      "en": "Pool ball"
+     },
+     "value": 5.72
+    },
+    {
+     "name": {
+      "de": "Medizinball (3 kg, typisch)",
+      "en": "Medicine ball (3 kg, typical)"
+     },
+     "value": 30
+    }
+   ],
+   "source": {
+    "title": "Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics)",
+    "publisher": "Internationale Sportverbände",
+    "year": 2024,
+    "url": "https://www.worldathletics.org/about-iaaf/documents/book-of-rules",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spo-gear-004-x01",
+   "category": "SPORT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schwer ist das Sportgerät?",
+    "en": "How heavy is the sports equipment?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Curlingstein",
+      "en": "Curling stone"
+     },
+     "value": 19000
+    },
+    {
+     "name": {
+      "de": "Kugel (Frauen)",
+      "en": "Shot (women)"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Squashball",
+      "en": "Squash ball"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Baseball",
+      "en": "Baseball"
+     },
+     "value": 145
+    },
+    {
+     "name": {
+      "de": "Bowlingkugel (max.)",
+      "en": "Bowling ball (max.)"
+     },
+     "value": 7260
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Speer (Männer)",
+      "en": "Javelin (men)"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Basketball",
+      "en": "Basketball"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Eishockey-Puck",
+      "en": "Ice hockey puck"
+     },
+     "value": 170
+    }
+   ],
+   "source": {
+    "title": "Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics)",
+    "publisher": "Internationale Sportverbände",
+    "year": 2024,
+    "url": "https://www.worldathletics.org/about-iaaf/documents/book-of-rules",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spo-gear-004-x02",
+   "category": "SPORT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schwer ist das Sportgerät?",
+    "en": "How heavy is the sports equipment?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Basketball",
+      "en": "Basketball"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Bowlingkugel (max.)",
+      "en": "Bowling ball (max.)"
+     },
+     "value": 7260
+    },
+    {
+     "name": {
+      "de": "Federball",
+      "en": "Shuttlecock"
+     },
+     "value": 5.0
+    },
+    {
+     "name": {
+      "de": "Kugel (Frauen)",
+      "en": "Shot (women)"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Eishockey-Puck",
+      "en": "Ice hockey puck"
+     },
+     "value": 170
+    },
+    {
+     "name": {
+      "de": "Squashball",
+      "en": "Squash ball"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Baseball",
+      "en": "Baseball"
+     },
+     "value": 145
+    },
+    {
+     "name": {
+      "de": "Golfball",
+      "en": "Golf ball"
+     },
+     "value": 45.9
+    },
+    {
+     "name": {
+      "de": "Diskus (Männer)",
+      "en": "Discus (men)"
+     },
+     "value": 2000
+    }
+   ],
+   "source": {
+    "title": "Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics)",
+    "publisher": "Internationale Sportverbände",
+    "year": 2024,
+    "url": "https://www.worldathletics.org/about-iaaf/documents/book-of-rules",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spo-summer-007-x01",
+   "category": "SPORT",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr fanden dort Olympische Sommerspiele statt?",
+    "en": "In which year did the city host the Summer Olympics?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Antwerpen",
+      "en": "Antwerp"
+     },
+     "value": 1920
+    },
+    {
+     "name": {
+      "de": "Melbourne",
+      "en": "Melbourne"
+     },
+     "value": 1956
+    },
+    {
+     "name": {
+      "de": "München",
+      "en": "Munich"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Moskau",
+      "en": "Moscow"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Rom",
+      "en": "Rome"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Peking (Sommerspiele)",
+      "en": "Beijing (Summer Games)"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Helsinki",
+      "en": "Helsinki"
+     },
+     "value": 1952
+    },
+    {
+     "name": {
+      "de": "Montreal",
+      "en": "Montreal"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Barcelona",
+      "en": "Barcelona"
+     },
+     "value": 1992
+    }
+   ],
+   "source": {
+    "title": "Olympische Spiele – Austragungsorte",
+    "publisher": "Internationales Olympisches Komitee (IOC)",
+    "year": 2024,
+    "url": "https://olympics.com/de/olympische-spiele",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-summer-007-x02",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr fanden dort Olympische Sommerspiele statt?",
+    "en": "In which year did the city host the Summer Olympics?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Seoul",
+      "en": "Seoul"
+     },
+     "value": 1988
+    },
+    {
+     "name": {
+      "de": "Sydney",
+      "en": "Sydney"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 1936
+    },
+    {
+     "name": {
+      "de": "Amsterdam",
+      "en": "Amsterdam"
+     },
+     "value": 1928
+    },
+    {
+     "name": {
+      "de": "Peking (Sommerspiele)",
+      "en": "Beijing (Summer Games)"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Antwerpen",
+      "en": "Antwerp"
+     },
+     "value": 1920
+    },
+    {
+     "name": {
+      "de": "Rio de Janeiro",
+      "en": "Rio de Janeiro"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Atlanta",
+      "en": "Atlanta"
+     },
+     "value": 1996
+    }
+   ],
+   "source": {
+    "title": "Olympische Spiele – Austragungsorte",
+    "publisher": "Internationales Olympisches Komitee (IOC)",
+    "year": 2024,
+    "url": "https://olympics.com/de/olympische-spiele",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-winter-011-x01",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr fanden dort Olympische Winterspiele statt?",
+    "en": "In which year did the place host the Winter Olympics?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sotschi",
+      "en": "Sochi"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Salt Lake City",
+      "en": "Salt Lake City"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Nagano",
+      "en": "Nagano"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Lillehammer",
+      "en": "Lillehammer"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Calgary",
+      "en": "Calgary"
+     },
+     "value": 1988
+    },
+    {
+     "name": {
+      "de": "Sarajevo",
+      "en": "Sarajevo"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Peking (Winterspiele)",
+      "en": "Beijing (Winter Games)"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Pyeongchang",
+      "en": "Pyeongchang"
+     },
+     "value": 2018
+    },
+    {
+     "name": {
+      "de": "Oslo",
+      "en": "Oslo"
+     },
+     "value": 1952
+    },
+    {
+     "name": {
+      "de": "Turin",
+      "en": "Turin"
+     },
+     "value": 2006
+    }
+   ],
+   "source": {
+    "title": "Olympische Spiele – Austragungsorte",
+    "publisher": "Internationales Olympisches Komitee (IOC)",
+    "year": 2024,
+    "url": "https://olympics.com/de/olympische-spiele",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-winter-011-x02",
+   "category": "SPORT",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr fanden dort Olympische Winterspiele statt?",
+    "en": "In which year did the place host the Winter Olympics?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pyeongchang",
+      "en": "Pyeongchang"
+     },
+     "value": 2018
+    },
+    {
+     "name": {
+      "de": "Lillehammer",
+      "en": "Lillehammer"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Calgary",
+      "en": "Calgary"
+     },
+     "value": 1988
+    },
+    {
+     "name": {
+      "de": "Chamonix",
+      "en": "Chamonix"
+     },
+     "value": 1924
+    },
+    {
+     "name": {
+      "de": "Sarajevo",
+      "en": "Sarajevo"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Squaw Valley",
+      "en": "Squaw Valley"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Oslo",
+      "en": "Oslo"
+     },
+     "value": 1952
+    },
+    {
+     "name": {
+      "de": "Sotschi",
+      "en": "Sochi"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Garmisch-Partenkirchen",
+      "en": "Garmisch-Partenkirchen"
+     },
+     "value": 1936
+    }
+   ],
+   "source": {
+    "title": "Olympische Spiele – Austragungsorte",
+    "publisher": "Internationales Olympisches Komitee (IOC)",
+    "year": 2024,
+    "url": "https://olympics.com/de/olympische-spiele",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-winter-011-x03",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr fanden dort Olympische Winterspiele statt?",
+    "en": "In which year did the place host the Winter Olympics?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Calgary",
+      "en": "Calgary"
+     },
+     "value": 1988
+    },
+    {
+     "name": {
+      "de": "Turin",
+      "en": "Turin"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Salt Lake City",
+      "en": "Salt Lake City"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Peking (Winterspiele)",
+      "en": "Beijing (Winter Games)"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Sotschi",
+      "en": "Sochi"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Chamonix",
+      "en": "Chamonix"
+     },
+     "value": 1924
+    },
+    {
+     "name": {
+      "de": "Nagano",
+      "en": "Nagano"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Squaw Valley",
+      "en": "Squaw Valley"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Albertville",
+      "en": "Albertville"
+     },
+     "value": 1992
+    }
+   ],
+   "source": {
+    "title": "Olympische Spiele – Austragungsorte",
+    "publisher": "Internationales Olympisches Komitee (IOC)",
+    "year": 2024,
+    "url": "https://olympics.com/de/olympische-spiele",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-dist-014-x01",
+   "category": "SPORT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist die Strecke bzw. das Spielfeld?",
+    "en": "How long is the distance or the playing field?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Halbmarathon",
+      "en": "Half marathon"
+     },
+     "value": 21097.5
+    },
+    {
+     "name": {
+      "de": "Freiwurflinie Basketball (Abstand zum Korb, ca.)",
+      "en": "Basketball free-throw line (distance, approx.)"
+     },
+     "value": 4.6
+    },
+    {
+     "name": {
+      "de": "Marathon",
+      "en": "Marathon"
+     },
+     "value": 42195
+    },
+    {
+     "name": {
+      "de": "Olympisches Schwimmbecken",
+      "en": "Olympic swimming pool"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Basketballfeld (Länge)",
+      "en": "Basketball court (length)"
+     },
+     "value": 28
+    },
+    {
+     "name": {
+      "de": "Abwurflinie beim Darts",
+      "en": "Darts throwing distance"
+     },
+     "value": 2.37
+    },
+    {
+     "name": {
+      "de": "Tennisplatz (Länge)",
+      "en": "Tennis court (length)"
+     },
+     "value": 23.77
+    },
+    {
+     "name": {
+      "de": "Badmintonfeld (Länge)",
+      "en": "Badminton court (length)"
+     },
+     "value": 13.4
+    },
+    {
+     "name": {
+      "de": "American-Football-Feld (mit Endzonen)",
+      "en": "American football field (incl. end zones)"
+     },
+     "value": 109.7
+    }
+   ],
+   "source": {
+    "title": "Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics)",
+    "publisher": "Internationale Sportverbände",
+    "year": 2024,
+    "url": "https://www.worldathletics.org/about-iaaf/documents/book-of-rules",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "spo-found-023-x01",
+   "category": "SPORT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann war es so weit?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "DFB gegründet",
+      "en": "German Football Association founded"
+     },
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "IOC gegründet",
+      "en": "IOC founded"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "FIFA gegründet",
+      "en": "FIFA founded"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Erster Berlin-Marathon",
+      "en": "First Berlin Marathon"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Fußball-Bundesliga startet",
+      "en": "Bundesliga begins"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Borussia Dortmund gegründet",
+      "en": "Borussia Dortmund founded"
+     },
+     "value": 1909
+    },
+    {
+     "name": {
+      "de": "NBA gegründet (als BAA)",
+      "en": "NBA founded (as BAA)"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Erste Olympische Spiele der Neuzeit",
+      "en": "First modern Olympic Games"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Erster Super Bowl",
+      "en": "First Super Bowl"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Erster New-York-Marathon",
+      "en": "First New York City Marathon"
+     },
+     "value": 1970
+    }
+   ],
+   "source": {
+    "title": "Gründungsdaten von Sportverbänden und Wettbewerben",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/sports",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-found-023-x02",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann war es so weit?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erster New-York-Marathon",
+      "en": "First New York City Marathon"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Erste Fußball-Weltmeisterschaft",
+      "en": "First FIFA World Cup"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Hamburger SV gegründet",
+      "en": "Hamburger SV founded"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "Erster Berlin-Marathon",
+      "en": "First Berlin Marathon"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Erste Olympische Spiele der Neuzeit",
+      "en": "First modern Olympic Games"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Basketball erfunden",
+      "en": "Basketball invented"
+     },
+     "value": 1891
+    },
+    {
+     "name": {
+      "de": "NBA gegründet (als BAA)",
+      "en": "NBA founded (as BAA)"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Erste Tour de France",
+      "en": "First Tour de France"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Erstes Wimbledon-Turnier",
+      "en": "First Wimbledon tournament"
+     },
+     "value": 1877
+    }
+   ],
+   "source": {
+    "title": "Gründungsdaten von Sportverbänden und Wettbewerben",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/sports",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-wc-027-x01",
+   "category": "SPORT",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr war das bei einer Fußball-WM der Männer?",
+    "en": "In which year did this happen at a men's World Cup?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Deutschland gewinnt im eigenen Land",
+      "en": "Germany win on home soil"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Maradona führt Argentinien zum Titel",
+      "en": "Maradona leads Argentina to the title"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Spanien wird erstmals Weltmeister",
+      "en": "Spain become world champions for the first time"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt in Rio",
+      "en": "Germany win in Rio"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Argentinien gewinnt in Katar",
+      "en": "Argentina win in Qatar"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "„Wunder von Bern“: Deutschland Weltmeister",
+      "en": "\"Miracle of Bern\": Germany world champions"
+     },
+     "value": 1954
+    },
+    {
+     "name": {
+      "de": "Brasilien gewinnt den ersten Titel",
+      "en": "Brazil win their first title"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Frankreich gewinnt den ersten Titel",
+      "en": "France win their first title"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Argentinien gewinnt den ersten Titel",
+      "en": "Argentina win their first title"
+     },
+     "value": 1978
+    }
+   ],
+   "source": {
+    "title": "FIFA World Cup – frühere Turniere",
+    "publisher": "FIFA",
+    "year": 2024,
+    "url": "https://www.fifa.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-wc-027-x02",
+   "category": "SPORT",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr war das bei einer Fußball-WM der Männer?",
+    "en": "In which year did this happen at a men's World Cup?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "England wird Weltmeister",
+      "en": "England become world champions"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt in Rom",
+      "en": "Germany win in Rome"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Argentinien gewinnt in Katar",
+      "en": "Argentina win in Qatar"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Italien wird zum dritten Mal Weltmeister",
+      "en": "Italy win their third title"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "Frankreich gewinnt den ersten Titel",
+      "en": "France win their first title"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Uruguay wird erster Weltmeister",
+      "en": "Uruguay become the first world champions"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Brasilien gewinnt den fünften Titel",
+      "en": "Brazil win their fifth title"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt in Rio",
+      "en": "Germany win in Rio"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Spanien wird erstmals Weltmeister",
+      "en": "Spain become world champions for the first time"
+     },
+     "value": 2010
+    }
+   ],
+   "source": {
+    "title": "FIFA World Cup – frühere Turniere",
+    "publisher": "FIFA",
+    "year": 2024,
+    "url": "https://www.fifa.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-wc-027-x03",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr war das bei einer Fußball-WM der Männer?",
+    "en": "In which year did this happen at a men's World Cup?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Spanien wird erstmals Weltmeister",
+      "en": "Spain become world champions for the first time"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Argentinien gewinnt in Katar",
+      "en": "Argentina win in Qatar"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "England wird Weltmeister",
+      "en": "England become world champions"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Brasilien gewinnt den ersten Titel",
+      "en": "Brazil win their first title"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Frankreich gewinnt den ersten Titel",
+      "en": "France win their first title"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Argentinien gewinnt den ersten Titel",
+      "en": "Argentina win their first title"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Maradona führt Argentinien zum Titel",
+      "en": "Maradona leads Argentina to the title"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Brasilien gewinnt den fünften Titel",
+      "en": "Brazil win their fifth title"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Deutschland gewinnt in Rom",
+      "en": "Germany win in Rome"
+     },
+     "value": 1990
+    }
+   ],
+   "source": {
+    "title": "FIFA World Cup – frühere Turniere",
+    "publisher": "FIFA",
+    "year": 2024,
+    "url": "https://www.fifa.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-ath-036-x01",
+   "category": "SPORT",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde die Sportlerin bzw. der Sportler geboren?",
+    "en": "In which year was the athlete born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cristiano Ronaldo",
+      "en": "Cristiano Ronaldo"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Simone Biles",
+      "en": "Simone Biles"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Pelé",
+      "en": "Pelé"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Max Schmeling",
+      "en": "Max Schmeling"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Uwe Seeler",
+      "en": "Uwe Seeler"
+     },
+     "value": 1936
+    },
+    {
+     "name": {
+      "de": "Jesse Owens",
+      "en": "Jesse Owens"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Boris Becker",
+      "en": "Boris Becker"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Dirk Nowitzki",
+      "en": "Dirk Nowitzki"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Katarina Witt",
+      "en": "Katarina Witt"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Roger Federer",
+      "en": "Roger Federer"
+     },
+     "value": 1981
+    }
+   ],
+   "source": {
+    "title": "Biografien der Sportlerinnen und Sportler (Geburtsjahre)",
+    "publisher": "Olympedia / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.olympedia.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-ath-036-x02",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde die Sportlerin bzw. der Sportler geboren?",
+    "en": "In which year was the athlete born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cristiano Ronaldo",
+      "en": "Cristiano Ronaldo"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Kylian Mbappé",
+      "en": "Kylian Mbappé"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Lionel Messi",
+      "en": "Lionel Messi"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Michael Jordan",
+      "en": "Michael Jordan"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Franz Beckenbauer",
+      "en": "Franz Beckenbauer"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Katarina Witt",
+      "en": "Katarina Witt"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Steffi Graf",
+      "en": "Steffi Graf"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Jesse Owens",
+      "en": "Jesse Owens"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Dirk Nowitzki",
+      "en": "Dirk Nowitzki"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Max Schmeling",
+      "en": "Max Schmeling"
+     },
+     "value": 1905
+    }
+   ],
+   "source": {
+    "title": "Biografien der Sportlerinnen und Sportler (Geburtsjahre)",
+    "publisher": "Olympedia / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.olympedia.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-x-clubs-001-x01",
+   "category": "SPORT",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr wurde der Fußballverein gegründet?",
+    "en": "In which year was the football club founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Manchester United",
+      "en": "Manchester United"
+     },
+     "value": 1878
+    },
+    {
+     "name": {
+      "de": "Borussia Dortmund",
+      "en": "Borussia Dortmund"
+     },
+     "value": 1909
+    },
+    {
+     "name": {
+      "de": "Juventus Turin",
+      "en": "Juventus"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Hamburger SV",
+      "en": "Hamburger SV"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "RB Leipzig",
+      "en": "RB Leipzig"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Chelsea FC",
+      "en": "Chelsea FC"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Hertha BSC",
+      "en": "Hertha BSC"
+     },
+     "value": 1892
+    },
+    {
+     "name": {
+      "de": "VfL Wolfsburg",
+      "en": "VfL Wolfsburg"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "1. FC Union Berlin",
+      "en": "1. FC Union Berlin"
+     },
+     "value": 1966
+    }
+   ],
+   "source": {
+    "title": "Vereinschroniken (Gründungsdaten)",
+    "publisher": "Vereine, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.dfb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-x-clubs-001-x02",
+   "category": "SPORT",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde der Fußballverein gegründet?",
+    "en": "In which year was the football club founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Liverpool FC",
+      "en": "Liverpool FC"
+     },
+     "value": 1892
+    },
+    {
+     "name": {
+      "de": "FC Barcelona",
+      "en": "FC Barcelona"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Arsenal",
+      "en": "Arsenal"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "1. FC Köln",
+      "en": "1. FC Köln"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Chelsea FC",
+      "en": "Chelsea FC"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "FC St. Pauli",
+      "en": "FC St. Pauli"
+     },
+     "value": 1910
+    },
+    {
+     "name": {
+      "de": "Real Madrid",
+      "en": "Real Madrid"
+     },
+     "value": 1902
+    },
+    {
+     "name": {
+      "de": "Juventus Turin",
+      "en": "Juventus"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "RB Leipzig",
+      "en": "RB Leipzig"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "1. FC Union Berlin",
+      "en": "1. FC Union Berlin"
+     },
+     "value": 1966
+    }
+   ],
+   "source": {
+    "title": "Vereinschroniken (Gründungsdaten)",
+    "publisher": "Vereine, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.dfb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "spo-x-clubs-001-x03",
+   "category": "SPORT",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde der Fußballverein gegründet?",
+    "en": "In which year was the football club founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "VfB Stuttgart",
+      "en": "VfB Stuttgart"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "FC Schalke 04",
+      "en": "FC Schalke 04"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Arsenal",
+      "en": "Arsenal"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "FC Bayern München",
+      "en": "FC Bayern Munich"
+     },
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "Borussia Dortmund",
+      "en": "Borussia Dortmund"
+     },
+     "value": 1909
+    },
+    {
+     "name": {
+      "de": "Real Madrid",
+      "en": "Real Madrid"
+     },
+     "value": 1902
+    },
+    {
+     "name": {
+      "de": "1. FC Köln",
+      "en": "1. FC Köln"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "VfL Wolfsburg",
+      "en": "VfL Wolfsburg"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "RB Leipzig",
+      "en": "RB Leipzig"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Juventus Turin",
+      "en": "Juventus"
+     },
+     "value": 1897
+    }
+   ],
+   "source": {
+    "title": "Vereinschroniken (Gründungsdaten)",
+    "publisher": "Vereine, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.dfb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
   }
  ]
 }

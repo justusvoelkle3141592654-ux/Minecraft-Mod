@@ -1,0 +1,4112 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "bod-organ-001",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist es (beim Erwachsenen, sofern nicht anders angegeben)?",
+    "en": "How heavy is it (in adults unless stated otherwise)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zirbeldrüse",
+      "en": "Pineal gland"
+     },
+     "value": 0.15
+    },
+    {
+     "name": {
+      "de": "Augenlinse (ca.)",
+      "en": "Eye lens (approx.)"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Hirnanhangdrüse",
+      "en": "Pituitary gland"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Gehirn",
+      "en": "Brain"
+     },
+     "value": 1350
+    },
+    {
+     "name": {
+      "de": "Herz eines Neugeborenen (ca.)",
+      "en": "Newborn's heart (approx.)"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Bauchspeicheldrüse",
+      "en": "Pancreas"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Sportlerherz (ca.)",
+      "en": "Athlete's heart (approx.)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Leber",
+      "en": "Liver"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Niere",
+      "en": "Kidney"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Nebenniere",
+      "en": "Adrenal gland"
+     },
+     "value": 5
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-organ-002",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist es (beim Erwachsenen, sofern nicht anders angegeben)?",
+    "en": "How heavy is it (in adults unless stated otherwise)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Augapfel",
+      "en": "Eyeball"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Lunge (beide Flügel, ca.)",
+      "en": "Lungs (both, approx.)"
+     },
+     "value": 1100
+    },
+    {
+     "name": {
+      "de": "Neugeborenes (Durchschnitt)",
+      "en": "Newborn (average)"
+     },
+     "value": 3400
+    },
+    {
+     "name": {
+      "de": "Blut (gesamt, ca.)",
+      "en": "Blood (total, approx.)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Herz",
+      "en": "Heart"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Gehirn eines Neugeborenen (ca.)",
+      "en": "Newborn's brain (approx.)"
+     },
+     "value": 380
+    },
+    {
+     "name": {
+      "de": "Gebärmutter (ca.)",
+      "en": "Uterus (approx.)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Schilddrüse",
+      "en": "Thyroid gland"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Steigbügel (kleinster Knochen)",
+      "en": "Stapes (smallest bone)"
+     },
+     "value": 0.003
+    },
+    {
+     "name": {
+      "de": "Gehirn",
+      "en": "Brain"
+     },
+     "value": 1350
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-organ-003",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schwer ist es (beim Erwachsenen, sofern nicht anders angegeben)?",
+    "en": "How heavy is it (in adults unless stated otherwise)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Steigbügel (kleinster Knochen)",
+      "en": "Stapes (smallest bone)"
+     },
+     "value": 0.003
+    },
+    {
+     "name": {
+      "de": "Schilddrüse",
+      "en": "Thyroid gland"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Augapfel",
+      "en": "Eyeball"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Leber",
+      "en": "Liver"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Augenlinse (ca.)",
+      "en": "Eye lens (approx.)"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Neugeborenes (Durchschnitt)",
+      "en": "Newborn (average)"
+     },
+     "value": 3400
+    },
+    {
+     "name": {
+      "de": "Nebenniere",
+      "en": "Adrenal gland"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Sportlerherz (ca.)",
+      "en": "Athlete's heart (approx.)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Gehirn eines Neugeborenen (ca.)",
+      "en": "Newborn's brain (approx.)"
+     },
+     "value": 380
+    },
+    {
+     "name": {
+      "de": "Zirbeldrüse",
+      "en": "Pineal gland"
+     },
+     "value": 0.15
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-len-004",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Speiseröhre",
+      "en": "Oesophagus"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Rückenmark",
+      "en": "Spinal cord"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Augapfel (Durchmesser)",
+      "en": "Eyeball (diameter)"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "Steigbügel",
+      "en": "Stapes"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Alle Blutgefäße hintereinander (ca. 100.000 km)",
+      "en": "All blood vessels end to end (approx. 100,000 km)"
+     },
+     "value": 10000000000
+    },
+    {
+     "name": {
+      "de": "Weibliche Harnröhre (ca.)",
+      "en": "Female urethra (approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Dünndarm (ca.)",
+      "en": "Small intestine (approx.)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Dickdarm",
+      "en": "Large intestine"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Ohrmuschel (ca.)",
+      "en": "Outer ear (approx.)"
+     },
+     "value": 6.5
+    },
+    {
+     "name": {
+      "de": "Hand eines Erwachsenen (ca.)",
+      "en": "Adult hand (approx.)"
+     },
+     "value": 19
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-len-005",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Durchschnittliche Körpergröße eines Mannes in Deutschland",
+      "en": "Average height of a man in Germany"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Fingernagelwachstum pro Jahr (ca.)",
+      "en": "Fingernail growth per year (approx.)"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Neugeborenes (Körperlänge)",
+      "en": "Newborn (body length)"
+     },
+     "value": 51
+    },
+    {
+     "name": {
+      "de": "Oberarmknochen",
+      "en": "Upper arm bone (humerus)"
+     },
+     "value": 33
+    },
+    {
+     "name": {
+      "de": "Luftröhre",
+      "en": "Trachea"
+     },
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Schienbein",
+      "en": "Shin bone (tibia)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Fuß eines Erwachsenen (ca.)",
+      "en": "Adult foot (approx.)"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Haarwachstum pro Jahr (ca.)",
+      "en": "Hair growth per year (approx.)"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Wirbelsäule (ca.)",
+      "en": "Spine (approx.)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Dünndarm (ca.)",
+      "en": "Small intestine (approx.)"
+     },
+     "value": 600
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-len-006",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nabelschnur (ca.)",
+      "en": "Umbilical cord (approx.)"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Oberschenkelknochen",
+      "en": "Thigh bone (femur)"
+     },
+     "value": 48
+    },
+    {
+     "name": {
+      "de": "Ohrmuschel (ca.)",
+      "en": "Outer ear (approx.)"
+     },
+     "value": 6.5
+    },
+    {
+     "name": {
+      "de": "Wirbelsäule (ca.)",
+      "en": "Spine (approx.)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Speiseröhre",
+      "en": "Oesophagus"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Alle Blutgefäße hintereinander (ca. 100.000 km)",
+      "en": "All blood vessels end to end (approx. 100,000 km)"
+     },
+     "value": 10000000000
+    },
+    {
+     "name": {
+      "de": "Schienbein",
+      "en": "Shin bone (tibia)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Dickdarm",
+      "en": "Large intestine"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Luftröhre",
+      "en": "Trachea"
+     },
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Hand eines Erwachsenen (ca.)",
+      "en": "Adult hand (approx.)"
+     },
+     "value": 19
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-count-007",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lidschläge pro Tag (ca.)",
+      "en": "Blinks per day (approx.)"
+     },
+     "value": 14000
+    },
+    {
+     "name": {
+      "de": "Muskeln (ca.)",
+      "en": "Muscles (approx.)"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Gehörknöchelchen pro Ohr",
+      "en": "Ossicles per ear"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Rippen",
+      "en": "Ribs"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Herzschläge pro Minute in Ruhe (ca.)",
+      "en": "Heartbeats per minute at rest (approx.)"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Schweißdrüsen (ca.)",
+      "en": "Sweat glands (approx.)"
+     },
+     "value": 3000000
+    },
+    {
+     "name": {
+      "de": "Herzkammern und Vorhöfe",
+      "en": "Heart chambers and atria"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Chromosomen in einer Körperzelle",
+      "en": "Chromosomes in a body cell"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Milchzähne",
+      "en": "Milk teeth"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Atemzüge pro Minute in Ruhe (ca.)",
+      "en": "Breaths per minute at rest (approx.)"
+     },
+     "value": 15
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-count-008",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Körperzellen (ca.)",
+      "en": "Body cells (approx.)"
+     },
+     "value": 30000000000000
+    },
+    {
+     "name": {
+      "de": "Nervenzellen im Gehirn (ca.)",
+      "en": "Nerve cells in the brain (approx.)"
+     },
+     "value": 86000000000
+    },
+    {
+     "name": {
+      "de": "Lungenbläschen (ca.)",
+      "en": "Alveoli (approx.)"
+     },
+     "value": 300000000
+    },
+    {
+     "name": {
+      "de": "Bleibende Zähne",
+      "en": "Permanent teeth"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Schädelknochen (ca.)",
+      "en": "Skull bones (approx.)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Kopfhaare (ca.)",
+      "en": "Hairs on the head (approx.)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Nephrone pro Niere (ca.)",
+      "en": "Nephrons per kidney (approx.)"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Knochen eines Neugeborenen (ca.)",
+      "en": "Bones of a newborn (approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Knochen einer Hand",
+      "en": "Bones in one hand"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Halswirbel",
+      "en": "Cervical vertebrae"
+     },
+     "value": 7
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-count-009",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Knochen eines Erwachsenen",
+      "en": "Bones of an adult"
+     },
+     "value": 206
+    },
+    {
+     "name": {
+      "de": "Knochen einer Hand",
+      "en": "Bones in one hand"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Schweißdrüsen (ca.)",
+      "en": "Sweat glands (approx.)"
+     },
+     "value": 3000000
+    },
+    {
+     "name": {
+      "de": "Nervenzellen im Gehirn (ca.)",
+      "en": "Nerve cells in the brain (approx.)"
+     },
+     "value": 86000000000
+    },
+    {
+     "name": {
+      "de": "Gehörknöchelchen pro Ohr",
+      "en": "Ossicles per ear"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Rippen",
+      "en": "Ribs"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Muskeln (ca.)",
+      "en": "Muscles (approx.)"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Knochen eines Neugeborenen (ca.)",
+      "en": "Bones of a newborn (approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Milchzähne",
+      "en": "Milk teeth"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Halswirbel",
+      "en": "Cervical vertebrae"
+     },
+     "value": 7
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-kcal-010",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien verbraucht eine 70 kg schwere Person pro Stunde?",
+    "en": "How many kilocalories does a 70 kg person burn per hour?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "Schlafen",
+      "en": "Sleeping"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Bergwandern",
+      "en": "Mountain hiking"
+     },
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Radfahren (gemütlich)",
+      "en": "Cycling (leisurely)"
+     },
+     "value": 280
+    },
+    {
+     "name": {
+      "de": "Fernsehen",
+      "en": "Watching TV"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Tennis (Einzel)",
+      "en": "Tennis (singles)"
+     },
+     "value": 560
+    },
+    {
+     "name": {
+      "de": "Yoga",
+      "en": "Yoga"
+     },
+     "value": 175
+    },
+    {
+     "name": {
+      "de": "Kochen",
+      "en": "Cooking"
+     },
+     "value": 140
+    },
+    {
+     "name": {
+      "de": "Spazierengehen (langsam)",
+      "en": "Walking (slow)"
+     },
+     "value": 195
+    },
+    {
+     "name": {
+      "de": "Gehen (5 km/h)",
+      "en": "Walking (5 km/h)"
+     },
+     "value": 245
+    }
+   ],
+   "source": {
+    "title": "2024 Adult Compendium of Physical Activities (MET-Werte)",
+    "publisher": "Arizona State University / Herrmann et al.",
+    "year": 2024,
+    "url": "https://pacompendium.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-kcal-011",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien verbraucht eine 70 kg schwere Person pro Stunde?",
+    "en": "How many kilocalories does a 70 kg person burn per hour?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schwimmen (Kraul, mittel)",
+      "en": "Swimming (front crawl, moderate)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Bügeln",
+      "en": "Ironing"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Klavierspielen",
+      "en": "Playing the piano"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Laufen (12 km/h)",
+      "en": "Running (12 km/h)"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Tanzen",
+      "en": "Dancing"
+     },
+     "value": 315
+    },
+    {
+     "name": {
+      "de": "Fernsehen",
+      "en": "Watching TV"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Gehen (5 km/h)",
+      "en": "Walking (5 km/h)"
+     },
+     "value": 245
+    },
+    {
+     "name": {
+      "de": "Bergwandern",
+      "en": "Mountain hiking"
+     },
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "Radfahren (gemütlich)",
+      "en": "Cycling (leisurely)"
+     },
+     "value": 280
+    }
+   ],
+   "source": {
+    "title": "2024 Adult Compendium of Physical Activities (MET-Werte)",
+    "publisher": "Arizona State University / Herrmann et al.",
+    "year": 2024,
+    "url": "https://pacompendium.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-kcal-012",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Kilokalorien verbraucht eine 70 kg schwere Person pro Stunde?",
+    "en": "How many kilocalories does a 70 kg person burn per hour?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Klettern",
+      "en": "Rock climbing"
+     },
+     "value": 560
+    },
+    {
+     "name": {
+      "de": "Seilspringen (schnell)",
+      "en": "Rope skipping (fast)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Tanzen",
+      "en": "Dancing"
+     },
+     "value": 315
+    },
+    {
+     "name": {
+      "de": "Kochen",
+      "en": "Cooking"
+     },
+     "value": 140
+    },
+    {
+     "name": {
+      "de": "Bügeln",
+      "en": "Ironing"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Yoga",
+      "en": "Yoga"
+     },
+     "value": 175
+    },
+    {
+     "name": {
+      "de": "Schlafen",
+      "en": "Sleeping"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Klavierspielen",
+      "en": "Playing the piano"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Spazierengehen (langsam)",
+      "en": "Walking (slow)"
+     },
+     "value": 195
+    },
+    {
+     "name": {
+      "de": "Gehen (5 km/h)",
+      "en": "Walking (5 km/h)"
+     },
+     "value": 245
+    }
+   ],
+   "source": {
+    "title": "2024 Adult Compendium of Physical Activities (MET-Werte)",
+    "publisher": "Arizona State University / Herrmann et al.",
+    "year": 2024,
+    "url": "https://pacompendium.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-dur-013",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert es?",
+    "en": "How long does it take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Darmpassage der Nahrung (ca.)",
+      "en": "Food passing through the gut (approx.)"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Heilung eines Unterarmbruchs (ca.)",
+      "en": "Healing of a broken forearm (approx.)"
+     },
+     "value": 42
+    },
+    {
+     "name": {
+      "de": "Schwangerschaft (ab letzter Periode)",
+      "en": "Pregnancy (from last period)"
+     },
+     "value": 280
+    },
+    {
+     "name": {
+      "de": "Bis die ersten Milchzähne durchbrechen (ca.)",
+      "en": "Until the first milk teeth appear (approx.)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Lebensdauer eines Blutplättchens (ca.)",
+      "en": "Lifespan of a platelet (approx.)"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Erneuerung der Oberhaut (ca.)",
+      "en": "Renewal of the epidermis (approx.)"
+     },
+     "value": 28
+    },
+    {
+     "name": {
+      "de": "Bis ein Baby sein Geburtsgewicht verdoppelt (ca.)",
+      "en": "Until a baby doubles its birth weight (approx.)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Erkältung (typisch)",
+      "en": "Common cold (typical)"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Lebensdauer eines roten Blutkörperchens",
+      "en": "Lifespan of a red blood cell"
+     },
+     "value": 120
+    }
+   ],
+   "source": {
+    "title": "Physiologie des Menschen – Normalwerte",
+    "publisher": "Schmidt/Lang/Heckmann, Physiologie des Menschen (Springer)",
+    "year": 2019,
+    "url": "https://link.springer.com/book/10.1007/978-3-662-56468-4",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-med-015",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste Herztransplantation",
+      "en": "First heart transplant"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Pockenimpfung (Jenner)",
+      "en": "Smallpox vaccination (Jenner)"
+     },
+     "value": 1796
+    },
+    {
+     "name": {
+      "de": "Erste Computertomografie eines Patienten",
+      "en": "First CT scan of a patient"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Blutkreislauf beschrieben (Harvey)",
+      "en": "Blood circulation described (Harvey)"
+     },
+     "value": 1628
+    },
+    {
+     "name": {
+      "de": "Äthernarkose öffentlich vorgeführt",
+      "en": "Ether anaesthesia demonstrated in public"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Blutgruppen entdeckt (Landsteiner)",
+      "en": "Blood groups discovered (Landsteiner)"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Stethoskop (Laennec)",
+      "en": "Stethoscope (Laennec)"
+     },
+     "value": 1816
+    },
+    {
+     "name": {
+      "de": "Tuberkulose-Erreger entdeckt (Koch)",
+      "en": "Tuberculosis bacterium discovered (Koch)"
+     },
+     "value": 1882
+    },
+    {
+     "name": {
+      "de": "Erster mRNA-Impfstoff zugelassen",
+      "en": "First mRNA vaccine approved"
+     },
+     "value": 2020
+    },
+    {
+     "name": {
+      "de": "Antibabypille (Zulassung USA)",
+      "en": "Contraceptive pill (US approval)"
+     },
+     "value": 1960
+    }
+   ],
+   "source": {
+    "title": "Meilensteine der Medizingeschichte",
+    "publisher": "Deutsches Medizinhistorisches Museum / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science/history-of-medicine",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bod-med-016",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Aspirin",
+      "en": "Aspirin"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Erste Defibrillation am offenen Herzen",
+      "en": "First defibrillation of an open heart"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Erster implantierter Herzschrittmacher",
+      "en": "First implanted pacemaker"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Penicillin entdeckt",
+      "en": "Penicillin discovered"
+     },
+     "value": 1928
+    },
+    {
+     "name": {
+      "de": "DNA-Doppelhelix beschrieben",
+      "en": "DNA double helix described"
+     },
+     "value": 1953
+    },
+    {
+     "name": {
+      "de": "Röntgenstrahlen entdeckt",
+      "en": "X-rays discovered"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Menschliches Genom (weitgehend) entschlüsselt",
+      "en": "Human genome (largely) sequenced"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Insulin erstmals behandelt",
+      "en": "Insulin first used for treatment"
+     },
+     "value": 1922
+    },
+    {
+     "name": {
+      "de": "Erste Brillen (Italien, ca.)",
+      "en": "First spectacles (Italy, approx.)"
+     },
+     "value": 1286
+    },
+    {
+     "name": {
+      "de": "Erstes Retortenbaby",
+      "en": "First IVF baby"
+     },
+     "value": 1978
+    }
+   ],
+   "source": {
+    "title": "Meilensteine der Medizingeschichte",
+    "publisher": "Deutsches Medizinhistorisches Museum / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science/history-of-medicine",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bod-med-017",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste erfolgreiche Nierentransplantation",
+      "en": "First successful kidney transplant"
+     },
+     "value": 1954
+    },
+    {
+     "name": {
+      "de": "Erste Bluttransfusion von Mensch zu Mensch (Blundell)",
+      "en": "First human-to-human blood transfusion (Blundell)"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Erstes EKG-Gerät (Einthoven)",
+      "en": "First ECG machine (Einthoven)"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Bakterien unter dem Mikroskop (Leeuwenhoek)",
+      "en": "Bacteria seen under the microscope (Leeuwenhoek)"
+     },
+     "value": 1676
+    },
+    {
+     "name": {
+      "de": "Röntgenstrahlen entdeckt",
+      "en": "X-rays discovered"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Äthernarkose öffentlich vorgeführt",
+      "en": "Ether anaesthesia demonstrated in public"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Erstes Retortenbaby",
+      "en": "First IVF baby"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Erster mRNA-Impfstoff zugelassen",
+      "en": "First mRNA vaccine approved"
+     },
+     "value": 2020
+    },
+    {
+     "name": {
+      "de": "Tuberkulose-Erreger entdeckt (Koch)",
+      "en": "Tuberculosis bacterium discovered (Koch)"
+     },
+     "value": 1882
+    },
+    {
+     "name": {
+      "de": "Penicillin entdeckt",
+      "en": "Penicillin discovered"
+     },
+     "value": 1928
+    }
+   ],
+   "source": {
+    "title": "Meilensteine der Medizingeschichte",
+    "publisher": "Deutsches Medizinhistorisches Museum / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science/history-of-medicine",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bod-micro-018",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist es?",
+    "en": "How large is it?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "µm",
+    "en": "µm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Feiner Sandkorn (ca.)",
+      "en": "Fine grain of sand (approx.)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Bakterium E. coli (Länge)",
+      "en": "E. coli bacterium (length)"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "DNA-Doppelhelix (Durchmesser)",
+      "en": "DNA double helix (diameter)"
+     },
+     "value": 0.002
+    },
+    {
+     "name": {
+      "de": "Menschliches Haar (Dicke, ca.)",
+      "en": "Human hair (thickness, approx.)"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Hausstaubmilbe (ca.)",
+      "en": "House dust mite (approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Coronavirus (ca.)",
+      "en": "Coronavirus (approx.)"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Eizelle",
+      "en": "Egg cell"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Pollenkorn (typisch, ca.)",
+      "en": "Pollen grain (typical, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Blutplättchen",
+      "en": "Platelet"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Längster Nervenzellfortsatz (ca. 1 m)",
+      "en": "Longest nerve fibre (approx. 1 m)"
+     },
+     "value": 1000000
+    }
+   ],
+   "source": {
+    "title": "Physiologie des Menschen – Normalwerte",
+    "publisher": "Schmidt/Lang/Heckmann, Physiologie des Menschen (Springer)",
+    "year": 2019,
+    "url": "https://link.springer.com/book/10.1007/978-3-662-56468-4",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-micro-019",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist es?",
+    "en": "How large is it?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "µm",
+    "en": "µm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kopf eines Spermiums (ca.)",
+      "en": "Head of a sperm cell (approx.)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Rotes Blutkörperchen",
+      "en": "Red blood cell"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Wassermolekül (ca.)",
+      "en": "Water molecule (approx.)"
+     },
+     "value": 0.00028
+    },
+    {
+     "name": {
+      "de": "Weißes Blutkörperchen (ca.)",
+      "en": "White blood cell (approx.)"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Feiner Sandkorn (ca.)",
+      "en": "Fine grain of sand (approx.)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "DNA-Doppelhelix (Durchmesser)",
+      "en": "DNA double helix (diameter)"
+     },
+     "value": 0.002
+    },
+    {
+     "name": {
+      "de": "Menschliches Haar (Dicke, ca.)",
+      "en": "Human hair (thickness, approx.)"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Längster Nervenzellfortsatz (ca. 1 m)",
+      "en": "Longest nerve fibre (approx. 1 m)"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Pollenkorn (typisch, ca.)",
+      "en": "Pollen grain (typical, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Bakterium E. coli (Länge)",
+      "en": "E. coli bacterium (length)"
+     },
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Physiologie des Menschen – Normalwerte",
+    "publisher": "Schmidt/Lang/Heckmann, Physiologie des Menschen (Springer)",
+    "year": 2019,
+    "url": "https://link.springer.com/book/10.1007/978-3-662-56468-4",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-micro-020",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist es?",
+    "en": "How large is it?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "µm",
+    "en": "µm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kopf eines Spermiums (ca.)",
+      "en": "Head of a sperm cell (approx.)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Blutplättchen",
+      "en": "Platelet"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Hausstaubmilbe (ca.)",
+      "en": "House dust mite (approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Coronavirus (ca.)",
+      "en": "Coronavirus (approx.)"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Rotes Blutkörperchen",
+      "en": "Red blood cell"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Eizelle",
+      "en": "Egg cell"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Weißes Blutkörperchen (ca.)",
+      "en": "White blood cell (approx.)"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Wassermolekül (ca.)",
+      "en": "Water molecule (approx.)"
+     },
+     "value": 0.00028
+    },
+    {
+     "name": {
+      "de": "Pollenkorn (typisch, ca.)",
+      "en": "Pollen grain (typical, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Bakterium E. coli (Länge)",
+      "en": "E. coli bacterium (length)"
+     },
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Physiologie des Menschen – Normalwerte",
+    "publisher": "Schmidt/Lang/Heckmann, Physiologie des Menschen (Springer)",
+    "year": 2019,
+    "url": "https://link.springer.com/book/10.1007/978-3-662-56468-4",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-speed-021",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schnell ist es im bzw. am Körper?",
+    "en": "How fast is it in or on the body?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m/s",
+    "en": "m/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Blut in den Kapillaren (ca.)",
+      "en": "Blood in the capillaries (approx.)"
+     },
+     "value": 0.0005
+    },
+    {
+     "name": {
+      "de": "Blut in der Aorta (ca.)",
+      "en": "Blood in the aorta (approx.)"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Ultraschall im Gewebe",
+      "en": "Ultrasound in tissue"
+     },
+     "value": 1540
+    },
+    {
+     "name": {
+      "de": "Gehen (5 km/h)",
+      "en": "Walking (5 km/h)"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Schmerzsignal in langsamen Nervenfasern (ca.)",
+      "en": "Pain signal in slow nerve fibres (approx.)"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Fingernagelwachstum",
+      "en": "Fingernail growth"
+     },
+     "value": 1.2e-09
+    },
+    {
+     "name": {
+      "de": "Haarwachstum",
+      "en": "Hair growth"
+     },
+     "value": 4e-09
+    },
+    {
+     "name": {
+      "de": "Spermium (ca.)",
+      "en": "Sperm cell (approx.)"
+     },
+     "value": 5e-05
+    },
+    {
+     "name": {
+      "de": "Bissen in der Speiseröhre (ca.)",
+      "en": "Food in the oesophagus (approx.)"
+     },
+     "value": 0.04
+    },
+    {
+     "name": {
+      "de": "Signal in schnellen Nervenfasern",
+      "en": "Signal in fast nerve fibres"
+     },
+     "value": 120
+    }
+   ],
+   "source": {
+    "title": "Physiologie des Menschen – Normalwerte",
+    "publisher": "Schmidt/Lang/Heckmann, Physiologie des Menschen (Springer)",
+    "year": 2019,
+    "url": "https://link.springer.com/book/10.1007/978-3-662-56468-4",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-organ-001-x01",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist es (beim Erwachsenen, sofern nicht anders angegeben)?",
+    "en": "How heavy is it (in adults unless stated otherwise)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Niere",
+      "en": "Kidney"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Gebärmutter (ca.)",
+      "en": "Uterus (approx.)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Bauchspeicheldrüse",
+      "en": "Pancreas"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Blut (gesamt, ca.)",
+      "en": "Blood (total, approx.)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Hirnanhangdrüse",
+      "en": "Pituitary gland"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Lunge (beide Flügel, ca.)",
+      "en": "Lungs (both, approx.)"
+     },
+     "value": 1100
+    },
+    {
+     "name": {
+      "de": "Herz eines Neugeborenen (ca.)",
+      "en": "Newborn's heart (approx.)"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Herz",
+      "en": "Heart"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Augapfel",
+      "en": "Eyeball"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Steigbügel (kleinster Knochen)",
+      "en": "Stapes (smallest bone)"
+     },
+     "value": 0.003
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-organ-001-x02",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist es (beim Erwachsenen, sofern nicht anders angegeben)?",
+    "en": "How heavy is it (in adults unless stated otherwise)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gebärmutter (ca.)",
+      "en": "Uterus (approx.)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Sportlerherz (ca.)",
+      "en": "Athlete's heart (approx.)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Niere",
+      "en": "Kidney"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Herz eines Neugeborenen (ca.)",
+      "en": "Newborn's heart (approx.)"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Augenlinse (ca.)",
+      "en": "Eye lens (approx.)"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Bauchspeicheldrüse",
+      "en": "Pancreas"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Schilddrüse",
+      "en": "Thyroid gland"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Gehirn eines Neugeborenen (ca.)",
+      "en": "Newborn's brain (approx.)"
+     },
+     "value": 380
+    },
+    {
+     "name": {
+      "de": "Augapfel",
+      "en": "Eyeball"
+     },
+     "value": 7.5
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-organ-001-x03",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist es (beim Erwachsenen, sofern nicht anders angegeben)?",
+    "en": "How heavy is it (in adults unless stated otherwise)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lunge (beide Flügel, ca.)",
+      "en": "Lungs (both, approx.)"
+     },
+     "value": 1100
+    },
+    {
+     "name": {
+      "de": "Gehirn",
+      "en": "Brain"
+     },
+     "value": 1350
+    },
+    {
+     "name": {
+      "de": "Nebenniere",
+      "en": "Adrenal gland"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Leber",
+      "en": "Liver"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Blut (gesamt, ca.)",
+      "en": "Blood (total, approx.)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Herz",
+      "en": "Heart"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Neugeborenes (Durchschnitt)",
+      "en": "Newborn (average)"
+     },
+     "value": 3400
+    },
+    {
+     "name": {
+      "de": "Hirnanhangdrüse",
+      "en": "Pituitary gland"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Zirbeldrüse",
+      "en": "Pineal gland"
+     },
+     "value": 0.15
+    },
+    {
+     "name": {
+      "de": "Bauchspeicheldrüse",
+      "en": "Pancreas"
+     },
+     "value": 90
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-len-004-x01",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rückenmark",
+      "en": "Spinal cord"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Neugeborenes (Körperlänge)",
+      "en": "Newborn (body length)"
+     },
+     "value": 51
+    },
+    {
+     "name": {
+      "de": "Haarwachstum pro Jahr (ca.)",
+      "en": "Hair growth per year (approx.)"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Fuß eines Erwachsenen (ca.)",
+      "en": "Adult foot (approx.)"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Fingernagelwachstum pro Jahr (ca.)",
+      "en": "Fingernail growth per year (approx.)"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Oberarmknochen",
+      "en": "Upper arm bone (humerus)"
+     },
+     "value": 33
+    },
+    {
+     "name": {
+      "de": "Augapfel (Durchmesser)",
+      "en": "Eyeball (diameter)"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "Steigbügel",
+      "en": "Stapes"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Weibliche Harnröhre (ca.)",
+      "en": "Female urethra (approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Durchschnittliche Körpergröße eines Mannes in Deutschland",
+      "en": "Average height of a man in Germany"
+     },
+     "value": 180
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-len-004-x02",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nabelschnur (ca.)",
+      "en": "Umbilical cord (approx.)"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Oberschenkelknochen",
+      "en": "Thigh bone (femur)"
+     },
+     "value": 48
+    },
+    {
+     "name": {
+      "de": "Dünndarm (ca.)",
+      "en": "Small intestine (approx.)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Fuß eines Erwachsenen (ca.)",
+      "en": "Adult foot (approx.)"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Weibliche Harnröhre (ca.)",
+      "en": "Female urethra (approx.)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Hand eines Erwachsenen (ca.)",
+      "en": "Adult hand (approx.)"
+     },
+     "value": 19
+    },
+    {
+     "name": {
+      "de": "Schienbein",
+      "en": "Shin bone (tibia)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Durchschnittliche Körpergröße eines Mannes in Deutschland",
+      "en": "Average height of a man in Germany"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Augapfel (Durchmesser)",
+      "en": "Eyeball (diameter)"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "Alle Blutgefäße hintereinander (ca. 100.000 km)",
+      "en": "All blood vessels end to end (approx. 100,000 km)"
+     },
+     "value": 10000000000
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-len-004-x03",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wirbelsäule (ca.)",
+      "en": "Spine (approx.)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Nabelschnur (ca.)",
+      "en": "Umbilical cord (approx.)"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Luftröhre",
+      "en": "Trachea"
+     },
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Rückenmark",
+      "en": "Spinal cord"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Steigbügel",
+      "en": "Stapes"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Haarwachstum pro Jahr (ca.)",
+      "en": "Hair growth per year (approx.)"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Speiseröhre",
+      "en": "Oesophagus"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Dickdarm",
+      "en": "Large intestine"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Fingernagelwachstum pro Jahr (ca.)",
+      "en": "Fingernail growth per year (approx.)"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Oberarmknochen",
+      "en": "Upper arm bone (humerus)"
+     },
+     "value": 33
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-len-004-x04",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Oberschenkelknochen",
+      "en": "Thigh bone (femur)"
+     },
+     "value": 48
+    },
+    {
+     "name": {
+      "de": "Ohrmuschel (ca.)",
+      "en": "Outer ear (approx.)"
+     },
+     "value": 6.5
+    },
+    {
+     "name": {
+      "de": "Schienbein",
+      "en": "Shin bone (tibia)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Fingernagelwachstum pro Jahr (ca.)",
+      "en": "Fingernail growth per year (approx.)"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Hand eines Erwachsenen (ca.)",
+      "en": "Adult hand (approx.)"
+     },
+     "value": 19
+    },
+    {
+     "name": {
+      "de": "Steigbügel",
+      "en": "Stapes"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Haarwachstum pro Jahr (ca.)",
+      "en": "Hair growth per year (approx.)"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Oberarmknochen",
+      "en": "Upper arm bone (humerus)"
+     },
+     "value": 33
+    },
+    {
+     "name": {
+      "de": "Nabelschnur (ca.)",
+      "en": "Umbilical cord (approx.)"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Dünndarm (ca.)",
+      "en": "Small intestine (approx.)"
+     },
+     "value": 600
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-count-007-x01",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bleibende Zähne",
+      "en": "Permanent teeth"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Lidschläge pro Tag (ca.)",
+      "en": "Blinks per day (approx.)"
+     },
+     "value": 14000
+    },
+    {
+     "name": {
+      "de": "Chromosomen in einer Körperzelle",
+      "en": "Chromosomes in a body cell"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Knochen eines Erwachsenen",
+      "en": "Bones of an adult"
+     },
+     "value": 206
+    },
+    {
+     "name": {
+      "de": "Atemzüge pro Minute in Ruhe (ca.)",
+      "en": "Breaths per minute at rest (approx.)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Schädelknochen (ca.)",
+      "en": "Skull bones (approx.)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Lungenbläschen (ca.)",
+      "en": "Alveoli (approx.)"
+     },
+     "value": 300000000
+    },
+    {
+     "name": {
+      "de": "Herzkammern und Vorhöfe",
+      "en": "Heart chambers and atria"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Kopfhaare (ca.)",
+      "en": "Hairs on the head (approx.)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Nephrone pro Niere (ca.)",
+      "en": "Nephrons per kidney (approx.)"
+     },
+     "value": 1000000
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-count-007-x02",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Körperzellen (ca.)",
+      "en": "Body cells (approx.)"
+     },
+     "value": 30000000000000
+    },
+    {
+     "name": {
+      "de": "Herzschläge pro Minute in Ruhe (ca.)",
+      "en": "Heartbeats per minute at rest (approx.)"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Lidschläge pro Tag (ca.)",
+      "en": "Blinks per day (approx.)"
+     },
+     "value": 14000
+    },
+    {
+     "name": {
+      "de": "Nervenzellen im Gehirn (ca.)",
+      "en": "Nerve cells in the brain (approx.)"
+     },
+     "value": 86000000000
+    },
+    {
+     "name": {
+      "de": "Rippen",
+      "en": "Ribs"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Lungenbläschen (ca.)",
+      "en": "Alveoli (approx.)"
+     },
+     "value": 300000000
+    },
+    {
+     "name": {
+      "de": "Atemzüge pro Minute in Ruhe (ca.)",
+      "en": "Breaths per minute at rest (approx.)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Chromosomen in einer Körperzelle",
+      "en": "Chromosomes in a body cell"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Halswirbel",
+      "en": "Cervical vertebrae"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Knochen eines Erwachsenen",
+      "en": "Bones of an adult"
+     },
+     "value": 206
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-count-007-x03",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Muskeln (ca.)",
+      "en": "Muscles (approx.)"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Schweißdrüsen (ca.)",
+      "en": "Sweat glands (approx.)"
+     },
+     "value": 3000000
+    },
+    {
+     "name": {
+      "de": "Schädelknochen (ca.)",
+      "en": "Skull bones (approx.)"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Milchzähne",
+      "en": "Milk teeth"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Knochen einer Hand",
+      "en": "Bones in one hand"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Herzkammern und Vorhöfe",
+      "en": "Heart chambers and atria"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Körperzellen (ca.)",
+      "en": "Body cells (approx.)"
+     },
+     "value": 30000000000000
+    },
+    {
+     "name": {
+      "de": "Nephrone pro Niere (ca.)",
+      "en": "Nephrons per kidney (approx.)"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Bleibende Zähne",
+      "en": "Permanent teeth"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Herzschläge pro Minute in Ruhe (ca.)",
+      "en": "Heartbeats per minute at rest (approx.)"
+     },
+     "value": 70
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-count-007-x04",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kopfhaare (ca.)",
+      "en": "Hairs on the head (approx.)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Gehörknöchelchen pro Ohr",
+      "en": "Ossicles per ear"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Knochen eines Neugeborenen (ca.)",
+      "en": "Bones of a newborn (approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Milchzähne",
+      "en": "Milk teeth"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Nervenzellen im Gehirn (ca.)",
+      "en": "Nerve cells in the brain (approx.)"
+     },
+     "value": 86000000000
+    },
+    {
+     "name": {
+      "de": "Knochen einer Hand",
+      "en": "Bones in one hand"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Lidschläge pro Tag (ca.)",
+      "en": "Blinks per day (approx.)"
+     },
+     "value": 14000
+    },
+    {
+     "name": {
+      "de": "Körperzellen (ca.)",
+      "en": "Body cells (approx.)"
+     },
+     "value": 30000000000000
+    },
+    {
+     "name": {
+      "de": "Schweißdrüsen (ca.)",
+      "en": "Sweat glands (approx.)"
+     },
+     "value": 3000000
+    },
+    {
+     "name": {
+      "de": "Herzschläge pro Minute in Ruhe (ca.)",
+      "en": "Heartbeats per minute at rest (approx.)"
+     },
+     "value": 70
+    }
+   ],
+   "source": {
+    "title": "Anatomie des Menschen – Organgewichte und Maße (Lehrbuchwerte)",
+    "publisher": "Schünke et al., Prometheus Lernatlas der Anatomie (Thieme)",
+    "year": 2022,
+    "url": "https://www.thieme.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-kcal-010-x01",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Kilokalorien verbraucht eine 70 kg schwere Person pro Stunde?",
+    "en": "How many kilocalories does a 70 kg person burn per hour?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Joggen (8 km/h)",
+      "en": "Jogging (8 km/h)"
+     },
+     "value": 580
+    },
+    {
+     "name": {
+      "de": "Seilspringen (schnell)",
+      "en": "Rope skipping (fast)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Schlafen",
+      "en": "Sleeping"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Klavierspielen",
+      "en": "Playing the piano"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Radfahren (gemütlich)",
+      "en": "Cycling (leisurely)"
+     },
+     "value": 280
+    },
+    {
+     "name": {
+      "de": "Bügeln",
+      "en": "Ironing"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Yoga",
+      "en": "Yoga"
+     },
+     "value": 175
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "Fernsehen",
+      "en": "Watching TV"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Bergwandern",
+      "en": "Mountain hiking"
+     },
+     "value": 420
+    }
+   ],
+   "source": {
+    "title": "2024 Adult Compendium of Physical Activities (MET-Werte)",
+    "publisher": "Arizona State University / Herrmann et al.",
+    "year": 2024,
+    "url": "https://pacompendium.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-kcal-010-x02",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Kilokalorien verbraucht eine 70 kg schwere Person pro Stunde?",
+    "en": "How many kilocalories does a 70 kg person burn per hour?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Klettern",
+      "en": "Rock climbing"
+     },
+     "value": 560
+    },
+    {
+     "name": {
+      "de": "Laufen (12 km/h)",
+      "en": "Running (12 km/h)"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Kochen",
+      "en": "Cooking"
+     },
+     "value": 140
+    },
+    {
+     "name": {
+      "de": "Tanzen",
+      "en": "Dancing"
+     },
+     "value": 315
+    },
+    {
+     "name": {
+      "de": "Spazierengehen (langsam)",
+      "en": "Walking (slow)"
+     },
+     "value": 195
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "Bergwandern",
+      "en": "Mountain hiking"
+     },
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Bügeln",
+      "en": "Ironing"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Yoga",
+      "en": "Yoga"
+     },
+     "value": 175
+    },
+    {
+     "name": {
+      "de": "Radfahren (gemütlich)",
+      "en": "Cycling (leisurely)"
+     },
+     "value": 280
+    }
+   ],
+   "source": {
+    "title": "2024 Adult Compendium of Physical Activities (MET-Werte)",
+    "publisher": "Arizona State University / Herrmann et al.",
+    "year": 2024,
+    "url": "https://pacompendium.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-kcal-010-x03",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien verbraucht eine 70 kg schwere Person pro Stunde?",
+    "en": "How many kilocalories does a 70 kg person burn per hour?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Joggen (8 km/h)",
+      "en": "Jogging (8 km/h)"
+     },
+     "value": 580
+    },
+    {
+     "name": {
+      "de": "Laufen (12 km/h)",
+      "en": "Running (12 km/h)"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Schlafen",
+      "en": "Sleeping"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Fernsehen",
+      "en": "Watching TV"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Gehen (5 km/h)",
+      "en": "Walking (5 km/h)"
+     },
+     "value": 245
+    },
+    {
+     "name": {
+      "de": "Klavierspielen",
+      "en": "Playing the piano"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Spazierengehen (langsam)",
+      "en": "Walking (slow)"
+     },
+     "value": 195
+    },
+    {
+     "name": {
+      "de": "Kochen",
+      "en": "Cooking"
+     },
+     "value": 140
+    },
+    {
+     "name": {
+      "de": "Tanzen",
+      "en": "Dancing"
+     },
+     "value": 315
+    },
+    {
+     "name": {
+      "de": "Radfahren (gemütlich)",
+      "en": "Cycling (leisurely)"
+     },
+     "value": 280
+    }
+   ],
+   "source": {
+    "title": "2024 Adult Compendium of Physical Activities (MET-Werte)",
+    "publisher": "Arizona State University / Herrmann et al.",
+    "year": 2024,
+    "url": "https://pacompendium.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "bod-med-015-x01",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Polio-Impfstoff (Salk) zugelassen",
+      "en": "Polio vaccine (Salk) licensed"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Menschliches Genom (weitgehend) entschlüsselt",
+      "en": "Human genome (largely) sequenced"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Blutgruppen entdeckt (Landsteiner)",
+      "en": "Blood groups discovered (Landsteiner)"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Insulin erstmals behandelt",
+      "en": "Insulin first used for treatment"
+     },
+     "value": 1922
+    },
+    {
+     "name": {
+      "de": "Erste Brillen (Italien, ca.)",
+      "en": "First spectacles (Italy, approx.)"
+     },
+     "value": 1286
+    },
+    {
+     "name": {
+      "de": "Erste Computertomografie eines Patienten",
+      "en": "First CT scan of a patient"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Erstes EKG-Gerät (Einthoven)",
+      "en": "First ECG machine (Einthoven)"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Erste Herztransplantation",
+      "en": "First heart transplant"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Bakterien unter dem Mikroskop (Leeuwenhoek)",
+      "en": "Bacteria seen under the microscope (Leeuwenhoek)"
+     },
+     "value": 1676
+    },
+    {
+     "name": {
+      "de": "Erste Bluttransfusion von Mensch zu Mensch (Blundell)",
+      "en": "First human-to-human blood transfusion (Blundell)"
+     },
+     "value": 1818
+    }
+   ],
+   "source": {
+    "title": "Meilensteine der Medizingeschichte",
+    "publisher": "Deutsches Medizinhistorisches Museum / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science/history-of-medicine",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bod-med-015-x02",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pockenimpfung (Jenner)",
+      "en": "Smallpox vaccination (Jenner)"
+     },
+     "value": 1796
+    },
+    {
+     "name": {
+      "de": "Erster implantierter Herzschrittmacher",
+      "en": "First implanted pacemaker"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Aspirin",
+      "en": "Aspirin"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Blutkreislauf beschrieben (Harvey)",
+      "en": "Blood circulation described (Harvey)"
+     },
+     "value": 1628
+    },
+    {
+     "name": {
+      "de": "Stethoskop (Laennec)",
+      "en": "Stethoscope (Laennec)"
+     },
+     "value": 1816
+    },
+    {
+     "name": {
+      "de": "DNA-Doppelhelix beschrieben",
+      "en": "DNA double helix described"
+     },
+     "value": 1953
+    },
+    {
+     "name": {
+      "de": "Antibabypille (Zulassung USA)",
+      "en": "Contraceptive pill (US approval)"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Erste Defibrillation am offenen Herzen",
+      "en": "First defibrillation of an open heart"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Polio-Impfstoff (Salk) zugelassen",
+      "en": "Polio vaccine (Salk) licensed"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Blutgruppen entdeckt (Landsteiner)",
+      "en": "Blood groups discovered (Landsteiner)"
+     },
+     "value": 1901
+    }
+   ],
+   "source": {
+    "title": "Meilensteine der Medizingeschichte",
+    "publisher": "Deutsches Medizinhistorisches Museum / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science/history-of-medicine",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bod-med-015-x03",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste erfolgreiche Nierentransplantation",
+      "en": "First successful kidney transplant"
+     },
+     "value": 1954
+    },
+    {
+     "name": {
+      "de": "Bakterien unter dem Mikroskop (Leeuwenhoek)",
+      "en": "Bacteria seen under the microscope (Leeuwenhoek)"
+     },
+     "value": 1676
+    },
+    {
+     "name": {
+      "de": "Erste Bluttransfusion von Mensch zu Mensch (Blundell)",
+      "en": "First human-to-human blood transfusion (Blundell)"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Erste Brillen (Italien, ca.)",
+      "en": "First spectacles (Italy, approx.)"
+     },
+     "value": 1286
+    },
+    {
+     "name": {
+      "de": "Erste Herztransplantation",
+      "en": "First heart transplant"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Äthernarkose öffentlich vorgeführt",
+      "en": "Ether anaesthesia demonstrated in public"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Antibabypille (Zulassung USA)",
+      "en": "Contraceptive pill (US approval)"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Erste Defibrillation am offenen Herzen",
+      "en": "First defibrillation of an open heart"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Penicillin entdeckt",
+      "en": "Penicillin discovered"
+     },
+     "value": 1928
+    },
+    {
+     "name": {
+      "de": "Erster implantierter Herzschrittmacher",
+      "en": "First implanted pacemaker"
+     },
+     "value": 1958
+    }
+   ],
+   "source": {
+    "title": "Meilensteine der Medizingeschichte",
+    "publisher": "Deutsches Medizinhistorisches Museum / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science/history-of-medicine",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bod-med-015-x04",
+   "category": "BODY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Blutkreislauf beschrieben (Harvey)",
+      "en": "Blood circulation described (Harvey)"
+     },
+     "value": 1628
+    },
+    {
+     "name": {
+      "de": "Pockenimpfung (Jenner)",
+      "en": "Smallpox vaccination (Jenner)"
+     },
+     "value": 1796
+    },
+    {
+     "name": {
+      "de": "Menschliches Genom (weitgehend) entschlüsselt",
+      "en": "Human genome (largely) sequenced"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Erstes EKG-Gerät (Einthoven)",
+      "en": "First ECG machine (Einthoven)"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Stethoskop (Laennec)",
+      "en": "Stethoscope (Laennec)"
+     },
+     "value": 1816
+    },
+    {
+     "name": {
+      "de": "Aspirin",
+      "en": "Aspirin"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "DNA-Doppelhelix beschrieben",
+      "en": "DNA double helix described"
+     },
+     "value": 1953
+    },
+    {
+     "name": {
+      "de": "Erste Computertomografie eines Patienten",
+      "en": "First CT scan of a patient"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Erstes Retortenbaby",
+      "en": "First IVF baby"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Erster mRNA-Impfstoff zugelassen",
+      "en": "First mRNA vaccine approved"
+     },
+     "value": 2020
+    }
+   ],
+   "source": {
+    "title": "Meilensteine der Medizingeschichte",
+    "publisher": "Deutsches Medizinhistorisches Museum / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science/history-of-medicine",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bod-med-015-x05",
+   "category": "BODY",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr war das?",
+    "en": "In which year was that?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tuberkulose-Erreger entdeckt (Koch)",
+      "en": "Tuberculosis bacterium discovered (Koch)"
+     },
+     "value": 1882
+    },
+    {
+     "name": {
+      "de": "Polio-Impfstoff (Salk) zugelassen",
+      "en": "Polio vaccine (Salk) licensed"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Insulin erstmals behandelt",
+      "en": "Insulin first used for treatment"
+     },
+     "value": 1922
+    },
+    {
+     "name": {
+      "de": "Röntgenstrahlen entdeckt",
+      "en": "X-rays discovered"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Erste Bluttransfusion von Mensch zu Mensch (Blundell)",
+      "en": "First human-to-human blood transfusion (Blundell)"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Pockenimpfung (Jenner)",
+      "en": "Smallpox vaccination (Jenner)"
+     },
+     "value": 1796
+    },
+    {
+     "name": {
+      "de": "Äthernarkose öffentlich vorgeführt",
+      "en": "Ether anaesthesia demonstrated in public"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Antibabypille (Zulassung USA)",
+      "en": "Contraceptive pill (US approval)"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Erster mRNA-Impfstoff zugelassen",
+      "en": "First mRNA vaccine approved"
+     },
+     "value": 2020
+    },
+    {
+     "name": {
+      "de": "Erste Brillen (Italien, ca.)",
+      "en": "First spectacles (Italy, approx.)"
+     },
+     "value": 1286
+    }
+   ],
+   "source": {
+    "title": "Meilensteine der Medizingeschichte",
+    "publisher": "Deutsches Medizinhistorisches Museum / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/science/history-of-medicine",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "bod-micro-018-x01",
+   "category": "BODY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist es?",
+    "en": "How large is it?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "µm",
+    "en": "µm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hausstaubmilbe (ca.)",
+      "en": "House dust mite (approx.)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Kopf eines Spermiums (ca.)",
+      "en": "Head of a sperm cell (approx.)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Feiner Sandkorn (ca.)",
+      "en": "Fine grain of sand (approx.)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "DNA-Doppelhelix (Durchmesser)",
+      "en": "DNA double helix (diameter)"
+     },
+     "value": 0.002
+    },
+    {
+     "name": {
+      "de": "Längster Nervenzellfortsatz (ca. 1 m)",
+      "en": "Longest nerve fibre (approx. 1 m)"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Coronavirus (ca.)",
+      "en": "Coronavirus (approx.)"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Wassermolekül (ca.)",
+      "en": "Water molecule (approx.)"
+     },
+     "value": 0.00028
+    },
+    {
+     "name": {
+      "de": "Weißes Blutkörperchen (ca.)",
+      "en": "White blood cell (approx.)"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Blutplättchen",
+      "en": "Platelet"
+     },
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Physiologie des Menschen – Normalwerte",
+    "publisher": "Schmidt/Lang/Heckmann, Physiologie des Menschen (Springer)",
+    "year": 2019,
+    "url": "https://link.springer.com/book/10.1007/978-3-662-56468-4",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

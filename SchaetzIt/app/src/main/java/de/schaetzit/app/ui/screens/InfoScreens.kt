@@ -100,7 +100,7 @@ import kotlin.math.max
 import kotlin.math.roundToInt
 
 @Composable
-private fun ScreenScaffold(vm: AppViewModel, title: String, content: @Composable ColumnScope.() -> Unit) {
+internal fun ScreenScaffold(vm: AppViewModel, title: String, content: @Composable ColumnScope.() -> Unit) {
     Column(Modifier.fillMaxSize().padding(16.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             IconCircleButton(Icons.AutoMirrored.Filled.ArrowBack, tr("Zurück", "Back")) { vm.back() }
@@ -113,7 +113,7 @@ private fun ScreenScaffold(vm: AppViewModel, title: String, content: @Composable
 }
 
 @Composable
-private fun SectionTitle(text: String) {
+internal fun SectionTitle(text: String) {
     Text(text, style = Type.heading, color = LocalPalette.current.onSurface, modifier = Modifier.padding(top = 14.dp, bottom = 6.dp))
 }
 
@@ -391,167 +391,13 @@ private fun Legend(names: List<String>, colors: List<Color>) {
 }
 
 @Composable
-private fun ConfirmDialog(title: String, text: String, onConfirm: () -> Unit, onDismiss: () -> Unit) {
+internal fun ConfirmDialog(title: String, text: String, onConfirm: () -> Unit, onDismiss: () -> Unit) {
     AlertDialog(
         onDismissRequest = onDismiss,
         confirmButton = { TextButton(onClick = onConfirm) { Text(tr("Ja, löschen", "Yes, delete")) } },
         dismissButton = { TextButton(onClick = onDismiss) { Text(tr("Abbrechen", "Cancel")) } },
         title = { Text(title) }, text = { Text(text) },
     )
-}
-
-// =============================================================== SETTINGS
-
-@OptIn(ExperimentalLayoutApi::class)
-@Composable
-fun SettingsScreen(vm: AppViewModel) {
-    val p = LocalPalette.current
-    val s by vm.settings.collectAsState()
-    val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    var server by remember { mutableStateOf(s.serverUrl) }
-    var testResult by remember { mutableStateOf<Boolean?>(null) }
-    var testing by remember { mutableStateOf(false) }
-    var confirm by remember { mutableStateOf<String?>(null) }
-    var message by remember { mutableStateOf<String?>(null) }
-    val fieldColors = OutlinedTextFieldDefaults.colors(focusedTextColor = p.onSurface, unfocusedTextColor = p.onSurface, focusedBorderColor = p.accent3, unfocusedBorderColor = p.muted, focusedLabelColor = p.accent3, unfocusedLabelColor = p.muted)
-    val sliderColors = SliderDefaults.colors(thumbColor = p.accent, activeTrackColor = p.accent3)
-    val okExport = tr("Export gespeichert.", "Export saved.")
-    val okImport = tr("Daten importiert.", "Data imported.")
-    val badImport = tr("Import fehlgeschlagen: Datei ist keine gültige Schätz-it!-Exportdatei.", "Import failed: file is not a valid Schätz it! export.")
-
-    val exportLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
-        if (uri != null) runCatching { context.contentResolver.openOutputStream(uri)?.use { it.write(vm.repo.exportJson().toByteArray()) } }
-            .onSuccess { message = okExport }.onFailure { message = it.message }
-    }
-    val importLauncher = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-        if (uri != null) {
-            val text = runCatching { context.contentResolver.openInputStream(uri)?.use { it.readBytes().decodeToString() } }.getOrNull()
-            message = if (text != null && vm.importData(text)) okImport else badImport
-        }
-    }
-
-    ScreenScaffold(vm, tr("Einstellungen", "Settings")) {
-        SectionTitle(tr("Sprache", "Language"))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            ChoiceChip("Deutsch", s.lang == Lang.DE, Modifier.weight(1f)) { vm.updateSettings { it.copy(lang = Lang.DE) } }
-            ChoiceChip("English", s.lang == Lang.EN, Modifier.weight(1f)) { vm.updateSettings { it.copy(lang = Lang.EN) } }
-            ChoiceChip(tr("System", "System"), s.lang == null, Modifier.weight(1f)) { vm.updateSettings { it.copy(lang = null) } }
-        }
-
-        SectionTitle(tr("Audio & Haptik", "Audio & haptics"))
-        Panel(Modifier.fillMaxWidth(), padding = 12.dp) {
-            LabeledSwitchRow(tr("Musik", "Music"), s.music) { v -> vm.updateSettings { it.copy(music = v) } }
-            Text(tr("Musiklautstärke", "Music volume"), style = Type.small, color = p.muted)
-            Slider(s.musicVolume, { v -> vm.updateSettings { it.copy(musicVolume = v) } }, enabled = s.music, colors = sliderColors,
-                modifier = Modifier.semantics { contentDescription = "Music volume" })
-            LabeledSwitchRow(tr("Soundeffekte", "Sound effects"), s.sfx) { v -> vm.updateSettings { it.copy(sfx = v) } }
-            Text(tr("Effektlautstärke", "Effects volume"), style = Type.small, color = p.muted)
-            Slider(s.sfxVolume, { v -> vm.updateSettings { it.copy(sfxVolume = v) } }, enabled = s.sfx, colors = sliderColors,
-                modifier = Modifier.semantics { contentDescription = "Effects volume" })
-            Text(tr("Gesamtlautstärke", "Master volume"), style = Type.small, color = p.muted)
-            Slider(s.volume, { v -> vm.updateSettings { it.copy(volume = v) } }, colors = sliderColors, modifier = Modifier.semantics { contentDescription = "Master volume" })
-            LabeledSwitchRow(tr("Vibration", "Haptics"), s.haptics) { v -> vm.updateSettings { it.copy(haptics = v) } }
-        }
-
-        SectionTitle(tr("Darstellung", "Appearance"))
-        Panel(Modifier.fillMaxWidth(), padding = 12.dp) {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                ChoiceChip(tr("System", "System"), s.theme == ThemeMode.SYSTEM, Modifier.weight(1f)) { vm.updateSettings { it.copy(theme = ThemeMode.SYSTEM) } }
-                ChoiceChip(tr("Hell", "Light"), s.theme == ThemeMode.LIGHT, Modifier.weight(1f)) { vm.updateSettings { it.copy(theme = ThemeMode.LIGHT) } }
-                ChoiceChip(tr("Dunkel", "Dark"), s.theme == ThemeMode.DARK, Modifier.weight(1f)) { vm.updateSettings { it.copy(theme = ThemeMode.DARK) } }
-            }
-            LabeledSwitchRow(tr("Animationen reduzieren", "Reduce animations"), s.reduceMotion, tr("Kürzere, ruhigere Übergänge.", "Shorter, calmer transitions.")) { v -> vm.updateSettings { it.copy(reduceMotion = v) } }
-            LabeledSwitchRow(tr("Übergabe-Bildschirm", "Pass-device screen"), s.passScreen, tr("Zwischen zwei Menschen am selben Gerät (empfohlen).", "Between two humans on the same device (recommended).")) { v -> vm.updateSettings { it.copy(passScreen = v) } }
-        }
-
-        SectionTitle(tr("Barrierefreiheit", "Accessibility"))
-        Panel(Modifier.fillMaxWidth(), padding = 12.dp) {
-            LabeledSwitchRow(tr("Alternative Steuerung", "Alternative controls"), s.altControls,
-                tr("Tasten statt Wischgesten für alle Spielaktionen.", "Buttons instead of swipe gestures for all game actions.")) { v -> vm.updateSettings { it.copy(altControls = v) } }
-            LabeledSwitchRow(tr("Große Bedienelemente", "Large touch targets"), s.largeTargets) { v -> vm.updateSettings { it.copy(largeTargets = v) } }
-            Text(tr("Textgröße: ${(s.textScale * 100).roundToInt()} %", "Text size: ${(s.textScale * 100).roundToInt()} %"), style = Type.small, color = p.muted)
-            Slider(s.textScale, { v -> vm.updateSettings { it.copy(textScale = (v * 20).roundToInt() / 20f) } }, valueRange = 0.85f..1.5f, colors = sliderColors,
-                modifier = Modifier.semantics { contentDescription = "Text size" })
-        }
-
-        SectionTitle(tr("Profil", "Profile"))
-        Panel(Modifier.fillMaxWidth(), padding = 12.dp) {
-            OutlinedTextField(s.playerName, { v -> vm.updateSettings { it.copy(playerName = v.take(16)) } }, singleLine = true, modifier = Modifier.fillMaxWidth(),
-                label = { Text(tr("Dein Name", "Your name")) }, colors = fieldColors)
-            Spacer(Modifier.height(6.dp))
-            ColorPicker(s.playerColor.coerceIn(PlayerColors.indices), emptySet()) { c -> vm.updateSettings { it.copy(playerColor = c) } }
-        }
-
-        SectionTitle(tr("Standard-Kategorien", "Default categories"))
-        CategoryPicker(s.defaultCategories) { c -> vm.updateSettings { it.copy(defaultCategories = c) } }
-
-        SectionTitle(tr("Online-Server", "Online server"))
-        Panel(Modifier.fillMaxWidth(), padding = 12.dp) {
-            OutlinedTextField(server, { server = it.trim(); testResult = null }, singleLine = true, modifier = Modifier.fillMaxWidth(),
-                label = { Text(tr("Server-Adresse (z. B. 192.168.0.10:8080)", "Server address (e.g. 192.168.0.10:8080)")) },
-                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri), colors = fieldColors)
-            Spacer(Modifier.height(6.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                GlossyButton(tr("Speichern", "Save"), Modifier.weight(1f), color = p.accent3, textColor = Color.White, height = 48.dp) { vm.updateSettings { it.copy(serverUrl = server) } }
-                Spacer(Modifier.width(8.dp))
-                GlossyButton(tr("Testen", "Test"), Modifier.weight(1f), enabled = server.isNotBlank() && !testing, color = p.surfaceHi, textColor = p.onSurface, height = 48.dp) {
-                    testing = true
-                    scope.launch { testResult = OnlineClient(scope, "test").testServer(server); testing = false }
-                }
-            }
-            when {
-                testing -> CircularProgressIndicator(color = p.accent3)
-                testResult == true -> Text(tr("✓ Server erreichbar", "✓ Server reachable"), style = Type.smallBold, color = p.good)
-                testResult == false -> Text(tr("✕ Server nicht erreichbar", "✕ Server unreachable"), style = Type.smallBold, color = p.bad)
-            }
-        }
-
-        SectionTitle(tr("Daten", "Data"))
-        Panel(Modifier.fillMaxWidth(), padding = 12.dp) {
-            GlossyButton(tr("Daten exportieren", "Export data"), Modifier.fillMaxWidth(), color = p.surfaceHi, textColor = p.onSurface, height = 48.dp) { exportLauncher.launch("schaetzit-export.json") }
-            Spacer(Modifier.height(8.dp))
-            GlossyButton(tr("Daten importieren", "Import data"), Modifier.fillMaxWidth(), color = p.surfaceHi, textColor = p.onSurface, height = 48.dp) { importLauncher.launch(arrayOf("application/json", "text/plain", "*/*")) }
-            Spacer(Modifier.height(8.dp))
-            GlossyButton(tr("Gespeichertes Spiel löschen", "Delete saved game"), Modifier.fillMaxWidth(), enabled = vm.repo.hasSavedGame(), color = p.surfaceHi, textColor = p.onSurface, height = 48.dp) { confirm = "save" }
-            Spacer(Modifier.height(8.dp))
-            GlossyButton(tr("Fragen-Wiederholungsschutz zurücksetzen", "Reset question repeat protection"), Modifier.fillMaxWidth(), color = p.surfaceHi, textColor = p.onSurface, height = 48.dp) { confirm = "recent" }
-            Spacer(Modifier.height(8.dp))
-            GlossyButton(tr("Statistiken zurücksetzen", "Reset statistics"), Modifier.fillMaxWidth(), color = p.bad, textColor = Color.White, height = 48.dp) { confirm = "stats" }
-            Spacer(Modifier.height(8.dp))
-            GlossyButton(tr("Einstellungen zurücksetzen", "Reset settings"), Modifier.fillMaxWidth(), color = p.bad, textColor = Color.White, height = 48.dp) { confirm = "settings" }
-            message?.let { Text(it, style = Type.smallBold, color = p.accent3) }
-        }
-
-        SectionTitle(tr("Info", "Info"))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            GlossyButton(tr("Spielregeln", "Rules"), Modifier.weight(1f), color = p.surfaceHi, textColor = p.onSurface, height = 48.dp) { vm.navigate(Screen.Rules) }
-            GlossyButton(tr("Über & Lizenzen", "About & licences"), Modifier.weight(1f), color = p.surfaceHi, textColor = p.onSurface, height = 48.dp) { vm.navigate(Screen.About) }
-        }
-        Spacer(Modifier.height(24.dp))
-    }
-
-    confirm?.let { what ->
-        ConfirmDialog(
-            when (what) {
-                "save" -> tr("Gespeichertes Spiel löschen?", "Delete saved game?")
-                "recent" -> tr("Wiederholungsschutz zurücksetzen?", "Reset repeat protection?")
-                "stats" -> tr("Alle Statistiken löschen?", "Delete all statistics?")
-                else -> tr("Alle Einstellungen zurücksetzen?", "Reset all settings?")
-            },
-            tr("Das kann nicht rückgängig gemacht werden.", "This cannot be undone."),
-            onConfirm = {
-                when (what) {
-                    "save" -> vm.repo.deleteSavedGame()
-                    "recent" -> vm.repo.resetRecentQuestions()
-                    "stats" -> vm.resetStats()
-                    else -> { vm.updateSettings { de.schaetzit.app.data.Settings() }; server = "" }
-                }
-                confirm = null
-            },
-            onDismiss = { confirm = null },
-        )
-    }
 }
 
 // =============================================================== RULES

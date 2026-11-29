@@ -18,6 +18,9 @@ import androidx.compose.ui.unit.center
 import androidx.test.core.app.ApplicationProvider
 import de.schaetzit.core.stats.GameMode
 import de.schaetzit.app.data.ThemeMode
+import de.schaetzit.app.data.DesignSettings
+import de.schaetzit.app.data.DesignStyle
+import androidx.compose.ui.test.onNodeWithContentDescription
 import de.schaetzit.core.model.GameAction
 import de.schaetzit.core.model.GameConfig
 import de.schaetzit.core.model.Lang
@@ -95,6 +98,23 @@ class UiFlowTest {
         if (game) {
             vm.startLocalGame(GameConfig(listOf(Player("h0", "Anna", 0), Player("h1", "Ben", 3)), firstStarter = 0, seed = 11), GameMode.LOCAL)
             shot("${tag}_10_game")
+        }
+    }
+
+
+    @Test fun designWorlds() {
+        val vm = vm()
+        rule.mainClock.autoAdvance = false
+        rule.setContent { App(vm) }
+        for ((style, dark) in listOf(DesignStyle.GLASS to true, DesignStyle.PARTY to false, DesignStyle.MINIMAL to true, DesignStyle.GLASS to false, DesignStyle.MINIMAL to false)) {
+            val tag = "v3_" + style.name.lowercase() + if (dark) "_dark" else "_light"
+            vm.updateSettings { it.copy(design = DesignSettings(style = style), theme = if (dark) ThemeMode.DARK else ThemeMode.LIGHT, passScreen = false) }
+            vm.home(); shot("${tag}_1_menu")
+            vm.navigate(Screen.SettingsScreen); rule.mainClock.advanceTimeBy(500)
+            rule.onNodeWithContentDescription("tab_design").performClick(); shot("${tag}_2_design_tab")
+            vm.startLocalGame(GameConfig(listOf(Player("h0", "Anna", 0), Player("h1", "Ben", 3)), firstStarter = 0, seed = 11), GameMode.LOCAL)
+            shot("${tag}_3_game")
+            vm.endSession()
         }
     }
 

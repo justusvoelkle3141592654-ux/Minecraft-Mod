@@ -224,7 +224,10 @@ class GameEngine(private val lookup: (String) -> Question) {
                 if (final) s.copy(phase = Phase.ROUND_END) else revealNext(s)
             }
             is GameAction.Doubt -> {
-                var s = state.copy(lastDoubt = DoubtResult(me, prev, correct, final, state.events.size))
+                val result = DoubtResult(me, prev, correct, final, state.events.size)
+                var s = state.copy(lastDoubt = result, doubtLog = state.doubtLog + result)
+                // A non-final doubt opens the control window: the true order of the revealed items becomes public.
+                if (!final) s = s.copy(knownOrder = q.correctOrder(state.arrangement))
                 s = s.updateStats(me) { it.copy(doubts = it.doubts + 1, correctDoubts = it.correctDoubts + if (correct) 0 else 1) }
                 if (correct) {
                     s = score(s, me, rules.pointsWrongDoubt, ScoreReason.WRONG_DOUBT)
@@ -262,7 +265,7 @@ class GameEngine(private val lookup: (String) -> Question) {
             round = round, starter = starter, current = starter, phase = Phase.DRAW_CARD,
             questionId = null, cardItems = emptyList(), revealed = 0, arrangement = emptyList(), pendingItems = emptyList(),
             placedThisTurn = emptyList(), lastPlacer = null, windowOpen = false, holderFlipped = false,
-            lastDoubt = null, itemColors = emptyList(),
+            lastDoubt = null, itemColors = emptyList(), knownOrder = emptyList(),
         )
     }
 

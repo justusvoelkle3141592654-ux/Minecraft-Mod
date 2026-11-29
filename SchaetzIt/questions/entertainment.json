@@ -25,13 +25,6 @@
    "items": [
     {
      "name": {
-      "de": "Mary Poppins",
-      "en": "Mary Poppins"
-     },
-     "value": 1964
-    },
-    {
-     "name": {
       "de": "Das Leben der Anderen",
       "en": "The Lives of Others"
      },
@@ -39,38 +32,10 @@
     },
     {
      "name": {
-      "de": "Zurück in die Zukunft",
-      "en": "Back to the Future"
+      "de": "Kevin – Allein zu Haus",
+      "en": "Home Alone"
      },
-     "value": 1985
-    },
-    {
-     "name": {
-      "de": "Der Pate",
-      "en": "The Godfather"
-     },
-     "value": 1972
-    },
-    {
-     "name": {
-      "de": "Good Bye, Lenin!",
-      "en": "Good Bye, Lenin!"
-     },
-     "value": 2003
-    },
-    {
-     "name": {
-      "de": "Alien",
-      "en": "Alien"
-     },
-     "value": 1979
-    },
-    {
-     "name": {
-      "de": "Metropolis",
-      "en": "Metropolis"
-     },
-     "value": 1927
+     "value": 1990
     },
     {
      "name": {
@@ -81,17 +46,59 @@
     },
     {
      "name": {
-      "de": "Im Westen nichts Neues (Netflix)",
-      "en": "All Quiet on the Western Front (Netflix)"
+      "de": "Das Boot",
+      "en": "Das Boot"
      },
-     "value": 2022
+     "value": 1981
     },
     {
      "name": {
-      "de": "Inception",
-      "en": "Inception"
+      "de": "Der weiße Hai",
+      "en": "Jaws"
      },
-     "value": 2010
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Vom Winde verweht",
+      "en": "Gone with the Wind"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Harry Potter und der Stein der Weisen (Film)",
+      "en": "Harry Potter and the Philosopher's Stone (film)"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Psycho",
+      "en": "Psycho"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Sissi",
+      "en": "Sissi"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Alien",
+      "en": "Alien"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 1972
     },
     {
      "name": {
@@ -99,13 +106,6 @@
       "en": "Dr. No"
      },
      "value": 1962
-    },
-    {
-     "name": {
-      "de": "Avengers: Endgame",
-      "en": "Avengers: Endgame"
-     },
-     "value": 2019
     }
    ],
    "source": {
@@ -143,48 +143,6 @@
    "items": [
     {
      "name": {
-      "de": "Metropolis",
-      "en": "Metropolis"
-     },
-     "value": 1927
-    },
-    {
-     "name": {
-      "de": "Barbie",
-      "en": "Barbie"
-     },
-     "value": 2023
-    },
-    {
-     "name": {
-      "de": "Harry Potter und der Stein der Weisen (Film)",
-      "en": "Harry Potter and the Philosopher's Stone (film)"
-     },
-     "value": 2001
-    },
-    {
-     "name": {
-      "de": "Der Pate",
-      "en": "The Godfather"
-     },
-     "value": 1972
-    },
-    {
-     "name": {
-      "de": "Matrix",
-      "en": "The Matrix"
-     },
-     "value": 1999
-    },
-    {
-     "name": {
-      "de": "Kevin – Allein zu Haus",
-      "en": "Home Alone"
-     },
-     "value": 1990
-    },
-    {
-     "name": {
       "de": "Avengers: Endgame",
       "en": "Avengers: Endgame"
      },
@@ -192,17 +150,24 @@
     },
     {
      "name": {
-      "de": "James Bond jagt Dr. No",
-      "en": "Dr. No"
+      "de": "Lola rennt",
+      "en": "Run Lola Run"
      },
-     "value": 1962
+     "value": 1998
     },
     {
      "name": {
-      "de": "Das Boot",
-      "en": "Das Boot"
+      "de": "Im Westen nichts Neues (Netflix)",
+      "en": "All Quiet on the Western Front (Netflix)"
      },
-     "value": 1981
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Zurück in die Zukunft",
+      "en": "Back to the Future"
+     },
+     "value": 1985
     },
     {
      "name": {
@@ -213,17 +178,52 @@
     },
     {
      "name": {
-      "de": "Krieg der Sterne",
-      "en": "Star Wars"
+      "de": "Forrest Gump",
+      "en": "Forrest Gump"
      },
-     "value": 1977
+     "value": 1994
     },
     {
      "name": {
-      "de": "Zurück in die Zukunft",
-      "en": "Back to the Future"
+      "de": "Metropolis",
+      "en": "Metropolis"
      },
-     "value": 1985
+     "value": 1927
+    },
+    {
+     "name": {
+      "de": "Avatar",
+      "en": "Avatar"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "King Kong und die weiße Frau",
+      "en": "King Kong"
+     },
+     "value": 1933
+    },
+    {
+     "name": {
+      "de": "E.T. – Der Außerirdische",
+      "en": "E.T. the Extra-Terrestrial"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "Dirty Dancing",
+      "en": "Dirty Dancing"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Good Bye, Lenin!",
+      "en": "Good Bye, Lenin!"
+     },
+     "value": 2003
     }
    ],
    "source": {
@@ -261,20 +261,6 @@
    "items": [
     {
      "name": {
-      "de": "James Bond jagt Dr. No",
-      "en": "Dr. No"
-     },
-     "value": 1962
-    },
-    {
-     "name": {
-      "de": "Harry Potter und der Stein der Weisen (Film)",
-      "en": "Harry Potter and the Philosopher's Stone (film)"
-     },
-     "value": 2001
-    },
-    {
-     "name": {
       "de": "2001: Odyssee im Weltraum",
       "en": "2001: A Space Odyssey"
      },
@@ -289,45 +275,17 @@
     },
     {
      "name": {
-      "de": "Psycho",
-      "en": "Psycho"
+      "de": "Ist das Leben nicht schön?",
+      "en": "It's a Wonderful Life"
      },
-     "value": 1960
+     "value": 1946
     },
     {
      "name": {
-      "de": "Der weiße Hai",
-      "en": "Jaws"
+      "de": "Inception",
+      "en": "Inception"
      },
-     "value": 1975
-    },
-    {
-     "name": {
-      "de": "Casablanca",
-      "en": "Casablanca"
-     },
-     "value": 1942
-    },
-    {
-     "name": {
-      "de": "Avatar",
-      "en": "Avatar"
-     },
-     "value": 2009
-    },
-    {
-     "name": {
-      "de": "Titanic",
-      "en": "Titanic"
-     },
-     "value": 1997
-    },
-    {
-     "name": {
-      "de": "Avengers: Endgame",
-      "en": "Avengers: Endgame"
-     },
-     "value": 2019
+     "value": 2010
     },
     {
      "name": {
@@ -342,6 +300,48 @@
       "en": "Star Wars"
      },
      "value": 1977
+    },
+    {
+     "name": {
+      "de": "Die unendliche Geschichte (Film)",
+      "en": "The NeverEnding Story (film)"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Casablanca",
+      "en": "Casablanca"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Good Bye, Lenin!",
+      "en": "Good Bye, Lenin!"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "James Bond jagt Dr. No",
+      "en": "Dr. No"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Jurassic Park",
+      "en": "Jurassic Park"
+     },
+     "value": 1993
     }
    ],
    "source": {
@@ -379,45 +379,10 @@
    "items": [
     {
      "name": {
-      "de": "Im Westen nichts Neues (Netflix)",
-      "en": "All Quiet on the Western Front (Netflix)"
-     },
-     "value": 2022
-    },
-    {
-     "name": {
-      "de": "King Kong und die weiße Frau",
-      "en": "King Kong"
-     },
-     "value": 1933
-    },
-    {
-     "name": {
-      "de": "Forrest Gump",
-      "en": "Forrest Gump"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "Die unendliche Geschichte (Film)",
-      "en": "The NeverEnding Story (film)"
-     },
-     "value": 1984
-    },
-    {
-     "name": {
       "de": "Inception",
       "en": "Inception"
      },
      "value": 2010
-    },
-    {
-     "name": {
-      "de": "Kevin – Allein zu Haus",
-      "en": "Home Alone"
-     },
-     "value": 1990
     },
     {
      "name": {
@@ -428,10 +393,59 @@
     },
     {
      "name": {
-      "de": "E.T. – Der Außerirdische",
-      "en": "E.T. the Extra-Terrestrial"
+      "de": "Der weiße Hai",
+      "en": "Jaws"
      },
-     "value": 1982
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Harry Potter und der Stein der Weisen (Film)",
+      "en": "Harry Potter and the Philosopher's Stone (film)"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Im Westen nichts Neues (Netflix)",
+      "en": "All Quiet on the Western Front (Netflix)"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Lola rennt",
+      "en": "Run Lola Run"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Die unendliche Geschichte (Film)",
+      "en": "The NeverEnding Story (film)"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Mary Poppins",
+      "en": "Mary Poppins"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Casablanca",
+      "en": "Casablanca"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Sissi",
+      "en": "Sissi"
+     },
+     "value": 1955
     },
     {
      "name": {
@@ -442,24 +456,10 @@
     },
     {
      "name": {
-      "de": "Good Bye, Lenin!",
-      "en": "Good Bye, Lenin!"
+      "de": "2001: Odyssee im Weltraum",
+      "en": "2001: A Space Odyssey"
      },
-     "value": 2003
-    },
-    {
-     "name": {
-      "de": "Der Pate",
-      "en": "The Godfather"
-     },
-     "value": 1972
-    },
-    {
-     "name": {
-      "de": "Alien",
-      "en": "Alien"
-     },
-     "value": 1979
+     "value": 1968
     }
    ],
    "source": {
@@ -497,17 +497,10 @@
    "items": [
     {
      "name": {
-      "de": "Zurück in die Zukunft",
-      "en": "Back to the Future"
+      "de": "Avatar",
+      "en": "Avatar"
      },
-     "value": 1985
-    },
-    {
-     "name": {
-      "de": "Mary Poppins",
-      "en": "Mary Poppins"
-     },
-     "value": 1964
+     "value": 2009
     },
     {
      "name": {
@@ -518,13 +511,6 @@
     },
     {
      "name": {
-      "de": "Lola rennt",
-      "en": "Run Lola Run"
-     },
-     "value": 1998
-    },
-    {
-     "name": {
       "de": "Alien",
       "en": "Alien"
      },
@@ -532,17 +518,31 @@
     },
     {
      "name": {
-      "de": "Harry Potter und der Stein der Weisen (Film)",
-      "en": "Harry Potter and the Philosopher's Stone (film)"
+      "de": "Dirty Dancing",
+      "en": "Dirty Dancing"
      },
-     "value": 2001
+     "value": 1987
     },
     {
      "name": {
-      "de": "Der Pate",
-      "en": "The Godfather"
+      "de": "Das Boot",
+      "en": "Das Boot"
      },
-     "value": 1972
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Vom Winde verweht",
+      "en": "Gone with the Wind"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Zurück in die Zukunft",
+      "en": "Back to the Future"
+     },
+     "value": 1985
     },
     {
      "name": {
@@ -553,6 +553,20 @@
     },
     {
      "name": {
+      "de": "Forrest Gump",
+      "en": "Forrest Gump"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Krieg der Sterne",
+      "en": "Star Wars"
+     },
+     "value": 1977
+    },
+    {
+     "name": {
       "de": "Barbie",
       "en": "Barbie"
      },
@@ -560,24 +574,10 @@
     },
     {
      "name": {
-      "de": "Avatar",
-      "en": "Avatar"
+      "de": "Ist das Leben nicht schön?",
+      "en": "It's a Wonderful Life"
      },
-     "value": 2009
-    },
-    {
-     "name": {
-      "de": "King Kong und die weiße Frau",
-      "en": "King Kong"
-     },
-     "value": 1933
-    },
-    {
-     "name": {
-      "de": "Der weiße Hai",
-      "en": "Jaws"
-     },
-     "value": 1975
+     "value": 1946
     }
    ],
    "source": {
@@ -615,24 +615,45 @@
    "items": [
     {
      "name": {
-      "de": "Das Boot",
-      "en": "Das Boot"
+      "de": "Avengers: Endgame",
+      "en": "Avengers: Endgame"
      },
-     "value": 1981
+     "value": 2019
     },
     {
      "name": {
-      "de": "Casablanca",
-      "en": "Casablanca"
+      "de": "Matrix",
+      "en": "The Matrix"
      },
-     "value": 1942
+     "value": 1999
     },
     {
      "name": {
-      "de": "Barbie",
-      "en": "Barbie"
+      "de": "E.T. – Der Außerirdische",
+      "en": "E.T. the Extra-Terrestrial"
      },
-     "value": 2023
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "King Kong und die weiße Frau",
+      "en": "King Kong"
+     },
+     "value": 1933
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 1972
     },
     {
      "name": {
@@ -643,48 +664,6 @@
     },
     {
      "name": {
-      "de": "Zurück in die Zukunft",
-      "en": "Back to the Future"
-     },
-     "value": 1985
-    },
-    {
-     "name": {
-      "de": "Avatar",
-      "en": "Avatar"
-     },
-     "value": 2009
-    },
-    {
-     "name": {
-      "de": "Jurassic Park",
-      "en": "Jurassic Park"
-     },
-     "value": 1993
-    },
-    {
-     "name": {
-      "de": "Alien",
-      "en": "Alien"
-     },
-     "value": 1979
-    },
-    {
-     "name": {
-      "de": "Kevin – Allein zu Haus",
-      "en": "Home Alone"
-     },
-     "value": 1990
-    },
-    {
-     "name": {
-      "de": "Dirty Dancing",
-      "en": "Dirty Dancing"
-     },
-     "value": 1987
-    },
-    {
-     "name": {
       "de": "Metropolis",
       "en": "Metropolis"
      },
@@ -692,10 +671,31 @@
     },
     {
      "name": {
-      "de": "Matrix",
-      "en": "The Matrix"
+      "de": "Barbie",
+      "en": "Barbie"
      },
-     "value": 1999
+     "value": 2023
+    },
+    {
+     "name": {
+      "de": "Krieg der Sterne",
+      "en": "Star Wars"
+     },
+     "value": 1977
+    },
+    {
+     "name": {
+      "de": "Der weiße Hai",
+      "en": "Jaws"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Dirty Dancing",
+      "en": "Dirty Dancing"
+     },
+     "value": 1987
     }
    ],
    "source": {
@@ -733,24 +733,17 @@
    "items": [
     {
      "name": {
-      "de": "Vom Winde verweht",
-      "en": "Gone with the Wind"
-     },
-     "value": 1939
-    },
-    {
-     "name": {
-      "de": "Krieg der Sterne",
-      "en": "Star Wars"
-     },
-     "value": 1977
-    },
-    {
-     "name": {
       "de": "Sissi",
       "en": "Sissi"
      },
      "value": 1955
+    },
+    {
+     "name": {
+      "de": "Forrest Gump",
+      "en": "Forrest Gump"
+     },
+     "value": 1994
     },
     {
      "name": {
@@ -761,10 +754,17 @@
     },
     {
      "name": {
-      "de": "2001: Odyssee im Weltraum",
-      "en": "2001: A Space Odyssey"
+      "de": "Metropolis",
+      "en": "Metropolis"
      },
-     "value": 1968
+     "value": 1927
+    },
+    {
+     "name": {
+      "de": "Die unendliche Geschichte (Film)",
+      "en": "The NeverEnding Story (film)"
+     },
+     "value": 1984
     },
     {
      "name": {
@@ -775,45 +775,38 @@
     },
     {
      "name": {
-      "de": "Der Pate",
-      "en": "The Godfather"
+      "de": "Harry Potter und der Stein der Weisen (Film)",
+      "en": "Harry Potter and the Philosopher's Stone (film)"
      },
-     "value": 1972
+     "value": 2001
     },
     {
      "name": {
-      "de": "Mary Poppins",
-      "en": "Mary Poppins"
+      "de": "Der weiße Hai",
+      "en": "Jaws"
      },
-     "value": 1964
+     "value": 1975
     },
     {
      "name": {
-      "de": "James Bond jagt Dr. No",
-      "en": "Dr. No"
+      "de": "King Kong und die weiße Frau",
+      "en": "King Kong"
      },
-     "value": 1962
+     "value": 1933
     },
     {
      "name": {
-      "de": "Alien",
-      "en": "Alien"
+      "de": "Krieg der Sterne",
+      "en": "Star Wars"
      },
-     "value": 1979
+     "value": 1977
     },
     {
      "name": {
-      "de": "Jurassic Park",
-      "en": "Jurassic Park"
+      "de": "Good Bye, Lenin!",
+      "en": "Good Bye, Lenin!"
      },
-     "value": 1993
-    },
-    {
-     "name": {
-      "de": "Avengers: Endgame",
-      "en": "Avengers: Endgame"
-     },
-     "value": 2019
+     "value": 2003
     }
    ],
    "source": {
@@ -851,59 +844,24 @@
    "items": [
     {
      "name": {
-      "de": "King Kong und die weiße Frau",
-      "en": "King Kong"
+      "de": "Das Boot",
+      "en": "Das Boot"
      },
-     "value": 1933
+     "value": 1981
     },
     {
      "name": {
-      "de": "Casablanca",
-      "en": "Casablanca"
+      "de": "Die unendliche Geschichte (Film)",
+      "en": "The NeverEnding Story (film)"
      },
-     "value": 1942
+     "value": 1984
     },
     {
      "name": {
-      "de": "Psycho",
-      "en": "Psycho"
+      "de": "Avatar",
+      "en": "Avatar"
      },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "Zurück in die Zukunft",
-      "en": "Back to the Future"
-     },
-     "value": 1985
-    },
-    {
-     "name": {
-      "de": "Jurassic Park",
-      "en": "Jurassic Park"
-     },
-     "value": 1993
-    },
-    {
-     "name": {
-      "de": "Barbie",
-      "en": "Barbie"
-     },
-     "value": 2023
-    },
-    {
-     "name": {
-      "de": "Dirty Dancing",
-      "en": "Dirty Dancing"
-     },
-     "value": 1987
-    },
-    {
-     "name": {
-      "de": "E.T. – Der Außerirdische",
-      "en": "E.T. the Extra-Terrestrial"
-     },
-     "value": 1982
+     "value": 2009
     },
     {
      "name": {
@@ -914,24 +872,52 @@
     },
     {
      "name": {
-      "de": "Ist das Leben nicht schön?",
-      "en": "It's a Wonderful Life"
+      "de": "Alien",
+      "en": "Alien"
      },
-     "value": 1946
+     "value": 1979
     },
     {
      "name": {
-      "de": "Das Leben der Anderen",
-      "en": "The Lives of Others"
+      "de": "Vom Winde verweht",
+      "en": "Gone with the Wind"
      },
-     "value": 2006
+     "value": 1939
     },
     {
      "name": {
-      "de": "2001: Odyssee im Weltraum",
-      "en": "2001: A Space Odyssey"
+      "de": "Forrest Gump",
+      "en": "Forrest Gump"
      },
-     "value": 1968
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "James Bond jagt Dr. No",
+      "en": "Dr. No"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Avengers: Endgame",
+      "en": "Avengers: Endgame"
+     },
+     "value": 2019
+    },
+    {
+     "name": {
+      "de": "Harry Potter und der Stein der Weisen (Film)",
+      "en": "Harry Potter and the Philosopher's Stone (film)"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 1997
     }
    ],
    "source": {
@@ -969,45 +955,73 @@
    "items": [
     {
      "name": {
+      "de": "Psy: Gangnam Style",
+      "en": "Psy: Gangnam Style"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Taylor Swift: Anti-Hero",
+      "en": "Taylor Swift: Anti-Hero"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Hamilton (Musical)",
+      "en": "Hamilton (musical)"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Madonna: Like a Virgin",
+      "en": "Madonna: Like a Virgin"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Beyoncé: Crazy in Love",
+      "en": "Beyoncé: Crazy in Love"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Bernstein: West Side Story (Musical)",
+      "en": "Bernstein: West Side Story (musical)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Cats (Musical, London)",
+      "en": "Cats (musical, London)"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Queen: Bohemian Rhapsody",
+      "en": "Queen: Bohemian Rhapsody"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "The Beatles: Please Please Me (Album)",
+      "en": "The Beatles: Please Please Me (album)"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
       "de": "Britney Spears: …Baby One More Time",
       "en": "Britney Spears: …Baby One More Time"
      },
      "value": 1998
-    },
-    {
-     "name": {
-      "de": "Elvis Presley: Heartbreak Hotel",
-      "en": "Elvis Presley: Heartbreak Hotel"
-     },
-     "value": 1956
-    },
-    {
-     "name": {
-      "de": "ABBA: Waterloo (ESC-Sieg)",
-      "en": "ABBA: Waterloo (Eurovision win)"
-     },
-     "value": 1974
-    },
-    {
-     "name": {
-      "de": "Helene Fischer: Atemlos durch die Nacht",
-      "en": "Helene Fischer: Atemlos durch die Nacht"
-     },
-     "value": 2013
-    },
-    {
-     "name": {
-      "de": "Beethoven: 9. Sinfonie",
-      "en": "Beethoven: Symphony No. 9"
-     },
-     "value": 1824
-    },
-    {
-     "name": {
-      "de": "The Rolling Stones: Satisfaction",
-      "en": "The Rolling Stones: Satisfaction"
-     },
-     "value": 1965
     },
     {
      "name": {
@@ -1022,34 +1036,6 @@
       "en": "AC/DC: Highway to Hell"
      },
      "value": 1979
-    },
-    {
-     "name": {
-      "de": "John Lennon: Imagine",
-      "en": "John Lennon: Imagine"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Mozart: Die Zauberflöte",
-      "en": "Mozart: The Magic Flute"
-     },
-     "value": 1791
-    },
-    {
-     "name": {
-      "de": "Hamilton (Musical)",
-      "en": "Hamilton (musical)"
-     },
-     "value": 2015
-    },
-    {
-     "name": {
-      "de": "Nirvana: Nevermind",
-      "en": "Nirvana: Nevermind"
-     },
-     "value": 1991
     }
    ],
    "source": {
@@ -1087,10 +1073,24 @@
    "items": [
     {
      "name": {
-      "de": "Bernstein: West Side Story (Musical)",
-      "en": "Bernstein: West Side Story (musical)"
+      "de": "The Beatles: Abbey Road",
+      "en": "The Beatles: Abbey Road"
      },
-     "value": 1957
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Elvis Presley: Heartbreak Hotel",
+      "en": "Elvis Presley: Heartbreak Hotel"
+     },
+     "value": 1956
+    },
+    {
+     "name": {
+      "de": "Beethoven: 9. Sinfonie",
+      "en": "Beethoven: Symphony No. 9"
+     },
+     "value": 1824
     },
     {
      "name": {
@@ -1101,13 +1101,6 @@
     },
     {
      "name": {
-      "de": "ABBA: Waterloo (ESC-Sieg)",
-      "en": "ABBA: Waterloo (Eurovision win)"
-     },
-     "value": 1974
-    },
-    {
-     "name": {
       "de": "Luis Fonsi: Despacito",
       "en": "Luis Fonsi: Despacito"
      },
@@ -1115,59 +1108,52 @@
     },
     {
      "name": {
-      "de": "Beyoncé: Crazy in Love",
-      "en": "Beyoncé: Crazy in Love"
+      "de": "John Lennon: Imagine",
+      "en": "John Lennon: Imagine"
      },
-     "value": 2003
+     "value": 1971
     },
     {
      "name": {
-      "de": "Psy: Gangnam Style",
-      "en": "Psy: Gangnam Style"
+      "de": "Lena: Satellite (ESC-Sieg)",
+      "en": "Lena: Satellite (Eurovision win)"
      },
-     "value": 2012
+     "value": 2010
     },
     {
      "name": {
-      "de": "Das Phantom der Oper (Musical)",
-      "en": "The Phantom of the Opera (musical)"
+      "de": "Nena: 99 Luftballons",
+      "en": "Nena: 99 Luftballons"
      },
-     "value": 1986
+     "value": 1983
     },
     {
      "name": {
-      "de": "The Beatles: Please Please Me (Album)",
-      "en": "The Beatles: Please Please Me (album)"
+      "de": "Helene Fischer: Atemlos durch die Nacht",
+      "en": "Helene Fischer: Atemlos durch die Nacht"
      },
-     "value": 1963
+     "value": 2013
     },
     {
      "name": {
-      "de": "Michael Jackson: Thriller",
-      "en": "Michael Jackson: Thriller"
+      "de": "ABBA: Waterloo (ESC-Sieg)",
+      "en": "ABBA: Waterloo (Eurovision win)"
      },
-     "value": 1982
+     "value": 1974
     },
     {
      "name": {
-      "de": "Tschaikowsky: Schwanensee",
-      "en": "Tchaikovsky: Swan Lake"
+      "de": "The Rolling Stones: Satisfaction",
+      "en": "The Rolling Stones: Satisfaction"
      },
-     "value": 1877
+     "value": 1965
     },
     {
      "name": {
-      "de": "The Beatles: Abbey Road",
-      "en": "The Beatles: Abbey Road"
+      "de": "Mozart: Die Zauberflöte",
+      "en": "Mozart: The Magic Flute"
      },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Taylor Swift: Anti-Hero",
-      "en": "Taylor Swift: Anti-Hero"
-     },
-     "value": 2022
+     "value": 1791
     }
    ],
    "source": {
@@ -1205,73 +1191,24 @@
    "items": [
     {
      "name": {
-      "de": "ABBA: Waterloo (ESC-Sieg)",
-      "en": "ABBA: Waterloo (Eurovision win)"
+      "de": "Tschaikowsky: Schwanensee",
+      "en": "Tchaikovsky: Swan Lake"
      },
-     "value": 1974
+     "value": 1877
     },
     {
      "name": {
-      "de": "Helene Fischer: Atemlos durch die Nacht",
-      "en": "Helene Fischer: Atemlos durch die Nacht"
+      "de": "The Weeknd: Blinding Lights",
+      "en": "The Weeknd: Blinding Lights"
      },
-     "value": 2013
+     "value": 2019
     },
     {
      "name": {
-      "de": "Elvis Presley: Heartbreak Hotel",
-      "en": "Elvis Presley: Heartbreak Hotel"
+      "de": "Das Phantom der Oper (Musical)",
+      "en": "The Phantom of the Opera (musical)"
      },
-     "value": 1956
-    },
-    {
-     "name": {
-      "de": "Nirvana: Nevermind",
-      "en": "Nirvana: Nevermind"
-     },
-     "value": 1991
-    },
-    {
-     "name": {
-      "de": "Hamilton (Musical)",
-      "en": "Hamilton (musical)"
-     },
-     "value": 2015
-    },
-    {
-     "name": {
-      "de": "Lena: Satellite (ESC-Sieg)",
-      "en": "Lena: Satellite (Eurovision win)"
-     },
-     "value": 2010
-    },
-    {
-     "name": {
-      "de": "Madonna: Like a Virgin",
-      "en": "Madonna: Like a Virgin"
-     },
-     "value": 1984
-    },
-    {
-     "name": {
-      "de": "Britney Spears: …Baby One More Time",
-      "en": "Britney Spears: …Baby One More Time"
-     },
-     "value": 1998
-    },
-    {
-     "name": {
-      "de": "The Beatles: Please Please Me (Album)",
-      "en": "The Beatles: Please Please Me (album)"
-     },
-     "value": 1963
-    },
-    {
-     "name": {
-      "de": "The Beatles: Abbey Road",
-      "en": "The Beatles: Abbey Road"
-     },
-     "value": 1969
+     "value": 1986
     },
     {
      "name": {
@@ -1282,10 +1219,59 @@
     },
     {
      "name": {
-      "de": "Tschaikowsky: Schwanensee",
-      "en": "Tchaikovsky: Swan Lake"
+      "de": "Nirvana: Nevermind",
+      "en": "Nirvana: Nevermind"
      },
-     "value": 1877
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Luis Fonsi: Despacito",
+      "en": "Luis Fonsi: Despacito"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Britney Spears: …Baby One More Time",
+      "en": "Britney Spears: …Baby One More Time"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Bernstein: West Side Story (Musical)",
+      "en": "Bernstein: West Side Story (musical)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "AC/DC: Highway to Hell",
+      "en": "AC/DC: Highway to Hell"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Madonna: Like a Virgin",
+      "en": "Madonna: Like a Virgin"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "ABBA: Waterloo (ESC-Sieg)",
+      "en": "ABBA: Waterloo (Eurovision win)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Spice Girls: Wannabe",
+      "en": "Spice Girls: Wannabe"
+     },
+     "value": 1996
     }
    ],
    "source": {
@@ -1323,62 +1309,6 @@
    "items": [
     {
      "name": {
-      "de": "Cats (Musical, London)",
-      "en": "Cats (musical, London)"
-     },
-     "value": 1981
-    },
-    {
-     "name": {
-      "de": "Helene Fischer: Atemlos durch die Nacht",
-      "en": "Helene Fischer: Atemlos durch die Nacht"
-     },
-     "value": 2013
-    },
-    {
-     "name": {
-      "de": "Britney Spears: …Baby One More Time",
-      "en": "Britney Spears: …Baby One More Time"
-     },
-     "value": 1998
-    },
-    {
-     "name": {
-      "de": "Luis Fonsi: Despacito",
-      "en": "Luis Fonsi: Despacito"
-     },
-     "value": 2017
-    },
-    {
-     "name": {
-      "de": "Lena: Satellite (ESC-Sieg)",
-      "en": "Lena: Satellite (Eurovision win)"
-     },
-     "value": 2010
-    },
-    {
-     "name": {
-      "de": "The Beatles: Abbey Road",
-      "en": "The Beatles: Abbey Road"
-     },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Nirvana: Nevermind",
-      "en": "Nirvana: Nevermind"
-     },
-     "value": 1991
-    },
-    {
-     "name": {
-      "de": "Madonna: Like a Virgin",
-      "en": "Madonna: Like a Virgin"
-     },
-     "value": 1984
-    },
-    {
-     "name": {
       "de": "The Rolling Stones: Satisfaction",
       "en": "The Rolling Stones: Satisfaction"
      },
@@ -1386,17 +1316,66 @@
     },
     {
      "name": {
-      "de": "AC/DC: Highway to Hell",
-      "en": "AC/DC: Highway to Hell"
+      "de": "Psy: Gangnam Style",
+      "en": "Psy: Gangnam Style"
      },
-     "value": 1979
+     "value": 2012
     },
     {
      "name": {
-      "de": "Bernstein: West Side Story (Musical)",
-      "en": "Bernstein: West Side Story (musical)"
+      "de": "John Lennon: Imagine",
+      "en": "John Lennon: Imagine"
      },
-     "value": 1957
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Nena: 99 Luftballons",
+      "en": "Nena: 99 Luftballons"
+     },
+     "value": 1983
+    },
+    {
+     "name": {
+      "de": "Das Phantom der Oper (Musical)",
+      "en": "The Phantom of the Opera (musical)"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Taylor Swift: Anti-Hero",
+      "en": "Taylor Swift: Anti-Hero"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Hamilton (Musical)",
+      "en": "Hamilton (musical)"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Mozart: Die Zauberflöte",
+      "en": "Mozart: The Magic Flute"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Queen: Bohemian Rhapsody",
+      "en": "Queen: Bohemian Rhapsody"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Elvis Presley: Heartbreak Hotel",
+      "en": "Elvis Presley: Heartbreak Hotel"
+     },
+     "value": 1956
     },
     {
      "name": {
@@ -1404,6 +1383,13 @@
       "en": "Tchaikovsky: Swan Lake"
      },
      "value": 1877
+    },
+    {
+     "name": {
+      "de": "The Beatles: Abbey Road",
+      "en": "The Beatles: Abbey Road"
+     },
+     "value": 1969
     }
    ],
    "source": {
@@ -1441,10 +1427,24 @@
    "items": [
     {
      "name": {
-      "de": "Tschaikowsky: Schwanensee",
-      "en": "Tchaikovsky: Swan Lake"
+      "de": "The Weeknd: Blinding Lights",
+      "en": "The Weeknd: Blinding Lights"
      },
-     "value": 1877
+     "value": 2019
+    },
+    {
+     "name": {
+      "de": "Michael Jackson: Thriller",
+      "en": "Michael Jackson: Thriller"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "Beethoven: 9. Sinfonie",
+      "en": "Beethoven: Symphony No. 9"
+     },
+     "value": 1824
     },
     {
      "name": {
@@ -1455,31 +1455,10 @@
     },
     {
      "name": {
-      "de": "Elvis Presley: Heartbreak Hotel",
-      "en": "Elvis Presley: Heartbreak Hotel"
+      "de": "Lena: Satellite (ESC-Sieg)",
+      "en": "Lena: Satellite (Eurovision win)"
      },
-     "value": 1956
-    },
-    {
-     "name": {
-      "de": "Nirvana: Nevermind",
-      "en": "Nirvana: Nevermind"
-     },
-     "value": 1991
-    },
-    {
-     "name": {
-      "de": "Das Phantom der Oper (Musical)",
-      "en": "The Phantom of the Opera (musical)"
-     },
-     "value": 1986
-    },
-    {
-     "name": {
-      "de": "The Beatles: Please Please Me (Album)",
-      "en": "The Beatles: Please Please Me (album)"
-     },
-     "value": 1963
+     "value": 2010
     },
     {
      "name": {
@@ -1490,24 +1469,10 @@
     },
     {
      "name": {
-      "de": "Spice Girls: Wannabe",
-      "en": "Spice Girls: Wannabe"
+      "de": "The Beatles: Please Please Me (Album)",
+      "en": "The Beatles: Please Please Me (album)"
      },
-     "value": 1996
-    },
-    {
-     "name": {
-      "de": "John Lennon: Imagine",
-      "en": "John Lennon: Imagine"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Cats (Musical, London)",
-      "en": "Cats (musical, London)"
-     },
-     "value": 1981
+     "value": 1963
     },
     {
      "name": {
@@ -1518,10 +1483,31 @@
     },
     {
      "name": {
-      "de": "Hamilton (Musical)",
-      "en": "Hamilton (musical)"
+      "de": "Spice Girls: Wannabe",
+      "en": "Spice Girls: Wannabe"
      },
-     "value": 2015
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Das Phantom der Oper (Musical)",
+      "en": "The Phantom of the Opera (musical)"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Elvis Presley: Heartbreak Hotel",
+      "en": "Elvis Presley: Heartbreak Hotel"
+     },
+     "value": 1956
+    },
+    {
+     "name": {
+      "de": "John Lennon: Imagine",
+      "en": "John Lennon: Imagine"
+     },
+     "value": 1971
     }
    ],
    "source": {
@@ -1559,31 +1545,38 @@
    "items": [
     {
      "name": {
-      "de": "Mozart: Die Zauberflöte",
-      "en": "Mozart: The Magic Flute"
+      "de": "Cats (Musical, London)",
+      "en": "Cats (musical, London)"
      },
-     "value": 1791
+     "value": 1981
     },
     {
      "name": {
-      "de": "ABBA: Waterloo (ESC-Sieg)",
-      "en": "ABBA: Waterloo (Eurovision win)"
+      "de": "The Beatles: Please Please Me (Album)",
+      "en": "The Beatles: Please Please Me (album)"
      },
-     "value": 1974
+     "value": 1963
     },
     {
      "name": {
-      "de": "Das Phantom der Oper (Musical)",
-      "en": "The Phantom of the Opera (musical)"
+      "de": "The Rolling Stones: Satisfaction",
+      "en": "The Rolling Stones: Satisfaction"
      },
-     "value": 1986
+     "value": 1965
     },
     {
      "name": {
-      "de": "Bernstein: West Side Story (Musical)",
-      "en": "Bernstein: West Side Story (musical)"
+      "de": "The Weeknd: Blinding Lights",
+      "en": "The Weeknd: Blinding Lights"
      },
-     "value": 1957
+     "value": 2019
+    },
+    {
+     "name": {
+      "de": "Britney Spears: …Baby One More Time",
+      "en": "Britney Spears: …Baby One More Time"
+     },
+     "value": 1998
     },
     {
      "name": {
@@ -1594,6 +1587,13 @@
     },
     {
      "name": {
+      "de": "ABBA: Waterloo (ESC-Sieg)",
+      "en": "ABBA: Waterloo (Eurovision win)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
       "de": "Nena: 99 Luftballons",
       "en": "Nena: 99 Luftballons"
      },
@@ -1601,45 +1601,31 @@
     },
     {
      "name": {
-      "de": "Helene Fischer: Atemlos durch die Nacht",
-      "en": "Helene Fischer: Atemlos durch die Nacht"
+      "de": "Beyoncé: Crazy in Love",
+      "en": "Beyoncé: Crazy in Love"
      },
-     "value": 2013
+     "value": 2003
     },
     {
      "name": {
-      "de": "Lena: Satellite (ESC-Sieg)",
-      "en": "Lena: Satellite (Eurovision win)"
+      "de": "AC/DC: Highway to Hell",
+      "en": "AC/DC: Highway to Hell"
      },
-     "value": 2010
+     "value": 1979
     },
     {
      "name": {
-      "de": "Cats (Musical, London)",
-      "en": "Cats (musical, London)"
+      "de": "Hamilton (Musical)",
+      "en": "Hamilton (musical)"
      },
-     "value": 1981
+     "value": 2015
     },
     {
      "name": {
-      "de": "Tschaikowsky: Schwanensee",
-      "en": "Tchaikovsky: Swan Lake"
+      "de": "Beethoven: 9. Sinfonie",
+      "en": "Beethoven: Symphony No. 9"
      },
-     "value": 1877
-    },
-    {
-     "name": {
-      "de": "Luis Fonsi: Despacito",
-      "en": "Luis Fonsi: Despacito"
-     },
-     "value": 2017
-    },
-    {
-     "name": {
-      "de": "Spice Girls: Wannabe",
-      "en": "Spice Girls: Wannabe"
-     },
-     "value": 1996
+     "value": 1824
     }
    ],
    "source": {
@@ -1677,20 +1663,6 @@
    "items": [
     {
      "name": {
-      "de": "Ende: Momo",
-      "en": "Ende: Momo"
-     },
-     "value": 1973
-    },
-    {
-     "name": {
-      "de": "Collins: Die Tribute von Panem",
-      "en": "Collins: The Hunger Games"
-     },
-     "value": 2008
-    },
-    {
-     "name": {
       "de": "Doyle: Eine Studie in Scharlachrot",
       "en": "Doyle: A Study in Scarlet"
      },
@@ -1698,17 +1670,45 @@
     },
     {
      "name": {
-      "de": "Saint-Exupéry: Der kleine Prinz",
-      "en": "Saint-Exupéry: The Little Prince"
+      "de": "Tolkien: Der Hobbit",
+      "en": "Tolkien: The Hobbit"
      },
-     "value": 1943
+     "value": 1937
     },
     {
      "name": {
-      "de": "Ende: Jim Knopf und Lukas der Lokomotivführer",
-      "en": "Ende: Jim Button and Luke the Engine Driver"
+      "de": "Dickens: Oliver Twist",
+      "en": "Dickens: Oliver Twist"
      },
-     "value": 1960
+     "value": 1838
+    },
+    {
+     "name": {
+      "de": "Orwell: 1984",
+      "en": "Orwell: Nineteen Eighty-Four"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Goethe: Faust I",
+      "en": "Goethe: Faust, Part One"
+     },
+     "value": 1808
+    },
+    {
+     "name": {
+      "de": "Tolstoi: Krieg und Frieden",
+      "en": "Tolstoy: War and Peace"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Cervantes: Don Quijote (Teil 1)",
+      "en": "Cervantes: Don Quixote (part 1)"
+     },
+     "value": 1605
     },
     {
      "name": {
@@ -1719,34 +1719,6 @@
     },
     {
      "name": {
-      "de": "Busch: Max und Moritz",
-      "en": "Busch: Max and Moritz"
-     },
-     "value": 1865
-    },
-    {
-     "name": {
-      "de": "Funke: Tintenherz",
-      "en": "Funke: Inkheart"
-     },
-     "value": 2003
-    },
-    {
-     "name": {
-      "de": "Grimms Kinder- und Hausmärchen",
-      "en": "Grimms' Fairy Tales"
-     },
-     "value": 1812
-    },
-    {
-     "name": {
-      "de": "Rowling: Harry Potter und der Stein der Weisen",
-      "en": "Rowling: Harry Potter and the Philosopher's Stone"
-     },
-     "value": 1997
-    },
-    {
-     "name": {
       "de": "Defoe: Robinson Crusoe",
       "en": "Defoe: Robinson Crusoe"
      },
@@ -1754,10 +1726,24 @@
     },
     {
      "name": {
-      "de": "Goethe: Die Leiden des jungen Werthers",
-      "en": "Goethe: The Sorrows of Young Werther"
+      "de": "Ende: Die unendliche Geschichte",
+      "en": "Ende: The Neverending Story"
      },
-     "value": 1774
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Shelley: Frankenstein",
+      "en": "Shelley: Frankenstein"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Lindgren: Pippi Langstrumpf",
+      "en": "Lindgren: Pippi Longstocking"
+     },
+     "value": 1945
     }
    ],
    "source": {
@@ -1795,52 +1781,38 @@
    "items": [
     {
      "name": {
-      "de": "Tolkien: Der Hobbit",
-      "en": "Tolkien: The Hobbit"
-     },
-     "value": 1937
-    },
-    {
-     "name": {
-      "de": "Rowling: Harry Potter und der Stein der Weisen",
-      "en": "Rowling: Harry Potter and the Philosopher's Stone"
-     },
-     "value": 1997
-    },
-    {
-     "name": {
-      "de": "Goethe: Faust I",
-      "en": "Goethe: Faust, Part One"
-     },
-     "value": 1808
-    },
-    {
-     "name": {
-      "de": "Eco: Der Name der Rose",
-      "en": "Eco: The Name of the Rose"
-     },
-     "value": 1980
-    },
-    {
-     "name": {
-      "de": "Shelley: Frankenstein",
-      "en": "Shelley: Frankenstein"
-     },
-     "value": 1818
-    },
-    {
-     "name": {
-      "de": "Tolstoi: Krieg und Frieden",
-      "en": "Tolstoy: War and Peace"
-     },
-     "value": 1869
-    },
-    {
-     "name": {
       "de": "Kinney: Gregs Tagebuch",
       "en": "Kinney: Diary of a Wimpy Kid"
      },
      "value": 2007
+    },
+    {
+     "name": {
+      "de": "Funke: Tintenherz",
+      "en": "Funke: Inkheart"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Ende: Jim Knopf und Lukas der Lokomotivführer",
+      "en": "Ende: Jim Button and Luke the Engine Driver"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Grimms Kinder- und Hausmärchen",
+      "en": "Grimms' Fairy Tales"
+     },
+     "value": 1812
+    },
+    {
+     "name": {
+      "de": "Stoker: Dracula",
+      "en": "Stoker: Dracula"
+     },
+     "value": 1897
     },
     {
      "name": {
@@ -1851,6 +1823,20 @@
     },
     {
      "name": {
+      "de": "Rowling: Harry Potter und der Stein der Weisen",
+      "en": "Rowling: Harry Potter and the Philosopher's Stone"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Busch: Max und Moritz",
+      "en": "Busch: Max and Moritz"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
       "de": "Goethe: Die Leiden des jungen Werthers",
       "en": "Goethe: The Sorrows of Young Werther"
      },
@@ -1858,24 +1844,24 @@
     },
     {
      "name": {
-      "de": "Süskind: Das Parfum",
-      "en": "Süskind: Perfume"
+      "de": "Saint-Exupéry: Der kleine Prinz",
+      "en": "Saint-Exupéry: The Little Prince"
      },
-     "value": 1985
+     "value": 1943
     },
     {
      "name": {
-      "de": "Spyri: Heidi",
-      "en": "Spyri: Heidi"
+      "de": "Eco: Der Name der Rose",
+      "en": "Eco: The Name of the Rose"
      },
-     "value": 1880
+     "value": 1980
     },
     {
      "name": {
-      "de": "Mann: Der Zauberberg",
-      "en": "Mann: The Magic Mountain"
+      "de": "Tolkien: Die Gefährten",
+      "en": "Tolkien: The Fellowship of the Ring"
      },
-     "value": 1924
+     "value": 1954
     }
    ],
    "source": {
@@ -1913,38 +1899,17 @@
    "items": [
     {
      "name": {
-      "de": "Funke: Tintenherz",
-      "en": "Funke: Inkheart"
+      "de": "Süskind: Das Parfum",
+      "en": "Süskind: Perfume"
      },
-     "value": 2003
+     "value": 1985
     },
     {
      "name": {
-      "de": "Rowling: Harry Potter und der Stein der Weisen",
-      "en": "Rowling: Harry Potter and the Philosopher's Stone"
+      "de": "Mann: Der Zauberberg",
+      "en": "Mann: The Magic Mountain"
      },
-     "value": 1997
-    },
-    {
-     "name": {
-      "de": "Orwell: 1984",
-      "en": "Orwell: Nineteen Eighty-Four"
-     },
-     "value": 1949
-    },
-    {
-     "name": {
-      "de": "Busch: Max und Moritz",
-      "en": "Busch: Max and Moritz"
-     },
-     "value": 1865
-    },
-    {
-     "name": {
-      "de": "Dickens: Oliver Twist",
-      "en": "Dickens: Oliver Twist"
-     },
-     "value": 1838
+     "value": 1924
     },
     {
      "name": {
@@ -1955,10 +1920,59 @@
     },
     {
      "name": {
-      "de": "Ende: Die unendliche Geschichte",
-      "en": "Ende: The Neverending Story"
+      "de": "Collins: Die Tribute von Panem",
+      "en": "Collins: The Hunger Games"
      },
-     "value": 1979
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Swift: Gullivers Reisen",
+      "en": "Swift: Gulliver's Travels"
+     },
+     "value": 1726
+    },
+    {
+     "name": {
+      "de": "Ende: Momo",
+      "en": "Ende: Momo"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Funke: Tintenherz",
+      "en": "Funke: Inkheart"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Busch: Max und Moritz",
+      "en": "Busch: Max and Moritz"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Goethe: Die Leiden des jungen Werthers",
+      "en": "Goethe: The Sorrows of Young Werther"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Eco: Der Name der Rose",
+      "en": "Eco: The Name of the Rose"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Cervantes: Don Quijote (Teil 1)",
+      "en": "Cervantes: Don Quixote (part 1)"
+     },
+     "value": 1605
     },
     {
      "name": {
@@ -1966,34 +1980,6 @@
       "en": "Stevenson: Treasure Island"
      },
      "value": 1883
-    },
-    {
-     "name": {
-      "de": "Ende: Jim Knopf und Lukas der Lokomotivführer",
-      "en": "Ende: Jim Button and Luke the Engine Driver"
-     },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "Spyri: Heidi",
-      "en": "Spyri: Heidi"
-     },
-     "value": 1880
-    },
-    {
-     "name": {
-      "de": "Saint-Exupéry: Der kleine Prinz",
-      "en": "Saint-Exupéry: The Little Prince"
-     },
-     "value": 1943
-    },
-    {
-     "name": {
-      "de": "Lindgren: Pippi Langstrumpf",
-      "en": "Lindgren: Pippi Longstocking"
-     },
-     "value": 1945
     }
    ],
    "source": {
@@ -2031,27 +2017,6 @@
    "items": [
     {
      "name": {
-      "de": "Cervantes: Don Quijote (Teil 1)",
-      "en": "Cervantes: Don Quixote (part 1)"
-     },
-     "value": 1605
-    },
-    {
-     "name": {
-      "de": "Dickens: Oliver Twist",
-      "en": "Dickens: Oliver Twist"
-     },
-     "value": 1838
-    },
-    {
-     "name": {
-      "de": "Busch: Max und Moritz",
-      "en": "Busch: Max and Moritz"
-     },
-     "value": 1865
-    },
-    {
-     "name": {
       "de": "Ende: Die unendliche Geschichte",
       "en": "Ende: The Neverending Story"
      },
@@ -2059,45 +2024,17 @@
     },
     {
      "name": {
-      "de": "Saint-Exupéry: Der kleine Prinz",
-      "en": "Saint-Exupéry: The Little Prince"
+      "de": "Ende: Jim Knopf und Lukas der Lokomotivführer",
+      "en": "Ende: Jim Button and Luke the Engine Driver"
      },
-     "value": 1943
+     "value": 1960
     },
     {
      "name": {
-      "de": "Defoe: Robinson Crusoe",
-      "en": "Defoe: Robinson Crusoe"
+      "de": "Goethe: Faust I",
+      "en": "Goethe: Faust, Part One"
      },
-     "value": 1719
-    },
-    {
-     "name": {
-      "de": "Stevenson: Die Schatzinsel",
-      "en": "Stevenson: Treasure Island"
-     },
-     "value": 1883
-    },
-    {
-     "name": {
-      "de": "Shelley: Frankenstein",
-      "en": "Shelley: Frankenstein"
-     },
-     "value": 1818
-    },
-    {
-     "name": {
-      "de": "Ende: Momo",
-      "en": "Ende: Momo"
-     },
-     "value": 1973
-    },
-    {
-     "name": {
-      "de": "Swift: Gullivers Reisen",
-      "en": "Swift: Gulliver's Travels"
-     },
-     "value": 1726
+     "value": 1808
     },
     {
      "name": {
@@ -2108,10 +2045,59 @@
     },
     {
      "name": {
-      "de": "Kästner: Emil und die Detektive",
-      "en": "Kästner: Emil and the Detectives"
+      "de": "Kinney: Gregs Tagebuch",
+      "en": "Kinney: Diary of a Wimpy Kid"
      },
-     "value": 1929
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Swift: Gullivers Reisen",
+      "en": "Swift: Gulliver's Travels"
+     },
+     "value": 1726
+    },
+    {
+     "name": {
+      "de": "Ende: Momo",
+      "en": "Ende: Momo"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Saint-Exupéry: Der kleine Prinz",
+      "en": "Saint-Exupéry: The Little Prince"
+     },
+     "value": 1943
+    },
+    {
+     "name": {
+      "de": "Rowling: Harry Potter und der Stein der Weisen",
+      "en": "Rowling: Harry Potter and the Philosopher's Stone"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Dickens: Oliver Twist",
+      "en": "Dickens: Oliver Twist"
+     },
+     "value": 1838
+    },
+    {
+     "name": {
+      "de": "Tolstoi: Krieg und Frieden",
+      "en": "Tolstoy: War and Peace"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Stoker: Dracula",
+      "en": "Stoker: Dracula"
+     },
+     "value": 1897
     }
    ],
    "source": {
@@ -2149,6 +2135,13 @@
    "items": [
     {
      "name": {
+      "de": "Shelley: Frankenstein",
+      "en": "Shelley: Frankenstein"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
       "de": "Grimms Kinder- und Hausmärchen",
       "en": "Grimms' Fairy Tales"
      },
@@ -2156,31 +2149,10 @@
     },
     {
      "name": {
-      "de": "Mann: Der Zauberberg",
-      "en": "Mann: The Magic Mountain"
+      "de": "Lindgren: Pippi Langstrumpf",
+      "en": "Lindgren: Pippi Longstocking"
      },
-     "value": 1924
-    },
-    {
-     "name": {
-      "de": "Stevenson: Die Schatzinsel",
-      "en": "Stevenson: Treasure Island"
-     },
-     "value": 1883
-    },
-    {
-     "name": {
-      "de": "Tolstoi: Krieg und Frieden",
-      "en": "Tolstoy: War and Peace"
-     },
-     "value": 1869
-    },
-    {
-     "name": {
-      "de": "Funke: Tintenherz",
-      "en": "Funke: Inkheart"
-     },
-     "value": 2003
+     "value": 1945
     },
     {
      "name": {
@@ -2191,24 +2163,10 @@
     },
     {
      "name": {
-      "de": "Stoker: Dracula",
-      "en": "Stoker: Dracula"
+      "de": "Mann: Der Zauberberg",
+      "en": "Mann: The Magic Mountain"
      },
-     "value": 1897
-    },
-    {
-     "name": {
-      "de": "Eco: Der Name der Rose",
-      "en": "Eco: The Name of the Rose"
-     },
-     "value": 1980
-    },
-    {
-     "name": {
-      "de": "Tolkien: Die Gefährten",
-      "en": "Tolkien: The Fellowship of the Ring"
-     },
-     "value": 1954
+     "value": 1924
     },
     {
      "name": {
@@ -2219,10 +2177,31 @@
     },
     {
      "name": {
-      "de": "Swift: Gullivers Reisen",
-      "en": "Swift: Gulliver's Travels"
+      "de": "Collins: Die Tribute von Panem",
+      "en": "Collins: The Hunger Games"
      },
-     "value": 1726
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Kästner: Emil und die Detektive",
+      "en": "Kästner: Emil and the Detectives"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Süskind: Das Parfum",
+      "en": "Süskind: Perfume"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Tolkien: Der Hobbit",
+      "en": "Tolkien: The Hobbit"
+     },
+     "value": 1937
     },
     {
      "name": {
@@ -2230,6 +2209,13 @@
       "en": "Orwell: Nineteen Eighty-Four"
      },
      "value": 1949
+    },
+    {
+     "name": {
+      "de": "Tolkien: Die Gefährten",
+      "en": "Tolkien: The Fellowship of the Ring"
+     },
+     "value": 1954
     }
    ],
    "source": {
@@ -2267,38 +2253,10 @@
    "items": [
     {
      "name": {
-      "de": "Süskind: Das Parfum",
-      "en": "Süskind: Perfume"
+      "de": "Swift: Gullivers Reisen",
+      "en": "Swift: Gulliver's Travels"
      },
-     "value": 1985
-    },
-    {
-     "name": {
-      "de": "Lindgren: Pippi Langstrumpf",
-      "en": "Lindgren: Pippi Longstocking"
-     },
-     "value": 1945
-    },
-    {
-     "name": {
-      "de": "Cervantes: Don Quijote (Teil 1)",
-      "en": "Cervantes: Don Quixote (part 1)"
-     },
-     "value": 1605
-    },
-    {
-     "name": {
-      "de": "Ende: Momo",
-      "en": "Ende: Momo"
-     },
-     "value": 1973
-    },
-    {
-     "name": {
-      "de": "Shelley: Frankenstein",
-      "en": "Shelley: Frankenstein"
-     },
-     "value": 1818
+     "value": 1726
     },
     {
      "name": {
@@ -2309,17 +2267,24 @@
     },
     {
      "name": {
-      "de": "Tolkien: Die Gefährten",
-      "en": "Tolkien: The Fellowship of the Ring"
+      "de": "Lindgren: Pippi Langstrumpf",
+      "en": "Lindgren: Pippi Longstocking"
      },
-     "value": 1954
+     "value": 1945
     },
     {
      "name": {
-      "de": "Stoker: Dracula",
-      "en": "Stoker: Dracula"
+      "de": "Goethe: Die Leiden des jungen Werthers",
+      "en": "Goethe: The Sorrows of Young Werther"
      },
-     "value": 1897
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Rowling: Harry Potter und der Stein der Weisen",
+      "en": "Rowling: Harry Potter and the Philosopher's Stone"
+     },
+     "value": 1997
     },
     {
      "name": {
@@ -2330,17 +2295,31 @@
     },
     {
      "name": {
-      "de": "Collins: Die Tribute von Panem",
-      "en": "Collins: The Hunger Games"
+      "de": "Süskind: Das Parfum",
+      "en": "Süskind: Perfume"
      },
-     "value": 2008
+     "value": 1985
     },
     {
      "name": {
-      "de": "Tolstoi: Krieg und Frieden",
-      "en": "Tolstoy: War and Peace"
+      "de": "Ende: Die unendliche Geschichte",
+      "en": "Ende: The Neverending Story"
      },
-     "value": 1869
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Kinney: Gregs Tagebuch",
+      "en": "Kinney: Diary of a Wimpy Kid"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Defoe: Robinson Crusoe",
+      "en": "Defoe: Robinson Crusoe"
+     },
+     "value": 1719
     },
     {
      "name": {
@@ -2385,24 +2364,10 @@
    "items": [
     {
      "name": {
-      "de": "Cervantes: Don Quijote (Teil 1)",
-      "en": "Cervantes: Don Quixote (part 1)"
+      "de": "Mann: Der Zauberberg",
+      "en": "Mann: The Magic Mountain"
      },
-     "value": 1605
-    },
-    {
-     "name": {
-      "de": "Orwell: 1984",
-      "en": "Orwell: Nineteen Eighty-Four"
-     },
-     "value": 1949
-    },
-    {
-     "name": {
-      "de": "Rowling: Harry Potter und der Stein der Weisen",
-      "en": "Rowling: Harry Potter and the Philosopher's Stone"
-     },
-     "value": 1997
+     "value": 1924
     },
     {
      "name": {
@@ -2410,20 +2375,6 @@
       "en": "Funke: Inkheart"
      },
      "value": 2003
-    },
-    {
-     "name": {
-      "de": "Kästner: Emil und die Detektive",
-      "en": "Kästner: Emil and the Detectives"
-     },
-     "value": 1929
-    },
-    {
-     "name": {
-      "de": "Saint-Exupéry: Der kleine Prinz",
-      "en": "Saint-Exupéry: The Little Prince"
-     },
-     "value": 1943
     },
     {
      "name": {
@@ -2441,10 +2392,38 @@
     },
     {
      "name": {
-      "de": "Ende: Die unendliche Geschichte",
-      "en": "Ende: The Neverending Story"
+      "de": "Goethe: Faust I",
+      "en": "Goethe: Faust, Part One"
      },
-     "value": 1979
+     "value": 1808
+    },
+    {
+     "name": {
+      "de": "Shelley: Frankenstein",
+      "en": "Shelley: Frankenstein"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Eco: Der Name der Rose",
+      "en": "Eco: The Name of the Rose"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Orwell: 1984",
+      "en": "Orwell: Nineteen Eighty-Four"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Dickens: Oliver Twist",
+      "en": "Dickens: Oliver Twist"
+     },
+     "value": 1838
     },
     {
      "name": {
@@ -2455,17 +2434,17 @@
     },
     {
      "name": {
-      "de": "Swift: Gullivers Reisen",
-      "en": "Swift: Gulliver's Travels"
+      "de": "Collins: Die Tribute von Panem",
+      "en": "Collins: The Hunger Games"
      },
-     "value": 1726
+     "value": 2008
     },
     {
      "name": {
-      "de": "Busch: Max und Moritz",
-      "en": "Busch: Max and Moritz"
+      "de": "Grimms Kinder- und Hausmärchen",
+      "en": "Grimms' Fairy Tales"
      },
-     "value": 1865
+     "value": 1812
     }
    ],
    "source": {
@@ -2503,38 +2482,10 @@
    "items": [
     {
      "name": {
-      "de": "Big Brother (Deutschland)",
-      "en": "Big Brother (Germany)"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
       "de": "Wetten, dass..?",
       "en": "Wetten, dass..?"
      },
      "value": 1981
-    },
-    {
-     "name": {
-      "de": "Game of Thrones",
-      "en": "Game of Thrones"
-     },
-     "value": 2011
-    },
-    {
-     "name": {
-      "de": "Friends",
-      "en": "Friends"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "Tatort",
-      "en": "Tatort"
-     },
-     "value": 1970
     },
     {
      "name": {
@@ -2545,17 +2496,31 @@
     },
     {
      "name": {
-      "de": "Doctor Who",
-      "en": "Doctor Who"
+      "de": "Tagesschau",
+      "en": "Tagesschau"
      },
-     "value": 1963
+     "value": 1952
     },
     {
      "name": {
-      "de": "Deutschland sucht den Superstar",
-      "en": "Deutschland sucht den Superstar"
+      "de": "Big Brother (Deutschland)",
+      "en": "Big Brother (Germany)"
      },
-     "value": 2002
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Raumschiff Enterprise",
+      "en": "Star Trek"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Bonanza",
+      "en": "Bonanza"
+     },
+     "value": 1959
     },
     {
      "name": {
@@ -2566,24 +2531,38 @@
     },
     {
      "name": {
+      "de": "Deutschland sucht den Superstar",
+      "en": "Deutschland sucht den Superstar"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Lost",
+      "en": "Lost"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Doctor Who",
+      "en": "Doctor Who"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Die Muppet Show",
+      "en": "The Muppet Show"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
       "de": "Gute Zeiten, schlechte Zeiten",
       "en": "Gute Zeiten, schlechte Zeiten"
      },
      "value": 1992
-    },
-    {
-     "name": {
-      "de": "Stranger Things",
-      "en": "Stranger Things"
-     },
-     "value": 2016
-    },
-    {
-     "name": {
-      "de": "Bonanza",
-      "en": "Bonanza"
-     },
-     "value": 1959
     }
    ],
    "source": {
@@ -2621,66 +2600,17 @@
    "items": [
     {
      "name": {
-      "de": "Deutschland sucht den Superstar",
-      "en": "Deutschland sucht den Superstar"
-     },
-     "value": 2002
-    },
-    {
-     "name": {
-      "de": "Die Muppet Show",
-      "en": "The Muppet Show"
-     },
-     "value": 1976
-    },
-    {
-     "name": {
-      "de": "Bonanza",
-      "en": "Bonanza"
+      "de": "Unser Sandmännchen",
+      "en": "Unser Sandmännchen"
      },
      "value": 1959
     },
     {
      "name": {
-      "de": "Stranger Things",
-      "en": "Stranger Things"
+      "de": "Sesamstraße (USA)",
+      "en": "Sesame Street (USA)"
      },
-     "value": 2016
-    },
-    {
-     "name": {
-      "de": "Dallas",
-      "en": "Dallas"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Friends",
-      "en": "Friends"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "Die Simpsons",
-      "en": "The Simpsons"
-     },
-     "value": 1989
-    },
-    {
-     "name": {
-      "de": "Raumschiff Enterprise",
-      "en": "Star Trek"
-     },
-     "value": 1966
-    },
-    {
-     "name": {
-      "de": "Game of Thrones",
-      "en": "Game of Thrones"
-     },
-     "value": 2011
+     "value": 1969
     },
     {
      "name": {
@@ -2691,6 +2621,41 @@
     },
     {
      "name": {
+      "de": "Breaking Bad",
+      "en": "Breaking Bad"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Friends",
+      "en": "Friends"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Dallas",
+      "en": "Dallas"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Stranger Things",
+      "en": "Stranger Things"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Game of Thrones",
+      "en": "Game of Thrones"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
       "de": "Die Sendung mit der Maus",
       "en": "Die Sendung mit der Maus"
      },
@@ -2698,10 +2663,24 @@
     },
     {
      "name": {
-      "de": "Big Brother (Deutschland)",
-      "en": "Big Brother (Germany)"
+      "de": "Gute Zeiten, schlechte Zeiten",
+      "en": "Gute Zeiten, schlechte Zeiten"
      },
-     "value": 2000
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Die Muppet Show",
+      "en": "The Muppet Show"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Tagesschau",
+      "en": "Tagesschau"
+     },
+     "value": 1952
     }
    ],
    "source": {
@@ -2739,24 +2718,38 @@
    "items": [
     {
      "name": {
+      "de": "Tatort",
+      "en": "Tatort"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Doctor Who",
+      "en": "Doctor Who"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Stranger Things",
+      "en": "Stranger Things"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Bonanza",
+      "en": "Bonanza"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
       "de": "Big Brother (Deutschland)",
       "en": "Big Brother (Germany)"
      },
      "value": 2000
-    },
-    {
-     "name": {
-      "de": "Wetten, dass..?",
-      "en": "Wetten, dass..?"
-     },
-     "value": 1981
-    },
-    {
-     "name": {
-      "de": "Die Sendung mit der Maus",
-      "en": "Die Sendung mit der Maus"
-     },
-     "value": 1971
     },
     {
      "name": {
@@ -2767,13 +2760,6 @@
     },
     {
      "name": {
-      "de": "Unser Sandmännchen",
-      "en": "Unser Sandmännchen"
-     },
-     "value": 1959
-    },
-    {
-     "name": {
       "de": "Game of Thrones",
       "en": "Game of Thrones"
      },
@@ -2781,17 +2767,10 @@
     },
     {
      "name": {
-      "de": "Sesamstraße (USA)",
-      "en": "Sesame Street (USA)"
+      "de": "Deutschland sucht den Superstar",
+      "en": "Deutschland sucht den Superstar"
      },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Lindenstraße",
-      "en": "Lindenstraße"
-     },
-     "value": 1985
+     "value": 2002
     },
     {
      "name": {
@@ -2802,24 +2781,10 @@
     },
     {
      "name": {
-      "de": "Gute Zeiten, schlechte Zeiten",
-      "en": "Gute Zeiten, schlechte Zeiten"
+      "de": "Wetten, dass..?",
+      "en": "Wetten, dass..?"
      },
-     "value": 1992
-    },
-    {
-     "name": {
-      "de": "Die Simpsons",
-      "en": "The Simpsons"
-     },
-     "value": 1989
-    },
-    {
-     "name": {
-      "de": "Deutschland sucht den Superstar",
-      "en": "Deutschland sucht den Superstar"
-     },
-     "value": 2002
+     "value": 1981
     }
    ],
    "source": {
@@ -2857,31 +2822,10 @@
    "items": [
     {
      "name": {
-      "de": "Deutschland sucht den Superstar",
-      "en": "Deutschland sucht den Superstar"
+      "de": "Raumschiff Enterprise",
+      "en": "Star Trek"
      },
-     "value": 2002
-    },
-    {
-     "name": {
-      "de": "Lost",
-      "en": "Lost"
-     },
-     "value": 2004
-    },
-    {
-     "name": {
-      "de": "Die Muppet Show",
-      "en": "The Muppet Show"
-     },
-     "value": 1976
-    },
-    {
-     "name": {
-      "de": "Tagesschau",
-      "en": "Tagesschau"
-     },
-     "value": 1952
+     "value": 1966
     },
     {
      "name": {
@@ -2892,31 +2836,10 @@
     },
     {
      "name": {
-      "de": "Breaking Bad",
-      "en": "Breaking Bad"
+      "de": "Unser Sandmännchen",
+      "en": "Unser Sandmännchen"
      },
-     "value": 2008
-    },
-    {
-     "name": {
-      "de": "Doctor Who",
-      "en": "Doctor Who"
-     },
-     "value": 1963
-    },
-    {
-     "name": {
-      "de": "Sesamstraße (USA)",
-      "en": "Sesame Street (USA)"
-     },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Wetten, dass..?",
-      "en": "Wetten, dass..?"
-     },
-     "value": 1981
+     "value": 1959
     },
     {
      "name": {
@@ -2927,10 +2850,24 @@
     },
     {
      "name": {
-      "de": "Unser Sandmännchen",
-      "en": "Unser Sandmännchen"
+      "de": "Squid Game",
+      "en": "Squid Game"
      },
-     "value": 1959
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Friends",
+      "en": "Friends"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Sesamstraße (USA)",
+      "en": "Sesame Street (USA)"
+     },
+     "value": 1969
     },
     {
      "name": {
@@ -2938,6 +2875,20 @@
       "en": "The Simpsons"
      },
      "value": 1989
+    },
+    {
+     "name": {
+      "de": "Breaking Bad",
+      "en": "Breaking Bad"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Lost",
+      "en": "Lost"
+     },
+     "value": 2004
     }
    ],
    "source": {
@@ -2975,17 +2926,10 @@
    "items": [
     {
      "name": {
-      "de": "Lost",
-      "en": "Lost"
+      "de": "Tatort",
+      "en": "Tatort"
      },
-     "value": 2004
-    },
-    {
-     "name": {
-      "de": "Squid Game",
-      "en": "Squid Game"
-     },
-     "value": 2021
+     "value": 1970
     },
     {
      "name": {
@@ -2996,31 +2940,17 @@
     },
     {
      "name": {
-      "de": "Wetten, dass..?",
-      "en": "Wetten, dass..?"
-     },
-     "value": 1981
-    },
-    {
-     "name": {
-      "de": "Bonanza",
-      "en": "Bonanza"
+      "de": "Unser Sandmännchen",
+      "en": "Unser Sandmännchen"
      },
      "value": 1959
     },
     {
      "name": {
-      "de": "Game of Thrones",
-      "en": "Game of Thrones"
+      "de": "Squid Game",
+      "en": "Squid Game"
      },
-     "value": 2011
-    },
-    {
-     "name": {
-      "de": "Lindenstraße",
-      "en": "Lindenstraße"
-     },
-     "value": 1985
+     "value": 2021
     },
     {
      "name": {
@@ -3031,17 +2961,24 @@
     },
     {
      "name": {
+      "de": "Tagesschau",
+      "en": "Tagesschau"
+     },
+     "value": 1952
+    },
+    {
+     "name": {
+      "de": "Die Muppet Show",
+      "en": "The Muppet Show"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
       "de": "Breaking Bad",
       "en": "Breaking Bad"
      },
      "value": 2008
-    },
-    {
-     "name": {
-      "de": "Doctor Who",
-      "en": "Doctor Who"
-     },
-     "value": 1963
     },
     {
      "name": {
@@ -3052,10 +2989,10 @@
     },
     {
      "name": {
-      "de": "Tagesschau",
-      "en": "Tagesschau"
+      "de": "Wetten, dass..?",
+      "en": "Wetten, dass..?"
      },
-     "value": 1952
+     "value": 1981
     }
    ],
    "source": {
@@ -3093,45 +3030,17 @@
    "items": [
     {
      "name": {
-      "de": "Die Siedler von Catan",
-      "en": "The Settlers of Catan"
+      "de": "Among Us",
+      "en": "Among Us"
      },
-     "value": 1995
+     "value": 2018
     },
     {
      "name": {
-      "de": "Jenga",
-      "en": "Jenga"
+      "de": "World of Warcraft",
+      "en": "World of Warcraft"
      },
-     "value": 1983
-    },
-    {
-     "name": {
-      "de": "Mensch ärgere Dich nicht",
-      "en": "Mensch ärgere Dich nicht"
-     },
-     "value": 1914
-    },
-    {
-     "name": {
-      "de": "Carcassonne",
-      "en": "Carcassonne"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
-      "de": "Uno",
-      "en": "Uno"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Fortnite",
-      "en": "Fortnite"
-     },
-     "value": 2017
+     "value": 2004
     },
     {
      "name": {
@@ -3142,17 +3051,38 @@
     },
     {
      "name": {
-      "de": "Monopoly",
-      "en": "Monopoly"
+      "de": "Minecraft (erste Version)",
+      "en": "Minecraft (first version)"
      },
-     "value": 1935
+     "value": 2009
     },
     {
      "name": {
-      "de": "Pac-Man",
-      "en": "Pac-Man"
+      "de": "Tetris",
+      "en": "Tetris"
      },
-     "value": 1980
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Space Invaders",
+      "en": "Space Invaders"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Die Sims",
+      "en": "The Sims"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Spiel des Lebens",
+      "en": "The Game of Life"
+     },
+     "value": 1960
     },
     {
      "name": {
@@ -3163,17 +3093,24 @@
     },
     {
      "name": {
-      "de": "Grand Theft Auto",
-      "en": "Grand Theft Auto"
+      "de": "Risiko",
+      "en": "Risk"
      },
-     "value": 1997
+     "value": 1957
     },
     {
      "name": {
-      "de": "Spiel des Lebens",
-      "en": "The Game of Life"
+      "de": "Pong",
+      "en": "Pong"
      },
-     "value": 1960
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Die Siedler von Catan",
+      "en": "The Settlers of Catan"
+     },
+     "value": 1995
     }
    ],
    "source": {
@@ -3211,52 +3148,17 @@
    "items": [
     {
      "name": {
-      "de": "Tetris",
-      "en": "Tetris"
+      "de": "Super Mario Bros.",
+      "en": "Super Mario Bros."
      },
-     "value": 1984
+     "value": 1985
     },
     {
      "name": {
-      "de": "Pong",
-      "en": "Pong"
+      "de": "Jenga",
+      "en": "Jenga"
      },
-     "value": 1972
-    },
-    {
-     "name": {
-      "de": "Carcassonne",
-      "en": "Carcassonne"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
-      "de": "Pac-Man",
-      "en": "Pac-Man"
-     },
-     "value": 1980
-    },
-    {
-     "name": {
-      "de": "Scrabble (als „Criss-Crosswords“, Verkauf)",
-      "en": "Scrabble (sold as Criss-Crosswords)"
-     },
-     "value": 1948
-    },
-    {
-     "name": {
-      "de": "Space Invaders",
-      "en": "Space Invaders"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Minecraft (erste Version)",
-      "en": "Minecraft (first version)"
-     },
-     "value": 2009
+     "value": 1983
     },
     {
      "name": {
@@ -3267,6 +3169,48 @@
     },
     {
      "name": {
+      "de": "Mensch ärgere Dich nicht",
+      "en": "Mensch ärgere Dich nicht"
+     },
+     "value": 1914
+    },
+    {
+     "name": {
+      "de": "Monopoly",
+      "en": "Monopoly"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Carcassonne",
+      "en": "Carcassonne"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Fortnite",
+      "en": "Fortnite"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Uno",
+      "en": "Uno"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
       "de": "World of Warcraft",
       "en": "World of Warcraft"
      },
@@ -3274,24 +3218,17 @@
     },
     {
      "name": {
-      "de": "Among Us",
-      "en": "Among Us"
+      "de": "Risiko",
+      "en": "Risk"
      },
-     "value": 2018
+     "value": 1957
     },
     {
      "name": {
-      "de": "Spiel des Lebens",
-      "en": "The Game of Life"
+      "de": "Space Invaders",
+      "en": "Space Invaders"
      },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "Mensch ärgere Dich nicht",
-      "en": "Mensch ärgere Dich nicht"
-     },
-     "value": 1914
+     "value": 1978
     }
    ],
    "source": {
@@ -3329,38 +3266,10 @@
    "items": [
     {
      "name": {
-      "de": "Tetris",
-      "en": "Tetris"
-     },
-     "value": 1984
-    },
-    {
-     "name": {
       "de": "The Legend of Zelda",
       "en": "The Legend of Zelda"
      },
      "value": 1986
-    },
-    {
-     "name": {
-      "de": "Wii Sports",
-      "en": "Wii Sports"
-     },
-     "value": 2006
-    },
-    {
-     "name": {
-      "de": "Carcassonne",
-      "en": "Carcassonne"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
-      "de": "Fortnite",
-      "en": "Fortnite"
-     },
-     "value": 2017
     },
     {
      "name": {
@@ -3371,24 +3280,17 @@
     },
     {
      "name": {
-      "de": "Space Invaders",
-      "en": "Space Invaders"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Pac-Man",
-      "en": "Pac-Man"
-     },
-     "value": 1980
-    },
-    {
-     "name": {
       "de": "Minecraft (erste Version)",
       "en": "Minecraft (first version)"
      },
      "value": 2009
+    },
+    {
+     "name": {
+      "de": "Die Siedler von Catan",
+      "en": "The Settlers of Catan"
+     },
+     "value": 1995
     },
     {
      "name": {
@@ -3399,17 +3301,52 @@
     },
     {
      "name": {
-      "de": "Risiko",
-      "en": "Risk"
+      "de": "Among Us",
+      "en": "Among Us"
      },
-     "value": 1957
+     "value": 2018
     },
     {
      "name": {
-      "de": "Spiel des Lebens",
-      "en": "The Game of Life"
+      "de": "Jenga",
+      "en": "Jenga"
      },
-     "value": 1960
+     "value": 1983
+    },
+    {
+     "name": {
+      "de": "Mensch ärgere Dich nicht",
+      "en": "Mensch ärgere Dich nicht"
+     },
+     "value": 1914
+    },
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Die Sims",
+      "en": "The Sims"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Monopoly",
+      "en": "Monopoly"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Wii Sports",
+      "en": "Wii Sports"
+     },
+     "value": 2006
     }
    ],
    "source": {
@@ -3447,52 +3384,10 @@
    "items": [
     {
      "name": {
-      "de": "Carcassonne",
-      "en": "Carcassonne"
+      "de": "Scrabble (als „Criss-Crosswords“, Verkauf)",
+      "en": "Scrabble (sold as Criss-Crosswords)"
      },
-     "value": 2000
-    },
-    {
-     "name": {
-      "de": "Pac-Man",
-      "en": "Pac-Man"
-     },
-     "value": 1980
-    },
-    {
-     "name": {
-      "de": "Fortnite",
-      "en": "Fortnite"
-     },
-     "value": 2017
-    },
-    {
-     "name": {
-      "de": "Wii Sports",
-      "en": "Wii Sports"
-     },
-     "value": 2006
-    },
-    {
-     "name": {
-      "de": "Uno",
-      "en": "Uno"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Space Invaders",
-      "en": "Space Invaders"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "Super Mario Bros.",
-      "en": "Super Mario Bros."
-     },
-     "value": 1985
+     "value": 1948
     },
     {
      "name": {
@@ -3503,17 +3398,17 @@
     },
     {
      "name": {
-      "de": "Scrabble (als „Criss-Crosswords“, Verkauf)",
-      "en": "Scrabble (sold as Criss-Crosswords)"
+      "de": "Super Mario Bros.",
+      "en": "Super Mario Bros."
      },
-     "value": 1948
+     "value": 1985
     },
     {
      "name": {
-      "de": "Monopoly",
-      "en": "Monopoly"
+      "de": "Carcassonne",
+      "en": "Carcassonne"
      },
-     "value": 1935
+     "value": 2000
     },
     {
      "name": {
@@ -3524,10 +3419,38 @@
     },
     {
      "name": {
-      "de": "Die Siedler von Catan",
-      "en": "The Settlers of Catan"
+      "de": "Uno",
+      "en": "Uno"
      },
-     "value": 1995
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Fortnite",
+      "en": "Fortnite"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Mensch ärgere Dich nicht",
+      "en": "Mensch ärgere Dich nicht"
+     },
+     "value": 1914
+    },
+    {
+     "name": {
+      "de": "Space Invaders",
+      "en": "Space Invaders"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Minecraft (erste Version)",
+      "en": "Minecraft (first version)"
+     },
+     "value": 2009
     }
    ],
    "source": {
@@ -3565,10 +3488,24 @@
    "items": [
     {
      "name": {
-      "de": "Pac-Man",
-      "en": "Pac-Man"
+      "de": "Pokémon Rot und Grün",
+      "en": "Pokémon Red and Green"
      },
-     "value": 1980
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Tetris",
+      "en": "Tetris"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "The Legend of Zelda",
+      "en": "The Legend of Zelda"
+     },
+     "value": 1986
     },
     {
      "name": {
@@ -3586,24 +3523,24 @@
     },
     {
      "name": {
-      "de": "Carcassonne",
-      "en": "Carcassonne"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
-      "de": "Pokémon Rot und Grün",
-      "en": "Pokémon Red and Green"
-     },
-     "value": 1996
-    },
-    {
-     "name": {
       "de": "Risiko",
       "en": "Risk"
      },
      "value": 1957
+    },
+    {
+     "name": {
+      "de": "Scrabble (als „Criss-Crosswords“, Verkauf)",
+      "en": "Scrabble (sold as Criss-Crosswords)"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
     },
     {
      "name": {
@@ -3614,38 +3551,10 @@
     },
     {
      "name": {
-      "de": "Super Mario Bros.",
-      "en": "Super Mario Bros."
+      "de": "Die Sims",
+      "en": "The Sims"
      },
-     "value": 1985
-    },
-    {
-     "name": {
-      "de": "Uno",
-      "en": "Uno"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Space Invaders",
-      "en": "Space Invaders"
-     },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "World of Warcraft",
-      "en": "World of Warcraft"
-     },
-     "value": 2004
-    },
-    {
-     "name": {
-      "de": "Jenga",
-      "en": "Jenga"
-     },
-     "value": 1983
+     "value": 2000
     }
    ],
    "source": {
@@ -3683,10 +3592,10 @@
    "items": [
     {
      "name": {
-      "de": "Die Schöne und das Biest",
-      "en": "Beauty and the Beast"
+      "de": "Das Dschungelbuch",
+      "en": "The Jungle Book"
      },
-     "value": 1991
+     "value": 1967
     },
     {
      "name": {
@@ -3697,38 +3606,10 @@
     },
     {
      "name": {
-      "de": "Oben",
-      "en": "Up"
-     },
-     "value": 2009
-    },
-    {
-     "name": {
       "de": "Arielle, die Meerjungfrau",
       "en": "The Little Mermaid"
      },
      "value": 1989
-    },
-    {
-     "name": {
-      "de": "Encanto",
-      "en": "Encanto"
-     },
-     "value": 2021
-    },
-    {
-     "name": {
-      "de": "Pinocchio",
-      "en": "Pinocchio"
-     },
-     "value": 1940
-    },
-    {
-     "name": {
-      "de": "Susi und Strolch",
-      "en": "Lady and the Tramp"
-     },
-     "value": 1955
     },
     {
      "name": {
@@ -3739,6 +3620,20 @@
     },
     {
      "name": {
+      "de": "Bambi",
+      "en": "Bambi"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Oben",
+      "en": "Up"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
       "de": "Cinderella",
       "en": "Cinderella"
      },
@@ -3746,17 +3641,17 @@
     },
     {
      "name": {
-      "de": "Die Eiskönigin",
-      "en": "Frozen"
+      "de": "Susi und Strolch",
+      "en": "Lady and the Tramp"
      },
-     "value": 2013
+     "value": 1955
     },
     {
      "name": {
-      "de": "Schneewittchen und die sieben Zwerge",
-      "en": "Snow White and the Seven Dwarfs"
+      "de": "Die Schöne und das Biest",
+      "en": "Beauty and the Beast"
      },
-     "value": 1937
+     "value": 1991
     },
     {
      "name": {
@@ -3764,6 +3659,20 @@
       "en": "Finding Nemo"
      },
      "value": 2003
+    },
+    {
+     "name": {
+      "de": "Ratatouille",
+      "en": "Ratatouille"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Pinocchio",
+      "en": "Pinocchio"
+     },
+     "value": 1940
     }
    ],
    "source": {
@@ -3801,10 +3710,73 @@
    "items": [
     {
      "name": {
+      "de": "Der König der Löwen",
+      "en": "The Lion King"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Encanto",
+      "en": "Encanto"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Aladdin",
+      "en": "Aladdin"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Die Eiskönigin",
+      "en": "Frozen"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Coco",
+      "en": "Coco"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Schneewittchen und die sieben Zwerge",
+      "en": "Snow White and the Seven Dwarfs"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Aristocats",
+      "en": "The Aristocats"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
       "de": "Findet Nemo",
       "en": "Finding Nemo"
      },
      "value": 2003
+    },
+    {
+     "name": {
+      "de": "Cinderella",
+      "en": "Cinderella"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Ratatouille",
+      "en": "Ratatouille"
+     },
+     "value": 2007
     },
     {
      "name": {
@@ -3819,69 +3791,6 @@
       "en": "Lady and the Tramp"
      },
      "value": 1955
-    },
-    {
-     "name": {
-      "de": "Aladdin",
-      "en": "Aladdin"
-     },
-     "value": 1992
-    },
-    {
-     "name": {
-      "de": "Encanto",
-      "en": "Encanto"
-     },
-     "value": 2021
-    },
-    {
-     "name": {
-      "de": "Bambi",
-      "en": "Bambi"
-     },
-     "value": 1942
-    },
-    {
-     "name": {
-      "de": "Das Dschungelbuch",
-      "en": "The Jungle Book"
-     },
-     "value": 1967
-    },
-    {
-     "name": {
-      "de": "Arielle, die Meerjungfrau",
-      "en": "The Little Mermaid"
-     },
-     "value": 1989
-    },
-    {
-     "name": {
-      "de": "Ratatouille",
-      "en": "Ratatouille"
-     },
-     "value": 2007
-    },
-    {
-     "name": {
-      "de": "Toy Story",
-      "en": "Toy Story"
-     },
-     "value": 1995
-    },
-    {
-     "name": {
-      "de": "Cinderella",
-      "en": "Cinderella"
-     },
-     "value": 1950
-    },
-    {
-     "name": {
-      "de": "Schneewittchen und die sieben Zwerge",
-      "en": "Snow White and the Seven Dwarfs"
-     },
-     "value": 1937
     }
    ],
    "source": {
@@ -3919,10 +3828,10 @@
    "items": [
     {
      "name": {
-      "de": "Toy Story",
-      "en": "Toy Story"
+      "de": "Zoomania",
+      "en": "Zootopia"
      },
-     "value": 1995
+     "value": 2016
     },
     {
      "name": {
@@ -3933,24 +3842,10 @@
     },
     {
      "name": {
-      "de": "Aladdin",
-      "en": "Aladdin"
+      "de": "Die Eiskönigin",
+      "en": "Frozen"
      },
-     "value": 1992
-    },
-    {
-     "name": {
-      "de": "Zoomania",
-      "en": "Zootopia"
-     },
-     "value": 2016
-    },
-    {
-     "name": {
-      "de": "Shrek",
-      "en": "Shrek"
-     },
-     "value": 2001
+     "value": 2013
     },
     {
      "name": {
@@ -3961,31 +3856,24 @@
     },
     {
      "name": {
-      "de": "Das Dschungelbuch",
-      "en": "The Jungle Book"
+      "de": "Der König der Löwen",
+      "en": "The Lion King"
      },
-     "value": 1967
+     "value": 1994
     },
     {
      "name": {
-      "de": "Findet Nemo",
-      "en": "Finding Nemo"
+      "de": "Oben",
+      "en": "Up"
      },
-     "value": 2003
+     "value": 2009
     },
     {
      "name": {
-      "de": "Susi und Strolch",
-      "en": "Lady and the Tramp"
+      "de": "Die Schöne und das Biest",
+      "en": "Beauty and the Beast"
      },
-     "value": 1955
-    },
-    {
-     "name": {
-      "de": "Bambi",
-      "en": "Bambi"
-     },
-     "value": 1942
+     "value": 1991
     },
     {
      "name": {
@@ -3996,10 +3884,31 @@
     },
     {
      "name": {
+      "de": "Schneewittchen und die sieben Zwerge",
+      "en": "Snow White and the Seven Dwarfs"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
       "de": "Pinocchio",
       "en": "Pinocchio"
      },
      "value": 1940
+    },
+    {
+     "name": {
+      "de": "Bambi",
+      "en": "Bambi"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Das Dschungelbuch",
+      "en": "The Jungle Book"
+     },
+     "value": 1967
     }
    ],
    "source": {
@@ -4037,10 +3946,10 @@
    "items": [
     {
      "name": {
-      "de": "Avatar",
-      "en": "Avatar"
+      "de": "Lawrence von Arabien",
+      "en": "Lawrence of Arabia"
      },
-     "value": 162
+     "value": 222
     },
     {
      "name": {
@@ -4065,24 +3974,24 @@
     },
     {
      "name": {
-      "de": "Toy Story",
-      "en": "Toy Story"
+      "de": "Der Herr der Ringe: Die Rückkehr des Königs (Kino)",
+      "en": "The Lord of the Rings: The Return of the King (theatrical)"
      },
-     "value": 81
+     "value": 201
     },
     {
      "name": {
-      "de": "Lawrence von Arabien",
-      "en": "Lawrence of Arabia"
+      "de": "Avatar",
+      "en": "Avatar"
      },
-     "value": 222
+     "value": 162
     },
     {
      "name": {
-      "de": "Titanic",
-      "en": "Titanic"
+      "de": "Fantasia",
+      "en": "Fantasia"
      },
-     "value": 194
+     "value": 125
     },
     {
      "name": {
@@ -4093,10 +4002,10 @@
     },
     {
      "name": {
-      "de": "Fantasia",
-      "en": "Fantasia"
+      "de": "Toy Story",
+      "en": "Toy Story"
      },
-     "value": 125
+     "value": 81
     }
    ],
    "source": {
@@ -4133,31 +4042,10 @@
    "items": [
     {
      "name": {
-      "de": "Friedrich: Der Wanderer über dem Nebelmeer (ca.)",
-      "en": "Friedrich: Wanderer above the Sea of Fog (approx.)"
+      "de": "Dalí: Die Beständigkeit der Erinnerung",
+      "en": "Dalí: The Persistence of Memory"
      },
-     "value": 1818
-    },
-    {
-     "name": {
-      "de": "Hokusai: Die große Welle vor Kanagawa (ca.)",
-      "en": "Hokusai: The Great Wave off Kanagawa (approx.)"
-     },
-     "value": 1831
-    },
-    {
-     "name": {
-      "de": "Picasso: Guernica",
-      "en": "Picasso: Guernica"
-     },
-     "value": 1937
-    },
-    {
-     "name": {
-      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
-      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
-     },
-     "value": 1665
+     "value": 1931
     },
     {
      "name": {
@@ -4168,6 +4056,20 @@
     },
     {
      "name": {
+      "de": "Monet: Impression, Sonnenaufgang",
+      "en": "Monet: Impression, Sunrise"
+     },
+     "value": 1872
+    },
+    {
+     "name": {
+      "de": "Munch: Der Schrei",
+      "en": "Munch: The Scream"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
       "de": "Dürer: Junger Feldhase",
       "en": "Dürer: Young Hare"
      },
@@ -4175,24 +4077,38 @@
     },
     {
      "name": {
-      "de": "Rembrandt: Die Nachtwache",
-      "en": "Rembrandt: The Night Watch"
+      "de": "Picasso: Guernica",
+      "en": "Picasso: Guernica"
      },
-     "value": 1642
+     "value": 1937
     },
     {
      "name": {
-      "de": "Klimt: Der Kuss",
-      "en": "Klimt: The Kiss"
+      "de": "Leonardo: Das letzte Abendmahl (ca.)",
+      "en": "Leonardo: The Last Supper (approx.)"
      },
-     "value": 1908
+     "value": 1495
     },
     {
      "name": {
-      "de": "Dalí: Die Beständigkeit der Erinnerung",
-      "en": "Dalí: The Persistence of Memory"
+      "de": "Warhol: Campbell's Soup Cans",
+      "en": "Warhol: Campbell's Soup Cans"
      },
-     "value": 1931
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
+      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
+     },
+     "value": 1665
+    },
+    {
+     "name": {
+      "de": "Hokusai: Die große Welle vor Kanagawa (ca.)",
+      "en": "Hokusai: The Great Wave off Kanagawa (approx.)"
+     },
+     "value": 1831
     },
     {
      "name": {
@@ -4203,17 +4119,10 @@
     },
     {
      "name": {
-      "de": "Monet: Impression, Sonnenaufgang",
-      "en": "Monet: Impression, Sunrise"
+      "de": "Rembrandt: Die Nachtwache",
+      "en": "Rembrandt: The Night Watch"
      },
-     "value": 1872
-    },
-    {
-     "name": {
-      "de": "Botticelli: Die Geburt der Venus (ca.)",
-      "en": "Botticelli: The Birth of Venus (approx.)"
-     },
-     "value": 1485
+     "value": 1642
     }
    ],
    "source": {
@@ -4251,17 +4160,10 @@
    "items": [
     {
      "name": {
-      "de": "Rembrandt: Die Nachtwache",
-      "en": "Rembrandt: The Night Watch"
+      "de": "Friedrich: Der Wanderer über dem Nebelmeer (ca.)",
+      "en": "Friedrich: Wanderer above the Sea of Fog (approx.)"
      },
-     "value": 1642
-    },
-    {
-     "name": {
-      "de": "Leonardo: Das letzte Abendmahl (ca.)",
-      "en": "Leonardo: The Last Supper (approx.)"
-     },
-     "value": 1495
+     "value": 1818
     },
     {
      "name": {
@@ -4272,10 +4174,17 @@
     },
     {
      "name": {
-      "de": "Monet: Impression, Sonnenaufgang",
-      "en": "Monet: Impression, Sunrise"
+      "de": "Klimt: Der Kuss",
+      "en": "Klimt: The Kiss"
      },
-     "value": 1872
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Leonardo: Mona Lisa (Beginn, ca.)",
+      "en": "Leonardo: Mona Lisa (begun, approx.)"
+     },
+     "value": 1503
     },
     {
      "name": {
@@ -4286,10 +4195,10 @@
     },
     {
      "name": {
-      "de": "Munch: Der Schrei",
-      "en": "Munch: The Scream"
+      "de": "Michelangelo: Decke der Sixtinischen Kapelle (vollendet)",
+      "en": "Michelangelo: Sistine Chapel ceiling (completed)"
      },
-     "value": 1893
+     "value": 1512
     },
     {
      "name": {
@@ -4300,24 +4209,10 @@
     },
     {
      "name": {
-      "de": "Dürer: Junger Feldhase",
-      "en": "Dürer: Young Hare"
+      "de": "Warhol: Campbell's Soup Cans",
+      "en": "Warhol: Campbell's Soup Cans"
      },
-     "value": 1502
-    },
-    {
-     "name": {
-      "de": "Michelangelo: Decke der Sixtinischen Kapelle (vollendet)",
-      "en": "Michelangelo: Sistine Chapel ceiling (completed)"
-     },
-     "value": 1512
-    },
-    {
-     "name": {
-      "de": "Picasso: Guernica",
-      "en": "Picasso: Guernica"
-     },
-     "value": 1937
+     "value": 1962
     },
     {
      "name": {
@@ -4328,10 +4223,10 @@
     },
     {
      "name": {
-      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
-      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
+      "de": "Munch: Der Schrei",
+      "en": "Munch: The Scream"
      },
-     "value": 1665
+     "value": 1893
     }
    ],
    "source": {
@@ -4369,17 +4264,17 @@
    "items": [
     {
      "name": {
-      "de": "Van Gogh: Die Sternennacht",
-      "en": "Van Gogh: The Starry Night"
+      "de": "Monet: Impression, Sonnenaufgang",
+      "en": "Monet: Impression, Sunrise"
      },
-     "value": 1889
+     "value": 1872
     },
     {
      "name": {
-      "de": "Rembrandt: Die Nachtwache",
-      "en": "Rembrandt: The Night Watch"
+      "de": "Leonardo: Mona Lisa (Beginn, ca.)",
+      "en": "Leonardo: Mona Lisa (begun, approx.)"
      },
-     "value": 1642
+     "value": 1503
     },
     {
      "name": {
@@ -4397,24 +4292,10 @@
     },
     {
      "name": {
-      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
-      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
+      "de": "Rembrandt: Die Nachtwache",
+      "en": "Rembrandt: The Night Watch"
      },
-     "value": 1665
-    },
-    {
-     "name": {
-      "de": "Dalí: Die Beständigkeit der Erinnerung",
-      "en": "Dalí: The Persistence of Memory"
-     },
-     "value": 1931
-    },
-    {
-     "name": {
-      "de": "Warhol: Campbell's Soup Cans",
-      "en": "Warhol: Campbell's Soup Cans"
-     },
-     "value": 1962
+     "value": 1642
     },
     {
      "name": {
@@ -4432,24 +4313,24 @@
     },
     {
      "name": {
-      "de": "Dürer: Junger Feldhase",
-      "en": "Dürer: Young Hare"
+      "de": "Klimt: Der Kuss",
+      "en": "Klimt: The Kiss"
      },
-     "value": 1502
+     "value": 1908
     },
     {
      "name": {
-      "de": "Munch: Der Schrei",
-      "en": "Munch: The Scream"
+      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
+      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
      },
-     "value": 1893
+     "value": 1665
     },
     {
      "name": {
-      "de": "Monet: Impression, Sonnenaufgang",
-      "en": "Monet: Impression, Sunrise"
+      "de": "Hokusai: Die große Welle vor Kanagawa (ca.)",
+      "en": "Hokusai: The Great Wave off Kanagawa (approx.)"
      },
-     "value": 1872
+     "value": 1831
     }
    ],
    "source": {
@@ -4487,10 +4368,10 @@
    "items": [
     {
      "name": {
-      "de": "Munch: Der Schrei",
-      "en": "Munch: The Scream"
+      "de": "Van Gogh: Die Sternennacht",
+      "en": "Van Gogh: The Starry Night"
      },
-     "value": 1893
+     "value": 1889
     },
     {
      "name": {
@@ -4501,10 +4382,10 @@
     },
     {
      "name": {
-      "de": "Dalí: Die Beständigkeit der Erinnerung",
-      "en": "Dalí: The Persistence of Memory"
+      "de": "Warhol: Campbell's Soup Cans",
+      "en": "Warhol: Campbell's Soup Cans"
      },
-     "value": 1931
+     "value": 1962
     },
     {
      "name": {
@@ -4515,17 +4396,17 @@
     },
     {
      "name": {
-      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
-      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
+      "de": "Picasso: Guernica",
+      "en": "Picasso: Guernica"
      },
-     "value": 1665
+     "value": 1937
     },
     {
      "name": {
-      "de": "Michelangelo: Decke der Sixtinischen Kapelle (vollendet)",
-      "en": "Michelangelo: Sistine Chapel ceiling (completed)"
+      "de": "Leonardo: Das letzte Abendmahl (ca.)",
+      "en": "Leonardo: The Last Supper (approx.)"
      },
-     "value": 1512
+     "value": 1495
     },
     {
      "name": {
@@ -4536,38 +4417,17 @@
     },
     {
      "name": {
-      "de": "Van Gogh: Die Sternennacht",
-      "en": "Van Gogh: The Starry Night"
+      "de": "Klimt: Der Kuss",
+      "en": "Klimt: The Kiss"
      },
-     "value": 1889
+     "value": 1908
     },
     {
      "name": {
-      "de": "Hokusai: Die große Welle vor Kanagawa (ca.)",
-      "en": "Hokusai: The Great Wave off Kanagawa (approx.)"
+      "de": "Munch: Der Schrei",
+      "en": "Munch: The Scream"
      },
-     "value": 1831
-    },
-    {
-     "name": {
-      "de": "Monet: Impression, Sonnenaufgang",
-      "en": "Monet: Impression, Sunrise"
-     },
-     "value": 1872
-    },
-    {
-     "name": {
-      "de": "Picasso: Guernica",
-      "en": "Picasso: Guernica"
-     },
-     "value": 1937
-    },
-    {
-     "name": {
-      "de": "Warhol: Campbell's Soup Cans",
-      "en": "Warhol: Campbell's Soup Cans"
-     },
-     "value": 1962
+     "value": 1893
     }
    ],
    "source": {
@@ -4605,24 +4465,17 @@
    "items": [
     {
      "name": {
-      "de": "Popeye",
-      "en": "Popeye"
+      "de": "Superman",
+      "en": "Superman"
      },
-     "value": 1929
+     "value": 1938
     },
     {
      "name": {
-      "de": "Spider-Man",
-      "en": "Spider-Man"
+      "de": "Micky Maus (Steamboat Willie)",
+      "en": "Mickey Mouse (Steamboat Willie)"
      },
-     "value": 1962
-    },
-    {
-     "name": {
-      "de": "Wonder Woman",
-      "en": "Wonder Woman"
-     },
-     "value": 1941
+     "value": 1928
     },
     {
      "name": {
@@ -4633,31 +4486,24 @@
     },
     {
      "name": {
-      "de": "Die Peanuts",
-      "en": "Peanuts"
+      "de": "Asterix",
+      "en": "Asterix"
      },
-     "value": 1950
+     "value": 1959
     },
     {
      "name": {
-      "de": "Biene Maja (Buch von Bonsels)",
-      "en": "Maya the Bee (book by Bonsels)"
+      "de": "Lucky Luke",
+      "en": "Lucky Luke"
      },
-     "value": 1912
+     "value": 1946
     },
     {
      "name": {
-      "de": "Superman",
-      "en": "Superman"
+      "de": "Die Fantastischen Vier (Marvel)",
+      "en": "Fantastic Four (Marvel)"
      },
-     "value": 1938
-    },
-    {
-     "name": {
-      "de": "Die Schlümpfe",
-      "en": "The Smurfs"
-     },
-     "value": 1958
+     "value": 1961
     },
     {
      "name": {
@@ -4668,6 +4514,13 @@
     },
     {
      "name": {
+      "de": "Die Peanuts",
+      "en": "Peanuts"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
       "de": "Calvin und Hobbes",
       "en": "Calvin and Hobbes"
      },
@@ -4675,10 +4528,17 @@
     },
     {
      "name": {
-      "de": "Lucky Luke",
-      "en": "Lucky Luke"
+      "de": "Biene Maja (Buch von Bonsels)",
+      "en": "Maya the Bee (book by Bonsels)"
      },
-     "value": 1946
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Wonder Woman",
+      "en": "Wonder Woman"
+     },
+     "value": 1941
     }
    ],
    "source": {
@@ -4723,6 +4583,48 @@
     },
     {
      "name": {
+      "de": "Batman",
+      "en": "Batman"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Pumuckl (Hörspiel)",
+      "en": "Pumuckl (radio play)"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Die Schlümpfe",
+      "en": "The Smurfs"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Calvin und Hobbes",
+      "en": "Calvin and Hobbes"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Lucky Luke",
+      "en": "Lucky Luke"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Die Peanuts",
+      "en": "Peanuts"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
       "de": "Wonder Woman",
       "en": "Wonder Woman"
      },
@@ -4737,59 +4639,10 @@
     },
     {
      "name": {
-      "de": "Superman",
-      "en": "Superman"
-     },
-     "value": 1938
-    },
-    {
-     "name": {
-      "de": "Spider-Man",
-      "en": "Spider-Man"
-     },
-     "value": 1962
-    },
-    {
-     "name": {
-      "de": "Lucky Luke",
-      "en": "Lucky Luke"
-     },
-     "value": 1946
-    },
-    {
-     "name": {
-      "de": "Donald Duck",
-      "en": "Donald Duck"
-     },
-     "value": 1934
-    },
-    {
-     "name": {
-      "de": "Asterix",
-      "en": "Asterix"
-     },
-     "value": 1959
-    },
-    {
-     "name": {
       "de": "Garfield",
       "en": "Garfield"
      },
      "value": 1978
-    },
-    {
-     "name": {
-      "de": "Die Peanuts",
-      "en": "Peanuts"
-     },
-     "value": 1950
-    },
-    {
-     "name": {
-      "de": "Calvin und Hobbes",
-      "en": "Calvin and Hobbes"
-     },
-     "value": 1985
     }
    ],
    "source": {
@@ -4827,20 +4680,6 @@
    "items": [
     {
      "name": {
-      "de": "Pumuckl (Hörspiel)",
-      "en": "Pumuckl (radio play)"
-     },
-     "value": 1962
-    },
-    {
-     "name": {
-      "de": "Die Schlümpfe",
-      "en": "The Smurfs"
-     },
-     "value": 1958
-    },
-    {
-     "name": {
       "de": "Lucky Luke",
       "en": "Lucky Luke"
      },
@@ -4848,17 +4687,17 @@
     },
     {
      "name": {
-      "de": "Wonder Woman",
-      "en": "Wonder Woman"
+      "de": "Pumuckl (Hörspiel)",
+      "en": "Pumuckl (radio play)"
      },
-     "value": 1941
+     "value": 1962
     },
     {
      "name": {
-      "de": "Biene Maja (Buch von Bonsels)",
-      "en": "Maya the Bee (book by Bonsels)"
+      "de": "Donald Duck",
+      "en": "Donald Duck"
      },
-     "value": 1912
+     "value": 1934
     },
     {
      "name": {
@@ -4876,24 +4715,24 @@
     },
     {
      "name": {
-      "de": "Calvin und Hobbes",
-      "en": "Calvin and Hobbes"
+      "de": "Asterix",
+      "en": "Asterix"
      },
-     "value": 1985
+     "value": 1959
     },
     {
      "name": {
-      "de": "Superman",
-      "en": "Superman"
+      "de": "Batman",
+      "en": "Batman"
      },
-     "value": 1938
+     "value": 1939
     },
     {
      "name": {
-      "de": "Donald Duck",
-      "en": "Donald Duck"
+      "de": "Wonder Woman",
+      "en": "Wonder Woman"
      },
-     "value": 1934
+     "value": 1941
     },
     {
      "name": {
@@ -4938,13 +4777,6 @@
    "items": [
     {
      "name": {
-      "de": "Calvin und Hobbes",
-      "en": "Calvin and Hobbes"
-     },
-     "value": 1985
-    },
-    {
-     "name": {
       "de": "Popeye",
       "en": "Popeye"
      },
@@ -4959,10 +4791,17 @@
     },
     {
      "name": {
-      "de": "Donald Duck",
-      "en": "Donald Duck"
+      "de": "Biene Maja (Buch von Bonsels)",
+      "en": "Maya the Bee (book by Bonsels)"
      },
-     "value": 1934
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Wonder Woman",
+      "en": "Wonder Woman"
+     },
+     "value": 1941
     },
     {
      "name": {
@@ -4970,6 +4809,1492 @@
       "en": "Asterix"
      },
      "value": 1959
+    },
+    {
+     "name": {
+      "de": "Batman",
+      "en": "Batman"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Spider-Man",
+      "en": "Spider-Man"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Donald Duck",
+      "en": "Donald Duck"
+     },
+     "value": 1934
+    },
+    {
+     "name": {
+      "de": "Die Peanuts",
+      "en": "Peanuts"
+     },
+     "value": 1950
+    }
+   ],
+   "source": {
+    "title": "Comic-Geschichte – Erstauftritte der Figuren",
+    "publisher": "Encyclopaedia Britannica / Verlagsangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/art/comic-strip",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-music-009-x01",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde das Werk veröffentlicht bzw. uraufgeführt?",
+    "en": "When was the work released or premiered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nirvana: Nevermind",
+      "en": "Nirvana: Nevermind"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Queen: Bohemian Rhapsody",
+      "en": "Queen: Bohemian Rhapsody"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Michael Jackson: Thriller",
+      "en": "Michael Jackson: Thriller"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "Lena: Satellite (ESC-Sieg)",
+      "en": "Lena: Satellite (Eurovision win)"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Tschaikowsky: Schwanensee",
+      "en": "Tchaikovsky: Swan Lake"
+     },
+     "value": 1877
+    },
+    {
+     "name": {
+      "de": "Psy: Gangnam Style",
+      "en": "Psy: Gangnam Style"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Madonna: Like a Virgin",
+      "en": "Madonna: Like a Virgin"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Mozart: Die Zauberflöte",
+      "en": "Mozart: The Magic Flute"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Bernstein: West Side Story (Musical)",
+      "en": "Bernstein: West Side Story (musical)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Taylor Swift: Anti-Hero",
+      "en": "Taylor Swift: Anti-Hero"
+     },
+     "value": 2022
+    }
+   ],
+   "source": {
+    "title": "Discogs – Veröffentlichungsdaten / Werkverzeichnisse",
+    "publisher": "Discogs / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.discogs.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-music-009-x02",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde das Werk veröffentlicht bzw. uraufgeführt?",
+    "en": "When was the work released or premiered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Helene Fischer: Atemlos durch die Nacht",
+      "en": "Helene Fischer: Atemlos durch die Nacht"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Cats (Musical, London)",
+      "en": "Cats (musical, London)"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "The Beatles: Abbey Road",
+      "en": "The Beatles: Abbey Road"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Nirvana: Nevermind",
+      "en": "Nirvana: Nevermind"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "The Rolling Stones: Satisfaction",
+      "en": "The Rolling Stones: Satisfaction"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Taylor Swift: Anti-Hero",
+      "en": "Taylor Swift: Anti-Hero"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Bernstein: West Side Story (Musical)",
+      "en": "Bernstein: West Side Story (musical)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "AC/DC: Highway to Hell",
+      "en": "AC/DC: Highway to Hell"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Luis Fonsi: Despacito",
+      "en": "Luis Fonsi: Despacito"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "ABBA: Waterloo (ESC-Sieg)",
+      "en": "ABBA: Waterloo (Eurovision win)"
+     },
+     "value": 1974
+    }
+   ],
+   "source": {
+    "title": "Discogs – Veröffentlichungsdaten / Werkverzeichnisse",
+    "publisher": "Discogs / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.discogs.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-book-015-x01",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien das Buch zum ersten Mal?",
+    "en": "When was the book first published?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tolkien: Der Hobbit",
+      "en": "Tolkien: The Hobbit"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Stoker: Dracula",
+      "en": "Stoker: Dracula"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Cervantes: Don Quijote (Teil 1)",
+      "en": "Cervantes: Don Quixote (part 1)"
+     },
+     "value": 1605
+    },
+    {
+     "name": {
+      "de": "Tolkien: Die Gefährten",
+      "en": "Tolkien: The Fellowship of the Ring"
+     },
+     "value": 1954
+    },
+    {
+     "name": {
+      "de": "Ende: Jim Knopf und Lukas der Lokomotivführer",
+      "en": "Ende: Jim Button and Luke the Engine Driver"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Doyle: Eine Studie in Scharlachrot",
+      "en": "Doyle: A Study in Scarlet"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "Saint-Exupéry: Der kleine Prinz",
+      "en": "Saint-Exupéry: The Little Prince"
+     },
+     "value": 1943
+    },
+    {
+     "name": {
+      "de": "Tolstoi: Krieg und Frieden",
+      "en": "Tolstoy: War and Peace"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Funke: Tintenherz",
+      "en": "Funke: Inkheart"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Lindgren: Pippi Langstrumpf",
+      "en": "Lindgren: Pippi Longstocking"
+     },
+     "value": 1945
+    }
+   ],
+   "source": {
+    "title": "Katalog der Deutschen Nationalbibliothek / Erstausgaben",
+    "publisher": "Deutsche Nationalbibliothek / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-tv-022-x01",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann lief die erste Folge?",
+    "en": "When did the first episode air?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Doctor Who",
+      "en": "Doctor Who"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Game of Thrones",
+      "en": "Game of Thrones"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Die Simpsons",
+      "en": "The Simpsons"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Raumschiff Enterprise",
+      "en": "Star Trek"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Bonanza",
+      "en": "Bonanza"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Die Sendung mit der Maus",
+      "en": "Die Sendung mit der Maus"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Dallas",
+      "en": "Dallas"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Big Brother (Deutschland)",
+      "en": "Big Brother (Germany)"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Gute Zeiten, schlechte Zeiten",
+      "en": "Gute Zeiten, schlechte Zeiten"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Sesamstraße (USA)",
+      "en": "Sesame Street (USA)"
+     },
+     "value": 1969
+    }
+   ],
+   "source": {
+    "title": "Fernsehlexikon – Erstausstrahlungen",
+    "publisher": "fernsehserien.de / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.fernsehserien.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-tv-022-x02",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann lief die erste Folge?",
+    "en": "When did the first episode air?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lindenstraße",
+      "en": "Lindenstraße"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Tatort",
+      "en": "Tatort"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Big Brother (Deutschland)",
+      "en": "Big Brother (Germany)"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Raumschiff Enterprise",
+      "en": "Star Trek"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Dallas",
+      "en": "Dallas"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Die Simpsons",
+      "en": "The Simpsons"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Tagesschau",
+      "en": "Tagesschau"
+     },
+     "value": 1952
+    },
+    {
+     "name": {
+      "de": "Breaking Bad",
+      "en": "Breaking Bad"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Friends",
+      "en": "Friends"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Unser Sandmännchen",
+      "en": "Unser Sandmännchen"
+     },
+     "value": 1959
+    }
+   ],
+   "source": {
+    "title": "Fernsehlexikon – Erstausstrahlungen",
+    "publisher": "fernsehserien.de / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.fernsehserien.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-game-027-x01",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann erschien das Spiel?",
+    "en": "When was the game released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Uno",
+      "en": "Uno"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Wii Sports",
+      "en": "Wii Sports"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Tetris",
+      "en": "Tetris"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Carcassonne",
+      "en": "Carcassonne"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Among Us",
+      "en": "Among Us"
+     },
+     "value": 2018
+    },
+    {
+     "name": {
+      "de": "The Legend of Zelda",
+      "en": "The Legend of Zelda"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Grand Theft Auto",
+      "en": "Grand Theft Auto"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "World of Warcraft",
+      "en": "World of Warcraft"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Die Siedler von Catan",
+      "en": "The Settlers of Catan"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Monopoly",
+      "en": "Monopoly"
+     },
+     "value": 1935
+    }
+   ],
+   "source": {
+    "title": "Spiele- und Videospielgeschichte (Erstveröffentlichung)",
+    "publisher": "Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-game-027-x02",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien das Spiel?",
+    "en": "When was the game released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Uno",
+      "en": "Uno"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Pokémon Rot und Grün",
+      "en": "Pokémon Red and Green"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Wii Sports",
+      "en": "Wii Sports"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "The Legend of Zelda",
+      "en": "The Legend of Zelda"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Scrabble (als „Criss-Crosswords“, Verkauf)",
+      "en": "Scrabble (sold as Criss-Crosswords)"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Mensch ärgere Dich nicht",
+      "en": "Mensch ärgere Dich nicht"
+     },
+     "value": 1914
+    },
+    {
+     "name": {
+      "de": "Spiel des Lebens",
+      "en": "The Game of Life"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "World of Warcraft",
+      "en": "World of Warcraft"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
+    }
+   ],
+   "source": {
+    "title": "Spiele- und Videospielgeschichte (Erstveröffentlichung)",
+    "publisher": "Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-anim-032-x01",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann kam der Animationsfilm ins Kino?",
+    "en": "When was the animated film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zoomania",
+      "en": "Zootopia"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Toy Story",
+      "en": "Toy Story"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Aladdin",
+      "en": "Aladdin"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Encanto",
+      "en": "Encanto"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Bambi",
+      "en": "Bambi"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Arielle, die Meerjungfrau",
+      "en": "The Little Mermaid"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Aristocats",
+      "en": "The Aristocats"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Ratatouille",
+      "en": "Ratatouille"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Shrek",
+      "en": "Shrek"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Schneewittchen und die sieben Zwerge",
+      "en": "Snow White and the Seven Dwarfs"
+     },
+     "value": 1937
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-anim-032-x02",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam der Animationsfilm ins Kino?",
+    "en": "When was the animated film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Encanto",
+      "en": "Encanto"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Coco",
+      "en": "Coco"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Susi und Strolch",
+      "en": "Lady and the Tramp"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Pinocchio",
+      "en": "Pinocchio"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Bambi",
+      "en": "Bambi"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Toy Story",
+      "en": "Toy Story"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Schneewittchen und die sieben Zwerge",
+      "en": "Snow White and the Seven Dwarfs"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Die Schöne und das Biest",
+      "en": "Beauty and the Beast"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Ratatouille",
+      "en": "Ratatouille"
+     },
+     "value": 2007
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-anim-032-x03",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam der Animationsfilm ins Kino?",
+    "en": "When was the animated film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zoomania",
+      "en": "Zootopia"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Oben",
+      "en": "Up"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Aladdin",
+      "en": "Aladdin"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Das Dschungelbuch",
+      "en": "The Jungle Book"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Findet Nemo",
+      "en": "Finding Nemo"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Die Eiskönigin",
+      "en": "Frozen"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Cinderella",
+      "en": "Cinderella"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Der König der Löwen",
+      "en": "The Lion King"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Arielle, die Meerjungfrau",
+      "en": "The Little Mermaid"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Shrek",
+      "en": "Shrek"
+     },
+     "value": 2001
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-runtime-035-x01",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Film (Kinofassung)?",
+    "en": "How long is the film (theatrical cut)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Minuten",
+    "en": "minutes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 194
+    },
+    {
+     "name": {
+      "de": "Kurzfilm-Oscar-Grenze (max.)",
+      "en": "Short film Oscar limit (max.)"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Psycho",
+      "en": "Psycho"
+     },
+     "value": 109
+    },
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 136
+    },
+    {
+     "name": {
+      "de": "Vom Winde verweht",
+      "en": "Gone with the Wind"
+     },
+     "value": 238
+    },
+    {
+     "name": {
+      "de": "Interstellar",
+      "en": "Interstellar"
+     },
+     "value": 169
+    },
+    {
+     "name": {
+      "de": "Der König der Löwen (1994)",
+      "en": "The Lion King (1994)"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Fantasia",
+      "en": "Fantasia"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Findet Nemo",
+      "en": "Finding Nemo"
+     },
+     "value": 100
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ent-runtime-035-x02",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Film (Kinofassung)?",
+    "en": "How long is the film (theatrical cut)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Minuten",
+    "en": "minutes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 136
+    },
+    {
+     "name": {
+      "de": "Der König der Löwen (1994)",
+      "en": "The Lion King (1994)"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Der Herr der Ringe: Die Rückkehr des Königs (Kino)",
+      "en": "The Lord of the Rings: The Return of the King (theatrical)"
+     },
+     "value": 201
+    },
+    {
+     "name": {
+      "de": "Kurzfilm-Oscar-Grenze (max.)",
+      "en": "Short film Oscar limit (max.)"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Vom Winde verweht",
+      "en": "Gone with the Wind"
+     },
+     "value": 238
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 175
+    },
+    {
+     "name": {
+      "de": "Findet Nemo",
+      "en": "Finding Nemo"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "E.T. – Der Außerirdische",
+      "en": "E.T. the Extra-Terrestrial"
+     },
+     "value": 115
+    },
+    {
+     "name": {
+      "de": "Fantasia",
+      "en": "Fantasia"
+     },
+     "value": 125
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ent-runtime-035-x03",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Film (Kinofassung)?",
+    "en": "How long is the film (theatrical cut)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Minuten",
+    "en": "minutes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Die Eiskönigin",
+      "en": "Frozen"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 194
+    },
+    {
+     "name": {
+      "de": "Interstellar",
+      "en": "Interstellar"
+     },
+     "value": 169
+    },
+    {
+     "name": {
+      "de": "Toy Story",
+      "en": "Toy Story"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Kurzfilm-Oscar-Grenze (max.)",
+      "en": "Short film Oscar limit (max.)"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "E.T. – Der Außerirdische",
+      "en": "E.T. the Extra-Terrestrial"
+     },
+     "value": 115
+    },
+    {
+     "name": {
+      "de": "Fantasia",
+      "en": "Fantasia"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 136
+    },
+    {
+     "name": {
+      "de": "Vom Winde verweht",
+      "en": "Gone with the Wind"
+     },
+     "value": 238
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ent-runtime-035-x04",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Film (Kinofassung)?",
+    "en": "How long is the film (theatrical cut)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Minuten",
+    "en": "minutes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 194
+    },
+    {
+     "name": {
+      "de": "Fantasia",
+      "en": "Fantasia"
+     },
+     "value": 125
+    },
+    {
+     "name": {
+      "de": "Toy Story",
+      "en": "Toy Story"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 175
+    },
+    {
+     "name": {
+      "de": "Findet Nemo",
+      "en": "Finding Nemo"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Psycho",
+      "en": "Psycho"
+     },
+     "value": 109
+    },
+    {
+     "name": {
+      "de": "Lawrence von Arabien",
+      "en": "Lawrence of Arabia"
+     },
+     "value": 222
+    },
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 136
+    },
+    {
+     "name": {
+      "de": "Kurzfilm-Oscar-Grenze (max.)",
+      "en": "Short film Oscar limit (max.)"
+     },
+     "value": 40
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ent-comic-040-x01",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann hatte die Figur ihren ersten Auftritt?",
+    "en": "When did the character first appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Die Schlümpfe",
+      "en": "The Smurfs"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Die Fantastischen Vier (Marvel)",
+      "en": "Fantastic Four (Marvel)"
+     },
+     "value": 1961
     },
     {
      "name": {
@@ -4987,17 +6312,24 @@
     },
     {
      "name": {
-      "de": "Superman",
-      "en": "Superman"
+      "de": "Batman",
+      "en": "Batman"
      },
-     "value": 1938
+     "value": 1939
     },
     {
      "name": {
-      "de": "Die Fantastischen Vier (Marvel)",
-      "en": "Fantastic Four (Marvel)"
+      "de": "Donald Duck",
+      "en": "Donald Duck"
      },
-     "value": 1961
+     "value": 1934
+    },
+    {
+     "name": {
+      "de": "Tim und Struppi",
+      "en": "Tintin"
+     },
+     "value": 1929
     },
     {
      "name": {
@@ -5008,10 +6340,107 @@
     },
     {
      "name": {
+      "de": "Calvin und Hobbes",
+      "en": "Calvin and Hobbes"
+     },
+     "value": 1985
+    }
+   ],
+   "source": {
+    "title": "Comic-Geschichte – Erstauftritte der Figuren",
+    "publisher": "Encyclopaedia Britannica / Verlagsangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/art/comic-strip",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-comic-040-x02",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann hatte die Figur ihren ersten Auftritt?",
+    "en": "When did the character first appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tim und Struppi",
+      "en": "Tintin"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Biene Maja (Buch von Bonsels)",
+      "en": "Maya the Bee (book by Bonsels)"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Spider-Man",
+      "en": "Spider-Man"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Garfield",
+      "en": "Garfield"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Lucky Luke",
+      "en": "Lucky Luke"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Superman",
+      "en": "Superman"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Die Schlümpfe",
+      "en": "The Smurfs"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
       "de": "Die Peanuts",
       "en": "Peanuts"
      },
      "value": 1950
+    },
+    {
+     "name": {
+      "de": "Donald Duck",
+      "en": "Donald Duck"
+     },
+     "value": 1934
     }
    ],
    "source": {

@@ -69,3 +69,26 @@ def attr(table, key, **conds):
         d["v"] = e[key]
         out.append(d)
     return out
+
+
+class Ids:
+    """Card id generator: <prefix>-<part>-<number>."""
+
+    def __init__(self, prefix):
+        self.prefix = prefix
+        self.n = 0
+
+    def __call__(self, part):
+        self.n += 1
+        return f"{self.prefix}-{part}-{self.n:03d}"
+
+
+def series(b, f, ids, part, category, q, labels, order, unit, table, source, diffs=(1, 2, 3), years=False, max_items=10):
+    """Several cards from one fact table (the builder keeps them sufficiently different)."""
+    for k, d in enumerate(diffs):
+        b.card(f, ids(part), category, d, q, labels, order, unit, table, source, years=years, seed=f"{ids.prefix}-{part}-{k}", max_items=max_items)
+
+
+HEAVY_LIGHT = (L("schwer", "heavy"), L("leicht", "light"))
+FAST_SLOW = (L("schnell", "fast"), L("langsam", "slow"))
+OLD_NEW = (L("alt", "old"), L("neu", "new"))

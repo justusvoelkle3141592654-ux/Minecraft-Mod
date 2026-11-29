@@ -13,7 +13,9 @@ object QuestionValidator {
     /** Minimum gap in years for year-based cards. */
     const val MIN_YEAR_GAP = 2.0
     const val MIN_PER_CATEGORY = 40
-    const val MIN_TOTAL = 480
+    const val MIN_TOTAL = 1000
+    /** Two cards with the same unit may share at most this many items (otherwise near-duplicates). */
+    const val MAX_SHARED_ITEMS = 6
     const val MAX_POOL = 12
 
     /** Units/words that indicate codes or numbers without a quantity (not an estimation task). */
@@ -70,6 +72,14 @@ object QuestionValidator {
         if (all.size < MIN_TOTAL) p += "only ${all.size} cards (min $MIN_TOTAL)"
         val ids = all.map { it.id }
         ids.groupingBy { it }.eachCount().filter { it.value > 1 }.keys.forEach { p += "duplicate id $it" }
+        // near-duplicates: same unit and more than MAX_SHARED_ITEMS identical items
+        all.groupBy { it.unit.de }.values.forEach { group ->
+            val sets = group.map { q -> q.id to q.items.map { it.name.de }.toSet() }
+            for (a in sets.indices) for (b in a + 1 until sets.size) {
+                val shared = (sets[a].second intersect sets[b].second).size
+                if (shared > MAX_SHARED_ITEMS) p += "near-duplicate ${sets[a].first} / ${sets[b].first} ($shared shared items)"
+            }
+        }
         Category.entries.forEach { c ->
             val n = all.count { it.category == c }
             if (n < MIN_PER_CATEGORY) p += "category $c has $n cards (min $MIN_PER_CATEGORY)"

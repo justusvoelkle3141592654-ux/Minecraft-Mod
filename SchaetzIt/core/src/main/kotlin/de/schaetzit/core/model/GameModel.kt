@@ -173,6 +173,13 @@ data class GameState(
     val version: Int = 0,
     /** Colour assignment: dealt item index -> block colour ordinal for the current card. */
     val itemColors: List<Int> = emptyList(),
+    /**
+     * Items of the current card whose correct relative order was shown to everybody through the
+     * open control window after a (non-final) doubt. Public knowledge – the AI may use it.
+     */
+    val knownOrder: List<Int> = emptyList(),
+    /** All doubts of this game in order (public history; used by the AI's opponent model). */
+    val doubtLog: List<DoubtResult> = emptyList(),
 ) {
     val players get() = config.players
     val currentPlayer get() = players[current]

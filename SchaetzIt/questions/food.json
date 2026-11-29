@@ -25,80 +25,66 @@
    "items": [
     {
      "name": {
-      "de": "Lachs",
-      "en": "Salmon"
+      "de": "Apfel",
+      "en": "Apple"
      },
-     "value": 208
+     "value": 52
     },
     {
      "name": {
-      "de": "Salami",
-      "en": "Salami"
+      "de": "Gouda",
+      "en": "Gouda"
      },
-     "value": 380
+     "value": 356
     },
     {
      "name": {
-      "de": "Heidelbeeren",
-      "en": "Blueberries"
+      "de": "Avocado",
+      "en": "Avocado"
      },
-     "value": 57
+     "value": 160
     },
     {
      "name": {
-      "de": "Salatgurke",
-      "en": "Cucumber"
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
      },
-     "value": 15
+     "value": 588
     },
     {
      "name": {
-      "de": "Thunfisch (in Wasser)",
-      "en": "Tuna (in water)"
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 61
+    },
+    {
+     "name": {
+      "de": "Magerquark",
+      "en": "Low-fat quark"
+     },
+     "value": 67
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 680
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
      },
      "value": 116
-    },
-    {
-     "name": {
-      "de": "Brokkoli",
-      "en": "Broccoli"
-     },
-     "value": 34
-    },
-    {
-     "name": {
-      "de": "Butter",
-      "en": "Butter"
-     },
-     "value": 717
-    },
-    {
-     "name": {
-      "de": "Honig",
-      "en": "Honey"
-     },
-     "value": 304
-    },
-    {
-     "name": {
-      "de": "Nuss-Nougat-Creme",
-      "en": "Chocolate hazelnut spread"
-     },
-     "value": 539
-    },
-    {
-     "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
-     },
-     "value": 654
-    },
-    {
-     "name": {
-      "de": "Banane",
-      "en": "Banana"
-     },
-     "value": 89
     },
     {
      "name": {
@@ -106,6 +92,20 @@
       "en": "Green peas"
      },
      "value": 81
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 535
+    },
+    {
+     "name": {
+      "de": "Rosinen",
+      "en": "Raisins"
+     },
+     "value": 299
     }
    ],
    "source": {
@@ -142,80 +142,38 @@
    "items": [
     {
      "name": {
-      "de": "Kichererbsen (gekocht)",
-      "en": "Chickpeas (cooked)"
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
      },
-     "value": 164
+     "value": 536
     },
     {
      "name": {
-      "de": "Tomate",
-      "en": "Tomato"
+      "de": "Weißbrot",
+      "en": "White bread"
      },
-     "value": 18
+     "value": 265
     },
     {
      "name": {
-      "de": "Weintrauben",
-      "en": "Grapes"
+      "de": "Speiseöl",
+      "en": "Cooking oil"
      },
-     "value": 69
+     "value": 884
     },
     {
      "name": {
-      "de": "Nuss-Nougat-Creme",
-      "en": "Chocolate hazelnut spread"
+      "de": "Salatgurke",
+      "en": "Cucumber"
      },
-     "value": 539
+     "value": 15
     },
     {
      "name": {
-      "de": "Wassermelone",
-      "en": "Watermelon"
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
      },
-     "value": 30
-    },
-    {
-     "name": {
-      "de": "Honig",
-      "en": "Honey"
-     },
-     "value": 304
-    },
-    {
-     "name": {
-      "de": "Ananas",
-      "en": "Pineapple"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Spinat",
-      "en": "Spinach"
-     },
-     "value": 23
-    },
-    {
-     "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
-     },
-     "value": 654
-    },
-    {
-     "name": {
-      "de": "Mango",
-      "en": "Mango"
-     },
-     "value": 60
-    },
-    {
-     "name": {
-      "de": "Haferflocken",
-      "en": "Rolled oats"
-     },
-     "value": 379
+     "value": 86
     },
     {
      "name": {
@@ -223,6 +181,48 @@
       "en": "Rice (cooked)"
      },
      "value": 130
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 76
+    },
+    {
+     "name": {
+      "de": "Salami",
+      "en": "Salami"
+     },
+     "value": 380
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 208
+    },
+    {
+     "name": {
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 69
     }
    ],
    "source": {
@@ -266,45 +266,45 @@
     },
     {
      "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 112
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 539
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 57
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 18
+    },
+    {
+     "name": {
       "de": "Spinat",
       "en": "Spinach"
      },
      "value": 23
-    },
-    {
-     "name": {
-      "de": "Weißbrot",
-      "en": "White bread"
-     },
-     "value": 265
-    },
-    {
-     "name": {
-      "de": "Tofu",
-      "en": "Tofu"
-     },
-     "value": 76
-    },
-    {
-     "name": {
-      "de": "Reis (gekocht)",
-      "en": "Rice (cooked)"
-     },
-     "value": 130
-    },
-    {
-     "name": {
-      "de": "Linsen (gekocht)",
-      "en": "Lentils (cooked)"
-     },
-     "value": 116
-    },
-    {
-     "name": {
-      "de": "Butter",
-      "en": "Butter"
-     },
-     "value": 717
     },
     {
      "name": {
@@ -315,31 +315,31 @@
     },
     {
      "name": {
-      "de": "Speiseöl",
-      "en": "Cooking oil"
+      "de": "Orange",
+      "en": "Orange"
      },
-     "value": 884
+     "value": 47
     },
     {
      "name": {
-      "de": "Apfel",
-      "en": "Apple"
+      "de": "Zitrone",
+      "en": "Lemon"
      },
-     "value": 52
+     "value": 29
     },
     {
      "name": {
-      "de": "Erdnussbutter",
-      "en": "Peanut butter"
+      "de": "Butter",
+      "en": "Butter"
      },
-     "value": 588
+     "value": 717
     },
     {
      "name": {
-      "de": "Gummibärchen",
-      "en": "Gummy bears"
+      "de": "Honig",
+      "en": "Honey"
      },
-     "value": 343
+     "value": 304
     }
    ],
    "source": {
@@ -376,17 +376,24 @@
    "items": [
     {
      "name": {
-      "de": "Cornflakes",
-      "en": "Cornflakes"
+      "de": "Schweinebauch",
+      "en": "Pork belly"
      },
-     "value": 357
+     "value": 518
     },
     {
      "name": {
-      "de": "Speiseöl",
-      "en": "Cooking oil"
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
      },
-     "value": 884
+     "value": 282
+    },
+    {
+     "name": {
+      "de": "Zucker",
+      "en": "Sugar"
+     },
+     "value": 387
     },
     {
      "name": {
@@ -397,45 +404,10 @@
     },
     {
      "name": {
-      "de": "Schweinebauch",
-      "en": "Pork belly"
+      "de": "Banane",
+      "en": "Banana"
      },
-     "value": 518
-    },
-    {
-     "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
-     },
-     "value": 654
-    },
-    {
-     "name": {
-      "de": "Kartoffel (gekocht)",
-      "en": "Potato (boiled)"
-     },
-     "value": 87
-    },
-    {
-     "name": {
-      "de": "Honig",
-      "en": "Honey"
-     },
-     "value": 304
-    },
-    {
-     "name": {
-      "de": "Karotte",
-      "en": "Carrot"
-     },
-     "value": 41
-    },
-    {
-     "name": {
-      "de": "Weintrauben",
-      "en": "Grapes"
-     },
-     "value": 69
+     "value": 89
     },
     {
      "name": {
@@ -446,10 +418,31 @@
     },
     {
      "name": {
-      "de": "Butter",
-      "en": "Butter"
+      "de": "Karotte",
+      "en": "Carrot"
      },
-     "value": 717
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 431
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 579
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
     },
     {
      "name": {
@@ -457,6 +450,13 @@
       "en": "Red pepper"
      },
      "value": 31
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 354
     }
    ],
    "source": {
@@ -493,6 +493,76 @@
    "items": [
     {
      "name": {
+      "de": "Cornflakes",
+      "en": "Cornflakes"
+     },
+     "value": 357
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 64
+    },
+    {
+     "name": {
+      "de": "Hähnchenbrust",
+      "en": "Chicken breast"
+     },
+     "value": 165
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 87
+    },
+    {
+     "name": {
+      "de": "Schweinebauch",
+      "en": "Pork belly"
+     },
+     "value": 518
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 717
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 32
+    },
+    {
+     "name": {
       "de": "Spinat",
       "en": "Spinach"
      },
@@ -500,80 +570,10 @@
     },
     {
      "name": {
-      "de": "Weintrauben",
-      "en": "Grapes"
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
      },
-     "value": 69
-    },
-    {
-     "name": {
-      "de": "Mango",
-      "en": "Mango"
-     },
-     "value": 60
-    },
-    {
-     "name": {
-      "de": "Popcorn (ohne Fett)",
-      "en": "Popcorn (air-popped)"
-     },
-     "value": 387
-    },
-    {
-     "name": {
-      "de": "Honig",
-      "en": "Honey"
-     },
-     "value": 304
-    },
-    {
-     "name": {
-      "de": "Weißbrot",
-      "en": "White bread"
-     },
-     "value": 265
-    },
-    {
-     "name": {
-      "de": "Mayonnaise",
-      "en": "Mayonnaise"
-     },
-     "value": 680
-    },
-    {
-     "name": {
-      "de": "Avocado",
-      "en": "Avocado"
-     },
-     "value": 160
-    },
-    {
-     "name": {
-      "de": "Gummibärchen",
-      "en": "Gummy bears"
-     },
-     "value": 343
-    },
-    {
-     "name": {
-      "de": "Vollmilchschokolade",
-      "en": "Milk chocolate"
-     },
-     "value": 535
-    },
-    {
-     "name": {
-      "de": "Wassermelone",
-      "en": "Watermelon"
-     },
-     "value": 30
-    },
-    {
-     "name": {
-      "de": "Ketchup",
-      "en": "Ketchup"
-     },
-     "value": 112
+     "value": 588
     }
    ],
    "source": {
@@ -610,59 +610,31 @@
    "items": [
     {
      "name": {
-      "de": "Lachs",
-      "en": "Salmon"
+      "de": "Hühnerei",
+      "en": "Chicken egg"
      },
-     "value": 208
+     "value": 155
     },
     {
      "name": {
-      "de": "Tofu",
-      "en": "Tofu"
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
      },
-     "value": 76
+     "value": 364
     },
     {
      "name": {
-      "de": "Orange",
-      "en": "Orange"
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
      },
-     "value": 47
+     "value": 31
     },
     {
      "name": {
-      "de": "Ketchup",
-      "en": "Ketchup"
+      "de": "Brokkoli",
+      "en": "Broccoli"
      },
-     "value": 112
-    },
-    {
-     "name": {
-      "de": "Weißbrot",
-      "en": "White bread"
-     },
-     "value": 265
-    },
-    {
-     "name": {
-      "de": "Gouda",
-      "en": "Gouda"
-     },
-     "value": 356
-    },
-    {
-     "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
-     },
-     "value": 654
-    },
-    {
-     "name": {
-      "de": "Mango",
-      "en": "Mango"
-     },
-     "value": 60
+     "value": 34
     },
     {
      "name": {
@@ -673,24 +645,52 @@
     },
     {
      "name": {
-      "de": "Karotte",
-      "en": "Carrot"
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
      },
-     "value": 41
+     "value": 282
     },
     {
      "name": {
-      "de": "Zucker",
-      "en": "Sugar"
+      "de": "Salatgurke",
+      "en": "Cucumber"
      },
-     "value": 387
+     "value": 15
     },
     {
      "name": {
-      "de": "Banane",
-      "en": "Banana"
+      "de": "Vollmilch",
+      "en": "Whole milk"
      },
-     "value": 89
+     "value": 64
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 112
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 884
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 86
     }
    ],
    "source": {
@@ -727,17 +727,10 @@
    "items": [
     {
      "name": {
-      "de": "Kartoffelchips",
-      "en": "Potato crisps"
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
      },
-     "value": 536
-    },
-    {
-     "name": {
-      "de": "Erbsen (grün)",
-      "en": "Green peas"
-     },
-     "value": 81
+     "value": 343
     },
     {
      "name": {
@@ -748,31 +741,38 @@
     },
     {
      "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
+      "de": "Weintrauben",
+      "en": "Grapes"
      },
-     "value": 654
+     "value": 69
     },
     {
      "name": {
-      "de": "Hähnchenbrust",
-      "en": "Chicken breast"
+      "de": "Karotte",
+      "en": "Carrot"
      },
-     "value": 165
+     "value": 41
     },
     {
      "name": {
-      "de": "Parmesan",
-      "en": "Parmesan"
+      "de": "Weißbrot",
+      "en": "White bread"
      },
-     "value": 431
+     "value": 265
     },
     {
      "name": {
-      "de": "Erdbeere",
-      "en": "Strawberry"
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
      },
-     "value": 32
+     "value": 158
+    },
+    {
+     "name": {
+      "de": "Rosinen",
+      "en": "Raisins"
+     },
+     "value": 299
     },
     {
      "name": {
@@ -783,31 +783,31 @@
     },
     {
      "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 431
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
       "de": "Banane",
       "en": "Banana"
      },
      "value": 89
-    },
-    {
-     "name": {
-      "de": "Salatgurke",
-      "en": "Cucumber"
-     },
-     "value": 15
-    },
-    {
-     "name": {
-      "de": "Orange",
-      "en": "Orange"
-     },
-     "value": 47
-    },
-    {
-     "name": {
-      "de": "Zitrone",
-      "en": "Lemon"
-     },
-     "value": 29
     }
    ],
    "source": {
@@ -844,45 +844,10 @@
    "items": [
     {
      "name": {
-      "de": "Vollmilchschokolade",
-      "en": "Milk chocolate"
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
      },
-     "value": 535
-    },
-    {
-     "name": {
-      "de": "Hühnerei",
-      "en": "Chicken egg"
-     },
-     "value": 155
-    },
-    {
-     "name": {
-      "de": "Brokkoli",
-      "en": "Broccoli"
-     },
-     "value": 34
-    },
-    {
-     "name": {
-      "de": "Thunfisch (in Wasser)",
-      "en": "Tuna (in water)"
-     },
-     "value": 116
-    },
-    {
-     "name": {
-      "de": "Mango",
-      "en": "Mango"
-     },
-     "value": 60
-    },
-    {
-     "name": {
-      "de": "Butter",
-      "en": "Butter"
-     },
-     "value": 717
+     "value": 164
     },
     {
      "name": {
@@ -893,24 +858,24 @@
     },
     {
      "name": {
-      "de": "Zitrone",
-      "en": "Lemon"
+      "de": "Walnüsse",
+      "en": "Walnuts"
      },
-     "value": 29
+     "value": 654
     },
     {
      "name": {
-      "de": "Banane",
-      "en": "Banana"
+      "de": "Haferflocken",
+      "en": "Rolled oats"
      },
-     "value": 89
+     "value": 379
     },
     {
      "name": {
-      "de": "Datteln (getrocknet)",
-      "en": "Dates (dried)"
+      "de": "Apfel",
+      "en": "Apple"
      },
-     "value": 282
+     "value": 52
     },
     {
      "name": {
@@ -921,10 +886,45 @@
     },
     {
      "name": {
-      "de": "Erdnussbutter",
-      "en": "Peanut butter"
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
      },
-     "value": 588
+     "value": 539
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 57
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 76
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 208
     }
    ],
    "source": {
@@ -968,17 +968,45 @@
     },
     {
      "name": {
-      "de": "Erbsen (grün)",
-      "en": "Green peas"
+      "de": "Avocado",
+      "en": "Avocado"
      },
-     "value": 81
+     "value": 160
     },
     {
      "name": {
-      "de": "Wassermelone",
-      "en": "Watermelon"
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
      },
-     "value": 30
+     "value": 87
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 57
     },
     {
      "name": {
@@ -996,31 +1024,10 @@
     },
     {
      "name": {
-      "de": "Ananas",
-      "en": "Pineapple"
+      "de": "Apfel",
+      "en": "Apple"
      },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Kichererbsen (gekocht)",
-      "en": "Chickpeas (cooked)"
-     },
-     "value": 164
-    },
-    {
-     "name": {
-      "de": "Tomate",
-      "en": "Tomato"
-     },
-     "value": 18
-    },
-    {
-     "name": {
-      "de": "Banane",
-      "en": "Banana"
-     },
-     "value": 89
+     "value": 52
     },
     {
      "name": {
@@ -1031,17 +1038,10 @@
     },
     {
      "name": {
-      "de": "Heidelbeeren",
-      "en": "Blueberries"
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
      },
-     "value": 57
-    },
-    {
-     "name": {
-      "de": "Spinat",
-      "en": "Spinach"
-     },
-     "value": 23
+     "value": 354
     }
    ],
    "source": {
@@ -1078,59 +1078,59 @@
    "items": [
     {
      "name": {
-      "de": "Apfel",
-      "en": "Apple"
+      "de": "Salatgurke",
+      "en": "Cucumber"
      },
-     "value": 52
+     "value": 15
     },
     {
      "name": {
-      "de": "Avocado",
-      "en": "Avocado"
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
      },
-     "value": 160
+     "value": 86
     },
     {
      "name": {
-      "de": "Wassermelone",
-      "en": "Watermelon"
+      "de": "Zitrone",
+      "en": "Lemon"
      },
-     "value": 30
+     "value": 29
     },
     {
      "name": {
-      "de": "Mango",
-      "en": "Mango"
+      "de": "Kiwi",
+      "en": "Kiwi"
      },
-     "value": 60
+     "value": 61
     },
     {
      "name": {
-      "de": "Erbsen (grün)",
-      "en": "Green peas"
+      "de": "Erdbeere",
+      "en": "Strawberry"
      },
-     "value": 81
+     "value": 32
     },
     {
      "name": {
-      "de": "Spinat",
-      "en": "Spinach"
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
      },
-     "value": 23
+     "value": 164
     },
     {
      "name": {
-      "de": "Brokkoli",
-      "en": "Broccoli"
+      "de": "Orange",
+      "en": "Orange"
      },
-     "value": 34
+     "value": 47
     },
     {
      "name": {
-      "de": "Linsen (gekocht)",
-      "en": "Lentils (cooked)"
+      "de": "Rosinen",
+      "en": "Raisins"
      },
-     "value": 116
+     "value": 299
     },
     {
      "name": {
@@ -1148,17 +1148,17 @@
     },
     {
      "name": {
-      "de": "Kokosnuss (Fruchtfleisch)",
-      "en": "Coconut (flesh)"
+      "de": "Tomate",
+      "en": "Tomato"
      },
-     "value": 354
+     "value": 18
     },
     {
      "name": {
-      "de": "Datteln (getrocknet)",
-      "en": "Dates (dried)"
+      "de": "Apfel",
+      "en": "Apple"
      },
-     "value": 282
+     "value": 52
     }
    ],
    "source": {
@@ -1195,31 +1195,17 @@
    "items": [
     {
      "name": {
-      "de": "Erdnussbutter",
-      "en": "Peanut butter"
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
      },
-     "value": 588
+     "value": 387
     },
     {
      "name": {
-      "de": "Reis (gekocht)",
-      "en": "Rice (cooked)"
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
      },
-     "value": 130
-    },
-    {
-     "name": {
-      "de": "Speiseöl",
-      "en": "Cooking oil"
-     },
-     "value": 884
-    },
-    {
-     "name": {
-      "de": "Butter",
-      "en": "Butter"
-     },
-     "value": 717
+     "value": 539
     },
     {
      "name": {
@@ -1230,17 +1216,10 @@
     },
     {
      "name": {
-      "de": "Zucker",
-      "en": "Sugar"
+      "de": "Ketchup",
+      "en": "Ketchup"
      },
-     "value": 387
-    },
-    {
-     "name": {
-      "de": "Vollmilchschokolade",
-      "en": "Milk chocolate"
-     },
-     "value": 535
+     "value": 112
     },
     {
      "name": {
@@ -1251,17 +1230,24 @@
     },
     {
      "name": {
-      "de": "Ketchup",
-      "en": "Ketchup"
-     },
-     "value": 112
-    },
-    {
-     "name": {
       "de": "Honig",
       "en": "Honey"
      },
      "value": 304
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 588
     },
     {
      "name": {
@@ -1272,10 +1258,24 @@
     },
     {
      "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
+      "de": "Speiseöl",
+      "en": "Cooking oil"
      },
-     "value": 654
+     "value": 884
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 717
     }
    ],
    "source": {
@@ -1312,24 +1312,10 @@
    "items": [
     {
      "name": {
-      "de": "Butter",
-      "en": "Butter"
+      "de": "Haferflocken",
+      "en": "Rolled oats"
      },
-     "value": 717
-    },
-    {
-     "name": {
-      "de": "Ketchup",
-      "en": "Ketchup"
-     },
-     "value": 112
-    },
-    {
-     "name": {
-      "de": "Popcorn (ohne Fett)",
-      "en": "Popcorn (air-popped)"
-     },
-     "value": 387
+     "value": 379
     },
     {
      "name": {
@@ -1340,10 +1326,17 @@
     },
     {
      "name": {
-      "de": "Nudeln (gekocht)",
-      "en": "Pasta (cooked)"
+      "de": "Honig",
+      "en": "Honey"
      },
-     "value": 158
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
     },
     {
      "name": {
@@ -1354,13 +1347,6 @@
     },
     {
      "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
-     },
-     "value": 654
-    },
-    {
-     "name": {
       "de": "Speiseöl",
       "en": "Cooking oil"
      },
@@ -1368,10 +1354,10 @@
     },
     {
      "name": {
-      "de": "Honig",
-      "en": "Honey"
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
      },
-     "value": 304
+     "value": 680
     },
     {
      "name": {
@@ -1382,10 +1368,10 @@
     },
     {
      "name": {
-      "de": "Weißbrot",
-      "en": "White bread"
+      "de": "Ketchup",
+      "en": "Ketchup"
      },
-     "value": 265
+     "value": 112
     }
    ],
    "source": {
@@ -1422,45 +1408,10 @@
    "items": [
     {
      "name": {
-      "de": "Kokosmilch",
-      "en": "Coconut milk"
+      "de": "Kaffee (schwarz)",
+      "en": "Coffee (black)"
      },
-     "value": 197
-    },
-    {
-     "name": {
-      "de": "Tee (ungesüßt)",
-      "en": "Tea (unsweetened)"
-     },
-     "value": 1
-    },
-    {
-     "name": {
-      "de": "Vollmilch",
-      "en": "Whole milk"
-     },
-     "value": 64
-    },
-    {
-     "name": {
-      "de": "Rotwein",
-      "en": "Red wine"
-     },
-     "value": 85
-    },
-    {
-     "name": {
-      "de": "Sahne (30 %)",
-      "en": "Cream (30 %)"
-     },
-     "value": 292
-    },
-    {
-     "name": {
-      "de": "Apfelschorle",
-      "en": "Apple spritzer"
-     },
-     "value": 24
+     "value": 2
     },
     {
      "name": {
@@ -1471,113 +1422,10 @@
     },
     {
      "name": {
-      "de": "Hafermilch",
-      "en": "Oat milk"
+      "de": "Orangensaft",
+      "en": "Orange juice"
      },
-     "value": 46
-    },
-    {
-     "name": {
-      "de": "Kakao (mit Milch)",
-      "en": "Cocoa (with milk)"
-     },
-     "value": 77
-    },
-    {
-     "name": {
-      "de": "Cola",
-      "en": "Cola"
-     },
-     "value": 42
-    },
-    {
-     "name": {
-      "de": "Kaffee (schwarz)",
-      "en": "Coffee (black)"
-     },
-     "value": 2
-    }
-   ],
-   "source": {
-    "title": "FoodData Central (Nährwerte je 100 g)",
-    "publisher": "U.S. Department of Agriculture (USDA)",
-    "year": 2024,
-    "url": "https://fdc.nal.usda.gov/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "foo-drink-014",
-   "category": "FOOD",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie viele Kilokalorien stecken in 100 Millilitern?",
-    "en": "How many kilocalories are in 100 millilitres?"
-   },
-   "from": {
-    "de": "wenige",
-    "en": "few"
-   },
-   "to": {
-    "de": "viele",
-    "en": "many"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "kcal",
-    "en": "kcal"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Bier",
-      "en": "Beer"
-     },
-     "value": 43
-    },
-    {
-     "name": {
-      "de": "Vollmilch",
-      "en": "Whole milk"
-     },
-     "value": 64
-    },
-    {
-     "name": {
-      "de": "Smoothie (Frucht, typisch)",
-      "en": "Fruit smoothie (typical)"
-     },
-     "value": 55
-    },
-    {
-     "name": {
-      "de": "Apfelschorle",
-      "en": "Apple spritzer"
-     },
-     "value": 24
-    },
-    {
-     "name": {
-      "de": "Kaffee (schwarz)",
-      "en": "Coffee (black)"
-     },
-     "value": 2
-    },
-    {
-     "name": {
-      "de": "Sahne (30 %)",
-      "en": "Cream (30 %)"
-     },
-     "value": 292
-    },
-    {
-     "name": {
-      "de": "Kokosmilch",
-      "en": "Coconut milk"
-     },
-     "value": 197
+     "value": 45
     },
     {
      "name": {
@@ -1592,6 +1440,34 @@
       "en": "Tea (unsweetened)"
      },
      "value": 1
+    },
+    {
+     "name": {
+      "de": "Apfelschorle",
+      "en": "Apple spritzer"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 64
+    },
+    {
+     "name": {
+      "de": "Kokosmilch",
+      "en": "Coconut milk"
+     },
+     "value": 197
+    },
+    {
+     "name": {
+      "de": "Sahne (30 %)",
+      "en": "Cream (30 %)"
+     },
+     "value": 292
     },
     {
      "name": {
@@ -1635,52 +1511,31 @@
    "items": [
     {
      "name": {
-      "de": "Spinat",
-      "en": "Spinach"
+      "de": "Wassermelone",
+      "en": "Watermelon"
      },
-     "value": 2.9
+     "value": 0.6
     },
     {
      "name": {
-      "de": "Honig",
-      "en": "Honey"
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
      },
-     "value": 0.3
+     "value": 6.9
     },
     {
      "name": {
-      "de": "Kartoffel (gekocht)",
-      "en": "Potato (boiled)"
-     },
-     "value": 1.9
-    },
-    {
-     "name": {
-      "de": "Orange",
-      "en": "Orange"
-     },
-     "value": 0.9
-    },
-    {
-     "name": {
-      "de": "Thunfisch (in Wasser)",
-      "en": "Tuna (in water)"
-     },
-     "value": 26
-    },
-    {
-     "name": {
-      "de": "Cornflakes",
-      "en": "Cornflakes"
-     },
-     "value": 7.5
-    },
-    {
-     "name": {
-      "de": "Salatgurke",
-      "en": "Cucumber"
+      "de": "Erdbeere",
+      "en": "Strawberry"
      },
      "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 0.8
     },
     {
      "name": {
@@ -1691,31 +1546,52 @@
     },
     {
      "name": {
-      "de": "Weizenmehl",
-      "en": "Wheat flour"
+      "de": "Spinat",
+      "en": "Spinach"
      },
-     "value": 10.3
+     "value": 2.9
     },
     {
      "name": {
-      "de": "Ananas",
-      "en": "Pineapple"
+      "de": "Haferflocken",
+      "en": "Rolled oats"
      },
-     "value": 0.5
+     "value": 13.2
     },
     {
      "name": {
-      "de": "Lachs",
-      "en": "Salmon"
+      "de": "Schweinebauch",
+      "en": "Pork belly"
      },
-     "value": 20
+     "value": 9.3
     },
     {
      "name": {
-      "de": "Kichererbsen (gekocht)",
-      "en": "Chickpeas (cooked)"
+      "de": "Vollmilch",
+      "en": "Whole milk"
      },
-     "value": 8.9
+     "value": 3.4
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 7.7
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 1.9
     }
    ],
    "source": {
@@ -1752,38 +1628,31 @@
    "items": [
     {
      "name": {
-      "de": "Honig",
-      "en": "Honey"
+      "de": "Kiwi",
+      "en": "Kiwi"
      },
-     "value": 0.3
+     "value": 1.1
     },
     {
      "name": {
-      "de": "Butter",
-      "en": "Butter"
+      "de": "Orange",
+      "en": "Orange"
      },
      "value": 0.9
     },
     {
      "name": {
-      "de": "Popcorn (ohne Fett)",
-      "en": "Popcorn (air-popped)"
+      "de": "Hühnerei",
+      "en": "Chicken egg"
      },
      "value": 13
     },
     {
      "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
      },
-     "value": 15
-    },
-    {
-     "name": {
-      "de": "Cornflakes",
-      "en": "Cornflakes"
-     },
-     "value": 7.5
+     "value": 3.3
     },
     {
      "name": {
@@ -1794,45 +1663,52 @@
     },
     {
      "name": {
-      "de": "Banane",
-      "en": "Banana"
+      "de": "Walnüsse",
+      "en": "Walnuts"
      },
-     "value": 1.1
+     "value": 15
     },
     {
      "name": {
-      "de": "Mayonnaise",
-      "en": "Mayonnaise"
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
      },
-     "value": 1.0
+     "value": 8.9
     },
     {
      "name": {
-      "de": "Linsen (gekocht)",
-      "en": "Lentils (cooked)"
+      "de": "Brokkoli",
+      "en": "Broccoli"
      },
-     "value": 9.0
+     "value": 2.8
     },
     {
      "name": {
-      "de": "Kartoffel (gekocht)",
-      "en": "Potato (boiled)"
+      "de": "Honig",
+      "en": "Honey"
      },
-     "value": 1.9
+     "value": 0.3
     },
     {
      "name": {
-      "de": "Zuckermais",
-      "en": "Sweetcorn"
+      "de": "Salami",
+      "en": "Salami"
      },
-     "value": 3.3
+     "value": 22
     },
     {
      "name": {
-      "de": "Parmesan",
-      "en": "Parmesan"
+      "de": "Hähnchenbrust",
+      "en": "Chicken breast"
      },
-     "value": 38
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 0.7
     }
    ],
    "source": {
@@ -1869,6 +1745,13 @@
    "items": [
     {
      "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
       "de": "Banane",
       "en": "Banana"
      },
@@ -1876,52 +1759,10 @@
     },
     {
      "name": {
-      "de": "Avocado",
-      "en": "Avocado"
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
      },
-     "value": 2.0
-    },
-    {
-     "name": {
-      "de": "Honig",
-      "en": "Honey"
-     },
-     "value": 0.3
-    },
-    {
-     "name": {
-      "de": "Popcorn (ohne Fett)",
-      "en": "Popcorn (air-popped)"
-     },
-     "value": 13
-    },
-    {
-     "name": {
-      "de": "Zuckermais",
-      "en": "Sweetcorn"
-     },
-     "value": 3.3
-    },
-    {
-     "name": {
-      "de": "Parmesan",
-      "en": "Parmesan"
-     },
-     "value": 38
-    },
-    {
-     "name": {
-      "de": "Tofu",
-      "en": "Tofu"
-     },
-     "value": 8.0
-    },
-    {
-     "name": {
-      "de": "Karotte",
-      "en": "Carrot"
-     },
-     "value": 0.9
+     "value": 5.8
     },
     {
      "name": {
@@ -1932,6 +1773,41 @@
     },
     {
      "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 9.0
+    },
+    {
+     "name": {
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
+     },
+     "value": 7.0
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
+     },
+     "value": 10.3
+    },
+    {
+     "name": {
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
       "de": "Weintrauben",
       "en": "Grapes"
      },
@@ -1939,17 +1815,17 @@
     },
     {
      "name": {
-      "de": "Mango",
-      "en": "Mango"
+      "de": "Avocado",
+      "en": "Avocado"
      },
-     "value": 0.8
+     "value": 2.0
     },
     {
      "name": {
-      "de": "Spinat",
-      "en": "Spinach"
+      "de": "Apfel",
+      "en": "Apple"
      },
-     "value": 2.9
+     "value": 0.3
     }
    ],
    "source": {
@@ -1986,38 +1862,31 @@
    "items": [
     {
      "name": {
-      "de": "Walnüsse",
-      "en": "Walnuts"
+      "de": "Gouda",
+      "en": "Gouda"
      },
-     "value": 65
+     "value": 27
     },
     {
      "name": {
-      "de": "Nuss-Nougat-Creme",
-      "en": "Chocolate hazelnut spread"
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
      },
-     "value": 31
+     "value": 35
     },
     {
      "name": {
-      "de": "Ananas",
-      "en": "Pineapple"
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
      },
      "value": 0.1
     },
     {
      "name": {
-      "de": "Karotte",
-      "en": "Carrot"
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
      },
-     "value": 0.2
-    },
-    {
-     "name": {
-      "de": "Hähnchenbrust",
-      "en": "Chicken breast"
-     },
-     "value": 3.6
+     "value": 50
     },
     {
      "name": {
@@ -2028,29 +1897,15 @@
     },
     {
      "name": {
-      "de": "Speiseöl",
-      "en": "Cooking oil"
+      "de": "Salami",
+      "en": "Salami"
      },
-     "value": 100
+     "value": 32
     },
     {
      "name": {
-      "de": "Popcorn (ohne Fett)",
-      "en": "Popcorn (air-popped)"
-     },
-     "value": 4.5
-    },
-    {
-     "name": {
-      "de": "Mandeln",
-      "en": "Almonds"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Erbsen (grün)",
-      "en": "Green peas"
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
      },
      "value": 0.4
     },
@@ -2063,10 +1918,31 @@
     },
     {
      "name": {
-      "de": "Weizenmehl",
-      "en": "Wheat flour"
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
      },
-     "value": 1.0
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Hähnchenbrust",
+      "en": "Chicken breast"
+     },
+     "value": 3.6
+    },
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 2.6
     }
    ],
    "source": {
@@ -2103,69 +1979,6 @@
    "items": [
     {
      "name": {
-      "de": "Kartoffelchips",
-      "en": "Potato crisps"
-     },
-     "value": 35
-    },
-    {
-     "name": {
-      "de": "Erdnussbutter",
-      "en": "Peanut butter"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Lachs",
-      "en": "Salmon"
-     },
-     "value": 13
-    },
-    {
-     "name": {
-      "de": "Erbsen (grün)",
-      "en": "Green peas"
-     },
-     "value": 0.4
-    },
-    {
-     "name": {
-      "de": "Nudeln (gekocht)",
-      "en": "Pasta (cooked)"
-     },
-     "value": 0.9
-    },
-    {
-     "name": {
-      "de": "Erdbeere",
-      "en": "Strawberry"
-     },
-     "value": 0.3
-    },
-    {
-     "name": {
-      "de": "Gummibärchen",
-      "en": "Gummy bears"
-     },
-     "value": 0.2
-    },
-    {
-     "name": {
-      "de": "Butter",
-      "en": "Butter"
-     },
-     "value": 81
-    },
-    {
-     "name": {
-      "de": "Hähnchenbrust",
-      "en": "Chicken breast"
-     },
-     "value": 3.6
-    },
-    {
-     "name": {
       "de": "Vollmilchschokolade",
       "en": "Milk chocolate"
      },
@@ -2173,17 +1986,80 @@
     },
     {
      "name": {
-      "de": "Rosinen",
-      "en": "Raisins"
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
      },
-     "value": 0.5
+     "value": 75
     },
     {
      "name": {
-      "de": "Weißbrot",
-      "en": "White bread"
+      "de": "Ketchup",
+      "en": "Ketchup"
      },
-     "value": 3.2
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 33.5
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 3.6
+    },
+    {
+     "name": {
+      "de": "Zitrone",
+      "en": "Lemon"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 14.7
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Hühnerei",
+      "en": "Chicken egg"
+     },
+     "value": 11
     }
    ],
    "source": {
@@ -2220,38 +2096,31 @@
    "items": [
     {
      "name": {
-      "de": "Datteln (getrocknet)",
-      "en": "Dates (dried)"
-     },
-     "value": 0.4
-    },
-    {
-     "name": {
-      "de": "Reis (gekocht)",
-      "en": "Rice (cooked)"
+      "de": "Banane",
+      "en": "Banana"
      },
      "value": 0.3
     },
     {
      "name": {
-      "de": "Kartoffel (gekocht)",
-      "en": "Potato (boiled)"
-     },
-     "value": 0.1
-    },
-    {
-     "name": {
-      "de": "Mandeln",
-      "en": "Almonds"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Apfel",
-      "en": "Apple"
+      "de": "Tomate",
+      "en": "Tomato"
      },
      "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 31
     },
     {
      "name": {
@@ -2262,31 +2131,17 @@
     },
     {
      "name": {
-      "de": "Weißbrot",
-      "en": "White bread"
+      "de": "Orange",
+      "en": "Orange"
      },
-     "value": 3.2
+     "value": 0.1
     },
     {
      "name": {
-      "de": "Vollmilchschokolade",
-      "en": "Milk chocolate"
+      "de": "Mango",
+      "en": "Mango"
      },
-     "value": 30
-    },
-    {
-     "name": {
-      "de": "Vollmilch",
-      "en": "Whole milk"
-     },
-     "value": 3.6
-    },
-    {
-     "name": {
-      "de": "Tofu",
-      "en": "Tofu"
-     },
-     "value": 4.8
+     "value": 0.4
     },
     {
      "name": {
@@ -2297,10 +2152,31 @@
     },
     {
      "name": {
-      "de": "Hühnerei",
-      "en": "Chicken egg"
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
      },
-     "value": 11
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Haferflocken",
+      "en": "Rolled oats"
+     },
+     "value": 6.5
+    },
+    {
+     "name": {
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 1.4
     }
    ],
    "source": {
@@ -2337,87 +2213,87 @@
    "items": [
     {
      "name": {
-      "de": "Wassermelone",
-      "en": "Watermelon"
+      "de": "Kiwi",
+      "en": "Kiwi"
      },
-     "value": 6.2
+     "value": 9.0
     },
     {
      "name": {
-      "de": "Reis (gekocht)",
-      "en": "Rice (cooked)"
-     },
-     "value": 0.1
-    },
-    {
-     "name": {
-      "de": "Nudeln (gekocht)",
-      "en": "Pasta (cooked)"
-     },
-     "value": 0.6
-    },
-    {
-     "name": {
-      "de": "Heidelbeeren",
-      "en": "Blueberries"
-     },
-     "value": 10.0
-    },
-    {
-     "name": {
-      "de": "Avocado",
-      "en": "Avocado"
-     },
-     "value": 0.7
-    },
-    {
-     "name": {
-      "de": "Mango",
-      "en": "Mango"
-     },
-     "value": 13.7
-    },
-    {
-     "name": {
-      "de": "Vollmilchschokolade",
-      "en": "Milk chocolate"
-     },
-     "value": 52
-    },
-    {
-     "name": {
-      "de": "Tomate",
-      "en": "Tomato"
-     },
-     "value": 2.6
-    },
-    {
-     "name": {
-      "de": "Weizenmehl",
-      "en": "Wheat flour"
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
      },
      "value": 0.3
     },
     {
      "name": {
-      "de": "Salatgurke",
-      "en": "Cucumber"
+      "de": "Zitrone",
+      "en": "Lemon"
      },
-     "value": 1.7
+     "value": 2.5
     },
     {
      "name": {
-      "de": "Haferflocken",
-      "en": "Rolled oats"
+      "de": "Rosinen",
+      "en": "Raisins"
      },
-     "value": 1.0
+     "value": 59
     },
     {
      "name": {
-      "de": "Weißbrot",
-      "en": "White bread"
+      "de": "Speiseöl",
+      "en": "Cooking oil"
      },
-     "value": 5.0
+     "value": 0.0
+    },
+    {
+     "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Magerquark",
+      "en": "Low-fat quark"
+     },
+     "value": 4.0
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 10.4
+    },
+    {
+     "name": {
+      "de": "Zucker",
+      "en": "Sugar"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 4.8
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 6.2
     }
    ],
    "source": {
@@ -2454,66 +2330,59 @@
    "items": [
     {
      "name": {
-      "de": "Erbsen (grün)",
-      "en": "Green peas"
+      "de": "Tomate",
+      "en": "Tomato"
      },
-     "value": 5.7
+     "value": 2.6
     },
     {
      "name": {
-      "de": "Zucker",
-      "en": "Sugar"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Gouda",
-      "en": "Gouda"
-     },
-     "value": 2.2
-    },
-    {
-     "name": {
-      "de": "Mandeln",
-      "en": "Almonds"
-     },
-     "value": 4.4
-    },
-    {
-     "name": {
-      "de": "Mayonnaise",
-      "en": "Mayonnaise"
-     },
-     "value": 0.6
-    },
-    {
-     "name": {
-      "de": "Schweinebauch",
-      "en": "Pork belly"
+      "de": "Hähnchenbrust",
+      "en": "Chicken breast"
      },
      "value": 0.0
     },
     {
      "name": {
-      "de": "Ketchup",
-      "en": "Ketchup"
+      "de": "Honig",
+      "en": "Honey"
      },
-     "value": 22
+     "value": 82
     },
     {
      "name": {
-      "de": "Avocado",
-      "en": "Avocado"
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
      },
-     "value": 0.7
+     "value": 9.0
     },
     {
      "name": {
-      "de": "Kokosnuss (Fruchtfleisch)",
-      "en": "Coconut (flesh)"
+      "de": "Brokkoli",
+      "en": "Broccoli"
      },
-     "value": 6.2
+     "value": 1.7
+    },
+    {
+     "name": {
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 56.3
     },
     {
      "name": {
@@ -2524,17 +2393,24 @@
     },
     {
      "name": {
-      "de": "Kartoffelchips",
-      "en": "Potato crisps"
+      "de": "Tofu",
+      "en": "Tofu"
      },
-     "value": 0.3
+     "value": 0.6
     },
     {
      "name": {
-      "de": "Magerquark",
-      "en": "Low-fat quark"
+      "de": "Salami",
+      "en": "Salami"
      },
-     "value": 4.0
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 4.2
     }
    ],
    "source": {
@@ -2571,6 +2447,13 @@
    "items": [
     {
      "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 1.7
+    },
+    {
+     "name": {
       "de": "Wassermelone",
       "en": "Watermelon"
      },
@@ -2578,24 +2461,10 @@
     },
     {
      "name": {
-      "de": "Spinat",
-      "en": "Spinach"
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
      },
-     "value": 0.4
-    },
-    {
-     "name": {
-      "de": "Erdnussbutter",
-      "en": "Peanut butter"
-     },
-     "value": 9.0
-    },
-    {
-     "name": {
-      "de": "Thunfisch (in Wasser)",
-      "en": "Tuna (in water)"
-     },
-     "value": 0.0
+     "value": 0.9
     },
     {
      "name": {
@@ -2606,52 +2475,59 @@
     },
     {
      "name": {
-      "de": "Erbsen (grün)",
-      "en": "Green peas"
+      "de": "Weintrauben",
+      "en": "Grapes"
      },
-     "value": 5.7
+     "value": 15.5
     },
     {
      "name": {
-      "de": "Paprika (rot)",
-      "en": "Red pepper"
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
      },
-     "value": 4.2
+     "value": 0.6
     },
     {
      "name": {
-      "de": "Vollmilch",
-      "en": "Whole milk"
+      "de": "Ananas",
+      "en": "Pineapple"
      },
-     "value": 4.8
+     "value": 9.9
     },
     {
      "name": {
-      "de": "Tomate",
-      "en": "Tomato"
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
      },
-     "value": 2.6
+     "value": 0.0
     },
     {
      "name": {
-      "de": "Heidelbeeren",
-      "en": "Blueberries"
+      "de": "Karotte",
+      "en": "Carrot"
      },
-     "value": 10.0
+     "value": 4.7
     },
     {
      "name": {
-      "de": "Banane",
-      "en": "Banana"
+      "de": "Spinat",
+      "en": "Spinach"
      },
-     "value": 12.2
+     "value": 0.4
     },
     {
      "name": {
-      "de": "Kartoffel (gekocht)",
-      "en": "Potato (boiled)"
+      "de": "Gouda",
+      "en": "Gouda"
      },
-     "value": 0.9
+     "value": 2.2
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 0.1
     }
    ],
    "source": {
@@ -2688,17 +2564,17 @@
    "items": [
     {
      "name": {
+      "de": "Gemüsepaprika",
+      "en": "Bell pepper"
+     },
+     "value": 0
+    },
+    {
+     "name": {
       "de": "Peperoncini (Friggitelli)",
       "en": "Pepperoncini"
      },
      "value": 300
-    },
-    {
-     "name": {
-      "de": "Thai-Chili",
-      "en": "Thai chilli"
-     },
-     "value": 75000
     },
     {
      "name": {
@@ -2709,17 +2585,17 @@
     },
     {
      "name": {
-      "de": "Poblano",
-      "en": "Poblano"
+      "de": "Cayennepfeffer",
+      "en": "Cayenne pepper"
      },
-     "value": 1500
+     "value": 40000
     },
     {
      "name": {
-      "de": "Gemüsepaprika",
-      "en": "Bell pepper"
+      "de": "Carolina Reaper",
+      "en": "Carolina Reaper"
      },
-     "value": 0
+     "value": 1641000
     },
     {
      "name": {
@@ -2730,10 +2606,38 @@
     },
     {
      "name": {
-      "de": "Carolina Reaper",
-      "en": "Carolina Reaper"
+      "de": "Serrano",
+      "en": "Serrano"
      },
-     "value": 1641000
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Poblano",
+      "en": "Poblano"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Pepper X (Rekord 2023)",
+      "en": "Pepper X (2023 record)"
+     },
+     "value": 2690000
+    },
+    {
+     "name": {
+      "de": "Thai-Chili",
+      "en": "Thai chilli"
+     },
+     "value": 75000
+    },
+    {
+     "name": {
+      "de": "Reines Capsaicin",
+      "en": "Pure capsaicin"
+     },
+     "value": 16000000
     },
     {
      "name": {
@@ -2741,144 +2645,6 @@
       "en": "Jalapeño"
      },
      "value": 5000
-    },
-    {
-     "name": {
-      "de": "Pepper X (Rekord 2023)",
-      "en": "Pepper X (2023 record)"
-     },
-     "value": 2690000
-    },
-    {
-     "name": {
-      "de": "Cayennepfeffer",
-      "en": "Cayenne pepper"
-     },
-     "value": 40000
-    },
-    {
-     "name": {
-      "de": "Serrano",
-      "en": "Serrano"
-     },
-     "value": 15000
-    },
-    {
-     "name": {
-      "de": "Reines Capsaicin",
-      "en": "Pure capsaicin"
-     },
-     "value": 16000000
-    }
-   ],
-   "source": {
-    "title": "Scoville-Skala / Guinness-Rekord schärfste Chili",
-    "publisher": "Guinness World Records / Encyclopaedia Britannica",
-    "year": 2024,
-    "url": "https://www.guinnessworldrecords.com/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "foo-scov-025",
-   "category": "FOOD",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie scharf ist es (Scoville-Grad)?",
-    "en": "How hot is it (Scoville heat units)?"
-   },
-   "from": {
-    "de": "mild",
-    "en": "mild"
-   },
-   "to": {
-    "de": "scharf",
-    "en": "hot"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Scoville",
-    "en": "Scoville"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Cayennepfeffer",
-      "en": "Cayenne pepper"
-     },
-     "value": 40000
-    },
-    {
-     "name": {
-      "de": "Carolina Reaper",
-      "en": "Carolina Reaper"
-     },
-     "value": 1641000
-    },
-    {
-     "name": {
-      "de": "Bhut Jolokia",
-      "en": "Bhut jolokia"
-     },
-     "value": 1000000
-    },
-    {
-     "name": {
-      "de": "Gemüsepaprika",
-      "en": "Bell pepper"
-     },
-     "value": 0
-    },
-    {
-     "name": {
-      "de": "Reines Capsaicin",
-      "en": "Pure capsaicin"
-     },
-     "value": 16000000
-    },
-    {
-     "name": {
-      "de": "Serrano",
-      "en": "Serrano"
-     },
-     "value": 15000
-    },
-    {
-     "name": {
-      "de": "Habanero",
-      "en": "Habanero"
-     },
-     "value": 200000
-    },
-    {
-     "name": {
-      "de": "Pepper X (Rekord 2023)",
-      "en": "Pepper X (2023 record)"
-     },
-     "value": 2690000
-    },
-    {
-     "name": {
-      "de": "Thai-Chili",
-      "en": "Thai chilli"
-     },
-     "value": 75000
-    },
-    {
-     "name": {
-      "de": "Peperoncini (Friggitelli)",
-      "en": "Pepperoncini"
-     },
-     "value": 300
-    },
-    {
-     "name": {
-      "de": "Poblano",
-      "en": "Poblano"
-     },
-     "value": 1500
     }
    ],
    "source": {
@@ -2915,38 +2681,10 @@
    "items": [
     {
      "name": {
-      "de": "Eis am Stiel (Popsicle)",
-      "en": "Ice lolly (Popsicle)"
+      "de": "Milka",
+      "en": "Milka"
      },
-     "value": 1905
-    },
-    {
-     "name": {
-      "de": "Fanta",
-      "en": "Fanta"
-     },
-     "value": 1940
-    },
-    {
-     "name": {
-      "de": "Bionade",
-      "en": "Bionade"
-     },
-     "value": 1995
-    },
-    {
-     "name": {
-      "de": "Coca-Cola Zero",
-      "en": "Coca-Cola Zero"
-     },
-     "value": 2005
-    },
-    {
-     "name": {
-      "de": "Snickers",
-      "en": "Snickers"
-     },
-     "value": 1930
+     "value": 1901
     },
     {
      "name": {
@@ -2957,38 +2695,17 @@
     },
     {
      "name": {
-      "de": "Ritter Sport (Gründung)",
-      "en": "Ritter Sport (founded)"
+      "de": "Erster Starbucks (Seattle)",
+      "en": "First Starbucks (Seattle)"
      },
-     "value": 1912
+     "value": 1971
     },
     {
      "name": {
-      "de": "Leibniz-Keks",
-      "en": "Leibniz biscuit"
+      "de": "Currywurst (Berlin)",
+      "en": "Currywurst (Berlin)"
      },
-     "value": 1891
-    },
-    {
-     "name": {
-      "de": "Toblerone",
-      "en": "Toblerone"
-     },
-     "value": 1908
-    },
-    {
-     "name": {
-      "de": "Ferrero (Gründung)",
-      "en": "Ferrero (founded)"
-     },
-     "value": 1946
-    },
-    {
-     "name": {
-      "de": "Sachertorte (erfunden)",
-      "en": "Sachertorte (created)"
-     },
-     "value": 1832
+     "value": 1949
     },
     {
      "name": {
@@ -2996,6 +2713,55 @@
       "en": "Pizza Margherita (tradition)"
      },
      "value": 1889
+    },
+    {
+     "name": {
+      "de": "Capri-Sonne",
+      "en": "Capri-Sun"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Ritter Sport (Gründung)",
+      "en": "Ritter Sport (founded)"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Pepsi",
+      "en": "Pepsi"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Big Mac",
+      "en": "Big Mac"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Coca-Cola",
+      "en": "Coca-Cola"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "KitKat",
+      "en": "KitKat"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Nescafé (Instantkaffee)",
+      "en": "Nescafé (instant coffee)"
+     },
+     "value": 1938
     }
    ],
    "source": {
@@ -3033,59 +2799,10 @@
    "items": [
     {
      "name": {
-      "de": "Toblerone",
-      "en": "Toblerone"
+      "de": "Nutella",
+      "en": "Nutella"
      },
-     "value": 1908
-    },
-    {
-     "name": {
-      "de": "Bionade",
-      "en": "Bionade"
-     },
-     "value": 1995
-    },
-    {
-     "name": {
-      "de": "Fanta",
-      "en": "Fanta"
-     },
-     "value": 1940
-    },
-    {
-     "name": {
-      "de": "Erster Starbucks (Seattle)",
-      "en": "First Starbucks (Seattle)"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Lindt (Gründung)",
-      "en": "Lindt (founded)"
-     },
-     "value": 1845
-    },
-    {
-     "name": {
-      "de": "Heinz Tomatenketchup",
-      "en": "Heinz tomato ketchup"
-     },
-     "value": 1876
-    },
-    {
-     "name": {
-      "de": "Pepsi",
-      "en": "Pepsi"
-     },
-     "value": 1893
-    },
-    {
-     "name": {
-      "de": "Snickers",
-      "en": "Snickers"
-     },
-     "value": 1930
+     "value": 1964
     },
     {
      "name": {
@@ -3096,6 +2813,62 @@
     },
     {
      "name": {
+      "de": "Kinder Überraschung",
+      "en": "Kinder Surprise"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Bounty",
+      "en": "Bounty"
+     },
+     "value": 1951
+    },
+    {
+     "name": {
+      "de": "Coca-Cola Zero",
+      "en": "Coca-Cola Zero"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Heinz Tomatenketchup",
+      "en": "Heinz tomato ketchup"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Toblerone",
+      "en": "Toblerone"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Snickers",
+      "en": "Snickers"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Club-Mate",
+      "en": "Club-Mate"
+     },
+     "value": 1924
+    },
+    {
+     "name": {
+      "de": "Ben & Jerry's",
+      "en": "Ben & Jerry's"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
       "de": "Eis am Stiel (Popsicle)",
       "en": "Ice lolly (Popsicle)"
      },
@@ -3103,17 +2876,10 @@
     },
     {
      "name": {
-      "de": "Pringles",
-      "en": "Pringles"
+      "de": "Sachertorte (erfunden)",
+      "en": "Sachertorte (created)"
      },
-     "value": 1968
-    },
-    {
-     "name": {
-      "de": "Haribo (Gründung)",
-      "en": "Haribo (founded)"
-     },
-     "value": 1920
+     "value": 1832
     }
    ],
    "source": {
@@ -3151,59 +2917,17 @@
    "items": [
     {
      "name": {
-      "de": "Milka",
-      "en": "Milka"
+      "de": "Pringles",
+      "en": "Pringles"
      },
-     "value": 1901
+     "value": 1968
     },
     {
      "name": {
-      "de": "Nescafé (Instantkaffee)",
-      "en": "Nescafé (instant coffee)"
+      "de": "Lindt (Gründung)",
+      "en": "Lindt (founded)"
      },
-     "value": 1938
-    },
-    {
-     "name": {
-      "de": "Pepsi",
-      "en": "Pepsi"
-     },
-     "value": 1893
-    },
-    {
-     "name": {
-      "de": "Big Mac",
-      "en": "Big Mac"
-     },
-     "value": 1967
-    },
-    {
-     "name": {
-      "de": "Heinz Tomatenketchup",
-      "en": "Heinz tomato ketchup"
-     },
-     "value": 1876
-    },
-    {
-     "name": {
-      "de": "Erster Starbucks (Seattle)",
-      "en": "First Starbucks (Seattle)"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Red Bull",
-      "en": "Red Bull"
-     },
-     "value": 1987
-    },
-    {
-     "name": {
-      "de": "Eis am Stiel (Popsicle)",
-      "en": "Ice lolly (Popsicle)"
-     },
-     "value": 1905
+     "value": 1845
     },
     {
      "name": {
@@ -3214,17 +2938,31 @@
     },
     {
      "name": {
-      "de": "Sachertorte (erfunden)",
-      "en": "Sachertorte (created)"
+      "de": "Bionade",
+      "en": "Bionade"
      },
-     "value": 1832
+     "value": 1995
     },
     {
      "name": {
-      "de": "Bounty",
-      "en": "Bounty"
+      "de": "Ferrero (Gründung)",
+      "en": "Ferrero (founded)"
      },
-     "value": 1951
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Haribo (Gründung)",
+      "en": "Haribo (founded)"
+     },
+     "value": 1920
+    },
+    {
+     "name": {
+      "de": "Red Bull",
+      "en": "Red Bull"
+     },
+     "value": 1987
     },
     {
      "name": {
@@ -3232,6 +2970,34 @@
       "en": "Club-Mate"
      },
      "value": 1924
+    },
+    {
+     "name": {
+      "de": "Pizza Margherita (Überlieferung)",
+      "en": "Pizza Margherita (tradition)"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Toblerone",
+      "en": "Toblerone"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Kinder Überraschung",
+      "en": "Kinder Surprise"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Coca-Cola",
+      "en": "Coca-Cola"
+     },
+     "value": 1886
     }
    ],
    "source": {
@@ -3269,24 +3035,24 @@
    "items": [
     {
      "name": {
-      "de": "Snickers",
-      "en": "Snickers"
+      "de": "Ritter Sport (Gründung)",
+      "en": "Ritter Sport (founded)"
      },
-     "value": 1930
+     "value": 1912
     },
     {
      "name": {
-      "de": "Erster Starbucks (Seattle)",
-      "en": "First Starbucks (Seattle)"
+      "de": "Ferrero (Gründung)",
+      "en": "Ferrero (founded)"
      },
-     "value": 1971
+     "value": 1946
     },
     {
      "name": {
-      "de": "Fanta",
-      "en": "Fanta"
+      "de": "Pringles",
+      "en": "Pringles"
      },
-     "value": 1940
+     "value": 1968
     },
     {
      "name": {
@@ -3297,24 +3063,24 @@
     },
     {
      "name": {
-      "de": "Capri-Sonne",
-      "en": "Capri-Sun"
+      "de": "Snickers",
+      "en": "Snickers"
      },
-     "value": 1969
+     "value": 1930
     },
     {
      "name": {
-      "de": "Ben & Jerry's",
-      "en": "Ben & Jerry's"
+      "de": "Haribo (Gründung)",
+      "en": "Haribo (founded)"
      },
-     "value": 1978
+     "value": 1920
     },
     {
      "name": {
-      "de": "Bionade",
-      "en": "Bionade"
+      "de": "Nescafé (Instantkaffee)",
+      "en": "Nescafé (instant coffee)"
      },
-     "value": 1995
+     "value": 1938
     },
     {
      "name": {
@@ -3325,24 +3091,17 @@
     },
     {
      "name": {
-      "de": "Lindt (Gründung)",
-      "en": "Lindt (founded)"
+      "de": "Erster Starbucks (Seattle)",
+      "en": "First Starbucks (Seattle)"
      },
-     "value": 1845
+     "value": 1971
     },
     {
      "name": {
-      "de": "Pepsi",
-      "en": "Pepsi"
+      "de": "Nutella",
+      "en": "Nutella"
      },
-     "value": 1893
-    },
-    {
-     "name": {
-      "de": "Milka",
-      "en": "Milka"
-     },
-     "value": 1901
+     "value": 1964
     },
     {
      "name": {
@@ -3350,6 +3109,13 @@
       "en": "Leibniz biscuit"
      },
      "value": 1891
+    },
+    {
+     "name": {
+      "de": "Lindt (Gründung)",
+      "en": "Lindt (founded)"
+     },
+     "value": 1845
     }
    ],
    "source": {
@@ -3387,38 +3153,59 @@
    "items": [
     {
      "name": {
-      "de": "Coca-Cola",
-      "en": "Coca-Cola"
+      "de": "Currywurst (Berlin)",
+      "en": "Currywurst (Berlin)"
      },
-     "value": 1886
+     "value": 1949
     },
     {
      "name": {
-      "de": "Coca-Cola Zero",
-      "en": "Coca-Cola Zero"
+      "de": "Capri-Sonne",
+      "en": "Capri-Sun"
      },
-     "value": 2005
+     "value": 1969
     },
     {
      "name": {
-      "de": "Toblerone",
-      "en": "Toblerone"
+      "de": "Eis am Stiel (Popsicle)",
+      "en": "Ice lolly (Popsicle)"
      },
-     "value": 1908
+     "value": 1905
     },
     {
      "name": {
-      "de": "Pringles",
-      "en": "Pringles"
+      "de": "Bionade",
+      "en": "Bionade"
      },
-     "value": 1968
+     "value": 1995
     },
     {
      "name": {
-      "de": "Pizza Margherita (Überlieferung)",
-      "en": "Pizza Margherita (tradition)"
+      "de": "Milka",
+      "en": "Milka"
      },
-     "value": 1889
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Pepsi",
+      "en": "Pepsi"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Ben & Jerry's",
+      "en": "Ben & Jerry's"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Big Mac",
+      "en": "Big Mac"
+     },
+     "value": 1967
     },
     {
      "name": {
@@ -3429,10 +3216,17 @@
     },
     {
      "name": {
-      "de": "Snickers",
-      "en": "Snickers"
+      "de": "Sachertorte (erfunden)",
+      "en": "Sachertorte (created)"
      },
-     "value": 1930
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "Fanta",
+      "en": "Fanta"
+     },
+     "value": 1940
     },
     {
      "name": {
@@ -3440,34 +3234,6 @@
       "en": "KitKat"
      },
      "value": 1935
-    },
-    {
-     "name": {
-      "de": "Erster Starbucks (Seattle)",
-      "en": "First Starbucks (Seattle)"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Ferrero (Gründung)",
-      "en": "Ferrero (founded)"
-     },
-     "value": 1946
-    },
-    {
-     "name": {
-      "de": "Nescafé (Instantkaffee)",
-      "en": "Nescafé (instant coffee)"
-     },
-     "value": 1938
-    },
-    {
-     "name": {
-      "de": "Bionade",
-      "en": "Bionade"
-     },
-     "value": 1995
     }
    ],
    "source": {
@@ -3505,38 +3271,10 @@
    "items": [
     {
      "name": {
-      "de": "Ben & Jerry's",
-      "en": "Ben & Jerry's"
+      "de": "Pringles",
+      "en": "Pringles"
      },
-     "value": 1978
-    },
-    {
-     "name": {
-      "de": "KitKat",
-      "en": "KitKat"
-     },
-     "value": 1935
-    },
-    {
-     "name": {
-      "de": "Milka",
-      "en": "Milka"
-     },
-     "value": 1901
-    },
-    {
-     "name": {
-      "de": "Eis am Stiel (Popsicle)",
-      "en": "Ice lolly (Popsicle)"
-     },
-     "value": 1905
-    },
-    {
-     "name": {
-      "de": "Bionade",
-      "en": "Bionade"
-     },
-     "value": 1995
+     "value": 1968
     },
     {
      "name": {
@@ -3547,10 +3285,17 @@
     },
     {
      "name": {
-      "de": "Big Mac",
-      "en": "Big Mac"
+      "de": "Kinder Überraschung",
+      "en": "Kinder Surprise"
      },
-     "value": 1967
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Leibniz-Keks",
+      "en": "Leibniz biscuit"
+     },
+     "value": 1891
     },
     {
      "name": {
@@ -3561,6 +3306,20 @@
     },
     {
      "name": {
+      "de": "Pepsi",
+      "en": "Pepsi"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Snickers",
+      "en": "Snickers"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
       "de": "Lindt (Gründung)",
       "en": "Lindt (founded)"
      },
@@ -3568,24 +3327,17 @@
     },
     {
      "name": {
-      "de": "Sachertorte (erfunden)",
-      "en": "Sachertorte (created)"
+      "de": "Coca-Cola",
+      "en": "Coca-Cola"
      },
-     "value": 1832
+     "value": 1886
     },
     {
      "name": {
-      "de": "Heinz Tomatenketchup",
-      "en": "Heinz tomato ketchup"
+      "de": "Pizza Margherita (Überlieferung)",
+      "en": "Pizza Margherita (tradition)"
      },
-     "value": 1876
-    },
-    {
-     "name": {
-      "de": "Pepsi",
-      "en": "Pepsi"
-     },
-     "value": 1893
+     "value": 1889
     }
    ],
    "source": {
@@ -3623,17 +3375,10 @@
    "items": [
     {
      "name": {
-      "de": "Hähnchen durchgegart (Kerntemperatur)",
-      "en": "Chicken cooked through (core temperature)"
+      "de": "Kühlschrank (empfohlen, max.)",
+      "en": "Fridge (recommended max.)"
      },
-     "value": 75
-    },
-    {
-     "name": {
-      "de": "Steak „medium“ (Kerntemperatur)",
-      "en": "Steak \"medium\" (core temperature)"
-     },
-     "value": 56
+     "value": 7
     },
     {
      "name": {
@@ -3644,127 +3389,17 @@
     },
     {
      "name": {
-      "de": "Kühlschrank (empfohlen, max.)",
-      "en": "Fridge (recommended max.)"
-     },
-     "value": 7
-    },
-    {
-     "name": {
-      "de": "Zucker karamellisiert (ca.)",
-      "en": "Sugar caramelises (approx.)"
-     },
-     "value": 160
-    },
-    {
-     "name": {
-      "de": "Wasser kocht (Meereshöhe)",
-      "en": "Water boils (sea level)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Brot backen (typisch)",
-      "en": "Baking bread (typical)"
-     },
-     "value": 230
-    },
-    {
-     "name": {
-      "de": "Butter schmilzt (ca.)",
-      "en": "Butter melts (approx.)"
-     },
-     "value": 32
-    },
-    {
-     "name": {
-      "de": "Neapolitanischer Pizzaofen",
-      "en": "Neapolitan pizza oven"
-     },
-     "value": 450
-    },
-    {
-     "name": {
-      "de": "Tiefkühlen schockgefroren (Industrie, ca.)",
-      "en": "Industrial blast freezing (approx.)"
-     },
-     "value": -40
-    },
-    {
-     "name": {
-      "de": "Gefrierschrank",
-      "en": "Freezer"
-     },
-     "value": -18
-    }
-   ],
-   "source": {
-    "title": "Garen und Lebensmittelsicherheit – Temperaturen",
-    "publisher": "Bundeszentrum für Ernährung (BZfE)",
-    "year": 2024,
-    "url": "https://www.bzfe.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "foo-cook-033",
-   "category": "FOOD",
-   "difficulty": 2,
-   "question": {
-    "de": "Welche Temperatur ist es?",
-    "en": "Which temperature is it?"
-   },
-   "from": {
-    "de": "kalt",
-    "en": "cold"
-   },
-   "to": {
-    "de": "heiß",
-    "en": "hot"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "°C",
-    "en": "°C"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Neapolitanischer Pizzaofen",
-      "en": "Neapolitan pizza oven"
-     },
-     "value": 450
-    },
-    {
-     "name": {
-      "de": "Brot backen (typisch)",
-      "en": "Baking bread (typical)"
-     },
-     "value": 230
-    },
-    {
-     "name": {
-      "de": "Gefrierschrank",
-      "en": "Freezer"
-     },
-     "value": -18
-    },
-    {
-     "name": {
-      "de": "Hähnchen durchgegart (Kerntemperatur)",
-      "en": "Chicken cooked through (core temperature)"
-     },
-     "value": 75
-    },
-    {
-     "name": {
       "de": "Steak „medium“ (Kerntemperatur)",
       "en": "Steak \"medium\" (core temperature)"
      },
      "value": 56
+    },
+    {
+     "name": {
+      "de": "Neapolitanischer Pizzaofen",
+      "en": "Neapolitan pizza oven"
+     },
+     "value": 450
     },
     {
      "name": {
@@ -3775,127 +3410,24 @@
     },
     {
      "name": {
-      "de": "Wasser kocht (Meereshöhe)",
-      "en": "Water boils (sea level)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Frittierfett (typisch)",
-      "en": "Deep-frying oil (typical)"
-     },
-     "value": 175
-    },
-    {
-     "name": {
-      "de": "Zucker karamellisiert (ca.)",
-      "en": "Sugar caramelises (approx.)"
-     },
-     "value": 160
-    },
-    {
-     "name": {
-      "de": "Kühlschrank (empfohlen, max.)",
-      "en": "Fridge (recommended max.)"
-     },
-     "value": 7
-    },
-    {
-     "name": {
-      "de": "Tiefkühlen schockgefroren (Industrie, ca.)",
-      "en": "Industrial blast freezing (approx.)"
-     },
-     "value": -40
-    }
-   ],
-   "source": {
-    "title": "Garen und Lebensmittelsicherheit – Temperaturen",
-    "publisher": "Bundeszentrum für Ernährung (BZfE)",
-    "year": 2024,
-    "url": "https://www.bzfe.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "foo-cook-034",
-   "category": "FOOD",
-   "difficulty": 3,
-   "question": {
-    "de": "Welche Temperatur ist es?",
-    "en": "Which temperature is it?"
-   },
-   "from": {
-    "de": "kalt",
-    "en": "cold"
-   },
-   "to": {
-    "de": "heiß",
-    "en": "hot"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "°C",
-    "en": "°C"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Steak „medium“ (Kerntemperatur)",
-      "en": "Steak \"medium\" (core temperature)"
-     },
-     "value": 56
-    },
-    {
-     "name": {
-      "de": "Tiefkühlen schockgefroren (Industrie, ca.)",
-      "en": "Industrial blast freezing (approx.)"
-     },
-     "value": -40
-    },
-    {
-     "name": {
-      "de": "Gefrierschrank",
-      "en": "Freezer"
-     },
-     "value": -18
-    },
-    {
-     "name": {
-      "de": "Wasser kocht (Meereshöhe)",
-      "en": "Water boils (sea level)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Zucker karamellisiert (ca.)",
-      "en": "Sugar caramelises (approx.)"
-     },
-     "value": 160
-    },
-    {
-     "name": {
-      "de": "Schokolade schmilzt im Mund (ca.)",
-      "en": "Chocolate melts in the mouth (approx.)"
-     },
-     "value": 34.0
-    },
-    {
-     "name": {
-      "de": "Neapolitanischer Pizzaofen",
-      "en": "Neapolitan pizza oven"
-     },
-     "value": 450
-    },
-    {
-     "name": {
       "de": "Brot backen (typisch)",
       "en": "Baking bread (typical)"
      },
      "value": 230
+    },
+    {
+     "name": {
+      "de": "Wasser kocht (Meereshöhe)",
+      "en": "Water boils (sea level)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Tiefkühlen schockgefroren (Industrie, ca.)",
+      "en": "Industrial blast freezing (approx.)"
+     },
+     "value": -40
     },
     {
      "name": {
@@ -3906,10 +3438,17 @@
     },
     {
      "name": {
-      "de": "Kühlschrank (empfohlen, max.)",
-      "en": "Fridge (recommended max.)"
+      "de": "Gefrierschrank",
+      "en": "Freezer"
      },
-     "value": 7
+     "value": -18
+    },
+    {
+     "name": {
+      "de": "Zucker karamellisiert (ca.)",
+      "en": "Sugar caramelises (approx.)"
+     },
+     "value": 160
     }
    ],
    "source": {
@@ -3946,73 +3485,10 @@
    "items": [
     {
      "name": {
-      "de": "Reiskorn",
-      "en": "Grain of rice"
-     },
-     "value": 0.02
-    },
-    {
-     "name": {
       "de": "Kiwi",
       "en": "Kiwi"
      },
      "value": 75
-    },
-    {
-     "name": {
-      "de": "Hokkaido-Kürbis",
-      "en": "Hokkaido pumpkin"
-     },
-     "value": 1200
-    },
-    {
-     "name": {
-      "de": "Weintraube",
-      "en": "Grape"
-     },
-     "value": 5
-    },
-    {
-     "name": {
-      "de": "Mango",
-      "en": "Mango"
-     },
-     "value": 300
-    },
-    {
-     "name": {
-      "de": "Wassermelone",
-      "en": "Watermelon"
-     },
-     "value": 5000
-    },
-    {
-     "name": {
-      "de": "Banane (ohne Schale)",
-      "en": "Banana (peeled)"
-     },
-     "value": 120
-    },
-    {
-     "name": {
-      "de": "Apfel",
-      "en": "Apple"
-     },
-     "value": 150
-    },
-    {
-     "name": {
-      "de": "Hühnerei (Größe M)",
-      "en": "Chicken egg (medium)"
-     },
-     "value": 58
-    },
-    {
-     "name": {
-      "de": "Weißkohl (Kopf)",
-      "en": "White cabbage (head)"
-     },
-     "value": 1800
     },
     {
      "name": {
@@ -4023,174 +3499,10 @@
     },
     {
      "name": {
-      "de": "Heidelbeere",
-      "en": "Blueberry"
-     },
-     "value": 1.0
-    }
-   ],
-   "source": {
-    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
-    "publisher": "Max Rubner-Institut",
-    "year": 2024,
-    "url": "https://www.blsdb.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "foo-piece-036",
-   "category": "FOOD",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie schwer ist ein typisches Stück?",
-    "en": "How heavy is a typical piece?"
-   },
-   "from": {
-    "de": "leicht",
-    "en": "light"
-   },
-   "to": {
-    "de": "schwer",
-    "en": "heavy"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "g",
-    "en": "g"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Ananas",
-      "en": "Pineapple"
-     },
-     "value": 1500
-    },
-    {
-     "name": {
-      "de": "Hokkaido-Kürbis",
-      "en": "Hokkaido pumpkin"
-     },
-     "value": 1200
-    },
-    {
-     "name": {
-      "de": "Apfel",
-      "en": "Apple"
-     },
-     "value": 150
-    },
-    {
-     "name": {
-      "de": "Erdbeere",
-      "en": "Strawberry"
-     },
-     "value": 12
-    },
-    {
-     "name": {
-      "de": "Wassermelone",
-      "en": "Watermelon"
-     },
-     "value": 5000
-    },
-    {
-     "name": {
-      "de": "Heidelbeere",
-      "en": "Blueberry"
-     },
-     "value": 1.0
-    },
-    {
-     "name": {
-      "de": "Weintraube",
-      "en": "Grape"
-     },
-     "value": 5
-    },
-    {
-     "name": {
-      "de": "Banane (ohne Schale)",
-      "en": "Banana (peeled)"
-     },
-     "value": 120
-    },
-    {
-     "name": {
-      "de": "Weißkohl (Kopf)",
-      "en": "White cabbage (head)"
-     },
-     "value": 1800
-    },
-    {
-     "name": {
-      "de": "Reiskorn",
-      "en": "Grain of rice"
-     },
-     "value": 0.02
-    },
-    {
-     "name": {
       "de": "Hühnerei (Größe M)",
       "en": "Chicken egg (medium)"
      },
      "value": 58
-    },
-    {
-     "name": {
-      "de": "Mango",
-      "en": "Mango"
-     },
-     "value": 300
-    }
-   ],
-   "source": {
-    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
-    "publisher": "Max Rubner-Institut",
-    "year": 2024,
-    "url": "https://www.blsdb.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "foo-piece-037",
-   "category": "FOOD",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie schwer ist ein typisches Stück?",
-    "en": "How heavy is a typical piece?"
-   },
-   "from": {
-    "de": "leicht",
-    "en": "light"
-   },
-   "to": {
-    "de": "schwer",
-    "en": "heavy"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "g",
-    "en": "g"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Weißkohl (Kopf)",
-      "en": "White cabbage (head)"
-     },
-     "value": 1800
-    },
-    {
-     "name": {
-      "de": "Erdbeere",
-      "en": "Strawberry"
-     },
-     "value": 12
     },
     {
      "name": {
@@ -4208,10 +3520,10 @@
     },
     {
      "name": {
-      "de": "Hühnerei (Größe M)",
-      "en": "Chicken egg (medium)"
+      "de": "Weintraube",
+      "en": "Grape"
      },
-     "value": 58
+     "value": 5
     },
     {
      "name": {
@@ -4222,10 +3534,17 @@
     },
     {
      "name": {
-      "de": "Kiwi",
-      "en": "Kiwi"
+      "de": "Apfel",
+      "en": "Apple"
      },
-     "value": 75
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Banane (ohne Schale)",
+      "en": "Banana (peeled)"
+     },
+     "value": 120
     },
     {
      "name": {
@@ -4236,17 +3555,10 @@
     },
     {
      "name": {
-      "de": "Weintraube",
-      "en": "Grape"
+      "de": "Erdbeere",
+      "en": "Strawberry"
      },
-     "value": 5
-    },
-    {
-     "name": {
-      "de": "Apfel",
-      "en": "Apple"
-     },
-     "value": 150
+     "value": 12
     },
     {
      "name": {
@@ -4254,13 +3566,6 @@
       "en": "Mango"
      },
      "value": 300
-    },
-    {
-     "name": {
-      "de": "Banane (ohne Schale)",
-      "en": "Banana (peeled)"
-     },
-     "value": 120
     }
    ],
    "source": {
@@ -4297,38 +3602,17 @@
    "items": [
     {
      "name": {
-      "de": "Kakaobohnen",
-      "en": "Cocoa beans"
-     },
-     "value": 5.9
-    },
-    {
-     "name": {
-      "de": "Hopfen",
-      "en": "Hops"
-     },
-     "value": 0.12
-    },
-    {
-     "name": {
-      "de": "Zwiebeln (trocken)",
-      "en": "Onions (dry)"
-     },
-     "value": 111
-    },
-    {
-     "name": {
-      "de": "Mais",
-      "en": "Maize"
-     },
-     "value": 1163
-    },
-    {
-     "name": {
       "de": "Sojabohnen",
       "en": "Soybeans"
      },
      "value": 349
+    },
+    {
+     "name": {
+      "de": "Äpfel",
+      "en": "Apples"
+     },
+     "value": 96
     },
     {
      "name": {
@@ -4339,24 +3623,24 @@
     },
     {
      "name": {
-      "de": "Bananen",
-      "en": "Bananas"
-     },
-     "value": 135
-    },
-    {
-     "name": {
-      "de": "Zuckerrohr",
-      "en": "Sugar cane"
-     },
-     "value": 1922
-    },
-    {
-     "name": {
       "de": "Tomaten",
       "en": "Tomatoes"
      },
      "value": 186
+    },
+    {
+     "name": {
+      "de": "Mais",
+      "en": "Maize"
+     },
+     "value": 1163
+    },
+    {
+     "name": {
+      "de": "Bananen",
+      "en": "Bananas"
+     },
+     "value": 135
     },
     {
      "name": {
@@ -4367,10 +3651,31 @@
     },
     {
      "name": {
-      "de": "Äpfel",
-      "en": "Apples"
+      "de": "Kakaobohnen",
+      "en": "Cocoa beans"
      },
-     "value": 96
+     "value": 5.9
+    },
+    {
+     "name": {
+      "de": "Zwiebeln (trocken)",
+      "en": "Onions (dry)"
+     },
+     "value": 111
+    },
+    {
+     "name": {
+      "de": "Zuckerrohr",
+      "en": "Sugar cane"
+     },
+     "value": 1922
+    },
+    {
+     "name": {
+      "de": "Hopfen",
+      "en": "Hops"
+     },
+     "value": 0.12
     }
    ],
    "source": {
@@ -4407,45 +3712,10 @@
    "items": [
     {
      "name": {
-      "de": "Kartoffel (roh)",
-      "en": "Potato (raw)"
+      "de": "Brokkoli",
+      "en": "Broccoli"
      },
-     "value": 20
-    },
-    {
-     "name": {
-      "de": "Orange",
-      "en": "Orange"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Gurke",
-      "en": "Cucumber"
-     },
-     "value": 3
-    },
-    {
-     "name": {
-      "de": "Erdbeere",
-      "en": "Strawberry"
-     },
-     "value": 60
-    },
-    {
-     "name": {
-      "de": "Hagebutte",
-      "en": "Rose hip"
-     },
-     "value": 1250
-    },
-    {
-     "name": {
-      "de": "Acerola-Kirsche",
-      "en": "Acerola cherry"
-     },
-     "value": 1700
+     "value": 90
     },
     {
      "name": {
@@ -4456,10 +3726,45 @@
     },
     {
      "name": {
-      "de": "Banane",
-      "en": "Banana"
+      "de": "Hagebutte",
+      "en": "Rose hip"
      },
-     "value": 9
+     "value": 1250
+    },
+    {
+     "name": {
+      "de": "Kartoffel (roh)",
+      "en": "Potato (raw)"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Schwarze Johannisbeere",
+      "en": "Blackcurrant"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Acerola-Kirsche",
+      "en": "Acerola cherry"
+     },
+     "value": 1700
+    },
+    {
+     "name": {
+      "de": "Gurke",
+      "en": "Cucumber"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 50
     },
     {
      "name": {
@@ -4470,24 +3775,24 @@
     },
     {
      "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 60
+    },
+    {
+     "name": {
       "de": "Paprika (rot)",
       "en": "Red pepper"
      },
      "value": 140
-    },
-    {
-     "name": {
-      "de": "Brokkoli",
-      "en": "Broccoli"
-     },
-     "value": 90
-    },
-    {
-     "name": {
-      "de": "Schwarze Johannisbeere",
-      "en": "Blackcurrant"
-     },
-     "value": 180
     }
    ],
    "source": {
@@ -4524,10 +3829,52 @@
    "items": [
     {
      "name": {
-      "de": "Hühnerei (Größe M)",
-      "en": "Chicken egg (medium)"
+      "de": "Gummibärchen (Tüte, 200 g)",
+      "en": "Gummy bears (200 g bag)"
      },
-     "value": 78
+     "value": 686
+    },
+    {
+     "name": {
+      "de": "Apfel (mittelgroß)",
+      "en": "Apple (medium)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Tafel Vollmilchschokolade (100 g)",
+      "en": "Bar of milk chocolate (100 g)"
+     },
+     "value": 535
+    },
+    {
+     "name": {
+      "de": "Banane (mittelgroß)",
+      "en": "Banana (medium)"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Croissant",
+      "en": "Croissant"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Gurke (ganze, 400 g)",
+      "en": "Cucumber (whole, 400 g)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Liter Cola",
+      "en": "Litre of cola"
+     },
+     "value": 420
     },
     {
      "name": {
@@ -4542,48 +3889,6 @@
       "en": "Whole Margherita pizza (approx.)"
      },
      "value": 900
-    },
-    {
-     "name": {
-      "de": "Gurke (ganze, 400 g)",
-      "en": "Cucumber (whole, 400 g)"
-     },
-     "value": 60
-    },
-    {
-     "name": {
-      "de": "Big Mac",
-      "en": "Big Mac"
-     },
-     "value": 563
-    },
-    {
-     "name": {
-      "de": "Gummibärchen (Tüte, 200 g)",
-      "en": "Gummy bears (200 g bag)"
-     },
-     "value": 686
-    },
-    {
-     "name": {
-      "de": "Bier (0,5 l)",
-      "en": "Beer (0.5 l)"
-     },
-     "value": 215
-    },
-    {
-     "name": {
-      "de": "Banane (mittelgroß)",
-      "en": "Banana (medium)"
-     },
-     "value": 105
-    },
-    {
-     "name": {
-      "de": "Liter Cola",
-      "en": "Litre of cola"
-     },
-     "value": 420
     }
    ],
    "source": {
@@ -4620,20 +3925,6 @@
    "items": [
     {
      "name": {
-      "de": "Banane (mittelgroß)",
-      "en": "Banana (medium)"
-     },
-     "value": 105
-    },
-    {
-     "name": {
-      "de": "Liter Cola",
-      "en": "Litre of cola"
-     },
-     "value": 420
-    },
-    {
-     "name": {
       "de": "Big Mac",
       "en": "Big Mac"
      },
@@ -4641,24 +3932,24 @@
     },
     {
      "name": {
-      "de": "Tasse schwarzer Kaffee",
-      "en": "Cup of black coffee"
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
      },
-     "value": 2
+     "value": 78
     },
     {
      "name": {
-      "de": "Gurke (ganze, 400 g)",
-      "en": "Cucumber (whole, 400 g)"
+      "de": "Bier (0,5 l)",
+      "en": "Beer (0.5 l)"
      },
-     "value": 60
+     "value": 215
     },
     {
      "name": {
-      "de": "Apfel (mittelgroß)",
-      "en": "Apple (medium)"
+      "de": "Banane (mittelgroß)",
+      "en": "Banana (medium)"
      },
-     "value": 72
+     "value": 105
     },
     {
      "name": {
@@ -4676,10 +3967,24 @@
     },
     {
      "name": {
-      "de": "Croissant",
-      "en": "Croissant"
+      "de": "Tasse schwarzer Kaffee",
+      "en": "Cup of black coffee"
      },
-     "value": 230
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Liter Cola",
+      "en": "Litre of cola"
+     },
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Gurke (ganze, 400 g)",
+      "en": "Cucumber (whole, 400 g)"
+     },
+     "value": 60
     }
    ],
    "source": {
@@ -4691,6 +3996,2562 @@
    },
    "verification": "needs-review",
    "version": 1
+  },
+  {
+   "id": "foo-kcal-009-x01",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)?",
+    "en": "How many kilocalories are in 100 grams (fruit and vegetables)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 282
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 354
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 41
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-009-x02",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)?",
+    "en": "How many kilocalories are in 100 grams (fruit and vegetables)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 164
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 86
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 57
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Rosinen",
+      "en": "Raisins"
+     },
+     "value": 299
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 354
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-009-x03",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)?",
+    "en": "How many kilocalories are in 100 grams (fruit and vegetables)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 61
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Rosinen",
+      "en": "Raisins"
+     },
+     "value": 299
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 69
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-009-x04",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)?",
+    "en": "How many kilocalories are in 100 grams (fruit and vegetables)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 87
+    },
+    {
+     "name": {
+      "de": "Zitrone",
+      "en": "Lemon"
+     },
+     "value": 29
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 164
+    },
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 282
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 15
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-009-x05",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)?",
+    "en": "How many kilocalories are in 100 grams (fruit and vegetables)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 354
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 34
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-009-x06",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)?",
+    "en": "How many kilocalories are in 100 grams (fruit and vegetables)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 87
+    },
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 61
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Rosinen",
+      "en": "Raisins"
+     },
+     "value": 299
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 116
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-011-x01",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Grundnahrungsmittel und Snacks)?",
+    "en": "How many kilocalories are in 100 grams (staples and snacks)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 535
+    },
+    {
+     "name": {
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
+     },
+     "value": 364
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 588
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 158
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 680
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 884
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-011-x02",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Grundnahrungsmittel und Snacks)?",
+    "en": "How many kilocalories are in 100 grams (staples and snacks)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 588
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
+     },
+     "value": 536
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 680
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 884
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 112
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
+    },
+    {
+     "name": {
+      "de": "Zucker",
+      "en": "Sugar"
+     },
+     "value": 387
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prot-015-x01",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Eiweiß steckt in 100 Gramm?",
+    "en": "How much protein is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 2.5
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Cornflakes",
+      "en": "Cornflakes"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 21
+    },
+    {
+     "name": {
+      "de": "Rosinen",
+      "en": "Raisins"
+     },
+     "value": 3.1
+    },
+    {
+     "name": {
+      "de": "Zitrone",
+      "en": "Lemon"
+     },
+     "value": 1.1
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prot-015-x02",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel Eiweiß steckt in 100 Gramm?",
+    "en": "How much protein is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 9.0
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Magerquark",
+      "en": "Low-fat quark"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 8.0
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 3.3
+    },
+    {
+     "name": {
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Salami",
+      "en": "Salami"
+     },
+     "value": 22
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prot-015-x03",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Eiweiß steckt in 100 Gramm?",
+    "en": "How much protein is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 9.0
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 8.0
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 21
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 0.3
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prot-015-x04",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Eiweiß steckt in 100 Gramm?",
+    "en": "How much protein is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Cornflakes",
+      "en": "Cornflakes"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Zitrone",
+      "en": "Lemon"
+     },
+     "value": 1.1
+    },
+    {
+     "name": {
+      "de": "Hühnerei",
+      "en": "Chicken egg"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 1.9
+    },
+    {
+     "name": {
+      "de": "Schweinebauch",
+      "en": "Pork belly"
+     },
+     "value": 9.3
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 3.4
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prot-015-x05",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel Eiweiß steckt in 100 Gramm?",
+    "en": "How much protein is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 8.9
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 6.9
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 7.7
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 3.3
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-fat-018-x01",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Fett steckt in 100 Gramm?",
+    "en": "How much fat is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 29
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Schweinebauch",
+      "en": "Pork belly"
+     },
+     "value": 53
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Salami",
+      "en": "Salami"
+     },
+     "value": 32
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-fat-018-x02",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Fett steckt in 100 Gramm?",
+    "en": "How much fat is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 4.8
+    },
+    {
+     "name": {
+      "de": "Hühnerei",
+      "en": "Chicken egg"
+     },
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 3.2
+    },
+    {
+     "name": {
+      "de": "Hähnchenbrust",
+      "en": "Chicken breast"
+     },
+     "value": 3.6
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-fat-018-x03",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel Fett steckt in 100 Gramm?",
+    "en": "How much fat is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Cornflakes",
+      "en": "Cornflakes"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 14.7
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Haferflocken",
+      "en": "Rolled oats"
+     },
+     "value": 6.5
+    },
+    {
+     "name": {
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Gouda",
+      "en": "Gouda"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 0.1
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-fat-018-x04",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Fett steckt in 100 Gramm?",
+    "en": "How much fat is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Magerquark",
+      "en": "Low-fat quark"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 33.5
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 4.8
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 3.6
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 65
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-fat-018-x05",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Fett steckt in 100 Gramm?",
+    "en": "How much fat is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 2.6
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 30
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-sugar-021-x01",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Zucker steckt in 100 Gramm?",
+    "en": "How much sugar is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 5.0
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 13.7
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 9.4
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 2.6
+    },
+    {
+     "name": {
+      "de": "Hühnerei",
+      "en": "Chicken egg"
+     },
+     "value": 1.1
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-sugar-021-x02",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel Zucker steckt in 100 Gramm?",
+    "en": "How much sugar is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 4.9
+    },
+    {
+     "name": {
+      "de": "Cornflakes",
+      "en": "Cornflakes"
+     },
+     "value": 10.0
+    },
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 0.0
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 4.4
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 12.2
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 5.7
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 1.7
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-sugar-021-x03",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Zucker steckt in 100 Gramm?",
+    "en": "How much sugar is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 4.8
+    },
+    {
+     "name": {
+      "de": "Schweinebauch",
+      "en": "Pork belly"
+     },
+     "value": 0.0
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 6.2
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 1.8
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 13.7
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Gouda",
+      "en": "Gouda"
+     },
+     "value": 2.2
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 0.1
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-sugar-021-x04",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Zucker steckt in 100 Gramm?",
+    "en": "How much sugar is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 9.9
+    },
+    {
+     "name": {
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 9.0
+    },
+    {
+     "name": {
+      "de": "Salami",
+      "en": "Salami"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 56.3
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Hühnerei",
+      "en": "Chicken egg"
+     },
+     "value": 1.1
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 4.8
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 1.7
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-sugar-021-x05",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel Zucker steckt in 100 Gramm?",
+    "en": "How much sugar is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 10.0
+    },
+    {
+     "name": {
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 4.4
+    },
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 4.8
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 6.3
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 12.2
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 2.6
+    },
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Zucker",
+      "en": "Sugar"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 0.6
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-brand-026-x01",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Coca-Cola Zero",
+      "en": "Coca-Cola Zero"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Bionade",
+      "en": "Bionade"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Nescafé (Instantkaffee)",
+      "en": "Nescafé (instant coffee)"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Toblerone",
+      "en": "Toblerone"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Eis am Stiel (Popsicle)",
+      "en": "Ice lolly (Popsicle)"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Erster Starbucks (Seattle)",
+      "en": "First Starbucks (Seattle)"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Club-Mate",
+      "en": "Club-Mate"
+     },
+     "value": 1924
+    },
+    {
+     "name": {
+      "de": "Big Mac",
+      "en": "Big Mac"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Red Bull",
+      "en": "Red Bull"
+     },
+     "value": 1987
+    }
+   ],
+   "source": {
+    "title": "Unternehmens- und Markengeschichte (Herstellerangaben)",
+    "publisher": "Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)",
+    "year": 2024,
+    "url": "https://www.hdg.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "foo-brand-026-x02",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Milka",
+      "en": "Milka"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Bounty",
+      "en": "Bounty"
+     },
+     "value": 1951
+    },
+    {
+     "name": {
+      "de": "Ritter Sport (Gründung)",
+      "en": "Ritter Sport (founded)"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Sachertorte (erfunden)",
+      "en": "Sachertorte (created)"
+     },
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "KitKat",
+      "en": "KitKat"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Ferrero (Gründung)",
+      "en": "Ferrero (founded)"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Heinz Tomatenketchup",
+      "en": "Heinz tomato ketchup"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Capri-Sonne",
+      "en": "Capri-Sun"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Haribo (Gründung)",
+      "en": "Haribo (founded)"
+     },
+     "value": 1920
+    },
+    {
+     "name": {
+      "de": "Ben & Jerry's",
+      "en": "Ben & Jerry's"
+     },
+     "value": 1978
+    }
+   ],
+   "source": {
+    "title": "Unternehmens- und Markengeschichte (Herstellerangaben)",
+    "publisher": "Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)",
+    "year": 2024,
+    "url": "https://www.hdg.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
   }
  ]
 }

@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import de.schaetzit.app.audio.Sfx
 import de.schaetzit.app.audio.SoundEngine
 import de.schaetzit.app.data.Repository
+import de.schaetzit.app.data.AnimLevel
 import de.schaetzit.app.data.Settings
 import de.schaetzit.app.game.GameSession
 import de.schaetzit.app.game.LocalSession
@@ -61,7 +62,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         repo.updateSettings(f)
         settings.value = repo.settings
         applyAudio(repo.settings)
-        session.value?.reduceMotion = repo.settings.reduceMotion
+        session.value?.reduceMotion = repo.settings.anim.level == AnimLevel.REDUCED
     }
 
     private fun applyAudio(s: Settings) {
@@ -77,14 +78,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         endSession()
         val engine = createEngine()
         val state = engine.newGame(config.copy(createdAt = System.currentTimeMillis()), QuestionDatabase.all(), repo.stats.recentQuestions.toSet())
-        session.value = LocalSession(mode, state, viewModelScope, repo).also { it.reduceMotion = settings.value.reduceMotion }
+        session.value = LocalSession(mode, state, viewModelScope, repo).also { it.reduceMotion = settings.value.anim.level == AnimLevel.REDUCED }
         stack.value = listOf(Screen.Menu, Screen.Game)
     }
 
     fun resume(): Boolean {
         val saved = repo.loadSavedGame() ?: return false
         endSession()
-        session.value = LocalSession(saved.mode, saved.state, viewModelScope, repo).also { it.reduceMotion = settings.value.reduceMotion }
+        session.value = LocalSession(saved.mode, saved.state, viewModelScope, repo).also { it.reduceMotion = settings.value.anim.level == AnimLevel.REDUCED }
         stack.value = listOf(Screen.Menu, Screen.Game)
         return true
     }
@@ -97,7 +98,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun startOnlineSession(client: OnlineClient): OnlineSession {
         (session.value as? OnlineSession)?.let { if (it.client === client) return it }
         session.value?.dispose()
-        return OnlineSession(client, viewModelScope, repo).also { it.reduceMotion = settings.value.reduceMotion; session.value = it }
+        return OnlineSession(client, viewModelScope, repo).also { it.reduceMotion = settings.value.anim.level == AnimLevel.REDUCED; session.value = it }
     }
 
     fun endSession() {

@@ -25,24 +25,24 @@
    "items": [
     {
      "name": {
-      "de": "Menschliche Körpertemperatur",
-      "en": "Human body temperature"
+      "de": "Oberfläche der Sonne",
+      "en": "Surface of the Sun"
      },
-     "value": 37
+     "value": 5500
     },
     {
      "name": {
-      "de": "Hitzerekord der Erde (Death Valley)",
-      "en": "Earth's heat record (Death Valley)"
+      "de": "Gefrierendes Wasser",
+      "en": "Freezing water"
      },
-     "value": 56.7
+     "value": 0
     },
     {
      "name": {
-      "de": "Mittlere Temperatur der Erdoberfläche",
-      "en": "Mean temperature of Earth's surface"
+      "de": "Absoluter Nullpunkt",
+      "en": "Absolute zero"
      },
-     "value": 15
+     "value": -273.15
     },
     {
      "name": {
@@ -53,38 +53,10 @@
     },
     {
      "name": {
-      "de": "Kälterekord der Erde (Wostok)",
-      "en": "Earth's cold record (Vostok)"
+      "de": "Hitzerekord der Erde (Death Valley)",
+      "en": "Earth's heat record (Death Valley)"
      },
-     "value": -89.2
-    },
-    {
-     "name": {
-      "de": "Kerzenflamme (heißeste Stelle, ca.)",
-      "en": "Candle flame (hottest part, approx.)"
-     },
-     "value": 1400
-    },
-    {
-     "name": {
-      "de": "Flüssiger Stickstoff (Siedepunkt)",
-      "en": "Liquid nitrogen (boiling point)"
-     },
-     "value": -196
-    },
-    {
-     "name": {
-      "de": "Oberfläche der Sonne",
-      "en": "Surface of the Sun"
-     },
-     "value": 5500
-    },
-    {
-     "name": {
-      "de": "Absoluter Nullpunkt",
-      "en": "Absolute zero"
-     },
-     "value": -273.15
+     "value": 56.7
     },
     {
      "name": {
@@ -106,10 +78,38 @@
     },
     {
      "name": {
-      "de": "Hitzerekord in Deutschland (2019)",
-      "en": "Germany's heat record (2019)"
+      "de": "Mittlere Temperatur der Erdoberfläche",
+      "en": "Mean temperature of Earth's surface"
      },
-     "value": 41.2
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Flüssiger Stickstoff (Siedepunkt)",
+      "en": "Liquid nitrogen (boiling point)"
+     },
+     "value": -196
+    },
+    {
+     "name": {
+      "de": "Kerzenflamme (heißeste Stelle, ca.)",
+      "en": "Candle flame (hottest part, approx.)"
+     },
+     "value": 1400
+    },
+    {
+     "name": {
+      "de": "Siedendes Wasser (Meereshöhe)",
+      "en": "Boiling water (sea level)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Menschliche Körpertemperatur",
+      "en": "Human body temperature"
+     },
+     "value": 37
     }
    ],
    "source": {
@@ -146,52 +146,17 @@
    "items": [
     {
      "name": {
-      "de": "Kerzenflamme (heißeste Stelle, ca.)",
-      "en": "Candle flame (hottest part, approx.)"
+      "de": "Erdkern (ca.)",
+      "en": "Earth's core (approx.)"
      },
-     "value": 1400
+     "value": 5200
     },
     {
      "name": {
-      "de": "Hitzerekord der Erde (Death Valley)",
-      "en": "Earth's heat record (Death Valley)"
+      "de": "Kern der Sonne",
+      "en": "Core of the Sun"
      },
-     "value": 56.7
-    },
-    {
-     "name": {
-      "de": "Oberfläche der Sonne",
-      "en": "Surface of the Sun"
-     },
-     "value": 5500
-    },
-    {
-     "name": {
-      "de": "Flüssige Lava (ca.)",
-      "en": "Liquid lava (approx.)"
-     },
-     "value": 1100
-    },
-    {
-     "name": {
-      "de": "Trockeneis (Sublimation)",
-      "en": "Dry ice (sublimation)"
-     },
-     "value": -78.5
-    },
-    {
-     "name": {
-      "de": "Menschliche Körpertemperatur",
-      "en": "Human body temperature"
-     },
-     "value": 37
-    },
-    {
-     "name": {
-      "de": "Gefrierendes Wasser",
-      "en": "Freezing water"
-     },
-     "value": 0
+     "value": 15000000
     },
     {
      "name": {
@@ -209,24 +174,49 @@
     },
     {
      "name": {
-      "de": "Flüssiger Stickstoff (Siedepunkt)",
-      "en": "Liquid nitrogen (boiling point)"
+      "de": "Kerzenflamme (heißeste Stelle, ca.)",
+      "en": "Candle flame (hottest part, approx.)"
      },
-     "value": -196
+     "value": 1400
     },
     {
      "name": {
-      "de": "Siedendes Wasser (Meereshöhe)",
-      "en": "Boiling water (sea level)"
+      "de": "Flüssige Lava (ca.)",
+      "en": "Liquid lava (approx.)"
      },
-     "value": 100
+     "value": 1100
     },
     {
      "name": {
-      "de": "Mittlere Temperatur der Erdoberfläche",
-      "en": "Mean temperature of Earth's surface"
+      "de": "Trockeneis (Sublimation)",
+      "en": "Dry ice (sublimation)"
      },
-     "value": 15
+     "value": -78.5
+    },
+    {
+     "name": {
+      "de": "Blitzkanal",
+      "en": "Lightning channel"
+     },
+     "value": 30000,
+     "valueNote": {
+      "de": "ca.",
+      "en": "approx."
+     }
+    },
+    {
+     "name": {
+      "de": "Menschliche Körpertemperatur",
+      "en": "Human body temperature"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Absoluter Nullpunkt",
+      "en": "Absolute zero"
+     },
+     "value": -273.15
     }
    ],
    "source": {
@@ -263,10 +253,17 @@
    "items": [
     {
      "name": {
-      "de": "Kern der Sonne",
-      "en": "Core of the Sun"
+      "de": "Gefrierendes Wasser",
+      "en": "Freezing water"
      },
-     "value": 15000000
+     "value": 0
+    },
+    {
+     "name": {
+      "de": "Kälterekord der Erde (Wostok)",
+      "en": "Earth's cold record (Vostok)"
+     },
+     "value": -89.2
     },
     {
      "name": {
@@ -277,124 +274,10 @@
     },
     {
      "name": {
-      "de": "Flüssiger Stickstoff (Siedepunkt)",
-      "en": "Liquid nitrogen (boiling point)"
-     },
-     "value": -196
-    },
-    {
-     "name": {
-      "de": "Absoluter Nullpunkt",
-      "en": "Absolute zero"
-     },
-     "value": -273.15
-    },
-    {
-     "name": {
-      "de": "Gefrierendes Wasser",
-      "en": "Freezing water"
-     },
-     "value": 0
-    },
-    {
-     "name": {
       "de": "Hitzerekord der Erde (Death Valley)",
       "en": "Earth's heat record (Death Valley)"
      },
      "value": 56.7
-    },
-    {
-     "name": {
-      "de": "Blitzkanal",
-      "en": "Lightning channel"
-     },
-     "value": 30000,
-     "valueNote": {
-      "de": "ca.",
-      "en": "approx."
-     }
-    },
-    {
-     "name": {
-      "de": "Siedendes Wasser (Meereshöhe)",
-      "en": "Boiling water (sea level)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Oberfläche der Sonne",
-      "en": "Surface of the Sun"
-     },
-     "value": 5500
-    },
-    {
-     "name": {
-      "de": "Trockeneis (Sublimation)",
-      "en": "Dry ice (sublimation)"
-     },
-     "value": -78.5
-    },
-    {
-     "name": {
-      "de": "Kerzenflamme (heißeste Stelle, ca.)",
-      "en": "Candle flame (hottest part, approx.)"
-     },
-     "value": 1400
-    },
-    {
-     "name": {
-      "de": "Kälterekord der Erde (Wostok)",
-      "en": "Earth's cold record (Vostok)"
-     },
-     "value": -89.2
-    }
-   ],
-   "source": {
-    "title": "Wetter- und Klimaextreme / Temperaturangaben",
-    "publisher": "World Meteorological Organization (WMO) – Weather and Climate Extremes Archive",
-    "year": 2024,
-    "url": "https://wmo.asu.edu/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-temp-004",
-   "category": "NATURE",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie heiß bzw. kalt ist es?",
-    "en": "How hot or cold is it?"
-   },
-   "from": {
-    "de": "kalt",
-    "en": "cold"
-   },
-   "to": {
-    "de": "heiß",
-    "en": "hot"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "°C",
-    "en": "°C"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Oberfläche der Sonne",
-      "en": "Surface of the Sun"
-     },
-     "value": 5500
-    },
-    {
-     "name": {
-      "de": "Trockeneis (Sublimation)",
-      "en": "Dry ice (sublimation)"
-     },
-     "value": -78.5
     },
     {
      "name": {
@@ -405,13 +288,6 @@
     },
     {
      "name": {
-      "de": "Menschliche Körpertemperatur",
-      "en": "Human body temperature"
-     },
-     "value": 37
-    },
-    {
-     "name": {
       "de": "Flüssiger Stickstoff (Siedepunkt)",
       "en": "Liquid nitrogen (boiling point)"
      },
@@ -419,42 +295,10 @@
     },
     {
      "name": {
-      "de": "Flüssige Lava (ca.)",
-      "en": "Liquid lava (approx.)"
+      "de": "Erdkern (ca.)",
+      "en": "Earth's core (approx.)"
      },
-     "value": 1100
-    },
-    {
-     "name": {
-      "de": "Blitzkanal",
-      "en": "Lightning channel"
-     },
-     "value": 30000,
-     "valueNote": {
-      "de": "ca.",
-      "en": "approx."
-     }
-    },
-    {
-     "name": {
-      "de": "Hitzerekord der Erde (Death Valley)",
-      "en": "Earth's heat record (Death Valley)"
-     },
-     "value": 56.7
-    },
-    {
-     "name": {
-      "de": "Gefrierendes Wasser",
-      "en": "Freezing water"
-     },
-     "value": 0
-    },
-    {
-     "name": {
-      "de": "Mittlere Temperatur der Erdoberfläche",
-      "en": "Mean temperature of Earth's surface"
-     },
-     "value": 15
+     "value": 5200
     },
     {
      "name": {
@@ -465,10 +309,17 @@
     },
     {
      "name": {
-      "de": "Kerzenflamme (heißeste Stelle, ca.)",
-      "en": "Candle flame (hottest part, approx.)"
+      "de": "Kern der Sonne",
+      "en": "Core of the Sun"
      },
-     "value": 1400
+     "value": 15000000
+    },
+    {
+     "name": {
+      "de": "Trockeneis (Sublimation)",
+      "en": "Dry ice (sublimation)"
+     },
+     "value": -78.5
     }
    ],
    "source": {
@@ -505,59 +356,10 @@
    "items": [
     {
      "name": {
-      "de": "Oberfläche der Sonne",
-      "en": "Surface of the Sun"
+      "de": "Kern der Sonne",
+      "en": "Core of the Sun"
      },
-     "value": 5500
-    },
-    {
-     "name": {
-      "de": "Mittlere Temperatur der Erdoberfläche",
-      "en": "Mean temperature of Earth's surface"
-     },
-     "value": 15
-    },
-    {
-     "name": {
-      "de": "Trockeneis (Sublimation)",
-      "en": "Dry ice (sublimation)"
-     },
-     "value": -78.5
-    },
-    {
-     "name": {
-      "de": "Hitzerekord in Deutschland (2019)",
-      "en": "Germany's heat record (2019)"
-     },
-     "value": 41.2
-    },
-    {
-     "name": {
-      "de": "Absoluter Nullpunkt",
-      "en": "Absolute zero"
-     },
-     "value": -273.15
-    },
-    {
-     "name": {
-      "de": "Gefrierendes Wasser",
-      "en": "Freezing water"
-     },
-     "value": 0
-    },
-    {
-     "name": {
-      "de": "Hitzerekord der Erde (Death Valley)",
-      "en": "Earth's heat record (Death Valley)"
-     },
-     "value": 56.7
-    },
-    {
-     "name": {
-      "de": "Kälterekord der Erde (Wostok)",
-      "en": "Earth's cold record (Vostok)"
-     },
-     "value": -89.2
+     "value": 15000000
     },
     {
      "name": {
@@ -572,6 +374,13 @@
     },
     {
      "name": {
+      "de": "Absoluter Nullpunkt",
+      "en": "Absolute zero"
+     },
+     "value": -273.15
+    },
+    {
+     "name": {
       "de": "Flüssiger Stickstoff (Siedepunkt)",
       "en": "Liquid nitrogen (boiling point)"
      },
@@ -579,17 +388,38 @@
     },
     {
      "name": {
-      "de": "Menschliche Körpertemperatur",
-      "en": "Human body temperature"
+      "de": "Erdkern (ca.)",
+      "en": "Earth's core (approx.)"
      },
-     "value": 37
+     "value": 5200
     },
     {
      "name": {
-      "de": "Kern der Sonne",
-      "en": "Core of the Sun"
+      "de": "Mittlere Temperatur der Erdoberfläche",
+      "en": "Mean temperature of Earth's surface"
      },
-     "value": 15000000
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Hitzerekord in Deutschland (2019)",
+      "en": "Germany's heat record (2019)"
+     },
+     "value": 41.2
+    },
+    {
+     "name": {
+      "de": "Kerzenflamme (heißeste Stelle, ca.)",
+      "en": "Candle flame (hottest part, approx.)"
+     },
+     "value": 1400
+    },
+    {
+     "name": {
+      "de": "Gefrierendes Wasser",
+      "en": "Freezing water"
+     },
+     "value": 0
     }
    ],
    "source": {
@@ -626,45 +456,17 @@
    "items": [
     {
      "name": {
-      "de": "Seerenbachfälle (Schweiz)",
-      "en": "Seerenbach Falls (Switzerland)"
+      "de": "Vinnufossen (Norwegen)",
+      "en": "Vinnufossen (Norway)"
      },
-     "value": 585
+     "value": 860
     },
     {
      "name": {
-      "de": "Rheinfall (Schweiz)",
-      "en": "Rhine Falls (Switzerland)"
+      "de": "Staubbachfall (Schweiz)",
+      "en": "Staubbach Falls (Switzerland)"
      },
-     "value": 23
-    },
-    {
-     "name": {
-      "de": "Niagarafälle (Horseshoe Falls)",
-      "en": "Niagara Falls (Horseshoe Falls)"
-     },
-     "value": 51
-    },
-    {
-     "name": {
-      "de": "Dettifoss (Island)",
-      "en": "Dettifoss (Iceland)"
-     },
-     "value": 44
-    },
-    {
-     "name": {
-      "de": "Krimmler Wasserfälle (Österreich)",
-      "en": "Krimml Falls (Austria)"
-     },
-     "value": 380
-    },
-    {
-     "name": {
-      "de": "Röthbachfall (Deutschland)",
-      "en": "Röthbach Falls (Germany)"
-     },
-     "value": 470
+     "value": 297
     },
     {
      "name": {
@@ -675,24 +477,45 @@
     },
     {
      "name": {
-      "de": "Victoriafälle",
-      "en": "Victoria Falls"
+      "de": "Niagarafälle (Horseshoe Falls)",
+      "en": "Niagara Falls (Horseshoe Falls)"
      },
-     "value": 108
+     "value": 51
     },
     {
      "name": {
-      "de": "Todtnauer Wasserfall (Deutschland)",
-      "en": "Todtnau Falls (Germany)"
+      "de": "Reichenbachfall (Schweiz)",
+      "en": "Reichenbach Falls (Switzerland)"
      },
-     "value": 97
+     "value": 110
     },
     {
      "name": {
-      "de": "Tres Hermanas (Peru)",
-      "en": "Tres Hermanas (Peru)"
+      "de": "Salto Ángel (Venezuela)",
+      "en": "Angel Falls (Venezuela)"
      },
-     "value": 914
+     "value": 979
+    },
+    {
+     "name": {
+      "de": "Krimmler Wasserfälle (Österreich)",
+      "en": "Krimml Falls (Austria)"
+     },
+     "value": 380
+    },
+    {
+     "name": {
+      "de": "Rheinfall (Schweiz)",
+      "en": "Rhine Falls (Switzerland)"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Röthbachfall (Deutschland)",
+      "en": "Röthbach Falls (Germany)"
+     },
+     "value": 470
     },
     {
      "name": {
@@ -703,10 +526,17 @@
     },
     {
      "name": {
-      "de": "Kaieteur-Fall (Guyana)",
-      "en": "Kaieteur Falls (Guyana)"
+      "de": "Todtnauer Wasserfall (Deutschland)",
+      "en": "Todtnau Falls (Germany)"
      },
-     "value": 226
+     "value": 97
+    },
+    {
+     "name": {
+      "de": "Triberger Wasserfälle (Deutschland)",
+      "en": "Triberg Falls (Germany)"
+     },
+     "value": 163
     }
    ],
    "source": {
@@ -743,41 +573,6 @@
    "items": [
     {
      "name": {
-      "de": "Gocta (Peru)",
-      "en": "Gocta (Peru)"
-     },
-     "value": 771
-    },
-    {
-     "name": {
-      "de": "Staubbachfall (Schweiz)",
-      "en": "Staubbach Falls (Switzerland)"
-     },
-     "value": 297
-    },
-    {
-     "name": {
-      "de": "Röthbachfall (Deutschland)",
-      "en": "Röthbach Falls (Germany)"
-     },
-     "value": 470
-    },
-    {
-     "name": {
-      "de": "Gullfoss (Island)",
-      "en": "Gullfoss (Iceland)"
-     },
-     "value": 32
-    },
-    {
-     "name": {
-      "de": "Niagarafälle (Horseshoe Falls)",
-      "en": "Niagara Falls (Horseshoe Falls)"
-     },
-     "value": 51
-    },
-    {
-     "name": {
       "de": "Victoriafälle",
       "en": "Victoria Falls"
      },
@@ -785,24 +580,10 @@
     },
     {
      "name": {
-      "de": "Salto Ángel (Venezuela)",
-      "en": "Angel Falls (Venezuela)"
+      "de": "Tres Hermanas (Peru)",
+      "en": "Tres Hermanas (Peru)"
      },
-     "value": 979
-    },
-    {
-     "name": {
-      "de": "Dettifoss (Island)",
-      "en": "Dettifoss (Iceland)"
-     },
-     "value": 44
-    },
-    {
-     "name": {
-      "de": "Rheinfall (Schweiz)",
-      "en": "Rhine Falls (Switzerland)"
-     },
-     "value": 23
+     "value": 914
     },
     {
      "name": {
@@ -813,6 +594,41 @@
     },
     {
      "name": {
+      "de": "Seerenbachfälle (Schweiz)",
+      "en": "Seerenbach Falls (Switzerland)"
+     },
+     "value": 585
+    },
+    {
+     "name": {
+      "de": "Gullfoss (Island)",
+      "en": "Gullfoss (Iceland)"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Dettifoss (Island)",
+      "en": "Dettifoss (Iceland)"
+     },
+     "value": 44
+    },
+    {
+     "name": {
+      "de": "Yosemite Falls (USA)",
+      "en": "Yosemite Falls (USA)"
+     },
+     "value": 739
+    },
+    {
+     "name": {
+      "de": "Rheinfall (Schweiz)",
+      "en": "Rhine Falls (Switzerland)"
+     },
+     "value": 23
+    },
+    {
+     "name": {
       "de": "Todtnauer Wasserfall (Deutschland)",
       "en": "Todtnau Falls (Germany)"
      },
@@ -820,10 +636,24 @@
     },
     {
      "name": {
+      "de": "Niagarafälle (Horseshoe Falls)",
+      "en": "Niagara Falls (Horseshoe Falls)"
+     },
+     "value": 51
+    },
+    {
+     "name": {
       "de": "Triberger Wasserfälle (Deutschland)",
       "en": "Triberg Falls (Germany)"
      },
      "value": 163
+    },
+    {
+     "name": {
+      "de": "Röthbachfall (Deutschland)",
+      "en": "Röthbach Falls (Germany)"
+     },
+     "value": 470
     }
    ],
    "source": {
@@ -860,38 +690,10 @@
    "items": [
     {
      "name": {
-      "de": "Gocta (Peru)",
-      "en": "Gocta (Peru)"
+      "de": "Victoriafälle",
+      "en": "Victoria Falls"
      },
-     "value": 771
-    },
-    {
-     "name": {
-      "de": "Triberger Wasserfälle (Deutschland)",
-      "en": "Triberg Falls (Germany)"
-     },
-     "value": 163
-    },
-    {
-     "name": {
-      "de": "Staubbachfall (Schweiz)",
-      "en": "Staubbach Falls (Switzerland)"
-     },
-     "value": 297
-    },
-    {
-     "name": {
-      "de": "Tres Hermanas (Peru)",
-      "en": "Tres Hermanas (Peru)"
-     },
-     "value": 914
-    },
-    {
-     "name": {
-      "de": "Iguaçu-Fälle",
-      "en": "Iguazu Falls"
-     },
-     "value": 82
+     "value": 108
     },
     {
      "name": {
@@ -902,31 +704,17 @@
     },
     {
      "name": {
-      "de": "Krimmler Wasserfälle (Österreich)",
-      "en": "Krimml Falls (Austria)"
+      "de": "Tres Hermanas (Peru)",
+      "en": "Tres Hermanas (Peru)"
      },
-     "value": 380
+     "value": 914
     },
     {
      "name": {
-      "de": "Reichenbachfall (Schweiz)",
-      "en": "Reichenbach Falls (Switzerland)"
+      "de": "Staubbachfall (Schweiz)",
+      "en": "Staubbach Falls (Switzerland)"
      },
-     "value": 110
-    },
-    {
-     "name": {
-      "de": "Todtnauer Wasserfall (Deutschland)",
-      "en": "Todtnau Falls (Germany)"
-     },
-     "value": 97
-    },
-    {
-     "name": {
-      "de": "Seerenbachfälle (Schweiz)",
-      "en": "Seerenbach Falls (Switzerland)"
-     },
-     "value": 585
+     "value": 297
     },
     {
      "name": {
@@ -937,10 +725,38 @@
     },
     {
      "name": {
-      "de": "Röthbachfall (Deutschland)",
-      "en": "Röthbach Falls (Germany)"
+      "de": "Seerenbachfälle (Schweiz)",
+      "en": "Seerenbach Falls (Switzerland)"
      },
-     "value": 470
+     "value": 585
+    },
+    {
+     "name": {
+      "de": "Dettifoss (Island)",
+      "en": "Dettifoss (Iceland)"
+     },
+     "value": 44
+    },
+    {
+     "name": {
+      "de": "Iguaçu-Fälle",
+      "en": "Iguazu Falls"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Krimmler Wasserfälle (Österreich)",
+      "en": "Krimml Falls (Austria)"
+     },
+     "value": 380
+    },
+    {
+     "name": {
+      "de": "Gocta (Peru)",
+      "en": "Gocta (Peru)"
+     },
+     "value": 771
     }
    ],
    "source": {
@@ -977,59 +793,10 @@
    "items": [
     {
      "name": {
-      "de": "Iguaçu-Fälle",
-      "en": "Iguazu Falls"
+      "de": "Salto Ángel (Venezuela)",
+      "en": "Angel Falls (Venezuela)"
      },
-     "value": 82
-    },
-    {
-     "name": {
-      "de": "Rheinfall (Schweiz)",
-      "en": "Rhine Falls (Switzerland)"
-     },
-     "value": 23
-    },
-    {
-     "name": {
-      "de": "Kaieteur-Fall (Guyana)",
-      "en": "Kaieteur Falls (Guyana)"
-     },
-     "value": 226
-    },
-    {
-     "name": {
-      "de": "Krimmler Wasserfälle (Österreich)",
-      "en": "Krimml Falls (Austria)"
-     },
-     "value": 380
-    },
-    {
-     "name": {
-      "de": "Gullfoss (Island)",
-      "en": "Gullfoss (Iceland)"
-     },
-     "value": 32
-    },
-    {
-     "name": {
-      "de": "Victoriafälle",
-      "en": "Victoria Falls"
-     },
-     "value": 108
-    },
-    {
-     "name": {
-      "de": "Todtnauer Wasserfall (Deutschland)",
-      "en": "Todtnau Falls (Germany)"
-     },
-     "value": 97
-    },
-    {
-     "name": {
-      "de": "Röthbachfall (Deutschland)",
-      "en": "Röthbach Falls (Germany)"
-     },
-     "value": 470
+     "value": 979
     },
     {
      "name": {
@@ -1040,24 +807,59 @@
     },
     {
      "name": {
+      "de": "Vinnufossen (Norwegen)",
+      "en": "Vinnufossen (Norway)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Reichenbachfall (Schweiz)",
+      "en": "Reichenbach Falls (Switzerland)"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Röthbachfall (Deutschland)",
+      "en": "Röthbach Falls (Germany)"
+     },
+     "value": 470
+    },
+    {
+     "name": {
+      "de": "Iguaçu-Fälle",
+      "en": "Iguazu Falls"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Niagarafälle (Horseshoe Falls)",
+      "en": "Niagara Falls (Horseshoe Falls)"
+     },
+     "value": 51
+    },
+    {
+     "name": {
+      "de": "Kaieteur-Fall (Guyana)",
+      "en": "Kaieteur Falls (Guyana)"
+     },
+     "value": 226
+    },
+    {
+     "name": {
+      "de": "Gullfoss (Island)",
+      "en": "Gullfoss (Iceland)"
+     },
+     "value": 32
+    },
+    {
+     "name": {
       "de": "Dettifoss (Island)",
       "en": "Dettifoss (Iceland)"
      },
      "value": 44
-    },
-    {
-     "name": {
-      "de": "Tres Hermanas (Peru)",
-      "en": "Tres Hermanas (Peru)"
-     },
-     "value": 914
-    },
-    {
-     "name": {
-      "de": "Seerenbachfälle (Schweiz)",
-      "en": "Seerenbach Falls (Switzerland)"
-     },
-     "value": 585
     }
    ],
    "source": {
@@ -1094,73 +896,10 @@
    "items": [
     {
      "name": {
-      "de": "Popocatépetl",
-      "en": "Popocatépetl"
-     },
-     "value": 5426
-    },
-    {
-     "name": {
-      "de": "Mauna Kea",
-      "en": "Mauna Kea"
-     },
-     "value": 4207
-    },
-    {
-     "name": {
-      "de": "Stromboli",
-      "en": "Stromboli"
-     },
-     "value": 924
-    },
-    {
-     "name": {
       "de": "Eyjafjallajökull",
       "en": "Eyjafjallajökull"
      },
      "value": 1651
-    },
-    {
-     "name": {
-      "de": "Vogelsberg (Taufstein)",
-      "en": "Vogelsberg (Taufstein)"
-     },
-     "value": 773
-    },
-    {
-     "name": {
-      "de": "Hekla",
-      "en": "Hekla"
-     },
-     "value": 1491
-    },
-    {
-     "name": {
-      "de": "Ojos del Salado",
-      "en": "Ojos del Salado"
-     },
-     "value": 6893
-    },
-    {
-     "name": {
-      "de": "Mount St. Helens",
-      "en": "Mount St. Helens"
-     },
-     "value": 2549
-    },
-    {
-     "name": {
-      "de": "Vesuv",
-      "en": "Mount Vesuvius"
-     },
-     "value": 1281
-    },
-    {
-     "name": {
-      "de": "Chimborazo",
-      "en": "Chimborazo"
-     },
-     "value": 6263
     },
     {
      "name": {
@@ -1171,10 +910,73 @@
     },
     {
      "name": {
+      "de": "Popocatépetl",
+      "en": "Popocatépetl"
+     },
+     "value": 5426
+    },
+    {
+     "name": {
       "de": "Ätna",
       "en": "Mount Etna"
      },
      "value": 3357
+    },
+    {
+     "name": {
+      "de": "Ojos del Salado",
+      "en": "Ojos del Salado"
+     },
+     "value": 6893
+    },
+    {
+     "name": {
+      "de": "Mount Rainier",
+      "en": "Mount Rainier"
+     },
+     "value": 4392
+    },
+    {
+     "name": {
+      "de": "Vogelsberg (Taufstein)",
+      "en": "Vogelsberg (Taufstein)"
+     },
+     "value": 773
+    },
+    {
+     "name": {
+      "de": "Mount St. Helens",
+      "en": "Mount St. Helens"
+     },
+     "value": 2549
+    },
+    {
+     "name": {
+      "de": "Chimborazo",
+      "en": "Chimborazo"
+     },
+     "value": 6263
+    },
+    {
+     "name": {
+      "de": "Hekla",
+      "en": "Hekla"
+     },
+     "value": 1491
+    },
+    {
+     "name": {
+      "de": "Vesuv",
+      "en": "Mount Vesuvius"
+     },
+     "value": 1281
+    },
+    {
+     "name": {
+      "de": "Stromboli",
+      "en": "Stromboli"
+     },
+     "value": 924
     }
    ],
    "source": {
@@ -1211,73 +1013,17 @@
    "items": [
     {
      "name": {
-      "de": "Vogelsberg (Taufstein)",
-      "en": "Vogelsberg (Taufstein)"
+      "de": "Llullaillaco",
+      "en": "Llullaillaco"
      },
-     "value": 773
+     "value": 6739
     },
     {
      "name": {
-      "de": "Vesuv",
-      "en": "Mount Vesuvius"
+      "de": "Mauna Kea",
+      "en": "Mauna Kea"
      },
-     "value": 1281
-    },
-    {
-     "name": {
-      "de": "Chimborazo",
-      "en": "Chimborazo"
-     },
-     "value": 6263
-    },
-    {
-     "name": {
-      "de": "Mount Rainier",
-      "en": "Mount Rainier"
-     },
-     "value": 4392
-    },
-    {
-     "name": {
-      "de": "Mount St. Helens",
-      "en": "Mount St. Helens"
-     },
-     "value": 2549
-    },
-    {
-     "name": {
-      "de": "Ätna",
-      "en": "Mount Etna"
-     },
-     "value": 3357
-    },
-    {
-     "name": {
-      "de": "Hekla",
-      "en": "Hekla"
-     },
-     "value": 1491
-    },
-    {
-     "name": {
-      "de": "Teide",
-      "en": "Teide"
-     },
-     "value": 3715
-    },
-    {
-     "name": {
-      "de": "Eyjafjallajökull",
-      "en": "Eyjafjallajökull"
-     },
-     "value": 1651
-    },
-    {
-     "name": {
-      "de": "Ojos del Salado",
-      "en": "Ojos del Salado"
-     },
-     "value": 6893
+     "value": 4207
     },
     {
      "name": {
@@ -1288,10 +1034,59 @@
     },
     {
      "name": {
+      "de": "Kilauea",
+      "en": "Kīlauea"
+     },
+     "value": 1247
+    },
+    {
+     "name": {
+      "de": "Teide",
+      "en": "Teide"
+     },
+     "value": 3715
+    },
+    {
+     "name": {
+      "de": "Vogelsberg (Taufstein)",
+      "en": "Vogelsberg (Taufstein)"
+     },
+     "value": 773
+    },
+    {
+     "name": {
+      "de": "Eyjafjallajökull",
+      "en": "Eyjafjallajökull"
+     },
+     "value": 1651
+    },
+    {
+     "name": {
+      "de": "Mount St. Helens",
+      "en": "Mount St. Helens"
+     },
+     "value": 2549
+    },
+    {
+     "name": {
       "de": "Stromboli",
       "en": "Stromboli"
      },
      "value": 924
+    },
+    {
+     "name": {
+      "de": "Hekla",
+      "en": "Hekla"
+     },
+     "value": 1491
+    },
+    {
+     "name": {
+      "de": "Ätna",
+      "en": "Mount Etna"
+     },
+     "value": 3357
     }
    ],
    "source": {
@@ -1328,6 +1123,48 @@
    "items": [
     {
      "name": {
+      "de": "Teide",
+      "en": "Teide"
+     },
+     "value": 3715
+    },
+    {
+     "name": {
+      "de": "Mauna Kea",
+      "en": "Mauna Kea"
+     },
+     "value": 4207
+    },
+    {
+     "name": {
+      "de": "Popocatépetl",
+      "en": "Popocatépetl"
+     },
+     "value": 5426
+    },
+    {
+     "name": {
+      "de": "Ojos del Salado",
+      "en": "Ojos del Salado"
+     },
+     "value": 6893
+    },
+    {
+     "name": {
+      "de": "Kilauea",
+      "en": "Kīlauea"
+     },
+     "value": 1247
+    },
+    {
+     "name": {
+      "de": "Chimborazo",
+      "en": "Chimborazo"
+     },
+     "value": 6263
+    },
+    {
+     "name": {
       "de": "Ätna",
       "en": "Mount Etna"
      },
@@ -1342,73 +1179,10 @@
     },
     {
      "name": {
-      "de": "Vesuv",
-      "en": "Mount Vesuvius"
-     },
-     "value": 1281
-    },
-    {
-     "name": {
-      "de": "Ojos del Salado",
-      "en": "Ojos del Salado"
-     },
-     "value": 6893
-    },
-    {
-     "name": {
       "de": "Hekla",
       "en": "Hekla"
      },
      "value": 1491
-    },
-    {
-     "name": {
-      "de": "Vogelsberg (Taufstein)",
-      "en": "Vogelsberg (Taufstein)"
-     },
-     "value": 773
-    },
-    {
-     "name": {
-      "de": "Eyjafjallajökull",
-      "en": "Eyjafjallajökull"
-     },
-     "value": 1651
-    },
-    {
-     "name": {
-      "de": "Fuji",
-      "en": "Mount Fuji"
-     },
-     "value": 3776
-    },
-    {
-     "name": {
-      "de": "Elbrus",
-      "en": "Elbrus"
-     },
-     "value": 5642
-    },
-    {
-     "name": {
-      "de": "Mauna Kea",
-      "en": "Mauna Kea"
-     },
-     "value": 4207
-    },
-    {
-     "name": {
-      "de": "Mount St. Helens",
-      "en": "Mount St. Helens"
-     },
-     "value": 2549
-    },
-    {
-     "name": {
-      "de": "Chimborazo",
-      "en": "Chimborazo"
-     },
-     "value": 6263
     }
    ],
    "source": {
@@ -1445,31 +1219,10 @@
    "items": [
     {
      "name": {
-      "de": "Elbrus",
-      "en": "Elbrus"
+      "de": "Llullaillaco",
+      "en": "Llullaillaco"
      },
-     "value": 5642
-    },
-    {
-     "name": {
-      "de": "Hekla",
-      "en": "Hekla"
-     },
-     "value": 1491
-    },
-    {
-     "name": {
-      "de": "Mauna Kea",
-      "en": "Mauna Kea"
-     },
-     "value": 4207
-    },
-    {
-     "name": {
-      "de": "Mount St. Helens",
-      "en": "Mount St. Helens"
-     },
-     "value": 2549
+     "value": 6739
     },
     {
      "name": {
@@ -1480,38 +1233,10 @@
     },
     {
      "name": {
-      "de": "Chimborazo",
-      "en": "Chimborazo"
+      "de": "Mount Rainier",
+      "en": "Mount Rainier"
      },
-     "value": 6263
-    },
-    {
-     "name": {
-      "de": "Vesuv",
-      "en": "Mount Vesuvius"
-     },
-     "value": 1281
-    },
-    {
-     "name": {
-      "de": "Eyjafjallajökull",
-      "en": "Eyjafjallajökull"
-     },
-     "value": 1651
-    },
-    {
-     "name": {
-      "de": "Vogelsberg (Taufstein)",
-      "en": "Vogelsberg (Taufstein)"
-     },
-     "value": 773
-    },
-    {
-     "name": {
-      "de": "Teide",
-      "en": "Teide"
-     },
-     "value": 3715
+     "value": 4392
     },
     {
      "name": {
@@ -1522,10 +1247,38 @@
     },
     {
      "name": {
-      "de": "Ojos del Salado",
-      "en": "Ojos del Salado"
+      "de": "Kilauea",
+      "en": "Kīlauea"
      },
-     "value": 6893
+     "value": 1247
+    },
+    {
+     "name": {
+      "de": "Kilimandscharo",
+      "en": "Kilimanjaro"
+     },
+     "value": 5895
+    },
+    {
+     "name": {
+      "de": "Eyjafjallajökull",
+      "en": "Eyjafjallajökull"
+     },
+     "value": 1651
+    },
+    {
+     "name": {
+      "de": "Fuji",
+      "en": "Mount Fuji"
+     },
+     "value": 3776
+    },
+    {
+     "name": {
+      "de": "Mount St. Helens",
+      "en": "Mount St. Helens"
+     },
+     "value": 2549
     }
    ],
    "source": {
@@ -1562,24 +1315,24 @@
    "items": [
     {
      "name": {
-      "de": "Mount Rainier",
-      "en": "Mount Rainier"
+      "de": "Teide",
+      "en": "Teide"
      },
-     "value": 4392
+     "value": 3715
     },
     {
      "name": {
-      "de": "Mount St. Helens",
-      "en": "Mount St. Helens"
+      "de": "Mauna Kea",
+      "en": "Mauna Kea"
      },
-     "value": 2549
+     "value": 4207
     },
     {
      "name": {
-      "de": "Elbrus",
-      "en": "Elbrus"
+      "de": "Kilimandscharo",
+      "en": "Kilimanjaro"
      },
-     "value": 5642
+     "value": 5895
     },
     {
      "name": {
@@ -1590,13 +1343,6 @@
     },
     {
      "name": {
-      "de": "Ojos del Salado",
-      "en": "Ojos del Salado"
-     },
-     "value": 6893
-    },
-    {
-     "name": {
       "de": "Ätna",
       "en": "Mount Etna"
      },
@@ -1604,38 +1350,24 @@
     },
     {
      "name": {
-      "de": "Vogelsberg (Taufstein)",
-      "en": "Vogelsberg (Taufstein)"
-     },
-     "value": 773
-    },
-    {
-     "name": {
-      "de": "Fuji",
-      "en": "Mount Fuji"
-     },
-     "value": 3776
-    },
-    {
-     "name": {
-      "de": "Hekla",
-      "en": "Hekla"
-     },
-     "value": 1491
-    },
-    {
-     "name": {
-      "de": "Chimborazo",
-      "en": "Chimborazo"
-     },
-     "value": 6263
-    },
-    {
-     "name": {
       "de": "Eyjafjallajökull",
       "en": "Eyjafjallajökull"
      },
      "value": 1651
+    },
+    {
+     "name": {
+      "de": "Mount St. Helens",
+      "en": "Mount St. Helens"
+     },
+     "value": 2549
+    },
+    {
+     "name": {
+      "de": "Ojos del Salado",
+      "en": "Ojos del Salado"
+     },
+     "value": 6893
     },
     {
      "name": {
@@ -1679,52 +1411,10 @@
    "items": [
     {
      "name": {
-      "de": "Mittelmeer",
-      "en": "Mediterranean Sea"
+      "de": "Rotes Meer",
+      "en": "Red Sea"
      },
-     "value": 2500000
-    },
-    {
-     "name": {
-      "de": "Nordsee",
-      "en": "North Sea"
-     },
-     "value": 575000
-    },
-    {
-     "name": {
-      "de": "Adriatisches Meer",
-      "en": "Adriatic Sea"
-     },
-     "value": 138000
-    },
-    {
-     "name": {
-      "de": "Arktischer Ozean",
-      "en": "Arctic Ocean"
-     },
-     "value": 14060000
-    },
-    {
-     "name": {
-      "de": "Karibisches Meer",
-      "en": "Caribbean Sea"
-     },
-     "value": 2750000
-    },
-    {
-     "name": {
-      "de": "Schwarzes Meer",
-      "en": "Black Sea"
-     },
-     "value": 436000
-    },
-    {
-     "name": {
-      "de": "Pazifischer Ozean",
-      "en": "Pacific Ocean"
-     },
-     "value": 165000000
+     "value": 438000
     },
     {
      "name": {
@@ -1732,6 +1422,13 @@
       "en": "Bering Sea"
      },
      "value": 2000000
+    },
+    {
+     "name": {
+      "de": "Ostsee",
+      "en": "Baltic Sea"
+     },
+     "value": 377000
     },
     {
      "name": {
@@ -1749,17 +1446,52 @@
     },
     {
      "name": {
-      "de": "Ostsee",
-      "en": "Baltic Sea"
-     },
-     "value": 377000
-    },
-    {
-     "name": {
       "de": "Japanisches Meer",
       "en": "Sea of Japan"
      },
      "value": 978000
+    },
+    {
+     "name": {
+      "de": "Nordsee",
+      "en": "North Sea"
+     },
+     "value": 575000
+    },
+    {
+     "name": {
+      "de": "Karibisches Meer",
+      "en": "Caribbean Sea"
+     },
+     "value": 2750000
+    },
+    {
+     "name": {
+      "de": "Arktischer Ozean",
+      "en": "Arctic Ocean"
+     },
+     "value": 14060000
+    },
+    {
+     "name": {
+      "de": "Pazifischer Ozean",
+      "en": "Pacific Ocean"
+     },
+     "value": 165000000
+    },
+    {
+     "name": {
+      "de": "Adriatisches Meer",
+      "en": "Adriatic Sea"
+     },
+     "value": 138000
+    },
+    {
+     "name": {
+      "de": "Mittelmeer",
+      "en": "Mediterranean Sea"
+     },
+     "value": 2500000
     }
    ],
    "source": {
@@ -1796,76 +1528,6 @@
    "items": [
     {
      "name": {
-      "de": "Nordsee",
-      "en": "North Sea"
-     },
-     "value": 575000
-    },
-    {
-     "name": {
-      "de": "Rotes Meer",
-      "en": "Red Sea"
-     },
-     "value": 438000
-    },
-    {
-     "name": {
-      "de": "Japanisches Meer",
-      "en": "Sea of Japan"
-     },
-     "value": 978000
-    },
-    {
-     "name": {
-      "de": "Indischer Ozean",
-      "en": "Indian Ocean"
-     },
-     "value": 70500000
-    },
-    {
-     "name": {
-      "de": "Pazifischer Ozean",
-      "en": "Pacific Ocean"
-     },
-     "value": 165000000
-    },
-    {
-     "name": {
-      "de": "Ostsee",
-      "en": "Baltic Sea"
-     },
-     "value": 377000
-    },
-    {
-     "name": {
-      "de": "Beringmeer",
-      "en": "Bering Sea"
-     },
-     "value": 2000000
-    },
-    {
-     "name": {
-      "de": "Adriatisches Meer",
-      "en": "Adriatic Sea"
-     },
-     "value": 138000
-    },
-    {
-     "name": {
-      "de": "Südlicher Ozean",
-      "en": "Southern Ocean"
-     },
-     "value": 21960000
-    },
-    {
-     "name": {
-      "de": "Atlantischer Ozean",
-      "en": "Atlantic Ocean"
-     },
-     "value": 106000000
-    },
-    {
-     "name": {
       "de": "Arktischer Ozean",
       "en": "Arctic Ocean"
      },
@@ -1877,6 +1539,55 @@
       "en": "Mediterranean Sea"
      },
      "value": 2500000
+    },
+    {
+     "name": {
+      "de": "Karibisches Meer",
+      "en": "Caribbean Sea"
+     },
+     "value": 2750000
+    },
+    {
+     "name": {
+      "de": "Pazifischer Ozean",
+      "en": "Pacific Ocean"
+     },
+     "value": 165000000
+    },
+    {
+     "name": {
+      "de": "Adriatisches Meer",
+      "en": "Adriatic Sea"
+     },
+     "value": 138000
+    },
+    {
+     "name": {
+      "de": "Schwarzes Meer",
+      "en": "Black Sea"
+     },
+     "value": 436000
+    },
+    {
+     "name": {
+      "de": "Beringmeer",
+      "en": "Bering Sea"
+     },
+     "value": 2000000
+    },
+    {
+     "name": {
+      "de": "Atlantischer Ozean",
+      "en": "Atlantic Ocean"
+     },
+     "value": 106000000
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 371000
     }
    ],
    "source": {
@@ -1913,13 +1624,6 @@
    "items": [
     {
      "name": {
-      "de": "Pazifischer Ozean",
-      "en": "Pacific Ocean"
-     },
-     "value": 165000000
-    },
-    {
-     "name": {
       "de": "Nordsee",
       "en": "North Sea"
      },
@@ -1938,34 +1642,6 @@
       "en": "Mediterranean Sea"
      },
      "value": 2500000
-    },
-    {
-     "name": {
-      "de": "Atlantischer Ozean",
-      "en": "Atlantic Ocean"
-     },
-     "value": 106000000
-    },
-    {
-     "name": {
-      "de": "Indischer Ozean",
-      "en": "Indian Ocean"
-     },
-     "value": 70500000
-    },
-    {
-     "name": {
-      "de": "Arktischer Ozean",
-      "en": "Arctic Ocean"
-     },
-     "value": 14060000
-    },
-    {
-     "name": {
-      "de": "Schwarzes Meer",
-      "en": "Black Sea"
-     },
-     "value": 436000
     },
     {
      "name": {
@@ -1976,60 +1652,6 @@
     },
     {
      "name": {
-      "de": "Japanisches Meer",
-      "en": "Sea of Japan"
-     },
-     "value": 978000
-    },
-    {
-     "name": {
-      "de": "Karibisches Meer",
-      "en": "Caribbean Sea"
-     },
-     "value": 2750000
-    },
-    {
-     "name": {
-      "de": "Südlicher Ozean",
-      "en": "Southern Ocean"
-     },
-     "value": 21960000
-    }
-   ],
-   "source": {
-    "title": "Ocean facts (Fläche und Tiefe der Ozeane und Meere)",
-    "publisher": "NOAA – National Ocean Service",
-    "year": 2024,
-    "url": "https://oceanservice.noaa.gov/facts/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-ocean-018",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie groß ist die Fläche des Meeres?",
-    "en": "How large is the area of the sea?"
-   },
-   "from": {
-    "de": "klein",
-    "en": "small"
-   },
-   "to": {
-    "de": "groß",
-    "en": "big"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km²",
-    "en": "km²"
-   },
-   "items": [
-    {
-     "name": {
       "de": "Pazifischer Ozean",
       "en": "Pacific Ocean"
      },
@@ -2037,38 +1659,10 @@
     },
     {
      "name": {
-      "de": "Atlantischer Ozean",
-      "en": "Atlantic Ocean"
+      "de": "Südlicher Ozean",
+      "en": "Southern Ocean"
      },
-     "value": 106000000
-    },
-    {
-     "name": {
-      "de": "Adriatisches Meer",
-      "en": "Adriatic Sea"
-     },
-     "value": 138000
-    },
-    {
-     "name": {
-      "de": "Karibisches Meer",
-      "en": "Caribbean Sea"
-     },
-     "value": 2750000
-    },
-    {
-     "name": {
-      "de": "Nordsee",
-      "en": "North Sea"
-     },
-     "value": 575000
-    },
-    {
-     "name": {
-      "de": "Japanisches Meer",
-      "en": "Sea of Japan"
-     },
-     "value": 978000
+     "value": 21960000
     },
     {
      "name": {
@@ -2086,31 +1680,10 @@
     },
     {
      "name": {
-      "de": "Ostsee",
-      "en": "Baltic Sea"
+      "de": "Atlantischer Ozean",
+      "en": "Atlantic Ocean"
      },
-     "value": 377000
-    },
-    {
-     "name": {
-      "de": "Mittelmeer",
-      "en": "Mediterranean Sea"
-     },
-     "value": 2500000
-    },
-    {
-     "name": {
-      "de": "Südlicher Ozean",
-      "en": "Southern Ocean"
-     },
-     "value": 21960000
-    },
-    {
-     "name": {
-      "de": "Arktischer Ozean",
-      "en": "Arctic Ocean"
-     },
-     "value": 14060000
+     "value": 106000000
     }
    ],
    "source": {
@@ -2147,10 +1720,10 @@
    "items": [
     {
      "name": {
-      "de": "Rotes Meer",
-      "en": "Red Sea"
+      "de": "Atlantik (Puerto-Rico-Graben)",
+      "en": "Atlantic (Puerto Rico Trench)"
      },
-     "value": 3040
+     "value": 8376
     },
     {
      "name": {
@@ -2168,17 +1741,10 @@
     },
     {
      "name": {
-      "de": "Mittelmeer (Calypsotief)",
-      "en": "Mediterranean (Calypso Deep)"
+      "de": "Arktischer Ozean",
+      "en": "Arctic Ocean"
      },
-     "value": 5267
-    },
-    {
-     "name": {
-      "de": "Kaspisches Meer",
-      "en": "Caspian Sea"
-     },
-     "value": 1025
+     "value": 5527
     },
     {
      "name": {
@@ -2196,99 +1762,10 @@
     },
     {
      "name": {
-      "de": "Adriatisches Meer",
-      "en": "Adriatic Sea"
-     },
-     "value": 1233
-    },
-    {
-     "name": {
       "de": "Schwarzes Meer",
       "en": "Black Sea"
      },
      "value": 2212
-    },
-    {
-     "name": {
-      "de": "Pazifik (Marianengraben)",
-      "en": "Pacific (Mariana Trench)"
-     },
-     "value": 10935
-    },
-    {
-     "name": {
-      "de": "Atlantik (Puerto-Rico-Graben)",
-      "en": "Atlantic (Puerto Rico Trench)"
-     },
-     "value": 8376
-    }
-   ],
-   "source": {
-    "title": "Ocean facts (Fläche und Tiefe der Ozeane und Meere)",
-    "publisher": "NOAA – National Ocean Service",
-    "year": 2024,
-    "url": "https://oceanservice.noaa.gov/facts/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-depth-020",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie tief ist das Gewässer an der tiefsten Stelle?",
-    "en": "How deep is the water at its deepest point?"
-   },
-   "from": {
-    "de": "flach",
-    "en": "shallow"
-   },
-   "to": {
-    "de": "tief",
-    "en": "deep"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "m",
-    "en": "m"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Indischer Ozean (Sundagraben)",
-      "en": "Indian Ocean (Sunda Trench)"
-     },
-     "value": 7290
-    },
-    {
-     "name": {
-      "de": "Nordsee (Norwegische Rinne)",
-      "en": "North Sea (Norwegian Trench)"
-     },
-     "value": 725
-    },
-    {
-     "name": {
-      "de": "Mittelmeer (Calypsotief)",
-      "en": "Mediterranean (Calypso Deep)"
-     },
-     "value": 5267
-    },
-    {
-     "name": {
-      "de": "Ostsee (Landsorttief)",
-      "en": "Baltic Sea (Landsort Deep)"
-     },
-     "value": 459
-    },
-    {
-     "name": {
-      "de": "Adriatisches Meer",
-      "en": "Adriatic Sea"
-     },
-     "value": 1233
     },
     {
      "name": {
@@ -2296,20 +1773,6 @@
       "en": "Caspian Sea"
      },
      "value": 1025
-    },
-    {
-     "name": {
-      "de": "Schwarzes Meer",
-      "en": "Black Sea"
-     },
-     "value": 2212
-    },
-    {
-     "name": {
-      "de": "Pazifik (Marianengraben)",
-      "en": "Pacific (Mariana Trench)"
-     },
-     "value": 10935
     },
     {
      "name": {
@@ -2320,17 +1783,17 @@
     },
     {
      "name": {
-      "de": "Atlantik (Puerto-Rico-Graben)",
-      "en": "Atlantic (Puerto Rico Trench)"
+      "de": "Pazifik (Marianengraben)",
+      "en": "Pacific (Mariana Trench)"
      },
-     "value": 8376
+     "value": 10935
     },
     {
      "name": {
-      "de": "Bodensee",
-      "en": "Lake Constance"
+      "de": "Adriatisches Meer",
+      "en": "Adriatic Sea"
      },
-     "value": 251
+     "value": 1233
     }
    ],
    "source": {
@@ -2367,151 +1830,6 @@
    "items": [
     {
      "name": {
-      "de": "Namib",
-      "en": "Namib Desert"
-     },
-     "value": 81000
-    },
-    {
-     "name": {
-      "de": "Patagonische Wüste",
-      "en": "Patagonian Desert"
-     },
-     "value": 670000
-    },
-    {
-     "name": {
-      "de": "Syrische Wüste",
-      "en": "Syrian Desert"
-     },
-     "value": 520000
-    },
-    {
-     "name": {
-      "de": "Great Victoria Desert",
-      "en": "Great Victoria Desert"
-     },
-     "value": 348000
-    },
-    {
-     "name": {
-      "de": "Mojave",
-      "en": "Mojave Desert"
-     },
-     "value": 124000
-    },
-    {
-     "name": {
-      "de": "Gobi",
-      "en": "Gobi"
-     },
-     "value": 1300000
-    },
-    {
-     "name": {
-      "de": "Sahara",
-      "en": "Sahara"
-     },
-     "value": 9200000
-    },
-    {
-     "name": {
-      "de": "Lüneburger Heide (Naturpark, keine Wüste)",
-      "en": "Lüneburg Heath nature park (not a desert)"
-     },
-     "value": 1130
-    },
-    {
-     "name": {
-      "de": "Thar",
-      "en": "Thar Desert"
-     },
-     "value": 200000
-    },
-    {
-     "name": {
-      "de": "Arabische Wüste",
-      "en": "Arabian Desert"
-     },
-     "value": 2330000
-    },
-    {
-     "name": {
-      "de": "Antarktis (Kältewüste)",
-      "en": "Antarctica (cold desert)"
-     },
-     "value": 14000000
-    },
-    {
-     "name": {
-      "de": "Atacama",
-      "en": "Atacama Desert"
-     },
-     "value": 105000
-    }
-   ],
-   "source": {
-    "title": "Desert – größte Wüsten der Erde",
-    "publisher": "Encyclopaedia Britannica",
-    "year": 2024,
-    "url": "https://www.britannica.com/science/desert",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-desert-022",
-   "category": "NATURE",
-   "difficulty": 1,
-   "question": {
-    "de": "Wie groß ist die Fläche?",
-    "en": "How large is the area?"
-   },
-   "from": {
-    "de": "klein",
-    "en": "small"
-   },
-   "to": {
-    "de": "groß",
-    "en": "big"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km²",
-    "en": "km²"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Patagonische Wüste",
-      "en": "Patagonian Desert"
-     },
-     "value": 670000
-    },
-    {
-     "name": {
-      "de": "Great Victoria Desert",
-      "en": "Great Victoria Desert"
-     },
-     "value": 348000
-    },
-    {
-     "name": {
-      "de": "Sahara",
-      "en": "Sahara"
-     },
-     "value": 9200000
-    },
-    {
-     "name": {
-      "de": "Antarktis (Kältewüste)",
-      "en": "Antarctica (cold desert)"
-     },
-     "value": 14000000
-    },
-    {
-     "name": {
       "de": "Kalahari",
       "en": "Kalahari"
      },
@@ -2519,88 +1837,6 @@
     },
     {
      "name": {
-      "de": "Mojave",
-      "en": "Mojave Desert"
-     },
-     "value": 124000
-    },
-    {
-     "name": {
-      "de": "Thar",
-      "en": "Thar Desert"
-     },
-     "value": 200000
-    },
-    {
-     "name": {
-      "de": "Syrische Wüste",
-      "en": "Syrian Desert"
-     },
-     "value": 520000
-    },
-    {
-     "name": {
-      "de": "Atacama",
-      "en": "Atacama Desert"
-     },
-     "value": 105000
-    },
-    {
-     "name": {
-      "de": "Namib",
-      "en": "Namib Desert"
-     },
-     "value": 81000
-    },
-    {
-     "name": {
-      "de": "Gobi",
-      "en": "Gobi"
-     },
-     "value": 1300000
-    },
-    {
-     "name": {
-      "de": "Lüneburger Heide (Naturpark, keine Wüste)",
-      "en": "Lüneburg Heath nature park (not a desert)"
-     },
-     "value": 1130
-    }
-   ],
-   "source": {
-    "title": "Desert – größte Wüsten der Erde",
-    "publisher": "Encyclopaedia Britannica",
-    "year": 2024,
-    "url": "https://www.britannica.com/science/desert",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-desert-023",
-   "category": "NATURE",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie groß ist die Fläche?",
-    "en": "How large is the area?"
-   },
-   "from": {
-    "de": "klein",
-    "en": "small"
-   },
-   "to": {
-    "de": "groß",
-    "en": "big"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km²",
-    "en": "km²"
-   },
-   "items": [
-    {
-     "name": {
       "de": "Lüneburger Heide (Naturpark, keine Wüste)",
       "en": "Lüneburg Heath nature park (not a desert)"
      },
@@ -2608,148 +1844,10 @@
     },
     {
      "name": {
-      "de": "Arabische Wüste",
-      "en": "Arabian Desert"
-     },
-     "value": 2330000
-    },
-    {
-     "name": {
       "de": "Patagonische Wüste",
       "en": "Patagonian Desert"
      },
      "value": 670000
-    },
-    {
-     "name": {
-      "de": "Great Victoria Desert",
-      "en": "Great Victoria Desert"
-     },
-     "value": 348000
-    },
-    {
-     "name": {
-      "de": "Namib",
-      "en": "Namib Desert"
-     },
-     "value": 81000
-    },
-    {
-     "name": {
-      "de": "Thar",
-      "en": "Thar Desert"
-     },
-     "value": 200000
-    },
-    {
-     "name": {
-      "de": "Atacama",
-      "en": "Atacama Desert"
-     },
-     "value": 105000
-    },
-    {
-     "name": {
-      "de": "Gobi",
-      "en": "Gobi"
-     },
-     "value": 1300000
-    },
-    {
-     "name": {
-      "de": "Syrische Wüste",
-      "en": "Syrian Desert"
-     },
-     "value": 520000
-    },
-    {
-     "name": {
-      "de": "Antarktis (Kältewüste)",
-      "en": "Antarctica (cold desert)"
-     },
-     "value": 14000000
-    },
-    {
-     "name": {
-      "de": "Kalahari",
-      "en": "Kalahari"
-     },
-     "value": 900000
-    },
-    {
-     "name": {
-      "de": "Mojave",
-      "en": "Mojave Desert"
-     },
-     "value": 124000
-    }
-   ],
-   "source": {
-    "title": "Desert – größte Wüsten der Erde",
-    "publisher": "Encyclopaedia Britannica",
-    "year": 2024,
-    "url": "https://www.britannica.com/science/desert",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-desert-024",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie groß ist die Fläche?",
-    "en": "How large is the area?"
-   },
-   "from": {
-    "de": "klein",
-    "en": "small"
-   },
-   "to": {
-    "de": "groß",
-    "en": "big"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km²",
-    "en": "km²"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Atacama",
-      "en": "Atacama Desert"
-     },
-     "value": 105000
-    },
-    {
-     "name": {
-      "de": "Patagonische Wüste",
-      "en": "Patagonian Desert"
-     },
-     "value": 670000
-    },
-    {
-     "name": {
-      "de": "Taklamakan",
-      "en": "Taklamakan"
-     },
-     "value": 337000
-    },
-    {
-     "name": {
-      "de": "Namib",
-      "en": "Namib Desert"
-     },
-     "value": 81000
-    },
-    {
-     "name": {
-      "de": "Mojave",
-      "en": "Mojave Desert"
-     },
-     "value": 124000
     },
     {
      "name": {
@@ -2760,10 +1858,17 @@
     },
     {
      "name": {
-      "de": "Lüneburger Heide (Naturpark, keine Wüste)",
-      "en": "Lüneburg Heath nature park (not a desert)"
+      "de": "Namib",
+      "en": "Namib Desert"
      },
-     "value": 1130
+     "value": 81000
+    },
+    {
+     "name": {
+      "de": "Great Victoria Desert",
+      "en": "Great Victoria Desert"
+     },
+     "value": 348000
     },
     {
      "name": {
@@ -2774,17 +1879,10 @@
     },
     {
      "name": {
-      "de": "Thar",
-      "en": "Thar Desert"
+      "de": "Mojave",
+      "en": "Mojave Desert"
      },
-     "value": 200000
-    },
-    {
-     "name": {
-      "de": "Gobi",
-      "en": "Gobi"
-     },
-     "value": 1300000
+     "value": 124000
     },
     {
      "name": {
@@ -2792,6 +1890,27 @@
       "en": "Antarctica (cold desert)"
      },
      "value": 14000000
+    },
+    {
+     "name": {
+      "de": "Thar",
+      "en": "Thar Desert"
+     },
+     "value": 200000
+    },
+    {
+     "name": {
+      "de": "Atacama",
+      "en": "Atacama Desert"
+     },
+     "value": 105000
+    },
+    {
+     "name": {
+      "de": "Gobi",
+      "en": "Gobi"
+     },
+     "value": 1300000
     }
    ],
    "source": {
@@ -2828,34 +1947,6 @@
    "items": [
     {
      "name": {
-      "de": "Death Valley",
-      "en": "Death Valley"
-     },
-     "value": 60
-    },
-    {
-     "name": {
-      "de": "Arica (Atacama)",
-      "en": "Arica (Atacama)"
-     },
-     "value": 0.8
-    },
-    {
-     "name": {
-      "de": "Mawsynram (Indien)",
-      "en": "Mawsynram (India)"
-     },
-     "value": 11870
-    },
-    {
-     "name": {
-      "de": "Mumbai",
-      "en": "Mumbai"
-     },
-     "value": 2200
-    },
-    {
-     "name": {
       "de": "Kairo",
       "en": "Cairo"
      },
@@ -2863,38 +1954,31 @@
     },
     {
      "name": {
-      "de": "Hamburg",
-      "en": "Hamburg"
+      "de": "Death Valley",
+      "en": "Death Valley"
      },
-     "value": 770
+     "value": 60
     },
     {
      "name": {
-      "de": "Las Vegas",
-      "en": "Las Vegas"
+      "de": "Singapur",
+      "en": "Singapore"
      },
-     "value": 110
+     "value": 2340
     },
     {
      "name": {
-      "de": "Berlin",
-      "en": "Berlin"
+      "de": "Rom",
+      "en": "Rome"
      },
-     "value": 570
+     "value": 830
     },
     {
      "name": {
-      "de": "Bergen (Norwegen)",
-      "en": "Bergen (Norway)"
+      "de": "Tokio",
+      "en": "Tokyo"
      },
-     "value": 2500
-    },
-    {
-     "name": {
-      "de": "München",
-      "en": "Munich"
-     },
-     "value": 940
+     "value": 1530
     },
     {
      "name": {
@@ -2905,10 +1989,38 @@
     },
     {
      "name": {
-      "de": "Tokio",
-      "en": "Tokyo"
+      "de": "Mawsynram (Indien)",
+      "en": "Mawsynram (India)"
      },
-     "value": 1530
+     "value": 11870
+    },
+    {
+     "name": {
+      "de": "München",
+      "en": "Munich"
+     },
+     "value": 940
+    },
+    {
+     "name": {
+      "de": "Arica (Atacama)",
+      "en": "Arica (Atacama)"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 570
+    },
+    {
+     "name": {
+      "de": "Las Vegas",
+      "en": "Las Vegas"
+     },
+     "value": 110
     }
    ],
    "source": {
@@ -2945,38 +2057,10 @@
    "items": [
     {
      "name": {
-      "de": "Las Vegas",
-      "en": "Las Vegas"
+      "de": "Bergen (Norwegen)",
+      "en": "Bergen (Norway)"
      },
-     "value": 110
-    },
-    {
-     "name": {
-      "de": "Death Valley",
-      "en": "Death Valley"
-     },
-     "value": 60
-    },
-    {
-     "name": {
-      "de": "Mawsynram (Indien)",
-      "en": "Mawsynram (India)"
-     },
-     "value": 11870
-    },
-    {
-     "name": {
-      "de": "Berlin",
-      "en": "Berlin"
-     },
-     "value": 570
-    },
-    {
-     "name": {
-      "de": "Rom",
-      "en": "Rome"
-     },
-     "value": 830
+     "value": 2500
     },
     {
      "name": {
@@ -2987,17 +2071,17 @@
     },
     {
      "name": {
-      "de": "Arica (Atacama)",
-      "en": "Arica (Atacama)"
+      "de": "Hamburg",
+      "en": "Hamburg"
      },
-     "value": 0.8
+     "value": 770
     },
     {
      "name": {
-      "de": "Madrid",
-      "en": "Madrid"
+      "de": "Mawsynram (Indien)",
+      "en": "Mawsynram (India)"
      },
-     "value": 420
+     "value": 11870
     },
     {
      "name": {
@@ -3008,10 +2092,24 @@
     },
     {
      "name": {
-      "de": "Bergen (Norwegen)",
-      "en": "Bergen (Norway)"
+      "de": "Madrid",
+      "en": "Madrid"
      },
-     "value": 2500
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Death Valley",
+      "en": "Death Valley"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 570
     },
     {
      "name": {
@@ -3019,13 +2117,6 @@
       "en": "Tokyo"
      },
      "value": 1530
-    },
-    {
-     "name": {
-      "de": "Kairo",
-      "en": "Cairo"
-     },
-     "value": 25
     }
    ],
    "source": {
@@ -3062,24 +2153,17 @@
    "items": [
     {
      "name": {
-      "de": "Bohne (getrocknet)",
-      "en": "Bean (dried)"
+      "de": "Mohnsamen",
+      "en": "Poppy seed"
      },
-     "value": 0.5
+     "value": 0.0005
     },
     {
      "name": {
-      "de": "Kokosnuss (ganze Frucht)",
-      "en": "Coconut (whole fruit)"
+      "de": "Eichel",
+      "en": "Acorn"
      },
-     "value": 1400
-    },
-    {
-     "name": {
-      "de": "Kirschkern",
-      "en": "Cherry stone"
-     },
-     "value": 0.3
+     "value": 4
     },
     {
      "name": {
@@ -3087,6 +2171,17 @@
       "en": "Horse chestnut"
      },
      "value": 15
+    },
+    {
+     "name": {
+      "de": "Seychellennuss (Coco de Mer)",
+      "en": "Coco de mer"
+     },
+     "value": 18000,
+     "valueNote": {
+      "de": "bis über 20 kg möglich",
+      "en": "can exceed 20 kg"
+     }
     },
     {
      "name": {
@@ -3097,24 +2192,10 @@
     },
     {
      "name": {
-      "de": "Walnuss (mit Schale)",
-      "en": "Walnut (in shell)"
-     },
-     "value": 11
-    },
-    {
-     "name": {
       "de": "Orchideensamen",
       "en": "Orchid seed"
      },
      "value": 1e-06
-    },
-    {
-     "name": {
-      "de": "Mohnsamen",
-      "en": "Poppy seed"
-     },
-     "value": 0.0005
     },
     {
      "name": {
@@ -3125,121 +2206,10 @@
     },
     {
      "name": {
-      "de": "Eichel",
-      "en": "Acorn"
-     },
-     "value": 4
-    },
-    {
-     "name": {
-      "de": "Avocadokern",
-      "en": "Avocado pit"
-     },
-     "value": 30
-    },
-    {
-     "name": {
-      "de": "Seychellennuss (Coco de Mer)",
-      "en": "Coco de mer"
-     },
-     "value": 18000,
-     "valueNote": {
-      "de": "bis über 20 kg möglich",
-      "en": "can exceed 20 kg"
-     }
-    }
-   ],
-   "source": {
-    "title": "Seed Information Database (Samengewichte)",
-    "publisher": "Royal Botanic Gardens, Kew",
-    "year": 2024,
-    "url": "https://ser-sid.org/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-seed-028",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie schwer ist der Samen bzw. die Frucht?",
-    "en": "How heavy is the seed or fruit?"
-   },
-   "from": {
-    "de": "leicht",
-    "en": "light"
-   },
-   "to": {
-    "de": "schwer",
-    "en": "heavy"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "g",
-    "en": "g"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Rosskastanie",
-      "en": "Horse chestnut"
-     },
-     "value": 15
-    },
-    {
-     "name": {
-      "de": "Seychellennuss (Coco de Mer)",
-      "en": "Coco de mer"
-     },
-     "value": 18000,
-     "valueNote": {
-      "de": "bis über 20 kg möglich",
-      "en": "can exceed 20 kg"
-     }
-    },
-    {
-     "name": {
-      "de": "Mohnsamen",
-      "en": "Poppy seed"
-     },
-     "value": 0.0005
-    },
-    {
-     "name": {
-      "de": "Orchideensamen",
-      "en": "Orchid seed"
-     },
-     "value": 1e-06
-    },
-    {
-     "name": {
       "de": "Bohne (getrocknet)",
       "en": "Bean (dried)"
      },
      "value": 0.5
-    },
-    {
-     "name": {
-      "de": "Walnuss (mit Schale)",
-      "en": "Walnut (in shell)"
-     },
-     "value": 11
-    },
-    {
-     "name": {
-      "de": "Eichel",
-      "en": "Acorn"
-     },
-     "value": 4
-    },
-    {
-     "name": {
-      "de": "Kokosnuss (ganze Frucht)",
-      "en": "Coconut (whole fruit)"
-     },
-     "value": 1400
     },
     {
      "name": {
@@ -3257,10 +2227,17 @@
     },
     {
      "name": {
-      "de": "Senfkorn",
-      "en": "Mustard seed"
+      "de": "Kokosnuss (ganze Frucht)",
+      "en": "Coconut (whole fruit)"
      },
-     "value": 0.002
+     "value": 1400
+    },
+    {
+     "name": {
+      "de": "Walnuss (mit Schale)",
+      "en": "Walnut (in shell)"
+     },
+     "value": 11
     }
    ],
    "source": {
@@ -3297,258 +2274,10 @@
    "items": [
     {
      "name": {
-      "de": "Pangäa zerbricht (Beginn)",
-      "en": "Pangaea begins to break up"
-     },
-     "value": 200
-    },
-    {
-     "name": {
-      "de": "Erste Landpflanzen",
-      "en": "First land plants"
-     },
-     "value": 470
-    },
-    {
-     "name": {
-      "de": "Beginn der Auffaltung des Himalaya (ca.)",
-      "en": "Himalayas begin to rise (approx.)"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Erste Säugetiere",
-      "en": "First mammals"
-     },
-     "value": 225
-    },
-    {
-     "name": {
-      "de": "Aussterben der Dinosaurier",
-      "en": "Extinction of the dinosaurs"
-     },
-     "value": 66
-    },
-    {
-     "name": {
-      "de": "Entstehung der Erde",
-      "en": "Formation of the Earth"
-     },
-     "value": 4540
-    },
-    {
-     "name": {
-      "de": "Große Sauerstoffkatastrophe",
-      "en": "Great Oxygenation Event"
-     },
-     "value": 2400
-    },
-    {
-     "name": {
-      "de": "Urknall",
-      "en": "Big Bang"
-     },
-     "value": 13800
-    },
-    {
-     "name": {
-      "de": "Kambrische Explosion",
-      "en": "Cambrian explosion"
-     },
-     "value": 538
-    },
-    {
-     "name": {
       "de": "Erste Vertreter der Gattung Homo",
       "en": "First members of the genus Homo"
      },
      "value": 2.8
-    },
-    {
-     "name": {
-      "de": "Ende der letzten Eiszeit",
-      "en": "End of the last ice age"
-     },
-     "value": 0.0117
-    },
-    {
-     "name": {
-      "de": "Erste Homo sapiens",
-      "en": "First Homo sapiens"
-     },
-     "value": 0.3
-    }
-   ],
-   "source": {
-    "title": "International Chronostratigraphic Chart",
-    "publisher": "International Commission on Stratigraphy (ICS)",
-    "year": 2023,
-    "url": "https://stratigraphy.org/chart",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-geo-030",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Vor wie vielen Millionen Jahren geschah es?",
-    "en": "How many million years ago did it happen?"
-   },
-   "from": {
-    "de": "lange her",
-    "en": "long ago"
-   },
-   "to": {
-    "de": "kürzlich",
-    "en": "recently"
-   },
-   "order": "desc",
-   "unit": {
-    "de": "Mio. Jahre",
-    "en": "million years"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Kambrische Explosion",
-      "en": "Cambrian explosion"
-     },
-     "value": 538
-    },
-    {
-     "name": {
-      "de": "Große Sauerstoffkatastrophe",
-      "en": "Great Oxygenation Event"
-     },
-     "value": 2400
-    },
-    {
-     "name": {
-      "de": "Urknall",
-      "en": "Big Bang"
-     },
-     "value": 13800
-    },
-    {
-     "name": {
-      "de": "Ende der letzten Eiszeit",
-      "en": "End of the last ice age"
-     },
-     "value": 0.0117
-    },
-    {
-     "name": {
-      "de": "Erste Säugetiere",
-      "en": "First mammals"
-     },
-     "value": 225
-    },
-    {
-     "name": {
-      "de": "Erste Landpflanzen",
-      "en": "First land plants"
-     },
-     "value": 470
-    },
-    {
-     "name": {
-      "de": "Beginn der Auffaltung des Himalaya (ca.)",
-      "en": "Himalayas begin to rise (approx.)"
-     },
-     "value": 50
-    },
-    {
-     "name": {
-      "de": "Aussterben der Dinosaurier",
-      "en": "Extinction of the dinosaurs"
-     },
-     "value": 66
-    },
-    {
-     "name": {
-      "de": "Erste Vertreter der Gattung Homo",
-      "en": "First members of the genus Homo"
-     },
-     "value": 2.8
-    },
-    {
-     "name": {
-      "de": "Entstehung der Erde",
-      "en": "Formation of the Earth"
-     },
-     "value": 4540
-    },
-    {
-     "name": {
-      "de": "Erste Homo sapiens",
-      "en": "First Homo sapiens"
-     },
-     "value": 0.3
-    },
-    {
-     "name": {
-      "de": "Älteste Lebensspuren",
-      "en": "Oldest traces of life"
-     },
-     "value": 3700
-    }
-   ],
-   "source": {
-    "title": "International Chronostratigraphic Chart",
-    "publisher": "International Commission on Stratigraphy (ICS)",
-    "year": 2023,
-    "url": "https://stratigraphy.org/chart",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-geo-031",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Vor wie vielen Millionen Jahren geschah es?",
-    "en": "How many million years ago did it happen?"
-   },
-   "from": {
-    "de": "lange her",
-    "en": "long ago"
-   },
-   "to": {
-    "de": "kürzlich",
-    "en": "recently"
-   },
-   "order": "desc",
-   "unit": {
-    "de": "Mio. Jahre",
-    "en": "million years"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Erste Homo sapiens",
-      "en": "First Homo sapiens"
-     },
-     "value": 0.3
-    },
-    {
-     "name": {
-      "de": "Pangäa zerbricht (Beginn)",
-      "en": "Pangaea begins to break up"
-     },
-     "value": 200
-    },
-    {
-     "name": {
-      "de": "Urknall",
-      "en": "Big Bang"
-     },
-     "value": 13800
     },
     {
      "name": {
@@ -3559,31 +2288,10 @@
     },
     {
      "name": {
-      "de": "Erste Landpflanzen",
-      "en": "First land plants"
+      "de": "Große Sauerstoffkatastrophe",
+      "en": "Great Oxygenation Event"
      },
-     "value": 470
-    },
-    {
-     "name": {
-      "de": "Kambrische Explosion",
-      "en": "Cambrian explosion"
-     },
-     "value": 538
-    },
-    {
-     "name": {
-      "de": "Ende der letzten Eiszeit",
-      "en": "End of the last ice age"
-     },
-     "value": 0.0117
-    },
-    {
-     "name": {
-      "de": "Entstehung der Erde",
-      "en": "Formation of the Earth"
-     },
-     "value": 4540
+     "value": 2400
     },
     {
      "name": {
@@ -3594,17 +2302,38 @@
     },
     {
      "name": {
-      "de": "Erste Vertreter der Gattung Homo",
-      "en": "First members of the genus Homo"
+      "de": "Ende der letzten Eiszeit",
+      "en": "End of the last ice age"
      },
-     "value": 2.8
+     "value": 0.0117
     },
     {
      "name": {
-      "de": "Große Sauerstoffkatastrophe",
-      "en": "Great Oxygenation Event"
+      "de": "Beginn der Auffaltung des Himalaya (ca.)",
+      "en": "Himalayas begin to rise (approx.)"
      },
-     "value": 2400
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Urknall",
+      "en": "Big Bang"
+     },
+     "value": 13800
+    },
+    {
+     "name": {
+      "de": "Pangäa zerbricht (Beginn)",
+      "en": "Pangaea begins to break up"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Entstehung der Erde",
+      "en": "Formation of the Earth"
+     },
+     "value": 4540
     },
     {
      "name": {
@@ -3612,6 +2341,20 @@
       "en": "Extinction of the dinosaurs"
      },
      "value": 66
+    },
+    {
+     "name": {
+      "de": "Kambrische Explosion",
+      "en": "Cambrian explosion"
+     },
+     "value": 538
+    },
+    {
+     "name": {
+      "de": "Erste Homo sapiens",
+      "en": "First Homo sapiens"
+     },
+     "value": 0.3
     }
    ],
    "source": {
@@ -3648,17 +2391,10 @@
    "items": [
     {
      "name": {
-      "de": "Rhein",
-      "en": "Rhine"
+      "de": "Main",
+      "en": "Main"
      },
-     "value": 2300
-    },
-    {
-     "name": {
-      "de": "Weser",
-      "en": "Weser"
-     },
-     "value": 330
+     "value": 200
     },
     {
      "name": {
@@ -3669,17 +2405,10 @@
     },
     {
      "name": {
-      "de": "Jenissei",
-      "en": "Yenisei"
+      "de": "Wolga",
+      "en": "Volga"
      },
-     "value": 19600
-    },
-    {
-     "name": {
-      "de": "Jangtse",
-      "en": "Yangtze"
-     },
-     "value": 30000
+     "value": 8000
     },
     {
      "name": {
@@ -3690,95 +2419,6 @@
     },
     {
      "name": {
-      "de": "Elbe",
-      "en": "Elbe"
-     },
-     "value": 860
-    },
-    {
-     "name": {
-      "de": "Themse",
-      "en": "Thames"
-     },
-     "value": 65
-    },
-    {
-     "name": {
-      "de": "Main",
-      "en": "Main"
-     },
-     "value": 200
-    },
-    {
-     "name": {
-      "de": "Nil",
-      "en": "Nile"
-     },
-     "value": 2800
-    },
-    {
-     "name": {
-      "de": "Spree",
-      "en": "Spree"
-     },
-     "value": 36
-    },
-    {
-     "name": {
-      "de": "Mississippi",
-      "en": "Mississippi"
-     },
-     "value": 16800
-    }
-   ],
-   "source": {
-    "title": "Global Runoff Data Centre – Abflussdaten großer Flüsse",
-    "publisher": "Bundesanstalt für Gewässerkunde (GRDC)",
-    "year": 2024,
-    "url": "https://grdc.bafg.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-flow-033",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie viel Wasser führt der Fluss an der Mündung (Mittel)?",
-    "en": "How much water does the river carry at its mouth (average)?"
-   },
-   "from": {
-    "de": "wenig",
-    "en": "little"
-   },
-   "to": {
-    "de": "viel",
-    "en": "a lot"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "m³/s",
-    "en": "m³/s"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Amazonas",
-      "en": "Amazon"
-     },
-     "value": 209000
-    },
-    {
-     "name": {
-      "de": "Themse",
-      "en": "Thames"
-     },
-     "value": 65
-    },
-    {
-     "name": {
       "de": "Jenissei",
       "en": "Yenisei"
      },
@@ -3786,31 +2426,10 @@
     },
     {
      "name": {
-      "de": "Weser",
-      "en": "Weser"
+      "de": "Mississippi",
+      "en": "Mississippi"
      },
-     "value": 330
-    },
-    {
-     "name": {
-      "de": "Jangtse",
-      "en": "Yangtze"
-     },
-     "value": 30000
-    },
-    {
-     "name": {
-      "de": "Nil",
-      "en": "Nile"
-     },
-     "value": 2800
-    },
-    {
-     "name": {
-      "de": "Spree",
-      "en": "Spree"
-     },
-     "value": 36
+     "value": 16800
     },
     {
      "name": {
@@ -3818,13 +2437,6 @@
       "en": "Rhine"
      },
      "value": 2300
-    },
-    {
-     "name": {
-      "de": "Mississippi",
-      "en": "Mississippi"
-     },
-     "value": 16800
     },
     {
      "name": {
@@ -3835,17 +2447,31 @@
     },
     {
      "name": {
-      "de": "Main",
-      "en": "Main"
+      "de": "Themse",
+      "en": "Thames"
      },
-     "value": 200
+     "value": 65
     },
     {
      "name": {
-      "de": "Donau",
-      "en": "Danube"
+      "de": "Elbe",
+      "en": "Elbe"
      },
-     "value": 6500
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Spree",
+      "en": "Spree"
+     },
+     "value": 36
+    },
+    {
+     "name": {
+      "de": "Nil",
+      "en": "Nile"
+     },
+     "value": 2800
     }
    ],
    "source": {
@@ -3882,6 +2508,48 @@
    "items": [
     {
      "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Genfersee",
+      "en": "Lake Geneva"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Chiemsee",
+      "en": "Chiemsee"
+     },
+     "value": 73
+    },
+    {
+     "name": {
+      "de": "Steinhuder Meer",
+      "en": "Steinhuder Meer"
+     },
+     "value": 2.9
+    },
+    {
+     "name": {
+      "de": "Comer See",
+      "en": "Lake Como"
+     },
+     "value": 410
+    },
+    {
+     "name": {
       "de": "Malawisee",
       "en": "Lake Malawi"
      },
@@ -3903,55 +2571,6 @@
     },
     {
      "name": {
-      "de": "Baikalsee",
-      "en": "Lake Baikal"
-     },
-     "value": 1642
-    },
-    {
-     "name": {
-      "de": "Königssee",
-      "en": "Königssee"
-     },
-     "value": 190
-    },
-    {
-     "name": {
-      "de": "Steinhuder Meer",
-      "en": "Steinhuder Meer"
-     },
-     "value": 2.9
-    },
-    {
-     "name": {
-      "de": "Genfersee",
-      "en": "Lake Geneva"
-     },
-     "value": 310
-    },
-    {
-     "name": {
-      "de": "Loch Ness",
-      "en": "Loch Ness"
-     },
-     "value": 230
-    },
-    {
-     "name": {
-      "de": "Oberer See",
-      "en": "Lake Superior"
-     },
-     "value": 406
-    },
-    {
-     "name": {
-      "de": "Müritz",
-      "en": "Müritz"
-     },
-     "value": 31
-    },
-    {
-     "name": {
       "de": "Gardasee",
       "en": "Lake Garda"
      },
@@ -3959,10 +2578,17 @@
     },
     {
      "name": {
-      "de": "Chiemsee",
-      "en": "Chiemsee"
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
      },
-     "value": 73
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Müritz",
+      "en": "Müritz"
+     },
+     "value": 31
     }
    ],
    "source": {
@@ -4006,34 +2632,6 @@
     },
     {
      "name": {
-      "de": "Müritz",
-      "en": "Müritz"
-     },
-     "value": 31
-    },
-    {
-     "name": {
-      "de": "Titicacasee",
-      "en": "Lake Titicaca"
-     },
-     "value": 281
-    },
-    {
-     "name": {
-      "de": "Tanganjikasee",
-      "en": "Lake Tanganyika"
-     },
-     "value": 1470
-    },
-    {
-     "name": {
-      "de": "Genfersee",
-      "en": "Lake Geneva"
-     },
-     "value": 310
-    },
-    {
-     "name": {
       "de": "Malawisee",
       "en": "Lake Malawi"
      },
@@ -4041,141 +2639,10 @@
     },
     {
      "name": {
-      "de": "Oberer See",
-      "en": "Lake Superior"
-     },
-     "value": 406
-    },
-    {
-     "name": {
-      "de": "Chiemsee",
-      "en": "Chiemsee"
-     },
-     "value": 73
-    },
-    {
-     "name": {
-      "de": "Bodensee",
-      "en": "Lake Constance"
-     },
-     "value": 251
-    },
-    {
-     "name": {
-      "de": "Loch Ness",
-      "en": "Loch Ness"
-     },
-     "value": 230
-    },
-    {
-     "name": {
-      "de": "Steinhuder Meer",
-      "en": "Steinhuder Meer"
-     },
-     "value": 2.9
-    },
-    {
-     "name": {
-      "de": "Gardasee",
-      "en": "Lake Garda"
-     },
-     "value": 346
-    }
-   ],
-   "source": {
-    "title": "World Lake Database",
-    "publisher": "International Lake Environment Committee Foundation (ILEC)",
-    "year": 2024,
-    "url": "https://wldb.ilec.or.jp/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-lake-036",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie tief ist der See an seiner tiefsten Stelle?",
-    "en": "How deep is the lake at its deepest point?"
-   },
-   "from": {
-    "de": "flach",
-    "en": "shallow"
-   },
-   "to": {
-    "de": "tief",
-    "en": "deep"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "m",
-    "en": "m"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Chiemsee",
-      "en": "Chiemsee"
-     },
-     "value": 73
-    },
-    {
-     "name": {
-      "de": "Kaspisches Meer",
-      "en": "Caspian Sea"
-     },
-     "value": 1025
-    },
-    {
-     "name": {
-      "de": "Titicacasee",
-      "en": "Lake Titicaca"
-     },
-     "value": 281
-    },
-    {
-     "name": {
       "de": "Genfersee",
       "en": "Lake Geneva"
      },
      "value": 310
-    },
-    {
-     "name": {
-      "de": "Steinhuder Meer",
-      "en": "Steinhuder Meer"
-     },
-     "value": 2.9
-    },
-    {
-     "name": {
-      "de": "Malawisee",
-      "en": "Lake Malawi"
-     },
-     "value": 706
-    },
-    {
-     "name": {
-      "de": "Müritz",
-      "en": "Müritz"
-     },
-     "value": 31
-    },
-    {
-     "name": {
-      "de": "Tanganjikasee",
-      "en": "Lake Tanganyika"
-     },
-     "value": 1470
-    },
-    {
-     "name": {
-      "de": "Loch Ness",
-      "en": "Loch Ness"
-     },
-     "value": 230
     },
     {
      "name": {
@@ -4186,17 +2653,38 @@
     },
     {
      "name": {
-      "de": "Bodensee",
-      "en": "Lake Constance"
-     },
-     "value": 251
-    },
-    {
-     "name": {
       "de": "Gardasee",
       "en": "Lake Garda"
      },
      "value": 346
+    },
+    {
+     "name": {
+      "de": "Loch Ness",
+      "en": "Loch Ness"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 1470
+    },
+    {
+     "name": {
+      "de": "Oberer See",
+      "en": "Lake Superior"
+     },
+     "value": 406
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 1025
     }
    ],
    "source": {
@@ -4233,10 +2721,10 @@
    "items": [
     {
      "name": {
-      "de": "Marianengraben (unter dem Meeresspiegel)",
-      "en": "Mariana Trench (below sea level)"
+      "de": "Kontinentale Erdkruste (mittlere Dicke)",
+      "en": "Continental crust (average thickness)"
      },
-     "value": 11
+     "value": 35
     },
     {
      "name": {
@@ -4247,24 +2735,10 @@
     },
     {
      "name": {
-      "de": "Kontinentale Erdkruste (mittlere Dicke)",
-      "en": "Continental crust (average thickness)"
+      "de": "Obergrenze der Asthenosphäre (ca.)",
+      "en": "Top of the asthenosphere (approx.)"
      },
-     "value": 35
-    },
-    {
-     "name": {
-      "de": "Ozeanische Erdkruste (Dicke)",
-      "en": "Oceanic crust (thickness)"
-     },
-     "value": 7
-    },
-    {
-     "name": {
-      "de": "Grenze Erdmantel–Erdkern",
-      "en": "Core–mantle boundary"
-     },
-     "value": 2890
+     "value": 100
     },
     {
      "name": {
@@ -4275,10 +2749,31 @@
     },
     {
      "name": {
+      "de": "Ozeanische Erdkruste (Dicke)",
+      "en": "Oceanic crust (thickness)"
+     },
+     "value": 7
+    },
+    {
+     "name": {
       "de": "Kola-Bohrung",
       "en": "Kola Superdeep Borehole"
      },
      "value": 12.3
+    },
+    {
+     "name": {
+      "de": "Marianengraben (unter dem Meeresspiegel)",
+      "en": "Mariana Trench (below sea level)"
+     },
+     "value": 11
+    },
+    {
+     "name": {
+      "de": "Erdmittelpunkt",
+      "en": "Centre of the Earth"
+     },
+     "value": 6371
     },
     {
      "name": {
@@ -4296,216 +2791,10 @@
     },
     {
      "name": {
-      "de": "Obergrenze der Asthenosphäre (ca.)",
-      "en": "Top of the asthenosphere (approx.)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Erdmittelpunkt",
-      "en": "Centre of the Earth"
-     },
-     "value": 6371
-    }
-   ],
-   "source": {
-    "title": "Aufbau der Erde (Schalenbau)",
-    "publisher": "Deutsches GeoForschungsZentrum (GFZ)",
-    "year": 2024,
-    "url": "https://www.gfz-potsdam.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-earth-038",
-   "category": "NATURE",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie tief unter der Erdoberfläche liegt es?",
-    "en": "How deep below the Earth's surface is it?"
-   },
-   "from": {
-    "de": "flach",
-    "en": "shallow"
-   },
-   "to": {
-    "de": "tief",
-    "en": "deep"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km",
-    "en": "km"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Kontinentale Erdkruste (mittlere Dicke)",
-      "en": "Continental crust (average thickness)"
-     },
-     "value": 35
-    },
-    {
-     "name": {
-      "de": "Erdmittelpunkt",
-      "en": "Centre of the Earth"
-     },
-     "value": 6371
-    },
-    {
-     "name": {
-      "de": "Tiefste Höhle (Werjowkina)",
-      "en": "Deepest cave (Veryovkina)"
-     },
-     "value": 2.2
-    },
-    {
-     "name": {
-      "de": "Grenze zum inneren Erdkern",
-      "en": "Boundary of the inner core"
-     },
-     "value": 5150
-    },
-    {
-     "name": {
       "de": "Grenze Erdmantel–Erdkern",
       "en": "Core–mantle boundary"
      },
      "value": 2890
-    },
-    {
-     "name": {
-      "de": "Übergangszone im Erdmantel (Beginn)",
-      "en": "Mantle transition zone (start)"
-     },
-     "value": 410
-    },
-    {
-     "name": {
-      "de": "Obergrenze der Asthenosphäre (ca.)",
-      "en": "Top of the asthenosphere (approx.)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Marianengraben (unter dem Meeresspiegel)",
-      "en": "Mariana Trench (below sea level)"
-     },
-     "value": 11
-    },
-    {
-     "name": {
-      "de": "Ozeanische Erdkruste (Dicke)",
-      "en": "Oceanic crust (thickness)"
-     },
-     "value": 7
-    },
-    {
-     "name": {
-      "de": "Kola-Bohrung",
-      "en": "Kola Superdeep Borehole"
-     },
-     "value": 12.3
-    }
-   ],
-   "source": {
-    "title": "Aufbau der Erde (Schalenbau)",
-    "publisher": "Deutsches GeoForschungsZentrum (GFZ)",
-    "year": 2024,
-    "url": "https://www.gfz-potsdam.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-earth-039",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie tief unter der Erdoberfläche liegt es?",
-    "en": "How deep below the Earth's surface is it?"
-   },
-   "from": {
-    "de": "flach",
-    "en": "shallow"
-   },
-   "to": {
-    "de": "tief",
-    "en": "deep"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km",
-    "en": "km"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Obergrenze der Asthenosphäre (ca.)",
-      "en": "Top of the asthenosphere (approx.)"
-     },
-     "value": 100
-    },
-    {
-     "name": {
-      "de": "Ozeanische Erdkruste (Dicke)",
-      "en": "Oceanic crust (thickness)"
-     },
-     "value": 7
-    },
-    {
-     "name": {
-      "de": "Übergangszone im Erdmantel (Beginn)",
-      "en": "Mantle transition zone (start)"
-     },
-     "value": 410
-    },
-    {
-     "name": {
-      "de": "Kola-Bohrung",
-      "en": "Kola Superdeep Borehole"
-     },
-     "value": 12.3
-    },
-    {
-     "name": {
-      "de": "Tiefstes Bergwerk (Mponeng, Südafrika)",
-      "en": "Deepest mine (Mponeng, South Africa)"
-     },
-     "value": 4
-    },
-    {
-     "name": {
-      "de": "Kontinentale Erdkruste (mittlere Dicke)",
-      "en": "Continental crust (average thickness)"
-     },
-     "value": 35
-    },
-    {
-     "name": {
-      "de": "Tiefste Höhle (Werjowkina)",
-      "en": "Deepest cave (Veryovkina)"
-     },
-     "value": 2.2
-    },
-    {
-     "name": {
-      "de": "Grenze Erdmantel–Erdkern",
-      "en": "Core–mantle boundary"
-     },
-     "value": 2890
-    },
-    {
-     "name": {
-      "de": "Erdmittelpunkt",
-      "en": "Centre of the Earth"
-     },
-     "value": 6371
     }
    ],
    "source": {
@@ -4542,10 +2831,10 @@
    "items": [
     {
      "name": {
-      "de": "Nationalpark Berchtesgaden",
-      "en": "Berchtesgaden National Park"
+      "de": "Nationalpark Niedersächsisches Wattenmeer",
+      "en": "Lower Saxony Wadden Sea National Park"
      },
-     "value": 210
+     "value": 3450
     },
     {
      "name": {
@@ -4553,34 +2842,6 @@
       "en": "Bavarian Forest National Park"
      },
      "value": 243
-    },
-    {
-     "name": {
-      "de": "Nationalpark Sächsische Schweiz",
-      "en": "Saxon Switzerland National Park"
-     },
-     "value": 93.5
-    },
-    {
-     "name": {
-      "de": "Nationalpark Eifel",
-      "en": "Eifel National Park"
-     },
-     "value": 110
-    },
-    {
-     "name": {
-      "de": "Yosemite-Nationalpark",
-      "en": "Yosemite National Park"
-     },
-     "value": 3081
-    },
-    {
-     "name": {
-      "de": "Nordost-Grönland-Nationalpark",
-      "en": "Northeast Greenland National Park"
-     },
-     "value": 972000
     },
     {
      "name": {
@@ -4591,78 +2852,10 @@
     },
     {
      "name": {
-      "de": "Krüger-Nationalpark",
-      "en": "Kruger National Park"
-     },
-     "value": 19485
-    },
-    {
-     "name": {
-      "de": "Banff-Nationalpark",
-      "en": "Banff National Park"
-     },
-     "value": 6641
-    },
-    {
-     "name": {
       "de": "Nationalpark Jasmund",
       "en": "Jasmund National Park"
      },
      "value": 31
-    },
-    {
-     "name": {
-      "de": "Nationalpark Niedersächsisches Wattenmeer",
-      "en": "Lower Saxony Wadden Sea National Park"
-     },
-     "value": 3450
-    },
-    {
-     "name": {
-      "de": "Yellowstone-Nationalpark",
-      "en": "Yellowstone National Park"
-     },
-     "value": 8991
-    }
-   ],
-   "source": {
-    "title": "Protected Planet – World Database on Protected Areas",
-    "publisher": "UNEP-WCMC / IUCN",
-    "year": 2024,
-    "url": "https://www.protectedplanet.net/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "nat-park-041",
-   "category": "NATURE",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie groß ist das Schutzgebiet?",
-    "en": "How large is the protected area?"
-   },
-   "from": {
-    "de": "klein",
-    "en": "small"
-   },
-   "to": {
-    "de": "groß",
-    "en": "big"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km²",
-    "en": "km²"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Krüger-Nationalpark",
-      "en": "Kruger National Park"
-     },
-     "value": 19485
     },
     {
      "name": {
@@ -4670,55 +2863,6 @@
       "en": "Northeast Greenland National Park"
      },
      "value": 972000
-    },
-    {
-     "name": {
-      "de": "Nationalpark Bayerischer Wald",
-      "en": "Bavarian Forest National Park"
-     },
-     "value": 243
-    },
-    {
-     "name": {
-      "de": "Nationalpark Eifel",
-      "en": "Eifel National Park"
-     },
-     "value": 110
-    },
-    {
-     "name": {
-      "de": "Nationalpark Berchtesgaden",
-      "en": "Berchtesgaden National Park"
-     },
-     "value": 210
-    },
-    {
-     "name": {
-      "de": "Nationalpark Jasmund",
-      "en": "Jasmund National Park"
-     },
-     "value": 31
-    },
-    {
-     "name": {
-      "de": "Yosemite-Nationalpark",
-      "en": "Yosemite National Park"
-     },
-     "value": 3081
-    },
-    {
-     "name": {
-      "de": "Nationalpark Niedersächsisches Wattenmeer",
-      "en": "Lower Saxony Wadden Sea National Park"
-     },
-     "value": 3450
-    },
-    {
-     "name": {
-      "de": "Nationalpark Sächsische Schweiz",
-      "en": "Saxon Switzerland National Park"
-     },
-     "value": 93.5
     },
     {
      "name": {
@@ -4729,10 +2873,24 @@
     },
     {
      "name": {
-      "de": "Grand-Canyon-Nationalpark",
-      "en": "Grand Canyon National Park"
+      "de": "Nationalpark Sächsische Schweiz",
+      "en": "Saxon Switzerland National Park"
      },
-     "value": 4926
+     "value": 93.5
+    },
+    {
+     "name": {
+      "de": "Nationalpark Eifel",
+      "en": "Eifel National Park"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Yosemite-Nationalpark",
+      "en": "Yosemite National Park"
+     },
+     "value": 3081
     },
     {
      "name": {
@@ -4740,6 +2898,20 @@
       "en": "Yellowstone National Park"
      },
      "value": 8991
+    },
+    {
+     "name": {
+      "de": "Nationalpark Berchtesgaden",
+      "en": "Berchtesgaden National Park"
+     },
+     "value": 210
+    },
+    {
+     "name": {
+      "de": "Banff-Nationalpark",
+      "en": "Banff National Park"
+     },
+     "value": 6641
     }
    ],
    "source": {
@@ -4776,27 +2948,6 @@
    "items": [
     {
      "name": {
-      "de": "Eis Grönlands",
-      "en": "Greenland ice"
-     },
-     "value": 2900000
-    },
-    {
-     "name": {
-      "de": "Weltmeere",
-      "en": "World oceans"
-     },
-     "value": 1335000000
-    },
-    {
-     "name": {
-      "de": "Eis der Antarktis",
-      "en": "Antarctic ice"
-     },
-     "value": 26500000
-    },
-    {
-     "name": {
       "de": "Alle Flüsse zusammen",
       "en": "All rivers combined"
      },
@@ -4804,31 +2955,17 @@
     },
     {
      "name": {
-      "de": "Chiemsee",
-      "en": "Chiemsee"
-     },
-     "value": 2.05
-    },
-    {
-     "name": {
-      "de": "Grundwasser",
-      "en": "Groundwater"
-     },
-     "value": 23400000
-    },
-    {
-     "name": {
-      "de": "Kaspisches Meer",
-      "en": "Caspian Sea"
-     },
-     "value": 78200
-    },
-    {
-     "name": {
       "de": "Genfersee",
       "en": "Lake Geneva"
      },
      "value": 89
+    },
+    {
+     "name": {
+      "de": "Weltmeere",
+      "en": "World oceans"
+     },
+     "value": 1335000000
     },
     {
      "name": {
@@ -4846,10 +2983,45 @@
     },
     {
      "name": {
+      "de": "Eis der Antarktis",
+      "en": "Antarctic ice"
+     },
+     "value": 26500000
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 78200
+    },
+    {
+     "name": {
       "de": "Baikalsee",
       "en": "Lake Baikal"
      },
      "value": 23615
+    },
+    {
+     "name": {
+      "de": "Grundwasser",
+      "en": "Groundwater"
+     },
+     "value": 23400000
+    },
+    {
+     "name": {
+      "de": "Eis Grönlands",
+      "en": "Greenland ice"
+     },
+     "value": 2900000
+    },
+    {
+     "name": {
+      "de": "Chiemsee",
+      "en": "Chiemsee"
+     },
+     "value": 2.05
     },
     {
      "name": {
@@ -4864,6 +3036,3183 @@
     "publisher": "U.S. Geological Survey (USGS)",
     "year": 2024,
     "url": "https://www.usgs.gov/special-topics/water-science-school",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-x-trees-001",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt kann der Baum höchstens werden (ca.)?",
+    "en": "How old can the tree become at most (approx.)?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eiche",
+      "en": "Oak"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Eibe",
+      "en": "Yew"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Fichte",
+      "en": "Spruce"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Ahorn",
+      "en": "Maple"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Ulme",
+      "en": "Elm"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Birke",
+      "en": "Birch"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Rotbuche",
+      "en": "Beech"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Grannenkiefer (älteste bekannte)",
+      "en": "Bristlecone pine (oldest known)"
+     },
+     "value": 4850
+    },
+    {
+     "name": {
+      "de": "Apfelbaum (ca.)",
+      "en": "Apple tree (approx.)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Riesenmammutbaum",
+      "en": "Giant sequoia"
+     },
+     "value": 3200
+    }
+   ],
+   "source": {
+    "title": "Bäume – Höchstalter heimischer und bekannter Arten",
+    "publisher": "Schutzgemeinschaft Deutscher Wald / Rocky Mountain Tree-Ring Research",
+    "year": 2024,
+    "url": "https://www.sdw.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-x-decay-002",
+   "category": "NATURE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange dauert es, bis es sich im Meer zersetzt (ca.)?",
+    "en": "How long does it take to break down in the sea (approx.)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sixpack-Plastikring",
+      "en": "Six-pack plastic ring"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Einwegwindel",
+      "en": "Disposable nappy"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Aluminiumdose",
+      "en": "Aluminium can"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Plastiktüte",
+      "en": "Plastic bag"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Blechdose",
+      "en": "Tin can"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Apfelgehäuse",
+      "en": "Apple core"
+     },
+     "value": 0.17
+    },
+    {
+     "name": {
+      "de": "Papierhandtuch",
+      "en": "Paper towel"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Lackiertes Holzbrett",
+      "en": "Painted wooden board"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Sperrholz",
+      "en": "Plywood"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Milchkarton (beschichtet)",
+      "en": "Waxed milk carton"
+     },
+     "value": 0.25
+    }
+   ],
+   "source": {
+    "title": "Marine Debris Timeline (Abbauzeiten im Meer)",
+    "publisher": "NOAA Marine Debris Program / Woods Hole Sea Grant",
+    "year": 2024,
+    "url": "https://marinedebris.noaa.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-x-decay-003",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert es, bis es sich im Meer zersetzt (ca.)?",
+    "en": "How long does it take to break down in the sea (approx.)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wollhandschuh",
+      "en": "Wool glove"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Angelschnur",
+      "en": "Fishing line"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Zeitung",
+      "en": "Newspaper"
+     },
+     "value": 0.12
+    },
+    {
+     "name": {
+      "de": "Sixpack-Plastikring",
+      "en": "Six-pack plastic ring"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Lackiertes Holzbrett",
+      "en": "Painted wooden board"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Milchkarton (beschichtet)",
+      "en": "Waxed milk carton"
+     },
+     "value": 0.25
+    },
+    {
+     "name": {
+      "de": "Einwegwindel",
+      "en": "Disposable nappy"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Aluminiumdose",
+      "en": "Aluminium can"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Apfelgehäuse",
+      "en": "Apple core"
+     },
+     "value": 0.17
+    }
+   ],
+   "source": {
+    "title": "Marine Debris Timeline (Abbauzeiten im Meer)",
+    "publisher": "NOAA Marine Debris Program / Woods Hole Sea Grant",
+    "year": 2024,
+    "url": "https://marinedebris.noaa.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-fall-006-x01",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist der Wasserfall (Gesamtfallhöhe)?",
+    "en": "How tall is the waterfall (total height)?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gullfoss (Island)",
+      "en": "Gullfoss (Iceland)"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Tres Hermanas (Peru)",
+      "en": "Tres Hermanas (Peru)"
+     },
+     "value": 914
+    },
+    {
+     "name": {
+      "de": "Todtnauer Wasserfall (Deutschland)",
+      "en": "Todtnau Falls (Germany)"
+     },
+     "value": 97
+    },
+    {
+     "name": {
+      "de": "Yosemite Falls (USA)",
+      "en": "Yosemite Falls (USA)"
+     },
+     "value": 739
+    },
+    {
+     "name": {
+      "de": "Staubbachfall (Schweiz)",
+      "en": "Staubbach Falls (Switzerland)"
+     },
+     "value": 297
+    },
+    {
+     "name": {
+      "de": "Reichenbachfall (Schweiz)",
+      "en": "Reichenbach Falls (Switzerland)"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Iguaçu-Fälle",
+      "en": "Iguazu Falls"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Seerenbachfälle (Schweiz)",
+      "en": "Seerenbach Falls (Switzerland)"
+     },
+     "value": 585
+    },
+    {
+     "name": {
+      "de": "Rheinfall (Schweiz)",
+      "en": "Rhine Falls (Switzerland)"
+     },
+     "value": 23
+    }
+   ],
+   "source": {
+    "title": "World Waterfall Database",
+    "publisher": "World Waterfall Database",
+    "year": 2024,
+    "url": "https://www.worldwaterfalldatabase.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-fall-006-x02",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist der Wasserfall (Gesamtfallhöhe)?",
+    "en": "How tall is the waterfall (total height)?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Triberger Wasserfälle (Deutschland)",
+      "en": "Triberg Falls (Germany)"
+     },
+     "value": 163
+    },
+    {
+     "name": {
+      "de": "Gocta (Peru)",
+      "en": "Gocta (Peru)"
+     },
+     "value": 771
+    },
+    {
+     "name": {
+      "de": "Krimmler Wasserfälle (Österreich)",
+      "en": "Krimml Falls (Austria)"
+     },
+     "value": 380
+    },
+    {
+     "name": {
+      "de": "Vinnufossen (Norwegen)",
+      "en": "Vinnufossen (Norway)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Salto Ángel (Venezuela)",
+      "en": "Angel Falls (Venezuela)"
+     },
+     "value": 979
+    },
+    {
+     "name": {
+      "de": "Victoriafälle",
+      "en": "Victoria Falls"
+     },
+     "value": 108
+    },
+    {
+     "name": {
+      "de": "Dettifoss (Island)",
+      "en": "Dettifoss (Iceland)"
+     },
+     "value": 44
+    },
+    {
+     "name": {
+      "de": "Seerenbachfälle (Schweiz)",
+      "en": "Seerenbach Falls (Switzerland)"
+     },
+     "value": 585
+    },
+    {
+     "name": {
+      "de": "Kaieteur-Fall (Guyana)",
+      "en": "Kaieteur Falls (Guyana)"
+     },
+     "value": 226
+    },
+    {
+     "name": {
+      "de": "Todtnauer Wasserfall (Deutschland)",
+      "en": "Todtnau Falls (Germany)"
+     },
+     "value": 97
+    }
+   ],
+   "source": {
+    "title": "World Waterfall Database",
+    "publisher": "World Waterfall Database",
+    "year": 2024,
+    "url": "https://www.worldwaterfalldatabase.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-depth-019-x01",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie tief ist das Gewässer an der tiefsten Stelle?",
+    "en": "How deep is the water at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tasmansee",
+      "en": "Tasman Sea"
+     },
+     "value": 5943
+    },
+    {
+     "name": {
+      "de": "Indischer Ozean (Sundagraben)",
+      "en": "Indian Ocean (Sunda Trench)"
+     },
+     "value": 7290
+    },
+    {
+     "name": {
+      "de": "Weißes Meer",
+      "en": "White Sea"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Mittelmeer (Calypsotief)",
+      "en": "Mediterranean (Calypso Deep)"
+     },
+     "value": 5267
+    },
+    {
+     "name": {
+      "de": "Persischer Golf (ca.)",
+      "en": "Persian Gulf (approx.)"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Japanisches Meer",
+      "en": "Sea of Japan"
+     },
+     "value": 3742
+    },
+    {
+     "name": {
+      "de": "Golf von Mexiko",
+      "en": "Gulf of Mexico"
+     },
+     "value": 4384
+    },
+    {
+     "name": {
+      "de": "Ostsee (Landsorttief)",
+      "en": "Baltic Sea (Landsort Deep)"
+     },
+     "value": 459
+    },
+    {
+     "name": {
+      "de": "Pazifik (Marianengraben)",
+      "en": "Pacific (Mariana Trench)"
+     },
+     "value": 10935
+    },
+    {
+     "name": {
+      "de": "Schwarzes Meer",
+      "en": "Black Sea"
+     },
+     "value": 2212
+    }
+   ],
+   "source": {
+    "title": "Ocean facts (Fläche und Tiefe der Ozeane und Meere)",
+    "publisher": "NOAA – National Ocean Service",
+    "year": 2024,
+    "url": "https://oceanservice.noaa.gov/facts/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-depth-019-x02",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie tief ist das Gewässer an der tiefsten Stelle?",
+    "en": "How deep is the water at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tasmansee",
+      "en": "Tasman Sea"
+     },
+     "value": 5943
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Adriatisches Meer",
+      "en": "Adriatic Sea"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Atlantik (Puerto-Rico-Graben)",
+      "en": "Atlantic (Puerto Rico Trench)"
+     },
+     "value": 8376
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Indischer Ozean (Sundagraben)",
+      "en": "Indian Ocean (Sunda Trench)"
+     },
+     "value": 7290
+    },
+    {
+     "name": {
+      "de": "Mittelmeer (Calypsotief)",
+      "en": "Mediterranean (Calypso Deep)"
+     },
+     "value": 5267
+    },
+    {
+     "name": {
+      "de": "Rotes Meer",
+      "en": "Red Sea"
+     },
+     "value": 3040
+    },
+    {
+     "name": {
+      "de": "Golf von Mexiko",
+      "en": "Gulf of Mexico"
+     },
+     "value": 4384
+    },
+    {
+     "name": {
+      "de": "Japanisches Meer",
+      "en": "Sea of Japan"
+     },
+     "value": 3742
+    }
+   ],
+   "source": {
+    "title": "Ocean facts (Fläche und Tiefe der Ozeane und Meere)",
+    "publisher": "NOAA – National Ocean Service",
+    "year": 2024,
+    "url": "https://oceanservice.noaa.gov/facts/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-depth-019-x03",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie tief ist das Gewässer an der tiefsten Stelle?",
+    "en": "How deep is the water at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nordsee (Norwegische Rinne)",
+      "en": "North Sea (Norwegian Trench)"
+     },
+     "value": 725
+    },
+    {
+     "name": {
+      "de": "Karibisches Meer (Caymangraben)",
+      "en": "Caribbean Sea (Cayman Trench)"
+     },
+     "value": 7686
+    },
+    {
+     "name": {
+      "de": "Japanisches Meer",
+      "en": "Sea of Japan"
+     },
+     "value": 3742
+    },
+    {
+     "name": {
+      "de": "Persischer Golf (ca.)",
+      "en": "Persian Gulf (approx.)"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Arktischer Ozean",
+      "en": "Arctic Ocean"
+     },
+     "value": 5527
+    },
+    {
+     "name": {
+      "de": "Atlantik (Puerto-Rico-Graben)",
+      "en": "Atlantic (Puerto Rico Trench)"
+     },
+     "value": 8376
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Weißes Meer",
+      "en": "White Sea"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Golf von Mexiko",
+      "en": "Gulf of Mexico"
+     },
+     "value": 4384
+    }
+   ],
+   "source": {
+    "title": "Ocean facts (Fläche und Tiefe der Ozeane und Meere)",
+    "publisher": "NOAA – National Ocean Service",
+    "year": 2024,
+    "url": "https://oceanservice.noaa.gov/facts/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-depth-019-x04",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie tief ist das Gewässer an der tiefsten Stelle?",
+    "en": "How deep is the water at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weißes Meer",
+      "en": "White Sea"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Adriatisches Meer",
+      "en": "Adriatic Sea"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Nordsee (Norwegische Rinne)",
+      "en": "North Sea (Norwegian Trench)"
+     },
+     "value": 725
+    },
+    {
+     "name": {
+      "de": "Schwarzes Meer",
+      "en": "Black Sea"
+     },
+     "value": 2212
+    },
+    {
+     "name": {
+      "de": "Karibisches Meer (Caymangraben)",
+      "en": "Caribbean Sea (Cayman Trench)"
+     },
+     "value": 7686
+    },
+    {
+     "name": {
+      "de": "Mittelmeer (Calypsotief)",
+      "en": "Mediterranean (Calypso Deep)"
+     },
+     "value": 5267
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Ostsee (Landsorttief)",
+      "en": "Baltic Sea (Landsort Deep)"
+     },
+     "value": 459
+    },
+    {
+     "name": {
+      "de": "Persischer Golf (ca.)",
+      "en": "Persian Gulf (approx.)"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Tasmansee",
+      "en": "Tasman Sea"
+     },
+     "value": 5943
+    }
+   ],
+   "source": {
+    "title": "Ocean facts (Fläche und Tiefe der Ozeane und Meere)",
+    "publisher": "NOAA – National Ocean Service",
+    "year": 2024,
+    "url": "https://oceanservice.noaa.gov/facts/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-depth-019-x05",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie tief ist das Gewässer an der tiefsten Stelle?",
+    "en": "How deep is the water at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pazifik (Marianengraben)",
+      "en": "Pacific (Mariana Trench)"
+     },
+     "value": 10935
+    },
+    {
+     "name": {
+      "de": "Indischer Ozean (Sundagraben)",
+      "en": "Indian Ocean (Sunda Trench)"
+     },
+     "value": 7290
+    },
+    {
+     "name": {
+      "de": "Arktischer Ozean",
+      "en": "Arctic Ocean"
+     },
+     "value": 5527
+    },
+    {
+     "name": {
+      "de": "Rotes Meer",
+      "en": "Red Sea"
+     },
+     "value": 3040
+    },
+    {
+     "name": {
+      "de": "Adriatisches Meer",
+      "en": "Adriatic Sea"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Weißes Meer",
+      "en": "White Sea"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Persischer Golf (ca.)",
+      "en": "Persian Gulf (approx.)"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Japanisches Meer",
+      "en": "Sea of Japan"
+     },
+     "value": 3742
+    },
+    {
+     "name": {
+      "de": "Ostsee (Landsorttief)",
+      "en": "Baltic Sea (Landsort Deep)"
+     },
+     "value": 459
+    }
+   ],
+   "source": {
+    "title": "Ocean facts (Fläche und Tiefe der Ozeane und Meere)",
+    "publisher": "NOAA – National Ocean Service",
+    "year": 2024,
+    "url": "https://oceanservice.noaa.gov/facts/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-rain-025-x01",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Regen fällt dort im Jahr (Mittel)?",
+    "en": "How much rain falls there per year (average)?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "mm",
+    "en": "mm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mumbai",
+      "en": "Mumbai"
+     },
+     "value": 2200
+    },
+    {
+     "name": {
+      "de": "Madrid",
+      "en": "Madrid"
+     },
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Bergen (Norwegen)",
+      "en": "Bergen (Norway)"
+     },
+     "value": 2500
+    },
+    {
+     "name": {
+      "de": "Hamburg",
+      "en": "Hamburg"
+     },
+     "value": 770
+    },
+    {
+     "name": {
+      "de": "Death Valley",
+      "en": "Death Valley"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 570
+    },
+    {
+     "name": {
+      "de": "Arica (Atacama)",
+      "en": "Arica (Atacama)"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Las Vegas",
+      "en": "Las Vegas"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Kairo",
+      "en": "Cairo"
+     },
+     "value": 25
+    }
+   ],
+   "source": {
+    "title": "Klimadaten (Jahresniederschlag)",
+    "publisher": "Deutscher Wetterdienst (DWD) / WMO Climate Normals",
+    "year": 2024,
+    "url": "https://www.dwd.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-geo-029-x01",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Vor wie vielen Millionen Jahren geschah es?",
+    "en": "How many million years ago did it happen?"
+   },
+   "from": {
+    "de": "lange her",
+    "en": "long ago"
+   },
+   "to": {
+    "de": "kürzlich",
+    "en": "recently"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "Mio. Jahre",
+    "en": "million years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste Säugetiere",
+      "en": "First mammals"
+     },
+     "value": 225
+    },
+    {
+     "name": {
+      "de": "Erste Vögel (Archaeopteryx)",
+      "en": "First birds (Archaeopteryx)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Erste Reptilien (ca.)",
+      "en": "First reptiles (approx.)"
+     },
+     "value": 312
+    },
+    {
+     "name": {
+      "de": "Erste Blütenpflanzen (ca.)",
+      "en": "First flowering plants (approx.)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Erste Landpflanzen",
+      "en": "First land plants"
+     },
+     "value": 470
+    },
+    {
+     "name": {
+      "de": "Massenaussterben am Ende des Perm",
+      "en": "End-Permian mass extinction"
+     },
+     "value": 252
+    },
+    {
+     "name": {
+      "de": "Erste Vertreter der Gattung Homo",
+      "en": "First members of the genus Homo"
+     },
+     "value": 2.8
+    },
+    {
+     "name": {
+      "de": "Pangäa zerbricht (Beginn)",
+      "en": "Pangaea begins to break up"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Erste Homo sapiens",
+      "en": "First Homo sapiens"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Älteste Lebensspuren",
+      "en": "Oldest traces of life"
+     },
+     "value": 3700
+    }
+   ],
+   "source": {
+    "title": "International Chronostratigraphic Chart",
+    "publisher": "International Commission on Stratigraphy (ICS)",
+    "year": 2023,
+    "url": "https://stratigraphy.org/chart",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-geo-029-x02",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Vor wie vielen Millionen Jahren geschah es?",
+    "en": "How many million years ago did it happen?"
+   },
+   "from": {
+    "de": "lange her",
+    "en": "long ago"
+   },
+   "to": {
+    "de": "kürzlich",
+    "en": "recently"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "Mio. Jahre",
+    "en": "million years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Große Sauerstoffkatastrophe",
+      "en": "Great Oxygenation Event"
+     },
+     "value": 2400
+    },
+    {
+     "name": {
+      "de": "Urknall",
+      "en": "Big Bang"
+     },
+     "value": 13800
+    },
+    {
+     "name": {
+      "de": "Erste Reptilien (ca.)",
+      "en": "First reptiles (approx.)"
+     },
+     "value": 312
+    },
+    {
+     "name": {
+      "de": "Aussterben der Dinosaurier",
+      "en": "Extinction of the dinosaurs"
+     },
+     "value": 66
+    },
+    {
+     "name": {
+      "de": "Kambrische Explosion",
+      "en": "Cambrian explosion"
+     },
+     "value": 538
+    },
+    {
+     "name": {
+      "de": "Beginn der Auffaltung des Himalaya (ca.)",
+      "en": "Himalayas begin to rise (approx.)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Ende der letzten Eiszeit",
+      "en": "End of the last ice age"
+     },
+     "value": 0.0117
+    },
+    {
+     "name": {
+      "de": "Erste Vögel (Archaeopteryx)",
+      "en": "First birds (Archaeopteryx)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Erste Landpflanzen",
+      "en": "First land plants"
+     },
+     "value": 470
+    },
+    {
+     "name": {
+      "de": "Erste Blütenpflanzen (ca.)",
+      "en": "First flowering plants (approx.)"
+     },
+     "value": 130
+    }
+   ],
+   "source": {
+    "title": "International Chronostratigraphic Chart",
+    "publisher": "International Commission on Stratigraphy (ICS)",
+    "year": 2023,
+    "url": "https://stratigraphy.org/chart",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-geo-029-x03",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Vor wie vielen Millionen Jahren geschah es?",
+    "en": "How many million years ago did it happen?"
+   },
+   "from": {
+    "de": "lange her",
+    "en": "long ago"
+   },
+   "to": {
+    "de": "kürzlich",
+    "en": "recently"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "Mio. Jahre",
+    "en": "million years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Entstehung der Erde",
+      "en": "Formation of the Earth"
+     },
+     "value": 4540
+    },
+    {
+     "name": {
+      "de": "Massenaussterben am Ende des Perm",
+      "en": "End-Permian mass extinction"
+     },
+     "value": 252
+    },
+    {
+     "name": {
+      "de": "Erste Säugetiere",
+      "en": "First mammals"
+     },
+     "value": 225
+    },
+    {
+     "name": {
+      "de": "Kambrische Explosion",
+      "en": "Cambrian explosion"
+     },
+     "value": 538
+    },
+    {
+     "name": {
+      "de": "Pangäa zerbricht (Beginn)",
+      "en": "Pangaea begins to break up"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Urknall",
+      "en": "Big Bang"
+     },
+     "value": 13800
+    },
+    {
+     "name": {
+      "de": "Erste Vögel (Archaeopteryx)",
+      "en": "First birds (Archaeopteryx)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Beginn der Auffaltung des Himalaya (ca.)",
+      "en": "Himalayas begin to rise (approx.)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Erste Blütenpflanzen (ca.)",
+      "en": "First flowering plants (approx.)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Älteste Lebensspuren",
+      "en": "Oldest traces of life"
+     },
+     "value": 3700
+    }
+   ],
+   "source": {
+    "title": "International Chronostratigraphic Chart",
+    "publisher": "International Commission on Stratigraphy (ICS)",
+    "year": 2023,
+    "url": "https://stratigraphy.org/chart",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-geo-029-x04",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Vor wie vielen Millionen Jahren geschah es?",
+    "en": "How many million years ago did it happen?"
+   },
+   "from": {
+    "de": "lange her",
+    "en": "long ago"
+   },
+   "to": {
+    "de": "kürzlich",
+    "en": "recently"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "Mio. Jahre",
+    "en": "million years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kambrische Explosion",
+      "en": "Cambrian explosion"
+     },
+     "value": 538
+    },
+    {
+     "name": {
+      "de": "Erste Landpflanzen",
+      "en": "First land plants"
+     },
+     "value": 470
+    },
+    {
+     "name": {
+      "de": "Massenaussterben am Ende des Perm",
+      "en": "End-Permian mass extinction"
+     },
+     "value": 252
+    },
+    {
+     "name": {
+      "de": "Urknall",
+      "en": "Big Bang"
+     },
+     "value": 13800
+    },
+    {
+     "name": {
+      "de": "Erste Säugetiere",
+      "en": "First mammals"
+     },
+     "value": 225
+    },
+    {
+     "name": {
+      "de": "Erste Homo sapiens",
+      "en": "First Homo sapiens"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Entstehung der Erde",
+      "en": "Formation of the Earth"
+     },
+     "value": 4540
+    },
+    {
+     "name": {
+      "de": "Erste Reptilien (ca.)",
+      "en": "First reptiles (approx.)"
+     },
+     "value": 312
+    },
+    {
+     "name": {
+      "de": "Ende der letzten Eiszeit",
+      "en": "End of the last ice age"
+     },
+     "value": 0.0117
+    }
+   ],
+   "source": {
+    "title": "International Chronostratigraphic Chart",
+    "publisher": "International Commission on Stratigraphy (ICS)",
+    "year": 2023,
+    "url": "https://stratigraphy.org/chart",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-geo-029-x05",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Vor wie vielen Millionen Jahren geschah es?",
+    "en": "How many million years ago did it happen?"
+   },
+   "from": {
+    "de": "lange her",
+    "en": "long ago"
+   },
+   "to": {
+    "de": "kürzlich",
+    "en": "recently"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "Mio. Jahre",
+    "en": "million years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ende der letzten Eiszeit",
+      "en": "End of the last ice age"
+     },
+     "value": 0.0117
+    },
+    {
+     "name": {
+      "de": "Erste Homo sapiens",
+      "en": "First Homo sapiens"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Erste Vögel (Archaeopteryx)",
+      "en": "First birds (Archaeopteryx)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Massenaussterben am Ende des Perm",
+      "en": "End-Permian mass extinction"
+     },
+     "value": 252
+    },
+    {
+     "name": {
+      "de": "Kambrische Explosion",
+      "en": "Cambrian explosion"
+     },
+     "value": 538
+    },
+    {
+     "name": {
+      "de": "Erste Säugetiere",
+      "en": "First mammals"
+     },
+     "value": 225
+    },
+    {
+     "name": {
+      "de": "Beginn der Auffaltung des Himalaya (ca.)",
+      "en": "Himalayas begin to rise (approx.)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Erste Vertreter der Gattung Homo",
+      "en": "First members of the genus Homo"
+     },
+     "value": 2.8
+    },
+    {
+     "name": {
+      "de": "Große Sauerstoffkatastrophe",
+      "en": "Great Oxygenation Event"
+     },
+     "value": 2400
+    }
+   ],
+   "source": {
+    "title": "International Chronostratigraphic Chart",
+    "publisher": "International Commission on Stratigraphy (ICS)",
+    "year": 2023,
+    "url": "https://stratigraphy.org/chart",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-lake-034-x01",
+   "category": "NATURE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie tief ist der See an seiner tiefsten Stelle?",
+    "en": "How deep is the lake at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Loch Ness",
+      "en": "Loch Ness"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Genfersee",
+      "en": "Lake Geneva"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Chiemsee",
+      "en": "Chiemsee"
+     },
+     "value": 73
+    },
+    {
+     "name": {
+      "de": "Königssee",
+      "en": "Königssee"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 1025
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Gardasee",
+      "en": "Lake Garda"
+     },
+     "value": 346
+    },
+    {
+     "name": {
+      "de": "Oberer See",
+      "en": "Lake Superior"
+     },
+     "value": 406
+    },
+    {
+     "name": {
+      "de": "Müritz",
+      "en": "Müritz"
+     },
+     "value": 31
+    }
+   ],
+   "source": {
+    "title": "World Lake Database",
+    "publisher": "International Lake Environment Committee Foundation (ILEC)",
+    "year": 2024,
+    "url": "https://wldb.ilec.or.jp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-lake-034-x02",
+   "category": "NATURE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie tief ist der See an seiner tiefsten Stelle?",
+    "en": "How deep is the lake at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Müritz",
+      "en": "Müritz"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Königssee",
+      "en": "Königssee"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Loch Ness",
+      "en": "Loch Ness"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 1470
+    },
+    {
+     "name": {
+      "de": "Genfersee",
+      "en": "Lake Geneva"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Oberer See",
+      "en": "Lake Superior"
+     },
+     "value": 406
+    },
+    {
+     "name": {
+      "de": "Chiemsee",
+      "en": "Chiemsee"
+     },
+     "value": 73
+    },
+    {
+     "name": {
+      "de": "Steinhuder Meer",
+      "en": "Steinhuder Meer"
+     },
+     "value": 2.9
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    }
+   ],
+   "source": {
+    "title": "World Lake Database",
+    "publisher": "International Lake Environment Committee Foundation (ILEC)",
+    "year": 2024,
+    "url": "https://wldb.ilec.or.jp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-lake-034-x03",
+   "category": "NATURE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie tief ist der See an seiner tiefsten Stelle?",
+    "en": "How deep is the lake at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Loch Ness",
+      "en": "Loch Ness"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Königssee",
+      "en": "Königssee"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Oberer See",
+      "en": "Lake Superior"
+     },
+     "value": 406
+    },
+    {
+     "name": {
+      "de": "Chiemsee",
+      "en": "Chiemsee"
+     },
+     "value": 73
+    },
+    {
+     "name": {
+      "de": "Müritz",
+      "en": "Müritz"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Malawisee",
+      "en": "Lake Malawi"
+     },
+     "value": 706
+    },
+    {
+     "name": {
+      "de": "Titicacasee",
+      "en": "Lake Titicaca"
+     },
+     "value": 281
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 1470
+    }
+   ],
+   "source": {
+    "title": "World Lake Database",
+    "publisher": "International Lake Environment Committee Foundation (ILEC)",
+    "year": 2024,
+    "url": "https://wldb.ilec.or.jp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-lake-034-x04",
+   "category": "NATURE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie tief ist der See an seiner tiefsten Stelle?",
+    "en": "How deep is the lake at its deepest point?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Loch Ness",
+      "en": "Loch Ness"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Genfersee",
+      "en": "Lake Geneva"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Titicacasee",
+      "en": "Lake Titicaca"
+     },
+     "value": 281
+    },
+    {
+     "name": {
+      "de": "Steinhuder Meer",
+      "en": "Steinhuder Meer"
+     },
+     "value": 2.9
+    },
+    {
+     "name": {
+      "de": "Königssee",
+      "en": "Königssee"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Oberer See",
+      "en": "Lake Superior"
+     },
+     "value": 406
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Malawisee",
+      "en": "Lake Malawi"
+     },
+     "value": 706
+    }
+   ],
+   "source": {
+    "title": "World Lake Database",
+    "publisher": "International Lake Environment Committee Foundation (ILEC)",
+    "year": 2024,
+    "url": "https://wldb.ilec.or.jp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-park-040-x01",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist das Schutzgebiet?",
+    "en": "How large is the protected area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Krüger-Nationalpark",
+      "en": "Kruger National Park"
+     },
+     "value": 19485
+    },
+    {
+     "name": {
+      "de": "Nationalpark Hainich",
+      "en": "Hainich National Park"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Nationalpark Plitvicer Seen",
+      "en": "Plitvice Lakes National Park"
+     },
+     "value": 297
+    },
+    {
+     "name": {
+      "de": "Great-Barrier-Reef-Meerespark",
+      "en": "Great Barrier Reef Marine Park"
+     },
+     "value": 344400
+    },
+    {
+     "name": {
+      "de": "Nationalpark Kellerwald-Edersee",
+      "en": "Kellerwald-Edersee National Park"
+     },
+     "value": 57
+    },
+    {
+     "name": {
+      "de": "Nationalpark Hohe Tauern",
+      "en": "Hohe Tauern National Park"
+     },
+     "value": 1856
+    },
+    {
+     "name": {
+      "de": "Galápagos-Nationalpark",
+      "en": "Galápagos National Park"
+     },
+     "value": 7995
+    },
+    {
+     "name": {
+      "de": "Banff-Nationalpark",
+      "en": "Banff National Park"
+     },
+     "value": 6641
+    },
+    {
+     "name": {
+      "de": "Nationalpark Berchtesgaden",
+      "en": "Berchtesgaden National Park"
+     },
+     "value": 210
+    },
+    {
+     "name": {
+      "de": "Nationalpark Eifel",
+      "en": "Eifel National Park"
+     },
+     "value": 110
+    }
+   ],
+   "source": {
+    "title": "Protected Planet – World Database on Protected Areas",
+    "publisher": "UNEP-WCMC / IUCN",
+    "year": 2024,
+    "url": "https://www.protectedplanet.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-park-040-x02",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist das Schutzgebiet?",
+    "en": "How large is the protected area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Serengeti-Nationalpark",
+      "en": "Serengeti National Park"
+     },
+     "value": 14763
+    },
+    {
+     "name": {
+      "de": "Nationalpark Hohe Tauern",
+      "en": "Hohe Tauern National Park"
+     },
+     "value": 1856
+    },
+    {
+     "name": {
+      "de": "Nationalpark Jasmund",
+      "en": "Jasmund National Park"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Nationalpark Kellerwald-Edersee",
+      "en": "Kellerwald-Edersee National Park"
+     },
+     "value": 57
+    },
+    {
+     "name": {
+      "de": "Nationalpark Niedersächsisches Wattenmeer",
+      "en": "Lower Saxony Wadden Sea National Park"
+     },
+     "value": 3450
+    },
+    {
+     "name": {
+      "de": "Nationalpark Sächsische Schweiz",
+      "en": "Saxon Switzerland National Park"
+     },
+     "value": 93.5
+    },
+    {
+     "name": {
+      "de": "Grand-Canyon-Nationalpark",
+      "en": "Grand Canyon National Park"
+     },
+     "value": 4926
+    },
+    {
+     "name": {
+      "de": "Nationalpark Plitvicer Seen",
+      "en": "Plitvice Lakes National Park"
+     },
+     "value": 297
+    },
+    {
+     "name": {
+      "de": "Nordost-Grönland-Nationalpark",
+      "en": "Northeast Greenland National Park"
+     },
+     "value": 972000
+    },
+    {
+     "name": {
+      "de": "Nationalpark Hainich",
+      "en": "Hainich National Park"
+     },
+     "value": 75
+    }
+   ],
+   "source": {
+    "title": "Protected Planet – World Database on Protected Areas",
+    "publisher": "UNEP-WCMC / IUCN",
+    "year": 2024,
+    "url": "https://www.protectedplanet.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-park-040-x03",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist das Schutzgebiet?",
+    "en": "How large is the protected area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Krüger-Nationalpark",
+      "en": "Kruger National Park"
+     },
+     "value": 19485
+    },
+    {
+     "name": {
+      "de": "Great-Barrier-Reef-Meerespark",
+      "en": "Great Barrier Reef Marine Park"
+     },
+     "value": 344400
+    },
+    {
+     "name": {
+      "de": "Nationalpark Bayerischer Wald",
+      "en": "Bavarian Forest National Park"
+     },
+     "value": 243
+    },
+    {
+     "name": {
+      "de": "Yellowstone-Nationalpark",
+      "en": "Yellowstone National Park"
+     },
+     "value": 8991
+    },
+    {
+     "name": {
+      "de": "Galápagos-Nationalpark",
+      "en": "Galápagos National Park"
+     },
+     "value": 7995
+    },
+    {
+     "name": {
+      "de": "Yosemite-Nationalpark",
+      "en": "Yosemite National Park"
+     },
+     "value": 3081
+    },
+    {
+     "name": {
+      "de": "Nationalpark Niedersächsisches Wattenmeer",
+      "en": "Lower Saxony Wadden Sea National Park"
+     },
+     "value": 3450
+    },
+    {
+     "name": {
+      "de": "Nordost-Grönland-Nationalpark",
+      "en": "Northeast Greenland National Park"
+     },
+     "value": 972000
+    },
+    {
+     "name": {
+      "de": "Nationalpark Jasmund",
+      "en": "Jasmund National Park"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Nationalpark Hainich",
+      "en": "Hainich National Park"
+     },
+     "value": 75
+    }
+   ],
+   "source": {
+    "title": "Protected Planet – World Database on Protected Areas",
+    "publisher": "UNEP-WCMC / IUCN",
+    "year": 2024,
+    "url": "https://www.protectedplanet.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-park-040-x04",
+   "category": "NATURE",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist das Schutzgebiet?",
+    "en": "How large is the protected area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nationalpark Berchtesgaden",
+      "en": "Berchtesgaden National Park"
+     },
+     "value": 210
+    },
+    {
+     "name": {
+      "de": "Nationalpark Kellerwald-Edersee",
+      "en": "Kellerwald-Edersee National Park"
+     },
+     "value": 57
+    },
+    {
+     "name": {
+      "de": "Nationalpark Plitvicer Seen",
+      "en": "Plitvice Lakes National Park"
+     },
+     "value": 297
+    },
+    {
+     "name": {
+      "de": "Galápagos-Nationalpark",
+      "en": "Galápagos National Park"
+     },
+     "value": 7995
+    },
+    {
+     "name": {
+      "de": "Nationalpark Bayerischer Wald",
+      "en": "Bavarian Forest National Park"
+     },
+     "value": 243
+    },
+    {
+     "name": {
+      "de": "Yellowstone-Nationalpark",
+      "en": "Yellowstone National Park"
+     },
+     "value": 8991
+    },
+    {
+     "name": {
+      "de": "Grand-Canyon-Nationalpark",
+      "en": "Grand Canyon National Park"
+     },
+     "value": 4926
+    },
+    {
+     "name": {
+      "de": "Nationalpark Eifel",
+      "en": "Eifel National Park"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Yosemite-Nationalpark",
+      "en": "Yosemite National Park"
+     },
+     "value": 3081
+    },
+    {
+     "name": {
+      "de": "Krüger-Nationalpark",
+      "en": "Kruger National Park"
+     },
+     "value": 19485
+    }
+   ],
+   "source": {
+    "title": "Protected Planet – World Database on Protected Areas",
+    "publisher": "UNEP-WCMC / IUCN",
+    "year": 2024,
+    "url": "https://www.protectedplanet.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-park-040-x05",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist das Schutzgebiet?",
+    "en": "How large is the protected area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Banff-Nationalpark",
+      "en": "Banff National Park"
+     },
+     "value": 6641
+    },
+    {
+     "name": {
+      "de": "Nationalpark Sächsische Schweiz",
+      "en": "Saxon Switzerland National Park"
+     },
+     "value": 93.5
+    },
+    {
+     "name": {
+      "de": "Great-Barrier-Reef-Meerespark",
+      "en": "Great Barrier Reef Marine Park"
+     },
+     "value": 344400
+    },
+    {
+     "name": {
+      "de": "Serengeti-Nationalpark",
+      "en": "Serengeti National Park"
+     },
+     "value": 14763
+    },
+    {
+     "name": {
+      "de": "Nationalpark Hohe Tauern",
+      "en": "Hohe Tauern National Park"
+     },
+     "value": 1856
+    },
+    {
+     "name": {
+      "de": "Nationalpark Hainich",
+      "en": "Hainich National Park"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Yellowstone-Nationalpark",
+      "en": "Yellowstone National Park"
+     },
+     "value": 8991
+    },
+    {
+     "name": {
+      "de": "Nationalpark Berchtesgaden",
+      "en": "Berchtesgaden National Park"
+     },
+     "value": 210
+    },
+    {
+     "name": {
+      "de": "Galápagos-Nationalpark",
+      "en": "Galápagos National Park"
+     },
+     "value": 7995
+    },
+    {
+     "name": {
+      "de": "Nordost-Grönland-Nationalpark",
+      "en": "Northeast Greenland National Park"
+     },
+     "value": 972000
+    }
+   ],
+   "source": {
+    "title": "Protected Planet – World Database on Protected Areas",
+    "publisher": "UNEP-WCMC / IUCN",
+    "year": 2024,
+    "url": "https://www.protectedplanet.net/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-water-042-x01",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Wasser ist darin gespeichert?",
+    "en": "How much water is stored there?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km³",
+    "en": "km³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 18900
+    },
+    {
+     "name": {
+      "de": "Ladogasee",
+      "en": "Lake Ladoga"
+     },
+     "value": 838
+    },
+    {
+     "name": {
+      "de": "Michigansee",
+      "en": "Lake Michigan"
+     },
+     "value": 4918
+    },
+    {
+     "name": {
+      "de": "Chiemsee",
+      "en": "Chiemsee"
+     },
+     "value": 2.05
+    },
+    {
+     "name": {
+      "de": "Alle Flüsse zusammen",
+      "en": "All rivers combined"
+     },
+     "value": 2120
+    },
+    {
+     "name": {
+      "de": "Wasserdampf in der Atmosphäre",
+      "en": "Water vapour in the atmosphere"
+     },
+     "value": 12900
+    },
+    {
+     "name": {
+      "de": "Eis der Antarktis",
+      "en": "Antarctic ice"
+     },
+     "value": 26500000
+    },
+    {
+     "name": {
+      "de": "Weltmeere",
+      "en": "World oceans"
+     },
+     "value": 1335000000
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 48
+    }
+   ],
+   "source": {
+    "title": "The Water Cycle – Where is Earth's water?",
+    "publisher": "U.S. Geological Survey (USGS)",
+    "year": 2024,
+    "url": "https://www.usgs.gov/special-topics/water-science-school",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-water-042-x02",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Wasser ist darin gespeichert?",
+    "en": "How much water is stored there?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km³",
+    "en": "km³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Victoriasee",
+      "en": "Lake Victoria"
+     },
+     "value": 2760
+    },
+    {
+     "name": {
+      "de": "Ladogasee",
+      "en": "Lake Ladoga"
+     },
+     "value": 838
+    },
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 18900
+    },
+    {
+     "name": {
+      "de": "Genfersee",
+      "en": "Lake Geneva"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 23615
+    },
+    {
+     "name": {
+      "de": "Eis Grönlands",
+      "en": "Greenland ice"
+     },
+     "value": 2900000
+    },
+    {
+     "name": {
+      "de": "Grundwasser",
+      "en": "Groundwater"
+     },
+     "value": 23400000
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 78200
+    },
+    {
+     "name": {
+      "de": "Michigansee",
+      "en": "Lake Michigan"
+     },
+     "value": 4918
+    }
+   ],
+   "source": {
+    "title": "The Water Cycle – Where is Earth's water?",
+    "publisher": "U.S. Geological Survey (USGS)",
+    "year": 2024,
+    "url": "https://www.usgs.gov/special-topics/water-science-school",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-water-042-x03",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Wasser ist darin gespeichert?",
+    "en": "How much water is stored there?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km³",
+    "en": "km³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wasserdampf in der Atmosphäre",
+      "en": "Water vapour in the atmosphere"
+     },
+     "value": 12900
+    },
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 18900
+    },
+    {
+     "name": {
+      "de": "Michigansee",
+      "en": "Lake Michigan"
+     },
+     "value": 4918
+    },
+    {
+     "name": {
+      "de": "Ladogasee",
+      "en": "Lake Ladoga"
+     },
+     "value": 838
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 48
+    },
+    {
+     "name": {
+      "de": "Eis Grönlands",
+      "en": "Greenland ice"
+     },
+     "value": 2900000
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 23615
+    },
+    {
+     "name": {
+      "de": "Alle Flüsse zusammen",
+      "en": "All rivers combined"
+     },
+     "value": 2120
+    },
+    {
+     "name": {
+      "de": "Victoriasee",
+      "en": "Lake Victoria"
+     },
+     "value": 2760
+    }
+   ],
+   "source": {
+    "title": "The Water Cycle – Where is Earth's water?",
+    "publisher": "U.S. Geological Survey (USGS)",
+    "year": 2024,
+    "url": "https://www.usgs.gov/special-topics/water-science-school",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-water-042-x04",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Wasser ist darin gespeichert?",
+    "en": "How much water is stored there?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km³",
+    "en": "km³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ladogasee",
+      "en": "Lake Ladoga"
+     },
+     "value": 838
+    },
+    {
+     "name": {
+      "de": "Eis Grönlands",
+      "en": "Greenland ice"
+     },
+     "value": 2900000
+    },
+    {
+     "name": {
+      "de": "Chiemsee",
+      "en": "Chiemsee"
+     },
+     "value": 2.05
+    },
+    {
+     "name": {
+      "de": "Weltmeere",
+      "en": "World oceans"
+     },
+     "value": 1335000000
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 48
+    },
+    {
+     "name": {
+      "de": "Michigansee",
+      "en": "Lake Michigan"
+     },
+     "value": 4918
+    },
+    {
+     "name": {
+      "de": "Genfersee",
+      "en": "Lake Geneva"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 23615
+    },
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 18900
+    }
+   ],
+   "source": {
+    "title": "The Water Cycle – Where is Earth's water?",
+    "publisher": "U.S. Geological Survey (USGS)",
+    "year": 2024,
+    "url": "https://www.usgs.gov/special-topics/water-science-school",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-water-042-x05",
+   "category": "NATURE",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Wasser ist darin gespeichert?",
+    "en": "How much water is stored there?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km³",
+    "en": "km³"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ladogasee",
+      "en": "Lake Ladoga"
+     },
+     "value": 838
+    },
+    {
+     "name": {
+      "de": "Grundwasser",
+      "en": "Groundwater"
+     },
+     "value": 23400000
+    },
+    {
+     "name": {
+      "de": "Genfersee",
+      "en": "Lake Geneva"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Michigansee",
+      "en": "Lake Michigan"
+     },
+     "value": 4918
+    },
+    {
+     "name": {
+      "de": "Weltmeere",
+      "en": "World oceans"
+     },
+     "value": 1335000000
+    },
+    {
+     "name": {
+      "de": "Eis der Antarktis",
+      "en": "Antarctic ice"
+     },
+     "value": 26500000
+    },
+    {
+     "name": {
+      "de": "Wasserdampf in der Atmosphäre",
+      "en": "Water vapour in the atmosphere"
+     },
+     "value": 12900
+    },
+    {
+     "name": {
+      "de": "Victoriasee",
+      "en": "Lake Victoria"
+     },
+     "value": 2760
+    },
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 18900
+    }
+   ],
+   "source": {
+    "title": "The Water Cycle – Where is Earth's water?",
+    "publisher": "U.S. Geological Survey (USGS)",
+    "year": 2024,
+    "url": "https://www.usgs.gov/special-topics/water-science-school",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-x-decay-002-x01",
+   "category": "NATURE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange dauert es, bis es sich im Meer zersetzt (ca.)?",
+    "en": "How long does it take to break down in the sea (approx.)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sperrholz",
+      "en": "Plywood"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Plastiktüte",
+      "en": "Plastic bag"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Angelschnur",
+      "en": "Fishing line"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Zeitung",
+      "en": "Newspaper"
+     },
+     "value": 0.12
+    },
+    {
+     "name": {
+      "de": "Papierhandtuch",
+      "en": "Paper towel"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Blechdose",
+      "en": "Tin can"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Wollhandschuh",
+      "en": "Wool glove"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Aluminiumdose",
+      "en": "Aluminium can"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Lackiertes Holzbrett",
+      "en": "Painted wooden board"
+     },
+     "value": 13
+    }
+   ],
+   "source": {
+    "title": "Marine Debris Timeline (Abbauzeiten im Meer)",
+    "publisher": "NOAA Marine Debris Program / Woods Hole Sea Grant",
+    "year": 2024,
+    "url": "https://marinedebris.noaa.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "nat-x-decay-002-x02",
+   "category": "NATURE",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange dauert es, bis es sich im Meer zersetzt (ca.)?",
+    "en": "How long does it take to break down in the sea (approx.)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Apfelgehäuse",
+      "en": "Apple core"
+     },
+     "value": 0.17
+    },
+    {
+     "name": {
+      "de": "Sixpack-Plastikring",
+      "en": "Six-pack plastic ring"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Wollhandschuh",
+      "en": "Wool glove"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Zeitung",
+      "en": "Newspaper"
+     },
+     "value": 0.12
+    },
+    {
+     "name": {
+      "de": "Sperrholz",
+      "en": "Plywood"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Blechdose",
+      "en": "Tin can"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Milchkarton (beschichtet)",
+      "en": "Waxed milk carton"
+     },
+     "value": 0.25
+    },
+    {
+     "name": {
+      "de": "Angelschnur",
+      "en": "Fishing line"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Plastiktüte",
+      "en": "Plastic bag"
+     },
+     "value": 20
+    }
+   ],
+   "source": {
+    "title": "Marine Debris Timeline (Abbauzeiten im Meer)",
+    "publisher": "NOAA Marine Debris Program / Woods Hole Sea Grant",
+    "year": 2024,
+    "url": "https://marinedebris.noaa.gov/",
     "retrievedAt": "2026-11-29"
    },
    "verification": "needs-review",

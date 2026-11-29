@@ -25,38 +25,31 @@
    "items": [
     {
      "name": {
-      "de": "Erstes Düsenflugzeug (Heinkel He 178)",
-      "en": "First jet aircraft (Heinkel He 178)"
+      "de": "World Wide Web wird öffentlich",
+      "en": "World Wide Web goes public"
      },
-     "value": 1939
+     "value": 1991
     },
     {
      "name": {
-      "de": "Fließband bei Ford",
-      "en": "Ford's assembly line"
+      "de": "Erstes iPhone",
+      "en": "First iPhone"
      },
-     "value": 1913
+     "value": 2007
     },
     {
      "name": {
-      "de": "Telefon (Bells Patent)",
-      "en": "Telephone (Bell's patent)"
+      "de": "Erstes Zeppelin-Luftschiff (LZ 1)",
+      "en": "First Zeppelin airship (LZ 1)"
      },
-     "value": 1876
+     "value": 1900
     },
     {
      "name": {
-      "de": "ARPANET",
-      "en": "ARPANET"
+      "de": "USB-Standard 1.0",
+      "en": "USB 1.0 standard"
      },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Transistor",
-      "en": "Transistor"
-     },
-     "value": 1947
+     "value": 1996
     },
     {
      "name": {
@@ -67,38 +60,17 @@
     },
     {
      "name": {
-      "de": "Erstes Mobiltelefonat (Motorola)",
-      "en": "First mobile phone call (Motorola)"
+      "de": "Implantierbarer Herzschrittmacher",
+      "en": "Implantable pacemaker"
      },
-     "value": 1973
+     "value": 1958
     },
     {
      "name": {
-      "de": "Dieselmotor (Patent)",
-      "en": "Diesel engine (patent)"
+      "de": "Laser",
+      "en": "Laser"
      },
-     "value": 1893
-    },
-    {
-     "name": {
-      "de": "Heißluftballon der Brüder Montgolfier",
-      "en": "Montgolfier brothers' hot-air balloon"
-     },
-     "value": 1783
-    },
-    {
-     "name": {
-      "de": "Erste SMS",
-      "en": "First text message (SMS)"
-     },
-     "value": 1992
-    },
-    {
-     "name": {
-      "de": "Watts verbesserte Dampfmaschine (Patent)",
-      "en": "Watt's improved steam engine (patent)"
-     },
-     "value": 1769
+     "value": 1960
     },
     {
      "name": {
@@ -106,6 +78,34 @@
       "en": "Draisine (running machine)"
      },
      "value": 1817
+    },
+    {
+     "name": {
+      "de": "Erstes Fernrohr (Lippershey)",
+      "en": "First telescope (Lippershey)"
+     },
+     "value": 1608
+    },
+    {
+     "name": {
+      "de": "Dynamit (Nobel)",
+      "en": "Dynamite (Nobel)"
+     },
+     "value": 1867
+    },
+    {
+     "name": {
+      "de": "Erstes Mobiltelefonat (Motorola)",
+      "en": "First mobile phone call (Motorola)"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Morse-Telegraf",
+      "en": "Morse telegraph"
+     },
+     "value": 1837
     }
    ],
    "source": {
@@ -143,31 +143,28 @@
    "items": [
     {
      "name": {
-      "de": "Mikroprozessor Intel 4004",
-      "en": "Intel 4004 microprocessor"
+      "de": "Audio-CD",
+      "en": "Audio CD"
      },
-     "value": 1971
+     "value": 1982
     },
     {
      "name": {
-      "de": "Erster Motorflug (Gebrüder Wright)",
-      "en": "First powered flight (Wright brothers)"
+      "de": "Gutenbergs Buchdruck mit beweglichen Lettern",
+      "en": "Gutenberg's movable-type printing press"
      },
-     "value": 1903
+     "value": 1450,
+     "valueNote": {
+      "de": "ca.",
+      "en": "approx."
+     }
     },
     {
      "name": {
-      "de": "Voltasche Säule (erste Batterie)",
-      "en": "Voltaic pile (first battery)"
+      "de": "Erster Hubschrauber (Focke-Wulf Fw 61)",
+      "en": "First practical helicopter (Focke-Wulf Fw 61)"
      },
-     "value": 1800
-    },
-    {
-     "name": {
-      "de": "Draisine (Laufmaschine)",
-      "en": "Draisine (running machine)"
-     },
-     "value": 1817
+     "value": 1936
     },
     {
      "name": {
@@ -178,52 +175,59 @@
     },
     {
      "name": {
-      "de": "Fließband bei Ford",
-      "en": "Ford's assembly line"
+      "de": "Watts verbesserte Dampfmaschine (Patent)",
+      "en": "Watt's improved steam engine (patent)"
      },
-     "value": 1913
+     "value": 1769
     },
     {
      "name": {
-      "de": "Erste Fernsehvorführung (Baird)",
-      "en": "First television demonstration (Baird)"
+      "de": "Sicherheitsaufzug (Otis)",
+      "en": "Safety elevator (Otis)"
      },
-     "value": 1926
+     "value": 1853
     },
     {
      "name": {
-      "de": "Erste öffentliche Filmvorführung",
-      "en": "First public film screening"
+      "de": "Mikroprozessor Intel 4004",
+      "en": "Intel 4004 microprocessor"
      },
-     "value": 1895
+     "value": 1971
     },
     {
      "name": {
-      "de": "Audio-CD",
-      "en": "Audio CD"
+      "de": "ChatGPT",
+      "en": "ChatGPT"
      },
-     "value": 1982
+     "value": 2022
     },
     {
      "name": {
-      "de": "Laser",
-      "en": "Laser"
+      "de": "Kohlefaden-Glühlampe (Edison)",
+      "en": "Carbon filament light bulb (Edison)"
      },
-     "value": 1960
+     "value": 1879
     },
     {
      "name": {
-      "de": "Transistor",
-      "en": "Transistor"
+      "de": "Zuse Z3 (erster programmierbarer Computer)",
+      "en": "Zuse Z3 (first programmable computer)"
      },
-     "value": 1947
+     "value": 1941
     },
     {
      "name": {
-      "de": "Erstes iPhone",
-      "en": "First iPhone"
+      "de": "Computermaus (Engelbart, Vorführung)",
+      "en": "Computer mouse (Engelbart demo)"
      },
-     "value": 2007
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Erste Dampflokomotive (Trevithick)",
+      "en": "First steam locomotive (Trevithick)"
+     },
+     "value": 1804
     }
    ],
    "source": {
@@ -261,20 +265,6 @@
    "items": [
     {
      "name": {
-      "de": "Erstes Foto (Niépce)",
-      "en": "First photograph (Niépce)"
-     },
-     "value": 1826
-    },
-    {
-     "name": {
-      "de": "Audio-CD",
-      "en": "Audio CD"
-     },
-     "value": 1982
-    },
-    {
-     "name": {
       "de": "Newcomens Dampfmaschine",
       "en": "Newcomen's steam engine"
      },
@@ -282,38 +272,10 @@
     },
     {
      "name": {
-      "de": "Draisine (Laufmaschine)",
-      "en": "Draisine (running machine)"
+      "de": "Phonograph (Edison)",
+      "en": "Phonograph (Edison)"
      },
-     "value": 1817
-    },
-    {
-     "name": {
-      "de": "Voltasche Säule (erste Batterie)",
-      "en": "Voltaic pile (first battery)"
-     },
-     "value": 1800
-    },
-    {
-     "name": {
-      "de": "Zuse Z3 (erster programmierbarer Computer)",
-      "en": "Zuse Z3 (first programmable computer)"
-     },
-     "value": 1941
-    },
-    {
-     "name": {
-      "de": "ARPANET",
-      "en": "ARPANET"
-     },
-     "value": 1969
-    },
-    {
-     "name": {
-      "de": "Erste Fernsehvorführung (Baird)",
-      "en": "First television demonstration (Baird)"
-     },
-     "value": 1926
+     "value": 1877
     },
     {
      "name": {
@@ -324,24 +286,66 @@
     },
     {
      "name": {
-      "de": "Heißluftballon der Brüder Montgolfier",
-      "en": "Montgolfier brothers' hot-air balloon"
+      "de": "Erste SMS",
+      "en": "First text message (SMS)"
      },
-     "value": 1783
+     "value": 1992
     },
     {
      "name": {
-      "de": "Telefon (Bells Patent)",
-      "en": "Telephone (Bell's patent)"
+      "de": "ARPANET",
+      "en": "ARPANET"
      },
-     "value": 1876
+     "value": 1969
     },
     {
      "name": {
-      "de": "Morse-Telegraf",
-      "en": "Morse telegraph"
+      "de": "Erster Satellit (Sputnik 1)",
+      "en": "First satellite (Sputnik 1)"
      },
-     "value": 1837
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Erste Fernsehvorführung (Baird)",
+      "en": "First television demonstration (Baird)"
+     },
+     "value": 1926
+    },
+    {
+     "name": {
+      "de": "Bitcoin",
+      "en": "Bitcoin"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Erstes Foto (Niépce)",
+      "en": "First photograph (Niépce)"
+     },
+     "value": 1826
+    },
+    {
+     "name": {
+      "de": "Erstes Düsenflugzeug (Heinkel He 178)",
+      "en": "First jet aircraft (Heinkel He 178)"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Fließband bei Ford",
+      "en": "Ford's assembly line"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Transistor",
+      "en": "Transistor"
+     },
+     "value": 1947
     }
    ],
    "source": {
@@ -379,52 +383,10 @@
    "items": [
     {
      "name": {
-      "de": "Bitcoin",
-      "en": "Bitcoin"
+      "de": "Dieselmotor (Patent)",
+      "en": "Diesel engine (patent)"
      },
-     "value": 2009
-    },
-    {
-     "name": {
-      "de": "Mikroprozessor Intel 4004",
-      "en": "Intel 4004 microprocessor"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Kohlefaden-Glühlampe (Edison)",
-      "en": "Carbon filament light bulb (Edison)"
-     },
-     "value": 1879
-    },
-    {
-     "name": {
-      "de": "Benz Patent-Motorwagen",
-      "en": "Benz Patent-Motorwagen"
-     },
-     "value": 1886
-    },
-    {
-     "name": {
-      "de": "ChatGPT",
-      "en": "ChatGPT"
-     },
-     "value": 2022
-    },
-    {
-     "name": {
-      "de": "Erstes Düsenflugzeug (Heinkel He 178)",
-      "en": "First jet aircraft (Heinkel He 178)"
-     },
-     "value": 1939
-    },
-    {
-     "name": {
-      "de": "Erstes Mobiltelefonat (Motorola)",
-      "en": "First mobile phone call (Motorola)"
-     },
-     "value": 1973
+     "value": 1893
     },
     {
      "name": {
@@ -435,17 +397,17 @@
     },
     {
      "name": {
-      "de": "Draisine (Laufmaschine)",
-      "en": "Draisine (running machine)"
+      "de": "Benz Patent-Motorwagen",
+      "en": "Benz Patent-Motorwagen"
      },
-     "value": 1817
+     "value": 1886
     },
     {
      "name": {
-      "de": "World Wide Web wird öffentlich",
-      "en": "World Wide Web goes public"
+      "de": "Voltasche Säule (erste Batterie)",
+      "en": "Voltaic pile (first battery)"
      },
-     "value": 1991
+     "value": 1800
     },
     {
      "name": {
@@ -456,10 +418,52 @@
     },
     {
      "name": {
-      "de": "Erste öffentliche Filmvorführung",
-      "en": "First public film screening"
+      "de": "Erstes Fernrohr (Lippershey)",
+      "en": "First telescope (Lippershey)"
      },
-     "value": 1895
+     "value": 1608
+    },
+    {
+     "name": {
+      "de": "ARPANET",
+      "en": "ARPANET"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Fließband bei Ford",
+      "en": "Ford's assembly line"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Draisine (Laufmaschine)",
+      "en": "Draisine (running machine)"
+     },
+     "value": 1817
+    },
+    {
+     "name": {
+      "de": "Kohlefaden-Glühlampe (Edison)",
+      "en": "Carbon filament light bulb (Edison)"
+     },
+     "value": 1879
+    },
+    {
+     "name": {
+      "de": "Zuse Z3 (erster programmierbarer Computer)",
+      "en": "Zuse Z3 (first programmable computer)"
+     },
+     "value": 1941
+    },
+    {
+     "name": {
+      "de": "Laser",
+      "en": "Laser"
+     },
+     "value": 1960
     }
    ],
    "source": {
@@ -497,31 +501,31 @@
    "items": [
     {
      "name": {
-      "de": "Telefon (Bells Patent)",
-      "en": "Telephone (Bell's patent)"
+      "de": "Erste öffentliche Filmvorführung",
+      "en": "First public film screening"
      },
-     "value": 1876
+     "value": 1895
     },
     {
      "name": {
-      "de": "USB-Standard 1.0",
-      "en": "USB 1.0 standard"
+      "de": "Dieselmotor (Patent)",
+      "en": "Diesel engine (patent)"
      },
-     "value": 1996
+     "value": 1893
     },
     {
      "name": {
-      "de": "Dynamit (Nobel)",
-      "en": "Dynamite (Nobel)"
+      "de": "Erste Fernsehvorführung (Baird)",
+      "en": "First television demonstration (Baird)"
      },
-     "value": 1867
+     "value": 1926
     },
     {
      "name": {
-      "de": "Erstes Mobiltelefonat (Motorola)",
-      "en": "First mobile phone call (Motorola)"
+      "de": "Watts verbesserte Dampfmaschine (Patent)",
+      "en": "Watt's improved steam engine (patent)"
      },
-     "value": 1973
+     "value": 1769
     },
     {
      "name": {
@@ -532,6 +536,20 @@
     },
     {
      "name": {
+      "de": "Erster Satellit (Sputnik 1)",
+      "en": "First satellite (Sputnik 1)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Erste SMS",
+      "en": "First text message (SMS)"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
       "de": "Newcomens Dampfmaschine",
       "en": "Newcomen's steam engine"
      },
@@ -539,10 +557,21 @@
     },
     {
      "name": {
-      "de": "Implantierbarer Herzschrittmacher",
-      "en": "Implantable pacemaker"
+      "de": "ChatGPT",
+      "en": "ChatGPT"
      },
-     "value": 1958
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Gutenbergs Buchdruck mit beweglichen Lettern",
+      "en": "Gutenberg's movable-type printing press"
+     },
+     "value": 1450,
+     "valueNote": {
+      "de": "ca.",
+      "en": "approx."
+     }
     },
     {
      "name": {
@@ -553,31 +582,10 @@
     },
     {
      "name": {
-      "de": "Erstes Zeppelin-Luftschiff (LZ 1)",
-      "en": "First Zeppelin airship (LZ 1)"
+      "de": "Erstes Mobiltelefonat (Motorola)",
+      "en": "First mobile phone call (Motorola)"
      },
-     "value": 1900
-    },
-    {
-     "name": {
-      "de": "Erstes iPhone",
-      "en": "First iPhone"
-     },
-     "value": 2007
-    },
-    {
-     "name": {
-      "de": "Erste öffentliche Filmvorführung",
-      "en": "First public film screening"
-     },
-     "value": 1895
-    },
-    {
-     "name": {
-      "de": "Erster Hubschrauber (Focke-Wulf Fw 61)",
-      "en": "First practical helicopter (Focke-Wulf Fw 61)"
-     },
-     "value": 1936
+     "value": 1973
     }
    ],
    "source": {
@@ -615,59 +623,10 @@
    "items": [
     {
      "name": {
-      "de": "Erstes Mobiltelefonat (Motorola)",
-      "en": "First mobile phone call (Motorola)"
-     },
-     "value": 1973
-    },
-    {
-     "name": {
-      "de": "Benz Patent-Motorwagen",
-      "en": "Benz Patent-Motorwagen"
-     },
-     "value": 1886
-    },
-    {
-     "name": {
-      "de": "Computermaus (Engelbart, Vorführung)",
-      "en": "Computer mouse (Engelbart demo)"
-     },
-     "value": 1968
-    },
-    {
-     "name": {
       "de": "Phonograph (Edison)",
       "en": "Phonograph (Edison)"
      },
      "value": 1877
-    },
-    {
-     "name": {
-      "de": "Erstes Foto (Niépce)",
-      "en": "First photograph (Niépce)"
-     },
-     "value": 1826
-    },
-    {
-     "name": {
-      "de": "Kohlefaden-Glühlampe (Edison)",
-      "en": "Carbon filament light bulb (Edison)"
-     },
-     "value": 1879
-    },
-    {
-     "name": {
-      "de": "Mikroprozessor Intel 4004",
-      "en": "Intel 4004 microprocessor"
-     },
-     "value": 1971
-    },
-    {
-     "name": {
-      "de": "Voltasche Säule (erste Batterie)",
-      "en": "Voltaic pile (first battery)"
-     },
-     "value": 1800
     },
     {
      "name": {
@@ -678,24 +637,73 @@
     },
     {
      "name": {
-      "de": "Erster Satellit (Sputnik 1)",
-      "en": "First satellite (Sputnik 1)"
+      "de": "Sicherheitsaufzug (Otis)",
+      "en": "Safety elevator (Otis)"
      },
-     "value": 1957
+     "value": 1853
     },
     {
      "name": {
-      "de": "Zuse Z3 (erster programmierbarer Computer)",
-      "en": "Zuse Z3 (first programmable computer)"
+      "de": "Computermaus (Engelbart, Vorführung)",
+      "en": "Computer mouse (Engelbart demo)"
      },
-     "value": 1941
+     "value": 1968
     },
     {
      "name": {
-      "de": "Erstes Fernrohr (Lippershey)",
-      "en": "First telescope (Lippershey)"
+      "de": "Erstes Zeppelin-Luftschiff (LZ 1)",
+      "en": "First Zeppelin airship (LZ 1)"
      },
-     "value": 1608
+     "value": 1900
+    },
+    {
+     "name": {
+      "de": "Erstes Düsenflugzeug (Heinkel He 178)",
+      "en": "First jet aircraft (Heinkel He 178)"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Implantierbarer Herzschrittmacher",
+      "en": "Implantable pacemaker"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Voltasche Säule (erste Batterie)",
+      "en": "Voltaic pile (first battery)"
+     },
+     "value": 1800
+    },
+    {
+     "name": {
+      "de": "Bitcoin",
+      "en": "Bitcoin"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Heißluftballon der Brüder Montgolfier",
+      "en": "Montgolfier brothers' hot-air balloon"
+     },
+     "value": 1783
+    },
+    {
+     "name": {
+      "de": "Benz Patent-Motorwagen",
+      "en": "Benz Patent-Motorwagen"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Erste Dampflokomotive (Trevithick)",
+      "en": "First steam locomotive (Trevithick)"
+     },
+     "value": 1804
     }
    ],
    "source": {
@@ -733,52 +741,45 @@
    "items": [
     {
      "name": {
-      "de": "Heißluftballon der Brüder Montgolfier",
-      "en": "Montgolfier brothers' hot-air balloon"
+      "de": "World Wide Web wird öffentlich",
+      "en": "World Wide Web goes public"
      },
-     "value": 1783
+     "value": 1991
     },
     {
      "name": {
-      "de": "Erster Hubschrauber (Focke-Wulf Fw 61)",
-      "en": "First practical helicopter (Focke-Wulf Fw 61)"
+      "de": "Telefon (Bells Patent)",
+      "en": "Telephone (Bell's patent)"
      },
-     "value": 1936
+     "value": 1876
     },
     {
      "name": {
-      "de": "Erstes Zeppelin-Luftschiff (LZ 1)",
-      "en": "First Zeppelin airship (LZ 1)"
+      "de": "Mikroprozessor Intel 4004",
+      "en": "Intel 4004 microprocessor"
      },
-     "value": 1900
+     "value": 1971
     },
     {
      "name": {
-      "de": "Erstes Mobiltelefonat (Motorola)",
-      "en": "First mobile phone call (Motorola)"
+      "de": "Transistor",
+      "en": "Transistor"
      },
-     "value": 1973
+     "value": 1947
     },
     {
      "name": {
-      "de": "Watts verbesserte Dampfmaschine (Patent)",
-      "en": "Watt's improved steam engine (patent)"
+      "de": "USB-Standard 1.0",
+      "en": "USB 1.0 standard"
      },
-     "value": 1769
+     "value": 1996
     },
     {
      "name": {
-      "de": "Benz Patent-Motorwagen",
-      "en": "Benz Patent-Motorwagen"
+      "de": "Erster Motorflug (Gebrüder Wright)",
+      "en": "First powered flight (Wright brothers)"
      },
-     "value": 1886
-    },
-    {
-     "name": {
-      "de": "Implantierbarer Herzschrittmacher",
-      "en": "Implantable pacemaker"
-     },
-     "value": 1958
+     "value": 1903
     },
     {
      "name": {
@@ -789,31 +790,38 @@
     },
     {
      "name": {
-      "de": "Erstes Fernrohr (Lippershey)",
-      "en": "First telescope (Lippershey)"
+      "de": "Erstes iPhone",
+      "en": "First iPhone"
      },
-     "value": 1608
+     "value": 2007
     },
     {
      "name": {
-      "de": "Fließband bei Ford",
-      "en": "Ford's assembly line"
+      "de": "Erstes Zeppelin-Luftschiff (LZ 1)",
+      "en": "First Zeppelin airship (LZ 1)"
      },
-     "value": 1913
+     "value": 1900
     },
     {
      "name": {
-      "de": "Erste SMS",
-      "en": "First text message (SMS)"
+      "de": "Audio-CD",
+      "en": "Audio CD"
      },
-     "value": 1992
+     "value": 1982
     },
     {
      "name": {
-      "de": "Telefon (Bells Patent)",
-      "en": "Telephone (Bell's patent)"
+      "de": "Laser",
+      "en": "Laser"
      },
-     "value": 1876
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Bitcoin",
+      "en": "Bitcoin"
+     },
+     "value": 2009
     }
    ],
    "source": {
@@ -851,52 +859,17 @@
    "items": [
     {
      "name": {
-      "de": "Bitcoin",
-      "en": "Bitcoin"
+      "de": "Telefon (Bells Patent)",
+      "en": "Telephone (Bell's patent)"
      },
-     "value": 2009
+     "value": 1876
     },
     {
      "name": {
-      "de": "Erster Satellit (Sputnik 1)",
-      "en": "First satellite (Sputnik 1)"
+      "de": "Erste SMS",
+      "en": "First text message (SMS)"
      },
-     "value": 1957
-    },
-    {
-     "name": {
-      "de": "Erster Motorflug (Gebrüder Wright)",
-      "en": "First powered flight (Wright brothers)"
-     },
-     "value": 1903
-    },
-    {
-     "name": {
-      "de": "ChatGPT",
-      "en": "ChatGPT"
-     },
-     "value": 2022
-    },
-    {
-     "name": {
-      "de": "Laser",
-      "en": "Laser"
-     },
-     "value": 1960
-    },
-    {
-     "name": {
-      "de": "USB-Standard 1.0",
-      "en": "USB 1.0 standard"
-     },
-     "value": 1996
-    },
-    {
-     "name": {
-      "de": "Transistor",
-      "en": "Transistor"
-     },
-     "value": 1947
+     "value": 1992
     },
     {
      "name": {
@@ -907,24 +880,31 @@
     },
     {
      "name": {
-      "de": "Erstes Foto (Niépce)",
-      "en": "First photograph (Niépce)"
+      "de": "Dynamit (Nobel)",
+      "en": "Dynamite (Nobel)"
      },
-     "value": 1826
+     "value": 1867
     },
     {
      "name": {
-      "de": "Voltasche Säule (erste Batterie)",
-      "en": "Voltaic pile (first battery)"
+      "de": "Erstes Mobiltelefonat (Motorola)",
+      "en": "First mobile phone call (Motorola)"
      },
-     "value": 1800
+     "value": 1973
     },
     {
      "name": {
-      "de": "Phonograph (Edison)",
-      "en": "Phonograph (Edison)"
+      "de": "Erste Fernsehvorführung (Baird)",
+      "en": "First television demonstration (Baird)"
      },
-     "value": 1877
+     "value": 1926
+    },
+    {
+     "name": {
+      "de": "Erster Hubschrauber (Focke-Wulf Fw 61)",
+      "en": "First practical helicopter (Focke-Wulf Fw 61)"
+     },
+     "value": 1936
     },
     {
      "name": {
@@ -932,6 +912,34 @@
       "en": "Montgolfier brothers' hot-air balloon"
      },
      "value": 1783
+    },
+    {
+     "name": {
+      "de": "Erster Motorflug (Gebrüder Wright)",
+      "en": "First powered flight (Wright brothers)"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Erste öffentliche Filmvorführung",
+      "en": "First public film screening"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Erstes iPhone",
+      "en": "First iPhone"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Newcomens Dampfmaschine",
+      "en": "Newcomen's steam engine"
+     },
+     "value": 1712
     }
    ],
    "source": {
@@ -969,38 +977,24 @@
    "items": [
     {
      "name": {
-      "de": "ChatGPT",
-      "en": "ChatGPT"
+      "de": "Zuse Z3 (erster programmierbarer Computer)",
+      "en": "Zuse Z3 (first programmable computer)"
      },
-     "value": 2022
+     "value": 1941
     },
     {
      "name": {
-      "de": "World Wide Web wird öffentlich",
-      "en": "World Wide Web goes public"
+      "de": "Erster Satellit (Sputnik 1)",
+      "en": "First satellite (Sputnik 1)"
      },
-     "value": 1991
+     "value": 1957
     },
     {
      "name": {
-      "de": "USB-Standard 1.0",
-      "en": "USB 1.0 standard"
+      "de": "Erste Dampflokomotive (Trevithick)",
+      "en": "First steam locomotive (Trevithick)"
      },
-     "value": 1996
-    },
-    {
-     "name": {
-      "de": "Heißluftballon der Brüder Montgolfier",
-      "en": "Montgolfier brothers' hot-air balloon"
-     },
-     "value": 1783
-    },
-    {
-     "name": {
-      "de": "Erster Motorflug (Gebrüder Wright)",
-      "en": "First powered flight (Wright brothers)"
-     },
-     "value": 1903
+     "value": 1804
     },
     {
      "name": {
@@ -1011,24 +1005,49 @@
     },
     {
      "name": {
-      "de": "Erstes Mobiltelefonat (Motorola)",
-      "en": "First mobile phone call (Motorola)"
+      "de": "Gutenbergs Buchdruck mit beweglichen Lettern",
+      "en": "Gutenberg's movable-type printing press"
      },
-     "value": 1973
+     "value": 1450,
+     "valueNote": {
+      "de": "ca.",
+      "en": "approx."
+     }
     },
     {
      "name": {
-      "de": "Implantierbarer Herzschrittmacher",
-      "en": "Implantable pacemaker"
+      "de": "Erstes Fernrohr (Lippershey)",
+      "en": "First telescope (Lippershey)"
      },
-     "value": 1958
+     "value": 1608
     },
     {
      "name": {
-      "de": "Newcomens Dampfmaschine",
-      "en": "Newcomen's steam engine"
+      "de": "Mikroprozessor Intel 4004",
+      "en": "Intel 4004 microprocessor"
      },
-     "value": 1712
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "USB-Standard 1.0",
+      "en": "USB 1.0 standard"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Phonograph (Edison)",
+      "en": "Phonograph (Edison)"
+     },
+     "value": 1877
+    },
+    {
+     "name": {
+      "de": "Computermaus (Engelbart, Vorführung)",
+      "en": "Computer mouse (Engelbart demo)"
+     },
+     "value": 1968
     },
     {
      "name": {
@@ -1039,17 +1058,10 @@
     },
     {
      "name": {
-      "de": "Erstes Düsenflugzeug (Heinkel He 178)",
-      "en": "First jet aircraft (Heinkel He 178)"
+      "de": "Kohlefaden-Glühlampe (Edison)",
+      "en": "Carbon filament light bulb (Edison)"
      },
-     "value": 1939
-    },
-    {
-     "name": {
-      "de": "Erste Fernsehvorführung (Baird)",
-      "en": "First television demonstration (Baird)"
-     },
-     "value": 1926
+     "value": 1879
     }
    ],
    "source": {
@@ -1087,24 +1099,10 @@
    "items": [
     {
      "name": {
-      "de": "Erstes Fernrohr (Lippershey)",
-      "en": "First telescope (Lippershey)"
+      "de": "Transistor",
+      "en": "Transistor"
      },
-     "value": 1608
-    },
-    {
-     "name": {
-      "de": "Erster Hubschrauber (Focke-Wulf Fw 61)",
-      "en": "First practical helicopter (Focke-Wulf Fw 61)"
-     },
-     "value": 1936
-    },
-    {
-     "name": {
-      "de": "Kohlefaden-Glühlampe (Edison)",
-      "en": "Carbon filament light bulb (Edison)"
-     },
-     "value": 1879
+     "value": 1947
     },
     {
      "name": {
@@ -1115,45 +1113,31 @@
     },
     {
      "name": {
-      "de": "Transistor",
-      "en": "Transistor"
+      "de": "Implantierbarer Herzschrittmacher",
+      "en": "Implantable pacemaker"
      },
-     "value": 1947
+     "value": 1958
     },
     {
      "name": {
-      "de": "Erste öffentliche Filmvorführung",
-      "en": "First public film screening"
+      "de": "ARPANET",
+      "en": "ARPANET"
      },
-     "value": 1895
+     "value": 1969
     },
     {
      "name": {
-      "de": "Draisine (Laufmaschine)",
-      "en": "Draisine (running machine)"
+      "de": "Dieselmotor (Patent)",
+      "en": "Diesel engine (patent)"
      },
-     "value": 1817
+     "value": 1893
     },
     {
      "name": {
-      "de": "Zuse Z3 (erster programmierbarer Computer)",
-      "en": "Zuse Z3 (first programmable computer)"
+      "de": "ChatGPT",
+      "en": "ChatGPT"
      },
-     "value": 1941
-    },
-    {
-     "name": {
-      "de": "Bitcoin",
-      "en": "Bitcoin"
-     },
-     "value": 2009
-    },
-    {
-     "name": {
-      "de": "Laser",
-      "en": "Laser"
-     },
-     "value": 1960
+     "value": 2022
     },
     {
      "name": {
@@ -1164,10 +1148,38 @@
     },
     {
      "name": {
-      "de": "Erste Fernsehvorführung (Baird)",
-      "en": "First television demonstration (Baird)"
+      "de": "Voltasche Säule (erste Batterie)",
+      "en": "Voltaic pile (first battery)"
      },
-     "value": 1926
+     "value": 1800
+    },
+    {
+     "name": {
+      "de": "Erstes Düsenflugzeug (Heinkel He 178)",
+      "en": "First jet aircraft (Heinkel He 178)"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Morse-Telegraf",
+      "en": "Morse telegraph"
+     },
+     "value": 1837
+    },
+    {
+     "name": {
+      "de": "Fließband bei Ford",
+      "en": "Ford's assembly line"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "World Wide Web wird öffentlich",
+      "en": "World Wide Web goes public"
+     },
+     "value": 1991
     }
    ],
    "source": {
@@ -1205,31 +1217,17 @@
    "items": [
     {
      "name": {
-      "de": "Nintendo Entertainment System (Famicom)",
-      "en": "Nintendo Entertainment System (Famicom)"
+      "de": "Walkman",
+      "en": "Walkman"
      },
-     "value": 1983
+     "value": 1979
     },
     {
      "name": {
-      "de": "Wii",
-      "en": "Wii"
+      "de": "PlayStation 2",
+      "en": "PlayStation 2"
      },
-     "value": 2006
-    },
-    {
-     "name": {
-      "de": "Sega Mega Drive",
-      "en": "Sega Mega Drive"
-     },
-     "value": 1988
-    },
-    {
-     "name": {
-      "de": "Nintendo DS",
-      "en": "Nintendo DS"
-     },
-     "value": 2004
+     "value": 2000
     },
     {
      "name": {
@@ -1240,38 +1238,10 @@
     },
     {
      "name": {
-      "de": "Xbox",
-      "en": "Xbox"
+      "de": "Nintendo Entertainment System (Famicom)",
+      "en": "Nintendo Entertainment System (Famicom)"
      },
-     "value": 2001
-    },
-    {
-     "name": {
-      "de": "Walkman",
-      "en": "Walkman"
-     },
-     "value": 1979
-    },
-    {
-     "name": {
-      "de": "PlayStation",
-      "en": "PlayStation"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "PlayStation 4",
-      "en": "PlayStation 4"
-     },
-     "value": 2013
-    },
-    {
-     "name": {
-      "de": "PlayStation 5",
-      "en": "PlayStation 5"
-     },
-     "value": 2020
+     "value": 1983
     },
     {
      "name": {
@@ -1282,10 +1252,52 @@
     },
     {
      "name": {
+      "de": "Wii",
+      "en": "Wii"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Nintendo DS",
+      "en": "Nintendo DS"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Sega Mega Drive",
+      "en": "Sega Mega Drive"
+     },
+     "value": 1988
+    },
+    {
+     "name": {
+      "de": "PlayStation",
+      "en": "PlayStation"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
       "de": "Nintendo Switch",
       "en": "Nintendo Switch"
      },
      "value": 2017
+    },
+    {
+     "name": {
+      "de": "PlayStation 5",
+      "en": "PlayStation 5"
+     },
+     "value": 2020
+    },
+    {
+     "name": {
+      "de": "PlayStation 4",
+      "en": "PlayStation 4"
+     },
+     "value": 2013
     }
    ],
    "source": {
@@ -1323,191 +1335,45 @@
    "items": [
     {
      "name": {
-      "de": "Nintendo Entertainment System (Famicom)",
-      "en": "Nintendo Entertainment System (Famicom)"
+      "de": "PlayStation 5",
+      "en": "PlayStation 5"
      },
-     "value": 1983
+     "value": 2020
     },
     {
      "name": {
-      "de": "Atari 2600",
-      "en": "Atari 2600"
+      "de": "Nintendo 64",
+      "en": "Nintendo 64"
      },
-     "value": 1977
+     "value": 1996
     },
     {
      "name": {
-      "de": "iPod",
-      "en": "iPod"
+      "de": "PlayStation",
+      "en": "PlayStation"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Xbox",
+      "en": "Xbox"
      },
      "value": 2001
     },
     {
      "name": {
-      "de": "PlayStation 4",
-      "en": "PlayStation 4"
+      "de": "Xbox 360",
+      "en": "Xbox 360"
      },
-     "value": 2013
+     "value": 2005
     },
     {
      "name": {
-      "de": "PlayStation",
-      "en": "PlayStation"
+      "de": "Game Boy",
+      "en": "Game Boy"
      },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "PlayStation 5",
-      "en": "PlayStation 5"
-     },
-     "value": 2020
-    },
-    {
-     "name": {
-      "de": "Nintendo Switch",
-      "en": "Nintendo Switch"
-     },
-     "value": 2017
-    },
-    {
-     "name": {
-      "de": "Walkman",
-      "en": "Walkman"
-     },
-     "value": 1979
-    },
-    {
-     "name": {
-      "de": "Sega Mega Drive",
-      "en": "Sega Mega Drive"
-     },
-     "value": 1988
-    },
-    {
-     "name": {
-      "de": "Nintendo DS",
-      "en": "Nintendo DS"
-     },
-     "value": 2004
-    },
-    {
-     "name": {
-      "de": "Wii",
-      "en": "Wii"
-     },
-     "value": 2006
-    },
-    {
-     "name": {
-      "de": "Nintendo 64",
-      "en": "Nintendo 64"
-     },
-     "value": 1996
-    }
-   ],
-   "source": {
-    "title": "Videospielkonsolen – Erstveröffentlichung (Japan/USA)",
-    "publisher": "Computerspielemuseum Berlin",
-    "year": 2024,
-    "url": "https://www.computerspielemuseum.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1,
-   "years": true
-  },
-  {
-   "id": "tec-console-013",
-   "category": "TECHNOLOGY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wann kam das Gerät auf den Markt?",
-    "en": "When was the device released?"
-   },
-   "from": {
-    "de": "früh",
-    "en": "early"
-   },
-   "to": {
-    "de": "spät",
-    "en": "late"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Jahr",
-    "en": "year"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Wii",
-      "en": "Wii"
-     },
-     "value": 2006
-    },
-    {
-     "name": {
-      "de": "PlayStation 2",
-      "en": "PlayStation 2"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
-      "de": "Atari 2600",
-      "en": "Atari 2600"
-     },
-     "value": 1977
-    },
-    {
-     "name": {
-      "de": "Nintendo DS",
-      "en": "Nintendo DS"
-     },
-     "value": 2004
-    },
-    {
-     "name": {
-      "de": "PlayStation",
-      "en": "PlayStation"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "Sega Mega Drive",
-      "en": "Sega Mega Drive"
-     },
-     "value": 1988
-    },
-    {
-     "name": {
-      "de": "PlayStation 5",
-      "en": "PlayStation 5"
-     },
-     "value": 2020
-    },
-    {
-     "name": {
-      "de": "Walkman",
-      "en": "Walkman"
-     },
-     "value": 1979
-    },
-    {
-     "name": {
-      "de": "Nintendo Switch",
-      "en": "Nintendo Switch"
-     },
-     "value": 2017
-    },
-    {
-     "name": {
-      "de": "Nintendo 64",
-      "en": "Nintendo 64"
-     },
-     "value": 1996
+     "value": 1989
     },
     {
      "name": {
@@ -1515,6 +1381,13 @@
       "en": "Nintendo Entertainment System (Famicom)"
      },
      "value": 1983
+    },
+    {
+     "name": {
+      "de": "Walkman",
+      "en": "Walkman"
+     },
+     "value": 1979
     },
     {
      "name": {
@@ -1559,38 +1432,10 @@
    "items": [
     {
      "name": {
-      "de": "Elbphilharmonie",
-      "en": "Elbphilharmonie"
+      "de": "Cheops-Pyramide (heute)",
+      "en": "Great Pyramid of Giza (today)"
      },
-     "value": 110
-    },
-    {
-     "name": {
-      "de": "Tokyo Skytree",
-      "en": "Tokyo Skytree"
-     },
-     "value": 634
-    },
-    {
-     "name": {
-      "de": "Hamburger Michel",
-      "en": "St. Michael's Church, Hamburg"
-     },
-     "value": 132
-    },
-    {
-     "name": {
-      "de": "Ulmer Münster",
-      "en": "Ulm Minster"
-     },
-     "value": 161.5
-    },
-    {
-     "name": {
-      "de": "Commerzbank Tower (ohne Antenne)",
-      "en": "Commerzbank Tower (without antenna)"
-     },
-     "value": 259
+     "value": 139
     },
     {
      "name": {
@@ -1601,17 +1446,10 @@
     },
     {
      "name": {
-      "de": "Schiefer Turm von Pisa",
-      "en": "Leaning Tower of Pisa"
+      "de": "Freiheitsstatue (mit Sockel)",
+      "en": "Statue of Liberty (with pedestal)"
      },
-     "value": 56
-    },
-    {
-     "name": {
-      "de": "Taipei 101",
-      "en": "Taipei 101"
-     },
-     "value": 508
+     "value": 93
     },
     {
      "name": {
@@ -1622,24 +1460,59 @@
     },
     {
      "name": {
-      "de": "Freiheitsstatue (mit Sockel)",
-      "en": "Statue of Liberty (with pedestal)"
+      "de": "Merdeka 118 (Kuala Lumpur)",
+      "en": "Merdeka 118 (Kuala Lumpur)"
      },
-     "value": 93
+     "value": 679
     },
     {
      "name": {
-      "de": "Petronas Towers",
-      "en": "Petronas Towers"
+      "de": "Atomium",
+      "en": "Atomium"
      },
-     "value": 452
+     "value": 102
     },
     {
      "name": {
-      "de": "Lotte World Tower (Seoul)",
-      "en": "Lotte World Tower (Seoul)"
+      "de": "Empire State Building (mit Antenne)",
+      "en": "Empire State Building (with antenna)"
      },
-     "value": 555
+     "value": 443
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Space Needle (Seattle)",
+      "en": "Space Needle (Seattle)"
+     },
+     "value": 184
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa (Dubai)",
+      "en": "Burj Khalifa (Dubai)"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "CN Tower (Toronto)",
+      "en": "CN Tower (Toronto)"
+     },
+     "value": 553
     }
    ],
    "source": {
@@ -1676,10 +1549,10 @@
    "items": [
     {
      "name": {
-      "de": "Burj Khalifa (Dubai)",
-      "en": "Burj Khalifa (Dubai)"
+      "de": "Lotte World Tower (Seoul)",
+      "en": "Lotte World Tower (Seoul)"
      },
-     "value": 828
+     "value": 555
     },
     {
      "name": {
@@ -1690,34 +1563,6 @@
     },
     {
      "name": {
-      "de": "Taipei 101",
-      "en": "Taipei 101"
-     },
-     "value": 508
-    },
-    {
-     "name": {
-      "de": "Kölner Dom",
-      "en": "Cologne Cathedral"
-     },
-     "value": 157.4
-    },
-    {
-     "name": {
-      "de": "Space Needle (Seattle)",
-      "en": "Space Needle (Seattle)"
-     },
-     "value": 184
-    },
-    {
-     "name": {
-      "de": "Lotte World Tower (Seoul)",
-      "en": "Lotte World Tower (Seoul)"
-     },
-     "value": 555
-    },
-    {
-     "name": {
       "de": "Petronas Towers",
       "en": "Petronas Towers"
      },
@@ -1725,31 +1570,59 @@
     },
     {
      "name": {
-      "de": "Eiffelturm",
-      "en": "Eiffel Tower"
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
      },
-     "value": 330
+     "value": 161.5
     },
     {
      "name": {
-      "de": "Merdeka 118 (Kuala Lumpur)",
-      "en": "Merdeka 118 (Kuala Lumpur)"
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
      },
-     "value": 679
+     "value": 110
     },
     {
      "name": {
-      "de": "Atomium",
-      "en": "Atomium"
+      "de": "Tokyo Skytree",
+      "en": "Tokyo Skytree"
      },
-     "value": 102
+     "value": 634
     },
     {
      "name": {
-      "de": "Freiheitsstatue (mit Sockel)",
-      "en": "Statue of Liberty (with pedestal)"
+      "de": "Commerzbank Tower (ohne Antenne)",
+      "en": "Commerzbank Tower (without antenna)"
      },
-     "value": 93
+     "value": 259
+    },
+    {
+     "name": {
+      "de": "Taipei 101",
+      "en": "Taipei 101"
+     },
+     "value": 508
+    },
+    {
+     "name": {
+      "de": "The Shard (London)",
+      "en": "The Shard (London)"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa (Dubai)",
+      "en": "Burj Khalifa (Dubai)"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Space Needle (Seattle)",
+      "en": "Space Needle (Seattle)"
+     },
+     "value": 184
     },
     {
      "name": {
@@ -1793,73 +1666,10 @@
    "items": [
     {
      "name": {
-      "de": "Merdeka 118 (Kuala Lumpur)",
-      "en": "Merdeka 118 (Kuala Lumpur)"
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
      },
-     "value": 679
-    },
-    {
-     "name": {
-      "de": "Empire State Building (mit Antenne)",
-      "en": "Empire State Building (with antenna)"
-     },
-     "value": 443
-    },
-    {
-     "name": {
-      "de": "Berliner Fernsehturm",
-      "en": "Berlin TV Tower"
-     },
-     "value": 368
-    },
-    {
-     "name": {
-      "de": "Space Needle (Seattle)",
-      "en": "Space Needle (Seattle)"
-     },
-     "value": 184
-    },
-    {
-     "name": {
-      "de": "Hamburger Michel",
-      "en": "St. Michael's Church, Hamburg"
-     },
-     "value": 132
-    },
-    {
-     "name": {
-      "de": "Schiefer Turm von Pisa",
-      "en": "Leaning Tower of Pisa"
-     },
-     "value": 56
-    },
-    {
-     "name": {
-      "de": "Freiheitsstatue (mit Sockel)",
-      "en": "Statue of Liberty (with pedestal)"
-     },
-     "value": 93
-    },
-    {
-     "name": {
-      "de": "Eiffelturm",
-      "en": "Eiffel Tower"
-     },
-     "value": 330
-    },
-    {
-     "name": {
-      "de": "Taipei 101",
-      "en": "Taipei 101"
-     },
-     "value": 508
-    },
-    {
-     "name": {
-      "de": "Burj Khalifa (Dubai)",
-      "en": "Burj Khalifa (Dubai)"
-     },
-     "value": 828
+     "value": 157.4
     },
     {
      "name": {
@@ -1870,10 +1680,59 @@
     },
     {
      "name": {
-      "de": "Kölner Dom",
-      "en": "Cologne Cathedral"
+      "de": "Empire State Building (mit Antenne)",
+      "en": "Empire State Building (with antenna)"
      },
-     "value": 157.4
+     "value": 443
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (mit Sockel)",
+      "en": "Statue of Liberty (with pedestal)"
+     },
+     "value": 93
+    },
+    {
+     "name": {
+      "de": "Merdeka 118 (Kuala Lumpur)",
+      "en": "Merdeka 118 (Kuala Lumpur)"
+     },
+     "value": 679
+    },
+    {
+     "name": {
+      "de": "Lotte World Tower (Seoul)",
+      "en": "Lotte World Tower (Seoul)"
+     },
+     "value": 555
+    },
+    {
+     "name": {
+      "de": "The Shard (London)",
+      "en": "The Shard (London)"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Taipei 101",
+      "en": "Taipei 101"
+     },
+     "value": 508
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Hamburger Michel",
+      "en": "St. Michael's Church, Hamburg"
+     },
+     "value": 132
     }
    ],
    "source": {
@@ -1910,13 +1769,6 @@
    "items": [
     {
      "name": {
-      "de": "Petronas Towers",
-      "en": "Petronas Towers"
-     },
-     "value": 452
-    },
-    {
-     "name": {
       "de": "Schiefer Turm von Pisa",
       "en": "Leaning Tower of Pisa"
      },
@@ -1924,38 +1776,24 @@
     },
     {
      "name": {
-      "de": "Ulmer Münster",
-      "en": "Ulm Minster"
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
      },
-     "value": 161.5
+     "value": 26
     },
     {
      "name": {
-      "de": "Elbphilharmonie",
-      "en": "Elbphilharmonie"
+      "de": "Commerzbank Tower (ohne Antenne)",
+      "en": "Commerzbank Tower (without antenna)"
      },
-     "value": 110
+     "value": 259
     },
     {
      "name": {
-      "de": "Tokyo Skytree",
-      "en": "Tokyo Skytree"
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
      },
-     "value": 634
-    },
-    {
-     "name": {
-      "de": "Eiffelturm",
-      "en": "Eiffel Tower"
-     },
-     "value": 330
-    },
-    {
-     "name": {
-      "de": "Hamburger Michel",
-      "en": "St. Michael's Church, Hamburg"
-     },
-     "value": 132
+     "value": 157.4
     },
     {
      "name": {
@@ -1966,6 +1804,27 @@
     },
     {
      "name": {
+      "de": "Tokyo Skytree",
+      "en": "Tokyo Skytree"
+     },
+     "value": 634
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (mit Sockel)",
+      "en": "Statue of Liberty (with pedestal)"
+     },
+     "value": 93
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 110
+    },
+    {
+     "name": {
       "de": "CN Tower (Toronto)",
       "en": "CN Tower (Toronto)"
      },
@@ -1973,24 +1832,17 @@
     },
     {
      "name": {
-      "de": "Burj Khalifa (Dubai)",
-      "en": "Burj Khalifa (Dubai)"
+      "de": "Petronas Towers",
+      "en": "Petronas Towers"
      },
-     "value": 828
+     "value": 452
     },
     {
      "name": {
-      "de": "Taipei 101",
-      "en": "Taipei 101"
+      "de": "Cheops-Pyramide (heute)",
+      "en": "Great Pyramid of Giza (today)"
      },
-     "value": 508
-    },
-    {
-     "name": {
-      "de": "Commerzbank Tower (ohne Antenne)",
-      "en": "Commerzbank Tower (without antenna)"
-     },
-     "value": 259
+     "value": 139
     }
    ],
    "source": {
@@ -2027,10 +1879,10 @@
    "items": [
     {
      "name": {
-      "de": "Eiffelturm",
-      "en": "Eiffel Tower"
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
      },
-     "value": 330
+     "value": 161.5
     },
     {
      "name": {
@@ -2041,59 +1893,24 @@
     },
     {
      "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 330
+    },
+    {
+     "name": {
+      "de": "Lotte World Tower (Seoul)",
+      "en": "Lotte World Tower (Seoul)"
+     },
+     "value": 555
+    },
+    {
+     "name": {
       "de": "Taipei 101",
       "en": "Taipei 101"
      },
      "value": 508
-    },
-    {
-     "name": {
-      "de": "Commerzbank Tower (ohne Antenne)",
-      "en": "Commerzbank Tower (without antenna)"
-     },
-     "value": 259
-    },
-    {
-     "name": {
-      "de": "Freiheitsstatue (mit Sockel)",
-      "en": "Statue of Liberty (with pedestal)"
-     },
-     "value": 93
-    },
-    {
-     "name": {
-      "de": "Merdeka 118 (Kuala Lumpur)",
-      "en": "Merdeka 118 (Kuala Lumpur)"
-     },
-     "value": 679
-    },
-    {
-     "name": {
-      "de": "Burj Khalifa (Dubai)",
-      "en": "Burj Khalifa (Dubai)"
-     },
-     "value": 828
-    },
-    {
-     "name": {
-      "de": "Schiefer Turm von Pisa",
-      "en": "Leaning Tower of Pisa"
-     },
-     "value": 56
-    },
-    {
-     "name": {
-      "de": "Hamburger Michel",
-      "en": "St. Michael's Church, Hamburg"
-     },
-     "value": 132
-    },
-    {
-     "name": {
-      "de": "Kölner Dom",
-      "en": "Cologne Cathedral"
-     },
-     "value": 157.4
     },
     {
      "name": {
@@ -2104,10 +1921,31 @@
     },
     {
      "name": {
-      "de": "Space Needle (Seattle)",
-      "en": "Space Needle (Seattle)"
+      "de": "Tokyo Skytree",
+      "en": "Tokyo Skytree"
      },
-     "value": 184
+     "value": 634
+    },
+    {
+     "name": {
+      "de": "Commerzbank Tower (ohne Antenne)",
+      "en": "Commerzbank Tower (without antenna)"
+     },
+     "value": 259
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (heute)",
+      "en": "Great Pyramid of Giza (today)"
+     },
+     "value": 139
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa (Dubai)",
+      "en": "Burj Khalifa (Dubai)"
+     },
+     "value": 828
     }
    ],
    "source": {
@@ -2144,31 +1982,10 @@
    "items": [
     {
      "name": {
-      "de": "Rheinbrücke Emmerich",
-      "en": "Emmerich Rhine Bridge"
+      "de": "Humber Bridge",
+      "en": "Humber Bridge"
      },
-     "value": 500
-    },
-    {
-     "name": {
-      "de": "Golden Gate Bridge",
-      "en": "Golden Gate Bridge"
-     },
-     "value": 1280
-    },
-    {
-     "name": {
-      "de": "Pont de Normandie",
-      "en": "Pont de Normandie"
-     },
-     "value": 856
-    },
-    {
-     "name": {
-      "de": "Köhlbrandbrücke",
-      "en": "Köhlbrand Bridge"
-     },
-     "value": 325
+     "value": 1410
     },
     {
      "name": {
@@ -2179,17 +1996,31 @@
     },
     {
      "name": {
-      "de": "1915-Çanakkale-Brücke",
-      "en": "1915 Çanakkale Bridge"
+      "de": "Akashi-Kaikyō-Brücke",
+      "en": "Akashi Kaikyō Bridge"
      },
-     "value": 2023
+     "value": 1991
     },
     {
      "name": {
-      "de": "Humber Bridge",
-      "en": "Humber Bridge"
+      "de": "Pont de Normandie",
+      "en": "Pont de Normandie"
      },
-     "value": 1410
+     "value": 856
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 61
+    },
+    {
+     "name": {
+      "de": "Brooklyn Bridge",
+      "en": "Brooklyn Bridge"
+     },
+     "value": 486
     },
     {
      "name": {
@@ -2200,10 +2031,17 @@
     },
     {
      "name": {
-      "de": "Tower Bridge",
-      "en": "Tower Bridge"
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
      },
-     "value": 61
+     "value": 1280
+    },
+    {
+     "name": {
+      "de": "Köhlbrandbrücke",
+      "en": "Köhlbrand Bridge"
+     },
+     "value": 325
     }
    ],
    "source": {
@@ -2240,6 +2078,48 @@
    "items": [
     {
      "name": {
+      "de": "Simplontunnel",
+      "en": "Simplon Tunnel"
+     },
+     "value": 19.8
+    },
+    {
+     "name": {
+      "de": "Rennsteigtunnel",
+      "en": "Rennsteig Tunnel"
+     },
+     "value": 7.9
+    },
+    {
+     "name": {
+      "de": "Lærdalstunnel (Straße)",
+      "en": "Lærdal Tunnel (road)"
+     },
+     "value": 24.5
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 57.1
+    },
+    {
+     "name": {
+      "de": "Neuer Elbtunnel (Hamburg)",
+      "en": "New Elbe Tunnel (Hamburg)"
+     },
+     "value": 3.3
+    },
+    {
+     "name": {
+      "de": "Gotthard-Straßentunnel",
+      "en": "Gotthard Road Tunnel"
+     },
+     "value": 16.9
+    },
+    {
+     "name": {
       "de": "Eurotunnel",
       "en": "Channel Tunnel"
      },
@@ -2254,31 +2134,10 @@
     },
     {
      "name": {
-      "de": "Simplontunnel",
-      "en": "Simplon Tunnel"
+      "de": "Kaiser-Wilhelm-Tunnel",
+      "en": "Kaiser Wilhelm Tunnel"
      },
-     "value": 19.8
-    },
-    {
-     "name": {
-      "de": "Lærdalstunnel (Straße)",
-      "en": "Lærdal Tunnel (road)"
-     },
-     "value": 24.5
-    },
-    {
-     "name": {
-      "de": "Rennsteigtunnel",
-      "en": "Rennsteig Tunnel"
-     },
-     "value": 7.9
-    },
-    {
-     "name": {
-      "de": "Neuer Elbtunnel (Hamburg)",
-      "en": "New Elbe Tunnel (Hamburg)"
-     },
-     "value": 3.3
+     "value": 4.2
     },
     {
      "name": {
@@ -2286,27 +2145,6 @@
       "en": "Lötschberg Base Tunnel"
      },
      "value": 34.6
-    },
-    {
-     "name": {
-      "de": "Gotthard-Basistunnel",
-      "en": "Gotthard Base Tunnel"
-     },
-     "value": 57.1
-    },
-    {
-     "name": {
-      "de": "Gotthard-Straßentunnel",
-      "en": "Gotthard Road Tunnel"
-     },
-     "value": 16.9
-    },
-    {
-     "name": {
-      "de": "Kaiser-Wilhelm-Tunnel",
-      "en": "Kaiser Wilhelm Tunnel"
-     },
-     "value": 4.2
     },
     {
      "name": {
@@ -2350,45 +2188,10 @@
    "items": [
     {
      "name": {
-      "de": "Raumstation ISS",
-      "en": "International Space Station"
+      "de": "ICE 3 (im Linienbetrieb)",
+      "en": "ICE 3 train (in service)"
      },
-     "value": 27600
-    },
-    {
-     "name": {
-      "de": "Boeing 747 (Reisegeschwindigkeit)",
-      "en": "Boeing 747 (cruising speed)"
-     },
-     "value": 900
-    },
-    {
-     "name": {
-      "de": "Formel-1-Wagen (Spitzentempo)",
-      "en": "Formula 1 car (top speed)"
-     },
-     "value": 370
-    },
-    {
-     "name": {
-      "de": "Transrapid Shanghai (Betrieb)",
-      "en": "Shanghai Maglev (in service)"
-     },
-     "value": 431
-    },
-    {
-     "name": {
-      "de": "Richtgeschwindigkeit Autobahn",
-      "en": "Recommended speed on German motorways"
-     },
-     "value": 130
-    },
-    {
-     "name": {
-      "de": "TGV (Rekordfahrt 2007)",
-      "en": "TGV (2007 record run)"
-     },
-     "value": 574.8
+     "value": 300
     },
     {
      "name": {
@@ -2399,24 +2202,17 @@
     },
     {
      "name": {
+      "de": "Formel-1-Wagen (Spitzentempo)",
+      "en": "Formula 1 car (top speed)"
+     },
+     "value": 370
+    },
+    {
+     "name": {
       "de": "Containerschiff (Reisegeschwindigkeit)",
       "en": "Container ship (cruising speed)"
      },
      "value": 45
-    },
-    {
-     "name": {
-      "de": "E-Scooter (in Deutschland erlaubt)",
-      "en": "E-scooter (legal limit in Germany)"
-     },
-     "value": 20
-    },
-    {
-     "name": {
-      "de": "Concorde (Reisegeschwindigkeit)",
-      "en": "Concorde (cruising speed)"
-     },
-     "value": 2180
     },
     {
      "name": {
@@ -2427,305 +2223,10 @@
     },
     {
      "name": {
-      "de": "ICE 3 (im Linienbetrieb)",
-      "en": "ICE 3 train (in service)"
-     },
-     "value": 300
-    }
-   ],
-   "source": {
-    "title": "Herstellerangaben und Fahrzeugdaten (Übersicht)",
-    "publisher": "ADAC / Deutsche Bahn / Herstellerdatenblätter",
-    "year": 2024,
-    "url": "https://www.adac.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "tec-speed-022",
-   "category": "TECHNOLOGY",
-   "difficulty": 1,
-   "question": {
-    "de": "Wie schnell ist es unterwegs?",
-    "en": "How fast does it travel?"
-   },
-   "from": {
-    "de": "langsam",
-    "en": "slow"
-   },
-   "to": {
-    "de": "schnell",
-    "en": "fast"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km/h",
-    "en": "km/h"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Containerschiff (Reisegeschwindigkeit)",
-      "en": "Container ship (cruising speed)"
-     },
-     "value": 45
-    },
-    {
-     "name": {
-      "de": "ICE 3 (im Linienbetrieb)",
-      "en": "ICE 3 train (in service)"
-     },
-     "value": 300
-    },
-    {
-     "name": {
-      "de": "Formel-1-Wagen (Spitzentempo)",
-      "en": "Formula 1 car (top speed)"
-     },
-     "value": 370
-    },
-    {
-     "name": {
-      "de": "TGV (Rekordfahrt 2007)",
-      "en": "TGV (2007 record run)"
-     },
-     "value": 574.8
-    },
-    {
-     "name": {
-      "de": "Hubschrauber (Reisegeschwindigkeit, typisch)",
-      "en": "Helicopter (typical cruising speed)"
-     },
-     "value": 250
-    },
-    {
-     "name": {
-      "de": "Fußgänger",
-      "en": "Pedestrian"
-     },
-     "value": 5
-    },
-    {
-     "name": {
-      "de": "Boeing 747 (Reisegeschwindigkeit)",
-      "en": "Boeing 747 (cruising speed)"
-     },
-     "value": 900
-    },
-    {
-     "name": {
-      "de": "Transrapid Shanghai (Betrieb)",
-      "en": "Shanghai Maglev (in service)"
-     },
-     "value": 431
-    },
-    {
-     "name": {
-      "de": "Pedelec (Unterstützung bis)",
-      "en": "Pedelec (assisted up to)"
-     },
-     "value": 25
-    },
-    {
-     "name": {
-      "de": "Raumstation ISS",
-      "en": "International Space Station"
-     },
-     "value": 27600
-    },
-    {
-     "name": {
       "de": "E-Scooter (in Deutschland erlaubt)",
       "en": "E-scooter (legal limit in Germany)"
      },
      "value": 20
-    },
-    {
-     "name": {
-      "de": "Richtgeschwindigkeit Autobahn",
-      "en": "Recommended speed on German motorways"
-     },
-     "value": 130
-    }
-   ],
-   "source": {
-    "title": "Herstellerangaben und Fahrzeugdaten (Übersicht)",
-    "publisher": "ADAC / Deutsche Bahn / Herstellerdatenblätter",
-    "year": 2024,
-    "url": "https://www.adac.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "tec-speed-023",
-   "category": "TECHNOLOGY",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie schnell ist es unterwegs?",
-    "en": "How fast does it travel?"
-   },
-   "from": {
-    "de": "langsam",
-    "en": "slow"
-   },
-   "to": {
-    "de": "schnell",
-    "en": "fast"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km/h",
-    "en": "km/h"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Formel-1-Wagen (Spitzentempo)",
-      "en": "Formula 1 car (top speed)"
-     },
-     "value": 370
-    },
-    {
-     "name": {
-      "de": "Fußgänger",
-      "en": "Pedestrian"
-     },
-     "value": 5
-    },
-    {
-     "name": {
-      "de": "Concorde (Reisegeschwindigkeit)",
-      "en": "Concorde (cruising speed)"
-     },
-     "value": 2180
-    },
-    {
-     "name": {
-      "de": "ICE 3 (im Linienbetrieb)",
-      "en": "ICE 3 train (in service)"
-     },
-     "value": 300
-    },
-    {
-     "name": {
-      "de": "Hubschrauber (Reisegeschwindigkeit, typisch)",
-      "en": "Helicopter (typical cruising speed)"
-     },
-     "value": 250
-    },
-    {
-     "name": {
-      "de": "Boeing 747 (Reisegeschwindigkeit)",
-      "en": "Boeing 747 (cruising speed)"
-     },
-     "value": 900
-    },
-    {
-     "name": {
-      "de": "Transrapid Shanghai (Betrieb)",
-      "en": "Shanghai Maglev (in service)"
-     },
-     "value": 431
-    },
-    {
-     "name": {
-      "de": "TGV (Rekordfahrt 2007)",
-      "en": "TGV (2007 record run)"
-     },
-     "value": 574.8
-    },
-    {
-     "name": {
-      "de": "Raumstation ISS",
-      "en": "International Space Station"
-     },
-     "value": 27600
-    },
-    {
-     "name": {
-      "de": "E-Scooter (in Deutschland erlaubt)",
-      "en": "E-scooter (legal limit in Germany)"
-     },
-     "value": 20
-    },
-    {
-     "name": {
-      "de": "Containerschiff (Reisegeschwindigkeit)",
-      "en": "Container ship (cruising speed)"
-     },
-     "value": 45
-    },
-    {
-     "name": {
-      "de": "Richtgeschwindigkeit Autobahn",
-      "en": "Recommended speed on German motorways"
-     },
-     "value": 130
-    }
-   ],
-   "source": {
-    "title": "Herstellerangaben und Fahrzeugdaten (Übersicht)",
-    "publisher": "ADAC / Deutsche Bahn / Herstellerdatenblätter",
-    "year": 2024,
-    "url": "https://www.adac.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "tec-speed-024",
-   "category": "TECHNOLOGY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie schnell ist es unterwegs?",
-    "en": "How fast does it travel?"
-   },
-   "from": {
-    "de": "langsam",
-    "en": "slow"
-   },
-   "to": {
-    "de": "schnell",
-    "en": "fast"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "km/h",
-    "en": "km/h"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Transrapid Shanghai (Betrieb)",
-      "en": "Shanghai Maglev (in service)"
-     },
-     "value": 431
-    },
-    {
-     "name": {
-      "de": "Boeing 747 (Reisegeschwindigkeit)",
-      "en": "Boeing 747 (cruising speed)"
-     },
-     "value": 900
-    },
-    {
-     "name": {
-      "de": "Concorde (Reisegeschwindigkeit)",
-      "en": "Concorde (cruising speed)"
-     },
-     "value": 2180
-    },
-    {
-     "name": {
-      "de": "Formel-1-Wagen (Spitzentempo)",
-      "en": "Formula 1 car (top speed)"
-     },
-     "value": 370
     },
     {
      "name": {
@@ -2743,34 +2244,6 @@
     },
     {
      "name": {
-      "de": "Pedelec (Unterstützung bis)",
-      "en": "Pedelec (assisted up to)"
-     },
-     "value": 25
-    },
-    {
-     "name": {
-      "de": "Hubschrauber (Reisegeschwindigkeit, typisch)",
-      "en": "Helicopter (typical cruising speed)"
-     },
-     "value": 250
-    },
-    {
-     "name": {
-      "de": "Containerschiff (Reisegeschwindigkeit)",
-      "en": "Container ship (cruising speed)"
-     },
-     "value": 45
-    },
-    {
-     "name": {
-      "de": "TGV (Rekordfahrt 2007)",
-      "en": "TGV (2007 record run)"
-     },
-     "value": 574.8
-    },
-    {
-     "name": {
       "de": "Fußgänger",
       "en": "Pedestrian"
      },
@@ -2778,10 +2251,24 @@
     },
     {
      "name": {
-      "de": "E-Scooter (in Deutschland erlaubt)",
-      "en": "E-scooter (legal limit in Germany)"
+      "de": "Transrapid Shanghai (Betrieb)",
+      "en": "Shanghai Maglev (in service)"
      },
-     "value": 20
+     "value": 431
+    },
+    {
+     "name": {
+      "de": "Boeing 747 (Reisegeschwindigkeit)",
+      "en": "Boeing 747 (cruising speed)"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "TGV (Rekordfahrt 2007)",
+      "en": "TGV (2007 record run)"
+     },
+     "value": 574.8
     }
    ],
    "source": {
@@ -2818,10 +2305,31 @@
    "items": [
     {
      "name": {
-      "de": "Space Shuttle (beim Start, gesamt)",
-      "en": "Space Shuttle stack (at launch)"
+      "de": "Elektro-Limousine (z. B. Tesla Model S)",
+      "en": "Electric saloon (e.g. Tesla Model S)"
      },
-     "value": 2030000
+     "value": 2100
+    },
+    {
+     "name": {
+      "de": "E-Bike (typisch)",
+      "en": "E-bike (typical)"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Airbus A380 (max. Startgewicht)",
+      "en": "Airbus A380 (max. take-off weight)"
+     },
+     "value": 575000
+    },
+    {
+     "name": {
+      "de": "Rennrad",
+      "en": "Racing bicycle"
+     },
+     "value": 8
     },
     {
      "name": {
@@ -2832,6 +2340,27 @@
     },
     {
      "name": {
+      "de": "Lkw-Zug (zulässig in DE)",
+      "en": "Lorry (legal max. in Germany)"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "ICE 3 (Zug)",
+      "en": "ICE 3 train"
+     },
+     "value": 409000
+    },
+    {
+     "name": {
+      "de": "Space Shuttle (beim Start, gesamt)",
+      "en": "Space Shuttle stack (at launch)"
+     },
+     "value": 2030000
+    },
+    {
+     "name": {
       "de": "Kompaktwagen (z. B. VW Golf)",
       "en": "Compact car (e.g. VW Golf)"
      },
@@ -2839,10 +2368,10 @@
     },
     {
      "name": {
-      "de": "Motorroller (125 cm³)",
-      "en": "Scooter (125 cc)"
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
      },
-     "value": 130
+     "value": 10100000
     },
     {
      "name": {
@@ -2853,286 +2382,10 @@
     },
     {
      "name": {
-      "de": "E-Bike (typisch)",
-      "en": "E-bike (typical)"
-     },
-     "value": 25
-    },
-    {
-     "name": {
-      "de": "Eiffelturm",
-      "en": "Eiffel Tower"
-     },
-     "value": 10100000
-    },
-    {
-     "name": {
       "de": "Kampfpanzer Leopard 2",
       "en": "Leopard 2 tank"
      },
      "value": 62000
-    },
-    {
-     "name": {
-      "de": "Airbus A380 (max. Startgewicht)",
-      "en": "Airbus A380 (max. take-off weight)"
-     },
-     "value": 575000
-    },
-    {
-     "name": {
-      "de": "Linienbus (leer)",
-      "en": "City bus (empty)"
-     },
-     "value": 12000
-    },
-    {
-     "name": {
-      "de": "Elektro-Limousine (z. B. Tesla Model S)",
-      "en": "Electric saloon (e.g. Tesla Model S)"
-     },
-     "value": 2100
-    },
-    {
-     "name": {
-      "de": "Rennrad",
-      "en": "Racing bicycle"
-     },
-     "value": 8
-    }
-   ],
-   "source": {
-    "title": "Herstellerangaben und Fahrzeugdaten (Übersicht)",
-    "publisher": "ADAC / Deutsche Bahn / Herstellerdatenblätter",
-    "year": 2024,
-    "url": "https://www.adac.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "tec-weight-026",
-   "category": "TECHNOLOGY",
-   "difficulty": 2,
-   "question": {
-    "de": "Wie schwer ist es?",
-    "en": "How heavy is it?"
-   },
-   "from": {
-    "de": "leicht",
-    "en": "light"
-   },
-   "to": {
-    "de": "schwer",
-    "en": "heavy"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "kg",
-    "en": "kg"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Lkw-Zug (zulässig in DE)",
-      "en": "Lorry (legal max. in Germany)"
-     },
-     "value": 40000
-    },
-    {
-     "name": {
-      "de": "Airbus A380 (max. Startgewicht)",
-      "en": "Airbus A380 (max. take-off weight)"
-     },
-     "value": 575000
-    },
-    {
-     "name": {
-      "de": "Kampfpanzer Leopard 2",
-      "en": "Leopard 2 tank"
-     },
-     "value": 62000
-    },
-    {
-     "name": {
-      "de": "Motorroller (125 cm³)",
-      "en": "Scooter (125 cc)"
-     },
-     "value": 130
-    },
-    {
-     "name": {
-      "de": "Space Shuttle (beim Start, gesamt)",
-      "en": "Space Shuttle stack (at launch)"
-     },
-     "value": 2030000
-    },
-    {
-     "name": {
-      "de": "Eiffelturm",
-      "en": "Eiffel Tower"
-     },
-     "value": 10100000
-    },
-    {
-     "name": {
-      "de": "Elektro-Limousine (z. B. Tesla Model S)",
-      "en": "Electric saloon (e.g. Tesla Model S)"
-     },
-     "value": 2100
-    },
-    {
-     "name": {
-      "de": "E-Bike (typisch)",
-      "en": "E-bike (typical)"
-     },
-     "value": 25
-    },
-    {
-     "name": {
-      "de": "Kompaktwagen (z. B. VW Golf)",
-      "en": "Compact car (e.g. VW Golf)"
-     },
-     "value": 1300
-    },
-    {
-     "name": {
-      "de": "Rennrad",
-      "en": "Racing bicycle"
-     },
-     "value": 8
-    },
-    {
-     "name": {
-      "de": "ICE 3 (Zug)",
-      "en": "ICE 3 train"
-     },
-     "value": 409000
-    },
-    {
-     "name": {
-      "de": "Linienbus (leer)",
-      "en": "City bus (empty)"
-     },
-     "value": 12000
-    }
-   ],
-   "source": {
-    "title": "Herstellerangaben und Fahrzeugdaten (Übersicht)",
-    "publisher": "ADAC / Deutsche Bahn / Herstellerdatenblätter",
-    "year": 2024,
-    "url": "https://www.adac.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "tec-weight-027",
-   "category": "TECHNOLOGY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie schwer ist es?",
-    "en": "How heavy is it?"
-   },
-   "from": {
-    "de": "leicht",
-    "en": "light"
-   },
-   "to": {
-    "de": "schwer",
-    "en": "heavy"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "kg",
-    "en": "kg"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Lkw-Zug (zulässig in DE)",
-      "en": "Lorry (legal max. in Germany)"
-     },
-     "value": 40000
-    },
-    {
-     "name": {
-      "de": "Space Shuttle (beim Start, gesamt)",
-      "en": "Space Shuttle stack (at launch)"
-     },
-     "value": 2030000
-    },
-    {
-     "name": {
-      "de": "Linienbus (leer)",
-      "en": "City bus (empty)"
-     },
-     "value": 12000
-    },
-    {
-     "name": {
-      "de": "Kompaktwagen (z. B. VW Golf)",
-      "en": "Compact car (e.g. VW Golf)"
-     },
-     "value": 1300
-    },
-    {
-     "name": {
-      "de": "Elektro-Limousine (z. B. Tesla Model S)",
-      "en": "Electric saloon (e.g. Tesla Model S)"
-     },
-     "value": 2100
-    },
-    {
-     "name": {
-      "de": "Airbus A380 (max. Startgewicht)",
-      "en": "Airbus A380 (max. take-off weight)"
-     },
-     "value": 575000
-    },
-    {
-     "name": {
-      "de": "Motorroller (125 cm³)",
-      "en": "Scooter (125 cc)"
-     },
-     "value": 130
-    },
-    {
-     "name": {
-      "de": "Eiffelturm",
-      "en": "Eiffel Tower"
-     },
-     "value": 10100000
-    },
-    {
-     "name": {
-      "de": "ICE 3 (Zug)",
-      "en": "ICE 3 train"
-     },
-     "value": 409000
-    },
-    {
-     "name": {
-      "de": "Rennrad",
-      "en": "Racing bicycle"
-     },
-     "value": 8
-    },
-    {
-     "name": {
-      "de": "E-Bike (typisch)",
-      "en": "E-bike (typical)"
-     },
-     "value": 25
-    },
-    {
-     "name": {
-      "de": "Titanic (Verdrängung)",
-      "en": "Titanic (displacement)"
-     },
-     "value": 52310000
     }
    ],
    "source": {
@@ -3169,17 +2422,10 @@
    "items": [
     {
      "name": {
-      "de": "Blu-ray (zweilagig)",
-      "en": "Blu-ray (dual layer)"
+      "de": "Blu-ray (einlagig)",
+      "en": "Blu-ray (single layer)"
      },
-     "value": 50000000000
-    },
-    {
-     "name": {
-      "de": "1-Terabyte-Festplatte",
-      "en": "1 terabyte hard drive"
-     },
-     "value": 1000000000000
+     "value": 25000000000
     },
     {
      "name": {
@@ -3190,10 +2436,17 @@
     },
     {
      "name": {
-      "de": "Zip-Diskette (frühe Version)",
-      "en": "Zip disk (early)"
+      "de": "DVD (einlagig)",
+      "en": "DVD (single layer)"
      },
-     "value": 100000000
+     "value": 4700000000
+    },
+    {
+     "name": {
+      "de": "Blu-ray (zweilagig)",
+      "en": "Blu-ray (dual layer)"
+     },
+     "value": 50000000000
     },
     {
      "name": {
@@ -3204,130 +2457,6 @@
     },
     {
      "name": {
-      "de": "Arbeitsspeicher Apollo-Bordcomputer",
-      "en": "Apollo Guidance Computer RAM"
-     },
-     "value": 4096
-    },
-    {
-     "name": {
-      "de": "Arbeitsspeicher Commodore 64",
-      "en": "Commodore 64 RAM"
-     },
-     "value": 65536
-    },
-    {
-     "name": {
-      "de": "Ein Textzeichen (ASCII)",
-      "en": "One text character (ASCII)"
-     },
-     "value": 1
-    },
-    {
-     "name": {
-      "de": "Game-Boy-Modul (Tetris)",
-      "en": "Game Boy cartridge (Tetris)"
-     },
-     "value": 32768
-    },
-    {
-     "name": {
-      "de": "CD-ROM",
-      "en": "CD-ROM"
-     },
-     "value": 700000000
-    },
-    {
-     "name": {
-      "de": "Blu-ray (einlagig)",
-      "en": "Blu-ray (single layer)"
-     },
-     "value": 25000000000
-    },
-    {
-     "name": {
-      "de": "DVD (einlagig)",
-      "en": "DVD (single layer)"
-     },
-     "value": 4700000000
-    }
-   ],
-   "source": {
-    "title": "Speichermedien – technische Spezifikationen",
-    "publisher": "Heise Medien (c't)",
-    "year": 2024,
-    "url": "https://www.heise.de/ct/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "tec-storage-029",
-   "category": "TECHNOLOGY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie viele Daten passen darauf?",
-    "en": "How much data does it hold?"
-   },
-   "from": {
-    "de": "wenige",
-    "en": "few"
-   },
-   "to": {
-    "de": "viele",
-    "en": "many"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Byte",
-    "en": "bytes"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "DVD (einlagig)",
-      "en": "DVD (single layer)"
-     },
-     "value": 4700000000
-    },
-    {
-     "name": {
-      "de": "CD-ROM",
-      "en": "CD-ROM"
-     },
-     "value": 700000000
-    },
-    {
-     "name": {
-      "de": "Ein Textzeichen (ASCII)",
-      "en": "One text character (ASCII)"
-     },
-     "value": 1
-    },
-    {
-     "name": {
-      "de": "Blu-ray (zweilagig)",
-      "en": "Blu-ray (dual layer)"
-     },
-     "value": 50000000000
-    },
-    {
-     "name": {
-      "de": "Game-Boy-Modul (Tetris)",
-      "en": "Game Boy cartridge (Tetris)"
-     },
-     "value": 32768
-    },
-    {
-     "name": {
-      "de": "Arbeitsspeicher Apollo-Bordcomputer",
-      "en": "Apollo Guidance Computer RAM"
-     },
-     "value": 4096
-    },
-    {
-     "name": {
       "de": "1-Terabyte-Festplatte",
       "en": "1 terabyte hard drive"
      },
@@ -3342,10 +2471,31 @@
     },
     {
      "name": {
-      "de": "Blu-ray (einlagig)",
-      "en": "Blu-ray (single layer)"
+      "de": "Ein Textzeichen (ASCII)",
+      "en": "One text character (ASCII)"
      },
-     "value": 25000000000
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Apollo-Bordcomputer",
+      "en": "Apollo Guidance Computer RAM"
+     },
+     "value": 4096
+    },
+    {
+     "name": {
+      "de": "Game-Boy-Modul (Tetris)",
+      "en": "Game Boy cartridge (Tetris)"
+     },
+     "value": 32768
+    },
+    {
+     "name": {
+      "de": "CD-ROM",
+      "en": "CD-ROM"
+     },
+     "value": 700000000
     },
     {
      "name": {
@@ -3353,13 +2503,6 @@
       "en": "Commodore 64 RAM"
      },
      "value": 65536
-    },
-    {
-     "name": {
-      "de": "Standard-Musikdatei (MP3, 4 Minuten, ca.)",
-      "en": "Typical MP3 song (4 minutes, approx.)"
-     },
-     "value": 4000000
     }
    ],
    "source": {
@@ -3403,10 +2546,10 @@
     },
     {
      "name": {
-      "de": "Autobatterie",
-      "en": "Car battery"
+      "de": "Lithium-Ionen-Zelle",
+      "en": "Lithium-ion cell"
      },
-     "value": 12
+     "value": 3.7
     },
     {
      "name": {
@@ -3417,31 +2560,10 @@
     },
     {
      "name": {
-      "de": "Zitteraal (Stromstoß, bis zu)",
-      "en": "Electric eel (discharge, up to)"
+      "de": "Weidezaun (Impuls, typisch)",
+      "en": "Electric fence (pulse, typical)"
      },
-     "value": 860
-    },
-    {
-     "name": {
-      "de": "AA-Batterie",
-      "en": "AA battery"
-     },
-     "value": 1.5
-    },
-    {
-     "name": {
-      "de": "Lithium-Ionen-Zelle",
-      "en": "Lithium-ion cell"
-     },
-     "value": 3.7
-    },
-    {
-     "name": {
-      "de": "Steckdose in Deutschland",
-      "en": "Mains socket in Germany"
-     },
-     "value": 230
+     "value": 8000
     },
     {
      "name": {
@@ -3459,10 +2581,10 @@
     },
     {
      "name": {
-      "de": "Weidezaun (Impuls, typisch)",
-      "en": "Electric fence (pulse, typical)"
+      "de": "Steckdose in Deutschland",
+      "en": "Mains socket in Germany"
      },
-     "value": 8000
+     "value": 230
     },
     {
      "name": {
@@ -3473,10 +2595,31 @@
     },
     {
      "name": {
+      "de": "Zitteraal (Stromstoß, bis zu)",
+      "en": "Electric eel (discharge, up to)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
       "de": "Blitz (ca.)",
       "en": "Lightning (approx.)"
      },
      "value": 100000000
+    },
+    {
+     "name": {
+      "de": "AA-Batterie",
+      "en": "AA battery"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Autobatterie",
+      "en": "Car battery"
+     },
+     "value": 12
     }
    ],
    "source": {
@@ -3513,38 +2656,10 @@
    "items": [
     {
      "name": {
-      "de": "USB 3.0",
-      "en": "USB 3.0"
+      "de": "DSL 16000",
+      "en": "DSL 16000"
      },
-     "value": 5000000000
-    },
-    {
-     "name": {
-      "de": "USB 2.0",
-      "en": "USB 2.0"
-     },
-     "value": 480000000
-    },
-    {
-     "name": {
-      "de": "Thunderbolt 4",
-      "en": "Thunderbolt 4"
-     },
-     "value": 40000000000
-    },
-    {
-     "name": {
-      "de": "UMTS (3G, Anfang)",
-      "en": "UMTS (3G, early)"
-     },
-     "value": 384000
-    },
-    {
-     "name": {
-      "de": "VDSL 100",
-      "en": "VDSL 100"
-     },
-     "value": 100000000
+     "value": 16000000
     },
     {
      "name": {
@@ -3552,13 +2667,6 @@
       "en": "Gigabit Ethernet"
      },
      "value": 1000000000
-    },
-    {
-     "name": {
-      "de": "Bluetooth 5 (LE)",
-      "en": "Bluetooth 5 (LE)"
-     },
-     "value": 2000000
     },
     {
      "name": {
@@ -3569,20 +2677,6 @@
     },
     {
      "name": {
-      "de": "WLAN 802.11g",
-      "en": "Wi-Fi 802.11g"
-     },
-     "value": 54000000
-    },
-    {
-     "name": {
-      "de": "ISDN-Kanal",
-      "en": "ISDN channel"
-     },
-     "value": 64000
-    },
-    {
-     "name": {
       "de": "GSM-Datenverbindung",
       "en": "GSM data"
      },
@@ -3590,78 +2684,17 @@
     },
     {
      "name": {
-      "de": "DSL 16000",
-      "en": "DSL 16000"
+      "de": "WLAN 802.11g",
+      "en": "Wi-Fi 802.11g"
      },
-     "value": 16000000
-    }
-   ],
-   "source": {
-    "title": "Übertragungsraten von Schnittstellen und Netzen",
-    "publisher": "Bundesnetzagentur / USB-IF / IEEE",
-    "year": 2024,
-    "url": "https://www.bundesnetzagentur.de/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1
-  },
-  {
-   "id": "tec-data-032",
-   "category": "TECHNOLOGY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wie schnell überträgt es Daten (maximal)?",
-    "en": "How fast does it transfer data (maximum)?"
-   },
-   "from": {
-    "de": "langsam",
-    "en": "slow"
-   },
-   "to": {
-    "de": "schnell",
-    "en": "fast"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Bit/s",
-    "en": "bit/s"
-   },
-   "items": [
+     "value": 54000000
+    },
     {
      "name": {
       "de": "VDSL 100",
       "en": "VDSL 100"
      },
      "value": 100000000
-    },
-    {
-     "name": {
-      "de": "Thunderbolt 4",
-      "en": "Thunderbolt 4"
-     },
-     "value": 40000000000
-    },
-    {
-     "name": {
-      "de": "DSL 16000",
-      "en": "DSL 16000"
-     },
-     "value": 16000000
-    },
-    {
-     "name": {
-      "de": "USB 2.0",
-      "en": "USB 2.0"
-     },
-     "value": 480000000
-    },
-    {
-     "name": {
-      "de": "USB 3.0",
-      "en": "USB 3.0"
-     },
-     "value": 5000000000
     },
     {
      "name": {
@@ -3672,17 +2705,24 @@
     },
     {
      "name": {
-      "de": "Gigabit-Ethernet",
-      "en": "Gigabit Ethernet"
+      "de": "USB 2.0",
+      "en": "USB 2.0"
      },
-     "value": 1000000000
+     "value": 480000000
     },
     {
      "name": {
-      "de": "GSM-Datenverbindung",
-      "en": "GSM data"
+      "de": "Thunderbolt 4",
+      "en": "Thunderbolt 4"
      },
-     "value": 9600
+     "value": 40000000000
+    },
+    {
+     "name": {
+      "de": "USB 3.0",
+      "en": "USB 3.0"
+     },
+     "value": 5000000000
     },
     {
      "name": {
@@ -3697,13 +2737,6 @@
       "en": "UMTS (3G, early)"
      },
      "value": 384000
-    },
-    {
-     "name": {
-      "de": "WLAN 802.11g",
-      "en": "Wi-Fi 802.11g"
-     },
-     "value": 54000000
     }
    ],
    "source": {
@@ -3740,10 +2773,10 @@
    "items": [
     {
      "name": {
-      "de": "U-Boot Typ VII",
-      "en": "Type VII submarine"
+      "de": "Schlachtschiff Bismarck",
+      "en": "Battleship Bismarck"
      },
-     "value": 67
+     "value": 251
     },
     {
      "name": {
@@ -3754,24 +2787,31 @@
     },
     {
      "name": {
-      "de": "Seenotrettungskreuzer (46-m-Klasse)",
-      "en": "Rescue cruiser (46 m class)"
+      "de": "Gorch Fock",
+      "en": "Gorch Fock"
      },
-     "value": 46
+     "value": 89
     },
     {
      "name": {
-      "de": "Schlachtschiff Bismarck",
-      "en": "Battleship Bismarck"
+      "de": "U-Boot Typ VII",
+      "en": "Type VII submarine"
      },
-     "value": 251
+     "value": 67
     },
     {
      "name": {
-      "de": "Mayflower (ca.)",
-      "en": "Mayflower (approx.)"
+      "de": "Gokstad-Wikingerschiff",
+      "en": "Gokstad Viking ship"
      },
-     "value": 30
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Containerschiff der Megamax-Klasse",
+      "en": "Megamax container ship"
+     },
+     "value": 400
     },
     {
      "name": {
@@ -3786,24 +2826,17 @@
     },
     {
      "name": {
-      "de": "Gorch Fock",
-      "en": "Gorch Fock"
+      "de": "Seenotrettungskreuzer (46-m-Klasse)",
+      "en": "Rescue cruiser (46 m class)"
      },
-     "value": 89
+     "value": 46
     },
     {
      "name": {
-      "de": "Containerschiff der Megamax-Klasse",
-      "en": "Megamax container ship"
+      "de": "Mayflower (ca.)",
+      "en": "Mayflower (approx.)"
      },
-     "value": 400
-    },
-    {
-     "name": {
-      "de": "Gokstad-Wikingerschiff",
-      "en": "Gokstad Viking ship"
-     },
-     "value": 23
+     "value": 30
     }
    ],
    "source": {
@@ -3847,10 +2880,31 @@
     },
     {
      "name": {
-      "de": "Wright Flyer (1903)",
-      "en": "Wright Flyer (1903)"
+      "de": "Eurofighter Typhoon",
+      "en": "Eurofighter Typhoon"
      },
-     "value": 12.3
+     "value": 10.95
+    },
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 79.8
+    },
+    {
+     "name": {
+      "de": "Hughes H-4 „Spruce Goose“",
+      "en": "Hughes H-4 Spruce Goose"
+     },
+     "value": 97.5
+    },
+    {
+     "name": {
+      "de": "Lilienthal-Normalsegelapparat",
+      "en": "Lilienthal's glider"
+     },
+     "value": 6.7
     },
     {
      "name": {
@@ -3861,17 +2915,17 @@
     },
     {
      "name": {
-      "de": "Cessna 172",
-      "en": "Cessna 172"
+      "de": "Concorde",
+      "en": "Concorde"
      },
-     "value": 11.0
+     "value": 25.6
     },
     {
      "name": {
-      "de": "Hughes H-4 „Spruce Goose“",
-      "en": "Hughes H-4 Spruce Goose"
+      "de": "Wright Flyer (1903)",
+      "en": "Wright Flyer (1903)"
      },
-     "value": 97.5
+     "value": 12.3
     },
     {
      "name": {
@@ -3889,31 +2943,10 @@
     },
     {
      "name": {
-      "de": "Concorde",
-      "en": "Concorde"
-     },
-     "value": 25.6
-    },
-    {
-     "name": {
-      "de": "Lilienthal-Normalsegelapparat",
-      "en": "Lilienthal's glider"
-     },
-     "value": 6.7
-    },
-    {
-     "name": {
       "de": "Antonow An-225",
       "en": "Antonov An-225"
      },
      "value": 88.4
-    },
-    {
-     "name": {
-      "de": "Airbus A380",
-      "en": "Airbus A380"
-     },
-     "value": 79.8
     }
    ],
    "source": {
@@ -3950,17 +2983,10 @@
    "items": [
     {
      "name": {
-      "de": "Space Shuttle (gesamt)",
-      "en": "Space Shuttle (stack)"
+      "de": "Electron (Rocket Lab)",
+      "en": "Electron (Rocket Lab)"
      },
-     "value": 56
-    },
-    {
-     "name": {
-      "de": "Starship mit Super Heavy",
-      "en": "Starship with Super Heavy"
-     },
-     "value": 121
+     "value": 18
     },
     {
      "name": {
@@ -3971,13 +2997,6 @@
     },
     {
      "name": {
-      "de": "Electron (Rocket Lab)",
-      "en": "Electron (Rocket Lab)"
-     },
-     "value": 18
-    },
-    {
-     "name": {
       "de": "Saturn V",
       "en": "Saturn V"
      },
@@ -3985,17 +3004,10 @@
     },
     {
      "name": {
-      "de": "SLS (Block 1)",
-      "en": "SLS (Block 1)"
+      "de": "Vega-Rakete",
+      "en": "Vega rocket"
      },
-     "value": 98
-    },
-    {
-     "name": {
-      "de": "Ariane 6",
-      "en": "Ariane 6"
-     },
-     "value": 62
+     "value": 30
     },
     {
      "name": {
@@ -4006,6 +3018,20 @@
     },
     {
      "name": {
+      "de": "Starship mit Super Heavy",
+      "en": "Starship with Super Heavy"
+     },
+     "value": 121
+    },
+    {
+     "name": {
+      "de": "Ariane 6",
+      "en": "Ariane 6"
+     },
+     "value": 62
+    },
+    {
+     "name": {
       "de": "Aggregat 4 (V2)",
       "en": "Aggregat 4 (V-2)"
      },
@@ -4013,10 +3039,17 @@
     },
     {
      "name": {
-      "de": "Vega-Rakete",
-      "en": "Vega rocket"
+      "de": "SLS (Block 1)",
+      "en": "SLS (Block 1)"
      },
-     "value": 30
+     "value": 98
+    },
+    {
+     "name": {
+      "de": "Space Shuttle (gesamt)",
+      "en": "Space Shuttle (stack)"
+     },
+     "value": 56
     }
    ],
    "source": {
@@ -4053,73 +3086,10 @@
    "items": [
     {
      "name": {
-      "de": "Kotlin (Version 1.0)",
-      "en": "Kotlin (version 1.0)"
-     },
-     "value": 2016
-    },
-    {
-     "name": {
-      "de": "Swift",
-      "en": "Swift"
-     },
-     "value": 2014
-    },
-    {
-     "name": {
-      "de": "Scratch",
-      "en": "Scratch"
-     },
-     "value": 2007
-    },
-    {
-     "name": {
-      "de": "BASIC",
-      "en": "BASIC"
-     },
-     "value": 1964
-    },
-    {
-     "name": {
-      "de": "Lisp",
-      "en": "Lisp"
-     },
-     "value": 1958
-    },
-    {
-     "name": {
-      "de": "Pascal",
-      "en": "Pascal"
-     },
-     "value": 1970
-    },
-    {
-     "name": {
-      "de": "Go",
-      "en": "Go"
-     },
-     "value": 2009
-    },
-    {
-     "name": {
       "de": "C++",
       "en": "C++"
      },
      "value": 1985
-    },
-    {
-     "name": {
-      "de": "Java",
-      "en": "Java"
-     },
-     "value": 1995
-    },
-    {
-     "name": {
-      "de": "C",
-      "en": "C"
-     },
-     "value": 1972
     },
     {
      "name": {
@@ -4130,68 +3100,6 @@
     },
     {
      "name": {
-      "de": "C#",
-      "en": "C#"
-     },
-     "value": 2000
-    }
-   ],
-   "source": {
-    "title": "History of programming languages",
-    "publisher": "IEEE Computer Society",
-    "year": 2024,
-    "url": "https://www.computer.org/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1,
-   "years": true
-  },
-  {
-   "id": "tec-lang-037",
-   "category": "TECHNOLOGY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wann erschien die Programmiersprache?",
-    "en": "When did the programming language appear?"
-   },
-   "from": {
-    "de": "früh",
-    "en": "early"
-   },
-   "to": {
-    "de": "spät",
-    "en": "late"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Jahr",
-    "en": "year"
-   },
-   "items": [
-    {
-     "name": {
-      "de": "Go",
-      "en": "Go"
-     },
-     "value": 2009
-    },
-    {
-     "name": {
-      "de": "Java",
-      "en": "Java"
-     },
-     "value": 1995
-    },
-    {
-     "name": {
-      "de": "C#",
-      "en": "C#"
-     },
-     "value": 2000
-    },
-    {
-     "name": {
       "de": "Kotlin (Version 1.0)",
       "en": "Kotlin (version 1.0)"
      },
@@ -4199,24 +3107,10 @@
     },
     {
      "name": {
-      "de": "COBOL",
-      "en": "COBOL"
+      "de": "Lisp",
+      "en": "Lisp"
      },
-     "value": 1959
-    },
-    {
-     "name": {
-      "de": "C++",
-      "en": "C++"
-     },
-     "value": 1985
-    },
-    {
-     "name": {
-      "de": "Fortran",
-      "en": "Fortran"
-     },
-     "value": 1957
+     "value": 1958
     },
     {
      "name": {
@@ -4227,20 +3121,6 @@
     },
     {
      "name": {
-      "de": "BASIC",
-      "en": "BASIC"
-     },
-     "value": 1964
-    },
-    {
-     "name": {
-      "de": "C",
-      "en": "C"
-     },
-     "value": 1972
-    },
-    {
-     "name": {
       "de": "Swift",
       "en": "Swift"
      },
@@ -4248,10 +3128,45 @@
     },
     {
      "name": {
+      "de": "BASIC",
+      "en": "BASIC"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Java",
+      "en": "Java"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Go",
+      "en": "Go"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "C#",
+      "en": "C#"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
       "de": "Pascal",
       "en": "Pascal"
      },
      "value": 1970
+    },
+    {
+     "name": {
+      "de": "C",
+      "en": "C"
+     },
+     "value": 1972
     }
    ],
    "source": {
@@ -4289,45 +3204,10 @@
    "items": [
     {
      "name": {
-      "de": "YouTube",
-      "en": "YouTube"
+      "de": "WhatsApp",
+      "en": "WhatsApp"
      },
-     "value": 2005
-    },
-    {
-     "name": {
-      "de": "Instagram",
-      "en": "Instagram"
-     },
-     "value": 2010
-    },
-    {
-     "name": {
-      "de": "Skype",
-      "en": "Skype"
-     },
-     "value": 2003
-    },
-    {
-     "name": {
-      "de": "Amazon (Gründung)",
-      "en": "Amazon (founded)"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "Spotify (Start)",
-      "en": "Spotify (launch)"
-     },
-     "value": 2008
-    },
-    {
-     "name": {
-      "de": "ChatGPT",
-      "en": "ChatGPT"
-     },
-     "value": 2022
+     "value": 2009
     },
     {
      "name": {
@@ -4338,10 +3218,52 @@
     },
     {
      "name": {
+      "de": "YouTube",
+      "en": "YouTube"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "ChatGPT",
+      "en": "ChatGPT"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
       "de": "TikTok (international)",
       "en": "TikTok (international)"
      },
      "value": 2017
+    },
+    {
+     "name": {
+      "de": "Snapchat",
+      "en": "Snapchat"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "eBay",
+      "en": "eBay"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Netflix-Streaming",
+      "en": "Netflix streaming"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Skype",
+      "en": "Skype"
+     },
+     "value": 2003
     },
     {
      "name": {
@@ -4386,110 +3308,6 @@
    "items": [
     {
      "name": {
-      "de": "YouTube",
-      "en": "YouTube"
-     },
-     "value": 2005
-    },
-    {
-     "name": {
-      "de": "Zoom (Start)",
-      "en": "Zoom (launch)"
-     },
-     "value": 2013
-    },
-    {
-     "name": {
-      "de": "Netflix-Streaming",
-      "en": "Netflix streaming"
-     },
-     "value": 2007
-    },
-    {
-     "name": {
-      "de": "ChatGPT",
-      "en": "ChatGPT"
-     },
-     "value": 2022
-    },
-    {
-     "name": {
-      "de": "Amazon (Gründung)",
-      "en": "Amazon (founded)"
-     },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "WhatsApp",
-      "en": "WhatsApp"
-     },
-     "value": 2009
-    },
-    {
-     "name": {
-      "de": "Skype",
-      "en": "Skype"
-     },
-     "value": 2003
-    },
-    {
-     "name": {
-      "de": "Google",
-      "en": "Google"
-     },
-     "value": 1998
-    },
-    {
-     "name": {
-      "de": "TikTok (international)",
-      "en": "TikTok (international)"
-     },
-     "value": 2017
-    },
-    {
-     "name": {
-      "de": "Snapchat",
-      "en": "Snapchat"
-     },
-     "value": 2011
-    }
-   ],
-   "source": {
-    "title": "Gründungs- und Startdaten von Internetdiensten (Unternehmensangaben)",
-    "publisher": "Encyclopaedia Britannica / Unternehmensangaben",
-    "year": 2024,
-    "url": "https://www.britannica.com/",
-    "retrievedAt": "2026-11-29"
-   },
-   "verification": "needs-review",
-   "version": 1,
-   "years": true
-  },
-  {
-   "id": "tec-web-040",
-   "category": "TECHNOLOGY",
-   "difficulty": 3,
-   "question": {
-    "de": "Wann ging der Dienst an den Start?",
-    "en": "When did the service launch?"
-   },
-   "from": {
-    "de": "früh",
-    "en": "early"
-   },
-   "to": {
-    "de": "spät",
-    "en": "late"
-   },
-   "order": "asc",
-   "unit": {
-    "de": "Jahr",
-    "en": "year"
-   },
-   "items": [
-    {
-     "name": {
       "de": "Twitter",
       "en": "Twitter"
      },
@@ -4497,10 +3315,17 @@
     },
     {
      "name": {
-      "de": "ChatGPT",
-      "en": "ChatGPT"
+      "de": "Instagram",
+      "en": "Instagram"
      },
-     "value": 2022
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Amazon (Gründung)",
+      "en": "Amazon (founded)"
+     },
+     "value": 1994
     },
     {
      "name": {
@@ -4511,24 +3336,17 @@
     },
     {
      "name": {
-      "de": "WhatsApp",
-      "en": "WhatsApp"
+      "de": "Spotify (Start)",
+      "en": "Spotify (launch)"
      },
-     "value": 2009
+     "value": 2008
     },
     {
      "name": {
-      "de": "Amazon (Gründung)",
-      "en": "Amazon (founded)"
+      "de": "ChatGPT",
+      "en": "ChatGPT"
      },
-     "value": 1994
-    },
-    {
-     "name": {
-      "de": "Snapchat",
-      "en": "Snapchat"
-     },
-     "value": 2011
+     "value": 2022
     },
     {
      "name": {
@@ -4587,17 +3405,17 @@
    "items": [
     {
      "name": {
-      "de": "Intel Pentium 4 (2000)",
-      "en": "Intel Pentium 4 (2000)"
+      "de": "Intel 4004 (1971)",
+      "en": "Intel 4004 (1971)"
      },
-     "value": 42000000
+     "value": 2300
     },
     {
      "name": {
-      "de": "Intel Pentium (1993)",
-      "en": "Intel Pentium (1993)"
+      "de": "Intel Core 2 Duo (2006)",
+      "en": "Intel Core 2 Duo (2006)"
      },
-     "value": 3100000
+     "value": 291000000
     },
     {
      "name": {
@@ -4605,34 +3423,6 @@
       "en": "Intel 80386 (1985)"
      },
      "value": 275000
-    },
-    {
-     "name": {
-      "de": "Apple M1 (2020)",
-      "en": "Apple M1 (2020)"
-     },
-     "value": 16000000000
-    },
-    {
-     "name": {
-      "de": "Intel 8086 (1978)",
-      "en": "Intel 8086 (1978)"
-     },
-     "value": 29000
-    },
-    {
-     "name": {
-      "de": "MOS 6502 (1975)",
-      "en": "MOS 6502 (1975)"
-     },
-     "value": 3510
-    },
-    {
-     "name": {
-      "de": "Motorola 68000 (1979)",
-      "en": "Motorola 68000 (1979)"
-     },
-     "value": 68000
     },
     {
      "name": {
@@ -4650,17 +3440,45 @@
     },
     {
      "name": {
-      "de": "Intel Core 2 Duo (2006)",
-      "en": "Intel Core 2 Duo (2006)"
+      "de": "Apple M1 (2020)",
+      "en": "Apple M1 (2020)"
      },
-     "value": 291000000
+     "value": 16000000000
     },
     {
      "name": {
-      "de": "Intel 4004 (1971)",
-      "en": "Intel 4004 (1971)"
+      "de": "Motorola 68000 (1979)",
+      "en": "Motorola 68000 (1979)"
      },
-     "value": 2300
+     "value": 68000
+    },
+    {
+     "name": {
+      "de": "Intel 8086 (1978)",
+      "en": "Intel 8086 (1978)"
+     },
+     "value": 29000
+    },
+    {
+     "name": {
+      "de": "Intel Pentium (1993)",
+      "en": "Intel Pentium (1993)"
+     },
+     "value": 3100000
+    },
+    {
+     "name": {
+      "de": "MOS 6502 (1975)",
+      "en": "MOS 6502 (1975)"
+     },
+     "value": 3510
+    },
+    {
+     "name": {
+      "de": "Intel Pentium 4 (2000)",
+      "en": "Intel Pentium 4 (2000)"
+     },
+     "value": 42000000
     }
    ],
    "source": {
@@ -4672,6 +3490,4318 @@
    },
    "verification": "needs-review",
    "version": 1
+  },
+  {
+   "id": "tec-x-comp-001",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde das Unternehmen gegründet?",
+    "en": "In which year was the company founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tesla",
+      "en": "Tesla"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Philips",
+      "en": "Philips"
+     },
+     "value": 1891
+    },
+    {
+     "name": {
+      "de": "Amazon",
+      "en": "Amazon"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Nokia",
+      "en": "Nokia"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "IBM (als CTR)",
+      "en": "IBM (as CTR)"
+     },
+     "value": 1911
+    },
+    {
+     "name": {
+      "de": "Apple",
+      "en": "Apple"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Samsung",
+      "en": "Samsung"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Google",
+      "en": "Google"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Twitter",
+      "en": "Twitter"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Huawei",
+      "en": "Huawei"
+     },
+     "value": 1987
+    }
+   ],
+   "source": {
+    "title": "Unternehmensgeschichte (Gründungsjahre laut Unternehmensangaben)",
+    "publisher": "Unternehmen, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/money/topic/company",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-x-comp-002",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde das Unternehmen gegründet?",
+    "en": "In which year was the company founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sony",
+      "en": "Sony"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Nintendo",
+      "en": "Nintendo"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Siemens",
+      "en": "Siemens"
+     },
+     "value": 1847
+    },
+    {
+     "name": {
+      "de": "SAP",
+      "en": "SAP"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Intel",
+      "en": "Intel"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Bosch",
+      "en": "Bosch"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Microsoft",
+      "en": "Microsoft"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Telefunken",
+      "en": "Telefunken"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Twitter",
+      "en": "Twitter"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "IBM (als CTR)",
+      "en": "IBM (as CTR)"
+     },
+     "value": 1911
+    }
+   ],
+   "source": {
+    "title": "Unternehmensgeschichte (Gründungsjahre laut Unternehmensangaben)",
+    "publisher": "Unternehmen, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/money/topic/company",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-x-comp-003",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde das Unternehmen gegründet?",
+    "en": "In which year was the company founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zeiss",
+      "en": "Zeiss"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Microsoft",
+      "en": "Microsoft"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Huawei",
+      "en": "Huawei"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Samsung",
+      "en": "Samsung"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Philips",
+      "en": "Philips"
+     },
+     "value": 1891
+    },
+    {
+     "name": {
+      "de": "Amazon",
+      "en": "Amazon"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "SAP",
+      "en": "SAP"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Nintendo",
+      "en": "Nintendo"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Sony",
+      "en": "Sony"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Google",
+      "en": "Google"
+     },
+     "value": 1998
+    }
+   ],
+   "source": {
+    "title": "Unternehmensgeschichte (Gründungsjahre laut Unternehmensangaben)",
+    "publisher": "Unternehmen, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/money/topic/company",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-console-011-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam das Gerät auf den Markt?",
+    "en": "When was the device released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sega Master System",
+      "en": "Sega Master System"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Steam Deck",
+      "en": "Steam Deck"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "iPod",
+      "en": "iPod"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Super Nintendo (Japan)",
+      "en": "Super Nintendo (Japan)"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Sega Dreamcast",
+      "en": "Sega Dreamcast"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Nintendo 3DS",
+      "en": "Nintendo 3DS"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Magnavox Odyssey",
+      "en": "Magnavox Odyssey"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Wii",
+      "en": "Wii"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Sega Mega Drive",
+      "en": "Sega Mega Drive"
+     },
+     "value": 1988
+    },
+    {
+     "name": {
+      "de": "Nintendo DS",
+      "en": "Nintendo DS"
+     },
+     "value": 2004
+    }
+   ],
+   "source": {
+    "title": "Videospielkonsolen – Erstveröffentlichung (Japan/USA)",
+    "publisher": "Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-console-011-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam das Gerät auf den Markt?",
+    "en": "When was the device released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Game Boy",
+      "en": "Game Boy"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "PlayStation 2",
+      "en": "PlayStation 2"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Sega Master System",
+      "en": "Sega Master System"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Steam Deck",
+      "en": "Steam Deck"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Magnavox Odyssey",
+      "en": "Magnavox Odyssey"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Nintendo 3DS",
+      "en": "Nintendo 3DS"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Sega Dreamcast",
+      "en": "Sega Dreamcast"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Xbox 360",
+      "en": "Xbox 360"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Nintendo Switch",
+      "en": "Nintendo Switch"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Atari 2600",
+      "en": "Atari 2600"
+     },
+     "value": 1977
+    }
+   ],
+   "source": {
+    "title": "Videospielkonsolen – Erstveröffentlichung (Japan/USA)",
+    "publisher": "Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-console-011-x03",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam das Gerät auf den Markt?",
+    "en": "When was the device released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "iPod",
+      "en": "iPod"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Super Nintendo (Japan)",
+      "en": "Super Nintendo (Japan)"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Walkman",
+      "en": "Walkman"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Nintendo 3DS",
+      "en": "Nintendo 3DS"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Sega Master System",
+      "en": "Sega Master System"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "PlayStation 5",
+      "en": "PlayStation 5"
+     },
+     "value": 2020
+    },
+    {
+     "name": {
+      "de": "Nintendo 64",
+      "en": "Nintendo 64"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Atari 2600",
+      "en": "Atari 2600"
+     },
+     "value": 1977
+    },
+    {
+     "name": {
+      "de": "Xbox 360",
+      "en": "Xbox 360"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Nintendo Entertainment System (Famicom)",
+      "en": "Nintendo Entertainment System (Famicom)"
+     },
+     "value": 1983
+    }
+   ],
+   "source": {
+    "title": "Videospielkonsolen – Erstveröffentlichung (Japan/USA)",
+    "publisher": "Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-console-011-x04",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann kam das Gerät auf den Markt?",
+    "en": "When was the device released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Xbox",
+      "en": "Xbox"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Game Boy",
+      "en": "Game Boy"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Sega Dreamcast",
+      "en": "Sega Dreamcast"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "PlayStation 4",
+      "en": "PlayStation 4"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Nintendo DS",
+      "en": "Nintendo DS"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Magnavox Odyssey",
+      "en": "Magnavox Odyssey"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Nintendo Switch",
+      "en": "Nintendo Switch"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Steam Deck",
+      "en": "Steam Deck"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "PlayStation",
+      "en": "PlayStation"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Wii",
+      "en": "Wii"
+     },
+     "value": 2006
+    }
+   ],
+   "source": {
+    "title": "Videospielkonsolen – Erstveröffentlichung (Japan/USA)",
+    "publisher": "Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-console-011-x05",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam das Gerät auf den Markt?",
+    "en": "When was the device released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Super Nintendo (Japan)",
+      "en": "Super Nintendo (Japan)"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Xbox",
+      "en": "Xbox"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Sega Mega Drive",
+      "en": "Sega Mega Drive"
+     },
+     "value": 1988
+    },
+    {
+     "name": {
+      "de": "Wii",
+      "en": "Wii"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Magnavox Odyssey",
+      "en": "Magnavox Odyssey"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "PlayStation 5",
+      "en": "PlayStation 5"
+     },
+     "value": 2020
+    },
+    {
+     "name": {
+      "de": "Nintendo 64",
+      "en": "Nintendo 64"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Nintendo DS",
+      "en": "Nintendo DS"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Nintendo Entertainment System (Famicom)",
+      "en": "Nintendo Entertainment System (Famicom)"
+     },
+     "value": 1983
+    },
+    {
+     "name": {
+      "de": "Nintendo 3DS",
+      "en": "Nintendo 3DS"
+     },
+     "value": 2011
+    }
+   ],
+   "source": {
+    "title": "Videospielkonsolen – Erstveröffentlichung (Japan/USA)",
+    "publisher": "Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-tall-014-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Space Needle (Seattle)",
+      "en": "Space Needle (Seattle)"
+     },
+     "value": 184
+    },
+    {
+     "name": {
+      "de": "Hamburger Michel",
+      "en": "St. Michael's Church, Hamburg"
+     },
+     "value": 132
+    },
+    {
+     "name": {
+      "de": "Atomium",
+      "en": "Atomium"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "CN Tower (Toronto)",
+      "en": "CN Tower (Toronto)"
+     },
+     "value": 553
+    },
+    {
+     "name": {
+      "de": "Petronas Towers",
+      "en": "Petronas Towers"
+     },
+     "value": 452
+    },
+    {
+     "name": {
+      "de": "The Shard (London)",
+      "en": "The Shard (London)"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 157.4
+    },
+    {
+     "name": {
+      "de": "Merdeka 118 (Kuala Lumpur)",
+      "en": "Merdeka 118 (Kuala Lumpur)"
+     },
+     "value": 679
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (mit Sockel)",
+      "en": "Statue of Liberty (with pedestal)"
+     },
+     "value": 93
+    },
+    {
+     "name": {
+      "de": "Commerzbank Tower (ohne Antenne)",
+      "en": "Commerzbank Tower (without antenna)"
+     },
+     "value": 259
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Tall Building Database",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-tall-014-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 157.4
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Lotte World Tower (Seoul)",
+      "en": "Lotte World Tower (Seoul)"
+     },
+     "value": 555
+    },
+    {
+     "name": {
+      "de": "Space Needle (Seattle)",
+      "en": "Space Needle (Seattle)"
+     },
+     "value": 184
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (heute)",
+      "en": "Great Pyramid of Giza (today)"
+     },
+     "value": 139
+    },
+    {
+     "name": {
+      "de": "Atomium",
+      "en": "Atomium"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "The Shard (London)",
+      "en": "The Shard (London)"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Petronas Towers",
+      "en": "Petronas Towers"
+     },
+     "value": 452
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 368
+    }
+   ],
+   "source": {
+    "title": "The Skyscraper Center – Tall Building Database",
+    "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+    "year": 2024,
+    "url": "https://www.skyscrapercenter.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-storage-028-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Daten passen darauf?",
+    "en": "How much data does it hold?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Byte",
+    "en": "bytes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "5,25-Zoll-Diskette (HD)",
+      "en": "5.25-inch floppy disk (HD)"
+     },
+     "value": 1228800
+    },
+    {
+     "name": {
+      "de": "Lochkarte (80 Spalten)",
+      "en": "Punched card (80 columns)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "SD-Karte 256 GB",
+      "en": "256 GB SD card"
+     },
+     "value": 256000000000
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher ZX Spectrum 48K",
+      "en": "ZX Spectrum 48K RAM"
+     },
+     "value": 49152
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Amiga 500",
+      "en": "Amiga 500 RAM"
+     },
+     "value": 524288
+    },
+    {
+     "name": {
+      "de": "Game-Boy-Modul (Tetris)",
+      "en": "Game Boy cartridge (Tetris)"
+     },
+     "value": 32768
+    },
+    {
+     "name": {
+      "de": "Ein Textzeichen (ASCII)",
+      "en": "One text character (ASCII)"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Commodore 64",
+      "en": "Commodore 64 RAM"
+     },
+     "value": 65536
+    },
+    {
+     "name": {
+      "de": "3,5-Zoll-Diskette",
+      "en": "3.5-inch floppy disk"
+     },
+     "value": 1474560
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Apollo-Bordcomputer",
+      "en": "Apollo Guidance Computer RAM"
+     },
+     "value": 4096
+    }
+   ],
+   "source": {
+    "title": "Speichermedien – technische Spezifikationen",
+    "publisher": "Heise Medien (c't)",
+    "year": 2024,
+    "url": "https://www.heise.de/ct/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-storage-028-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Daten passen darauf?",
+    "en": "How much data does it hold?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Byte",
+    "en": "bytes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "DVD (einlagig)",
+      "en": "DVD (single layer)"
+     },
+     "value": 4700000000
+    },
+    {
+     "name": {
+      "de": "Zip-Diskette (frühe Version)",
+      "en": "Zip disk (early)"
+     },
+     "value": 100000000
+    },
+    {
+     "name": {
+      "de": "CD-ROM",
+      "en": "CD-ROM"
+     },
+     "value": 700000000
+    },
+    {
+     "name": {
+      "de": "5,25-Zoll-Diskette (HD)",
+      "en": "5.25-inch floppy disk (HD)"
+     },
+     "value": 1228800
+    },
+    {
+     "name": {
+      "de": "SD-Karte 256 GB",
+      "en": "256 GB SD card"
+     },
+     "value": 256000000000
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher ZX Spectrum 48K",
+      "en": "ZX Spectrum 48K RAM"
+     },
+     "value": 49152
+    },
+    {
+     "name": {
+      "de": "1-Terabyte-Festplatte",
+      "en": "1 terabyte hard drive"
+     },
+     "value": 1000000000000
+    },
+    {
+     "name": {
+      "de": "Blu-ray (einlagig)",
+      "en": "Blu-ray (single layer)"
+     },
+     "value": 25000000000
+    },
+    {
+     "name": {
+      "de": "Standard-Musikdatei (MP3, 4 Minuten, ca.)",
+      "en": "Typical MP3 song (4 minutes, approx.)"
+     },
+     "value": 4000000
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Amiga 500",
+      "en": "Amiga 500 RAM"
+     },
+     "value": 524288
+    }
+   ],
+   "source": {
+    "title": "Speichermedien – technische Spezifikationen",
+    "publisher": "Heise Medien (c't)",
+    "year": 2024,
+    "url": "https://www.heise.de/ct/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-storage-028-x03",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Daten passen darauf?",
+    "en": "How much data does it hold?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Byte",
+    "en": "bytes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Arbeitsspeicher ZX Spectrum 48K",
+      "en": "ZX Spectrum 48K RAM"
+     },
+     "value": 49152
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Amiga 500",
+      "en": "Amiga 500 RAM"
+     },
+     "value": 524288
+    },
+    {
+     "name": {
+      "de": "3,5-Zoll-Diskette",
+      "en": "3.5-inch floppy disk"
+     },
+     "value": 1474560
+    },
+    {
+     "name": {
+      "de": "Game-Boy-Modul (Tetris)",
+      "en": "Game Boy cartridge (Tetris)"
+     },
+     "value": 32768
+    },
+    {
+     "name": {
+      "de": "Standard-Musikdatei (MP3, 4 Minuten, ca.)",
+      "en": "Typical MP3 song (4 minutes, approx.)"
+     },
+     "value": 4000000
+    },
+    {
+     "name": {
+      "de": "SD-Karte 256 GB",
+      "en": "256 GB SD card"
+     },
+     "value": 256000000000
+    },
+    {
+     "name": {
+      "de": "Ein Textzeichen (ASCII)",
+      "en": "One text character (ASCII)"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Blu-ray (einlagig)",
+      "en": "Blu-ray (single layer)"
+     },
+     "value": 25000000000
+    },
+    {
+     "name": {
+      "de": "DVD (einlagig)",
+      "en": "DVD (single layer)"
+     },
+     "value": 4700000000
+    }
+   ],
+   "source": {
+    "title": "Speichermedien – technische Spezifikationen",
+    "publisher": "Heise Medien (c't)",
+    "year": 2024,
+    "url": "https://www.heise.de/ct/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-storage-028-x04",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Daten passen darauf?",
+    "en": "How much data does it hold?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Byte",
+    "en": "bytes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Blu-ray (zweilagig)",
+      "en": "Blu-ray (dual layer)"
+     },
+     "value": 50000000000
+    },
+    {
+     "name": {
+      "de": "Lochkarte (80 Spalten)",
+      "en": "Punched card (80 columns)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "5,25-Zoll-Diskette (HD)",
+      "en": "5.25-inch floppy disk (HD)"
+     },
+     "value": 1228800
+    },
+    {
+     "name": {
+      "de": "1-Terabyte-Festplatte",
+      "en": "1 terabyte hard drive"
+     },
+     "value": 1000000000000
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Apollo-Bordcomputer",
+      "en": "Apollo Guidance Computer RAM"
+     },
+     "value": 4096
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Commodore 64",
+      "en": "Commodore 64 RAM"
+     },
+     "value": 65536
+    },
+    {
+     "name": {
+      "de": "Zip-Diskette (frühe Version)",
+      "en": "Zip disk (early)"
+     },
+     "value": 100000000
+    },
+    {
+     "name": {
+      "de": "CD-ROM",
+      "en": "CD-ROM"
+     },
+     "value": 700000000
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Amiga 500",
+      "en": "Amiga 500 RAM"
+     },
+     "value": 524288
+    }
+   ],
+   "source": {
+    "title": "Speichermedien – technische Spezifikationen",
+    "publisher": "Heise Medien (c't)",
+    "year": 2024,
+    "url": "https://www.heise.de/ct/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-storage-028-x05",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Daten passen darauf?",
+    "en": "How much data does it hold?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Byte",
+    "en": "bytes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lochkarte (80 Spalten)",
+      "en": "Punched card (80 columns)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Blu-ray (zweilagig)",
+      "en": "Blu-ray (dual layer)"
+     },
+     "value": 50000000000
+    },
+    {
+     "name": {
+      "de": "3,5-Zoll-Diskette",
+      "en": "3.5-inch floppy disk"
+     },
+     "value": 1474560
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher Commodore 64",
+      "en": "Commodore 64 RAM"
+     },
+     "value": 65536
+    },
+    {
+     "name": {
+      "de": "Blu-ray (einlagig)",
+      "en": "Blu-ray (single layer)"
+     },
+     "value": 25000000000
+    },
+    {
+     "name": {
+      "de": "Game-Boy-Modul (Tetris)",
+      "en": "Game Boy cartridge (Tetris)"
+     },
+     "value": 32768
+    },
+    {
+     "name": {
+      "de": "SD-Karte 256 GB",
+      "en": "256 GB SD card"
+     },
+     "value": 256000000000
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher ZX Spectrum 48K",
+      "en": "ZX Spectrum 48K RAM"
+     },
+     "value": 49152
+    },
+    {
+     "name": {
+      "de": "1-Terabyte-Festplatte",
+      "en": "1 terabyte hard drive"
+     },
+     "value": 1000000000000
+    }
+   ],
+   "source": {
+    "title": "Speichermedien – technische Spezifikationen",
+    "publisher": "Heise Medien (c't)",
+    "year": 2024,
+    "url": "https://www.heise.de/ct/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-volt-030-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die elektrische Spannung?",
+    "en": "How high is the voltage?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Volt",
+    "en": "volts"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Knopfzelle CR2032",
+      "en": "CR2032 button cell"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "9-Volt-Block",
+      "en": "9-volt battery"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Drehstrom (Haushalt)",
+      "en": "Three-phase current (household)"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Stromschiene der Berliner U-Bahn",
+      "en": "Berlin U-Bahn conductor rail"
+     },
+     "value": 750
+    },
+    {
+     "name": {
+      "de": "Mittelspannungsnetz (typisch)",
+      "en": "Medium-voltage grid (typical)"
+     },
+     "value": 20000
+    },
+    {
+     "name": {
+      "de": "Lithium-Ionen-Zelle",
+      "en": "Lithium-ion cell"
+     },
+     "value": 3.7
+    },
+    {
+     "name": {
+      "de": "Weidezaun (Impuls, typisch)",
+      "en": "Electric fence (pulse, typical)"
+     },
+     "value": 8000
+    },
+    {
+     "name": {
+      "de": "USB-Anschluss",
+      "en": "USB port"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Straßenbahn-Fahrleitung (typisch)",
+      "en": "Tram overhead line (typical)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "AA-Batterie",
+      "en": "AA battery"
+     },
+     "value": 1.5
+    }
+   ],
+   "source": {
+    "title": "Elektrische Spannungen im Alltag und in der Natur",
+    "publisher": "LEIFIphysik (Joachim Herz Stiftung)",
+    "year": 2024,
+    "url": "https://www.leifiphysik.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-volt-030-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die elektrische Spannung?",
+    "en": "How high is the voltage?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Volt",
+    "en": "volts"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zitteraal (Stromstoß, bis zu)",
+      "en": "Electric eel (discharge, up to)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "Mittelspannungsnetz (typisch)",
+      "en": "Medium-voltage grid (typical)"
+     },
+     "value": 20000
+    },
+    {
+     "name": {
+      "de": "Oberleitung der Deutschen Bahn",
+      "en": "Deutsche Bahn overhead line"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Steckdose in Deutschland",
+      "en": "Mains socket in Germany"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "9-Volt-Block",
+      "en": "9-volt battery"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Blitz (ca.)",
+      "en": "Lightning (approx.)"
+     },
+     "value": 100000000
+    },
+    {
+     "name": {
+      "de": "Nervenzelle (Ruhepotenzial)",
+      "en": "Nerve cell (resting potential)"
+     },
+     "value": 0.07
+    },
+    {
+     "name": {
+      "de": "Autobatterie",
+      "en": "Car battery"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Knopfzelle CR2032",
+      "en": "CR2032 button cell"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Drehstrom (Haushalt)",
+      "en": "Three-phase current (household)"
+     },
+     "value": 400
+    }
+   ],
+   "source": {
+    "title": "Elektrische Spannungen im Alltag und in der Natur",
+    "publisher": "LEIFIphysik (Joachim Herz Stiftung)",
+    "year": 2024,
+    "url": "https://www.leifiphysik.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-volt-030-x03",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die elektrische Spannung?",
+    "en": "How high is the voltage?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Volt",
+    "en": "volts"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Stromschiene der Berliner U-Bahn",
+      "en": "Berlin U-Bahn conductor rail"
+     },
+     "value": 750
+    },
+    {
+     "name": {
+      "de": "Höchstspannungsleitung",
+      "en": "Extra-high-voltage line"
+     },
+     "value": 380000
+    },
+    {
+     "name": {
+      "de": "Steckdose in Deutschland",
+      "en": "Mains socket in Germany"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Lithium-Ionen-Zelle",
+      "en": "Lithium-ion cell"
+     },
+     "value": 3.7
+    },
+    {
+     "name": {
+      "de": "Mittelspannungsnetz (typisch)",
+      "en": "Medium-voltage grid (typical)"
+     },
+     "value": 20000
+    },
+    {
+     "name": {
+      "de": "Blitz (ca.)",
+      "en": "Lightning (approx.)"
+     },
+     "value": 100000000
+    },
+    {
+     "name": {
+      "de": "Zitteraal (Stromstoß, bis zu)",
+      "en": "Electric eel (discharge, up to)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "9-Volt-Block",
+      "en": "9-volt battery"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Knopfzelle CR2032",
+      "en": "CR2032 button cell"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Weidezaun (Impuls, typisch)",
+      "en": "Electric fence (pulse, typical)"
+     },
+     "value": 8000
+    }
+   ],
+   "source": {
+    "title": "Elektrische Spannungen im Alltag und in der Natur",
+    "publisher": "LEIFIphysik (Joachim Herz Stiftung)",
+    "year": 2024,
+    "url": "https://www.leifiphysik.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-volt-030-x04",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die elektrische Spannung?",
+    "en": "How high is the voltage?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Volt",
+    "en": "volts"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mittelspannungsnetz (typisch)",
+      "en": "Medium-voltage grid (typical)"
+     },
+     "value": 20000
+    },
+    {
+     "name": {
+      "de": "Blitz (ca.)",
+      "en": "Lightning (approx.)"
+     },
+     "value": 100000000
+    },
+    {
+     "name": {
+      "de": "AA-Batterie",
+      "en": "AA battery"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Knopfzelle CR2032",
+      "en": "CR2032 button cell"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "USB-Anschluss",
+      "en": "USB port"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Lithium-Ionen-Zelle",
+      "en": "Lithium-ion cell"
+     },
+     "value": 3.7
+    },
+    {
+     "name": {
+      "de": "Oberleitung der Deutschen Bahn",
+      "en": "Deutsche Bahn overhead line"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Stromschiene der Berliner U-Bahn",
+      "en": "Berlin U-Bahn conductor rail"
+     },
+     "value": 750
+    },
+    {
+     "name": {
+      "de": "Höchstspannungsleitung",
+      "en": "Extra-high-voltage line"
+     },
+     "value": 380000
+    }
+   ],
+   "source": {
+    "title": "Elektrische Spannungen im Alltag und in der Natur",
+    "publisher": "LEIFIphysik (Joachim Herz Stiftung)",
+    "year": 2024,
+    "url": "https://www.leifiphysik.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-volt-030-x05",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist die elektrische Spannung?",
+    "en": "How high is the voltage?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Volt",
+    "en": "volts"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "USB-Anschluss",
+      "en": "USB port"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Autobatterie",
+      "en": "Car battery"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Stromschiene der Berliner U-Bahn",
+      "en": "Berlin U-Bahn conductor rail"
+     },
+     "value": 750
+    },
+    {
+     "name": {
+      "de": "Drehstrom (Haushalt)",
+      "en": "Three-phase current (household)"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Zitteraal (Stromstoß, bis zu)",
+      "en": "Electric eel (discharge, up to)"
+     },
+     "value": 860
+    },
+    {
+     "name": {
+      "de": "9-Volt-Block",
+      "en": "9-volt battery"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Höchstspannungsleitung",
+      "en": "Extra-high-voltage line"
+     },
+     "value": 380000
+    },
+    {
+     "name": {
+      "de": "Straßenbahn-Fahrleitung (typisch)",
+      "en": "Tram overhead line (typical)"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "AA-Batterie",
+      "en": "AA battery"
+     },
+     "value": 1.5
+    }
+   ],
+   "source": {
+    "title": "Elektrische Spannungen im Alltag und in der Natur",
+    "publisher": "LEIFIphysik (Joachim Herz Stiftung)",
+    "year": 2024,
+    "url": "https://www.leifiphysik.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-data-031-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schnell überträgt es Daten (maximal)?",
+    "en": "How fast does it transfer data (maximum)?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Bit/s",
+    "en": "bit/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fernschreiber (Telex)",
+      "en": "Teleprinter (telex)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "NFC (maximal)",
+      "en": "NFC (maximum)"
+     },
+     "value": 424000
+    },
+    {
+     "name": {
+      "de": "LTE (Kategorie 4)",
+      "en": "LTE (category 4)"
+     },
+     "value": 150000000
+    },
+    {
+     "name": {
+      "de": "HDMI 2.1",
+      "en": "HDMI 2.1"
+     },
+     "value": 48000000000
+    },
+    {
+     "name": {
+      "de": "Gigabit-Ethernet",
+      "en": "Gigabit Ethernet"
+     },
+     "value": 1000000000
+    },
+    {
+     "name": {
+      "de": "GSM-Datenverbindung",
+      "en": "GSM data"
+     },
+     "value": 9600
+    },
+    {
+     "name": {
+      "de": "USB 2.0",
+      "en": "USB 2.0"
+     },
+     "value": 480000000
+    },
+    {
+     "name": {
+      "de": "VDSL 100",
+      "en": "VDSL 100"
+     },
+     "value": 100000000
+    },
+    {
+     "name": {
+      "de": "Thunderbolt 4",
+      "en": "Thunderbolt 4"
+     },
+     "value": 40000000000
+    },
+    {
+     "name": {
+      "de": "Analogmodem",
+      "en": "Analogue modem"
+     },
+     "value": 56000
+    }
+   ],
+   "source": {
+    "title": "Übertragungsraten von Schnittstellen und Netzen",
+    "publisher": "Bundesnetzagentur / USB-IF / IEEE",
+    "year": 2024,
+    "url": "https://www.bundesnetzagentur.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-data-031-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schnell überträgt es Daten (maximal)?",
+    "en": "How fast does it transfer data (maximum)?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Bit/s",
+    "en": "bit/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "UMTS (3G, Anfang)",
+      "en": "UMTS (3G, early)"
+     },
+     "value": 384000
+    },
+    {
+     "name": {
+      "de": "DSL 16000",
+      "en": "DSL 16000"
+     },
+     "value": 16000000
+    },
+    {
+     "name": {
+      "de": "WLAN 802.11g",
+      "en": "Wi-Fi 802.11g"
+     },
+     "value": 54000000
+    },
+    {
+     "name": {
+      "de": "NFC (maximal)",
+      "en": "NFC (maximum)"
+     },
+     "value": 424000
+    },
+    {
+     "name": {
+      "de": "LTE (Kategorie 4)",
+      "en": "LTE (category 4)"
+     },
+     "value": 150000000
+    },
+    {
+     "name": {
+      "de": "ISDN-Kanal",
+      "en": "ISDN channel"
+     },
+     "value": 64000
+    },
+    {
+     "name": {
+      "de": "HDMI 2.1",
+      "en": "HDMI 2.1"
+     },
+     "value": 48000000000
+    },
+    {
+     "name": {
+      "de": "USB 3.0",
+      "en": "USB 3.0"
+     },
+     "value": 5000000000
+    },
+    {
+     "name": {
+      "de": "Fernschreiber (Telex)",
+      "en": "Teleprinter (telex)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Bluetooth 5 (LE)",
+      "en": "Bluetooth 5 (LE)"
+     },
+     "value": 2000000
+    }
+   ],
+   "source": {
+    "title": "Übertragungsraten von Schnittstellen und Netzen",
+    "publisher": "Bundesnetzagentur / USB-IF / IEEE",
+    "year": 2024,
+    "url": "https://www.bundesnetzagentur.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-data-031-x03",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schnell überträgt es Daten (maximal)?",
+    "en": "How fast does it transfer data (maximum)?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Bit/s",
+    "en": "bit/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gigabit-Ethernet",
+      "en": "Gigabit Ethernet"
+     },
+     "value": 1000000000
+    },
+    {
+     "name": {
+      "de": "NFC (maximal)",
+      "en": "NFC (maximum)"
+     },
+     "value": 424000
+    },
+    {
+     "name": {
+      "de": "Fernschreiber (Telex)",
+      "en": "Teleprinter (telex)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Thunderbolt 4",
+      "en": "Thunderbolt 4"
+     },
+     "value": 40000000000
+    },
+    {
+     "name": {
+      "de": "VDSL 100",
+      "en": "VDSL 100"
+     },
+     "value": 100000000
+    },
+    {
+     "name": {
+      "de": "ISDN-Kanal",
+      "en": "ISDN channel"
+     },
+     "value": 64000
+    },
+    {
+     "name": {
+      "de": "HDMI 2.1",
+      "en": "HDMI 2.1"
+     },
+     "value": 48000000000
+    },
+    {
+     "name": {
+      "de": "Bluetooth 5 (LE)",
+      "en": "Bluetooth 5 (LE)"
+     },
+     "value": 2000000
+    },
+    {
+     "name": {
+      "de": "DSL 16000",
+      "en": "DSL 16000"
+     },
+     "value": 16000000
+    }
+   ],
+   "source": {
+    "title": "Übertragungsraten von Schnittstellen und Netzen",
+    "publisher": "Bundesnetzagentur / USB-IF / IEEE",
+    "year": 2024,
+    "url": "https://www.bundesnetzagentur.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-data-031-x04",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schnell überträgt es Daten (maximal)?",
+    "en": "How fast does it transfer data (maximum)?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Bit/s",
+    "en": "bit/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "HDMI 2.1",
+      "en": "HDMI 2.1"
+     },
+     "value": 48000000000
+    },
+    {
+     "name": {
+      "de": "NFC (maximal)",
+      "en": "NFC (maximum)"
+     },
+     "value": 424000
+    },
+    {
+     "name": {
+      "de": "WLAN 802.11g",
+      "en": "Wi-Fi 802.11g"
+     },
+     "value": 54000000
+    },
+    {
+     "name": {
+      "de": "Bluetooth 5 (LE)",
+      "en": "Bluetooth 5 (LE)"
+     },
+     "value": 2000000
+    },
+    {
+     "name": {
+      "de": "UMTS (3G, Anfang)",
+      "en": "UMTS (3G, early)"
+     },
+     "value": 384000
+    },
+    {
+     "name": {
+      "de": "Gigabit-Ethernet",
+      "en": "Gigabit Ethernet"
+     },
+     "value": 1000000000
+    },
+    {
+     "name": {
+      "de": "LTE (Kategorie 4)",
+      "en": "LTE (category 4)"
+     },
+     "value": 150000000
+    },
+    {
+     "name": {
+      "de": "Thunderbolt 4",
+      "en": "Thunderbolt 4"
+     },
+     "value": 40000000000
+    },
+    {
+     "name": {
+      "de": "VDSL 100",
+      "en": "VDSL 100"
+     },
+     "value": 100000000
+    }
+   ],
+   "source": {
+    "title": "Übertragungsraten von Schnittstellen und Netzen",
+    "publisher": "Bundesnetzagentur / USB-IF / IEEE",
+    "year": 2024,
+    "url": "https://www.bundesnetzagentur.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-data-031-x05",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schnell überträgt es Daten (maximal)?",
+    "en": "How fast does it transfer data (maximum)?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Bit/s",
+    "en": "bit/s"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "NFC (maximal)",
+      "en": "NFC (maximum)"
+     },
+     "value": 424000
+    },
+    {
+     "name": {
+      "de": "Bluetooth 5 (LE)",
+      "en": "Bluetooth 5 (LE)"
+     },
+     "value": 2000000
+    },
+    {
+     "name": {
+      "de": "LTE (Kategorie 4)",
+      "en": "LTE (category 4)"
+     },
+     "value": 150000000
+    },
+    {
+     "name": {
+      "de": "Thunderbolt 4",
+      "en": "Thunderbolt 4"
+     },
+     "value": 40000000000
+    },
+    {
+     "name": {
+      "de": "USB 3.0",
+      "en": "USB 3.0"
+     },
+     "value": 5000000000
+    },
+    {
+     "name": {
+      "de": "USB 2.0",
+      "en": "USB 2.0"
+     },
+     "value": 480000000
+    },
+    {
+     "name": {
+      "de": "Fernschreiber (Telex)",
+      "en": "Teleprinter (telex)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Analogmodem",
+      "en": "Analogue modem"
+     },
+     "value": 56000
+    },
+    {
+     "name": {
+      "de": "WLAN 802.11g",
+      "en": "Wi-Fi 802.11g"
+     },
+     "value": 54000000
+    }
+   ],
+   "source": {
+    "title": "Übertragungsraten von Schnittstellen und Netzen",
+    "publisher": "Bundesnetzagentur / USB-IF / IEEE",
+    "year": 2024,
+    "url": "https://www.bundesnetzagentur.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-wing-034-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Spannweite?",
+    "en": "How large is the wingspan?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Airbus A400M",
+      "en": "Airbus A400M"
+     },
+     "value": 42.4
+    },
+    {
+     "name": {
+      "de": "Pilatus PC-12",
+      "en": "Pilatus PC-12"
+     },
+     "value": 16.3
+    },
+    {
+     "name": {
+      "de": "Airbus BelugaXL",
+      "en": "Airbus BelugaXL"
+     },
+     "value": 60.3
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 11.0
+    },
+    {
+     "name": {
+      "de": "Embraer 190",
+      "en": "Embraer 190"
+     },
+     "value": 28.7
+    },
+    {
+     "name": {
+      "de": "Stratolaunch",
+      "en": "Stratolaunch"
+     },
+     "value": 117
+    },
+    {
+     "name": {
+      "de": "Albatros (Vogel, Wanderalbatros)",
+      "en": "Wandering albatross (bird)"
+     },
+     "value": 3.4
+    },
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 79.8
+    },
+    {
+     "name": {
+      "de": "Wright Flyer (1903)",
+      "en": "Wright Flyer (1903)"
+     },
+     "value": 12.3
+    },
+    {
+     "name": {
+      "de": "Concorde",
+      "en": "Concorde"
+     },
+     "value": 25.6
+    }
+   ],
+   "source": {
+    "title": "Schiffs- und Flugzeugdaten (Länge, Spannweite)",
+    "publisher": "Encyclopaedia Britannica / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-wing-034-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Spannweite?",
+    "en": "How large is the wingspan?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Boeing 747-8",
+      "en": "Boeing 747-8"
+     },
+     "value": 68.4
+    },
+    {
+     "name": {
+      "de": "Pilatus PC-12",
+      "en": "Pilatus PC-12"
+     },
+     "value": 16.3
+    },
+    {
+     "name": {
+      "de": "Lilienthal-Normalsegelapparat",
+      "en": "Lilienthal's glider"
+     },
+     "value": 6.7
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 11.0
+    },
+    {
+     "name": {
+      "de": "Antonow An-225",
+      "en": "Antonov An-225"
+     },
+     "value": 88.4
+    },
+    {
+     "name": {
+      "de": "Airbus BelugaXL",
+      "en": "Airbus BelugaXL"
+     },
+     "value": 60.3
+    },
+    {
+     "name": {
+      "de": "Airbus A400M",
+      "en": "Airbus A400M"
+     },
+     "value": 42.4
+    },
+    {
+     "name": {
+      "de": "Hughes H-4 „Spruce Goose“",
+      "en": "Hughes H-4 Spruce Goose"
+     },
+     "value": 97.5
+    },
+    {
+     "name": {
+      "de": "Embraer 190",
+      "en": "Embraer 190"
+     },
+     "value": 28.7
+    },
+    {
+     "name": {
+      "de": "Airbus A320",
+      "en": "Airbus A320"
+     },
+     "value": 35.8
+    }
+   ],
+   "source": {
+    "title": "Schiffs- und Flugzeugdaten (Länge, Spannweite)",
+    "publisher": "Encyclopaedia Britannica / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-wing-034-x03",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Spannweite?",
+    "en": "How large is the wingspan?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eurofighter Typhoon",
+      "en": "Eurofighter Typhoon"
+     },
+     "value": 10.95
+    },
+    {
+     "name": {
+      "de": "Wright Flyer (1903)",
+      "en": "Wright Flyer (1903)"
+     },
+     "value": 12.3
+    },
+    {
+     "name": {
+      "de": "Stratolaunch",
+      "en": "Stratolaunch"
+     },
+     "value": 117
+    },
+    {
+     "name": {
+      "de": "Concorde",
+      "en": "Concorde"
+     },
+     "value": 25.6
+    },
+    {
+     "name": {
+      "de": "Boeing 747-8",
+      "en": "Boeing 747-8"
+     },
+     "value": 68.4
+    },
+    {
+     "name": {
+      "de": "Airbus A400M",
+      "en": "Airbus A400M"
+     },
+     "value": 42.4
+    },
+    {
+     "name": {
+      "de": "Embraer 190",
+      "en": "Embraer 190"
+     },
+     "value": 28.7
+    },
+    {
+     "name": {
+      "de": "Airbus A320",
+      "en": "Airbus A320"
+     },
+     "value": 35.8
+    },
+    {
+     "name": {
+      "de": "Pilatus PC-12",
+      "en": "Pilatus PC-12"
+     },
+     "value": 16.3
+    }
+   ],
+   "source": {
+    "title": "Schiffs- und Flugzeugdaten (Länge, Spannweite)",
+    "publisher": "Encyclopaedia Britannica / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-wing-034-x04",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Spannweite?",
+    "en": "How large is the wingspan?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Antonow An-225",
+      "en": "Antonov An-225"
+     },
+     "value": 88.4
+    },
+    {
+     "name": {
+      "de": "Eurofighter Typhoon",
+      "en": "Eurofighter Typhoon"
+     },
+     "value": 10.95
+    },
+    {
+     "name": {
+      "de": "Lilienthal-Normalsegelapparat",
+      "en": "Lilienthal's glider"
+     },
+     "value": 6.7
+    },
+    {
+     "name": {
+      "de": "Albatros (Vogel, Wanderalbatros)",
+      "en": "Wandering albatross (bird)"
+     },
+     "value": 3.4
+    },
+    {
+     "name": {
+      "de": "Airbus BelugaXL",
+      "en": "Airbus BelugaXL"
+     },
+     "value": 60.3
+    },
+    {
+     "name": {
+      "de": "Hughes H-4 „Spruce Goose“",
+      "en": "Hughes H-4 Spruce Goose"
+     },
+     "value": 97.5
+    },
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 79.8
+    },
+    {
+     "name": {
+      "de": "Airbus A400M",
+      "en": "Airbus A400M"
+     },
+     "value": 42.4
+    },
+    {
+     "name": {
+      "de": "Embraer 190",
+      "en": "Embraer 190"
+     },
+     "value": 28.7
+    }
+   ],
+   "source": {
+    "title": "Schiffs- und Flugzeugdaten (Länge, Spannweite)",
+    "publisher": "Encyclopaedia Britannica / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-wing-034-x05",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Spannweite?",
+    "en": "How large is the wingspan?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pilatus PC-12",
+      "en": "Pilatus PC-12"
+     },
+     "value": 16.3
+    },
+    {
+     "name": {
+      "de": "Hughes H-4 „Spruce Goose“",
+      "en": "Hughes H-4 Spruce Goose"
+     },
+     "value": 97.5
+    },
+    {
+     "name": {
+      "de": "Wright Flyer (1903)",
+      "en": "Wright Flyer (1903)"
+     },
+     "value": 12.3
+    },
+    {
+     "name": {
+      "de": "Embraer 190",
+      "en": "Embraer 190"
+     },
+     "value": 28.7
+    },
+    {
+     "name": {
+      "de": "Boeing 747-8",
+      "en": "Boeing 747-8"
+     },
+     "value": 68.4
+    },
+    {
+     "name": {
+      "de": "Lilienthal-Normalsegelapparat",
+      "en": "Lilienthal's glider"
+     },
+     "value": 6.7
+    },
+    {
+     "name": {
+      "de": "Stratolaunch",
+      "en": "Stratolaunch"
+     },
+     "value": 117
+    },
+    {
+     "name": {
+      "de": "Cessna 172",
+      "en": "Cessna 172"
+     },
+     "value": 11.0
+    },
+    {
+     "name": {
+      "de": "Concorde",
+      "en": "Concorde"
+     },
+     "value": 25.6
+    }
+   ],
+   "source": {
+    "title": "Schiffs- und Flugzeugdaten (Länge, Spannweite)",
+    "publisher": "Encyclopaedia Britannica / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/technology",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-lang-036-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien die Programmiersprache?",
+    "en": "When did the programming language appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Perl",
+      "en": "Perl"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Ada",
+      "en": "Ada"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "COBOL",
+      "en": "COBOL"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "R",
+      "en": "R"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "SQL",
+      "en": "SQL"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Fortran",
+      "en": "Fortran"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Haskell",
+      "en": "Haskell"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "TypeScript",
+      "en": "TypeScript"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "C",
+      "en": "C"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "C++",
+      "en": "C++"
+     },
+     "value": 1985
+    }
+   ],
+   "source": {
+    "title": "History of programming languages",
+    "publisher": "IEEE Computer Society",
+    "year": 2024,
+    "url": "https://www.computer.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-lang-036-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien die Programmiersprache?",
+    "en": "When did the programming language appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "SQL",
+      "en": "SQL"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "R",
+      "en": "R"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Java",
+      "en": "Java"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Ada",
+      "en": "Ada"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Swift",
+      "en": "Swift"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Fortran",
+      "en": "Fortran"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Go",
+      "en": "Go"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Perl",
+      "en": "Perl"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "COBOL",
+      "en": "COBOL"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Kotlin (Version 1.0)",
+      "en": "Kotlin (version 1.0)"
+     },
+     "value": 2016
+    }
+   ],
+   "source": {
+    "title": "History of programming languages",
+    "publisher": "IEEE Computer Society",
+    "year": 2024,
+    "url": "https://www.computer.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-lang-036-x03",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien die Programmiersprache?",
+    "en": "When did the programming language appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Haskell",
+      "en": "Haskell"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Pascal",
+      "en": "Pascal"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Scratch",
+      "en": "Scratch"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "TypeScript",
+      "en": "TypeScript"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Lisp",
+      "en": "Lisp"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "BASIC",
+      "en": "BASIC"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "C#",
+      "en": "C#"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Perl",
+      "en": "Perl"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "R",
+      "en": "R"
+     },
+     "value": 1993
+    }
+   ],
+   "source": {
+    "title": "History of programming languages",
+    "publisher": "IEEE Computer Society",
+    "year": 2024,
+    "url": "https://www.computer.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-lang-036-x04",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien die Programmiersprache?",
+    "en": "When did the programming language appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Python",
+      "en": "Python"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Scratch",
+      "en": "Scratch"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Java",
+      "en": "Java"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "SQL",
+      "en": "SQL"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Go",
+      "en": "Go"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "TypeScript",
+      "en": "TypeScript"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "C#",
+      "en": "C#"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "BASIC",
+      "en": "BASIC"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Ada",
+      "en": "Ada"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Fortran",
+      "en": "Fortran"
+     },
+     "value": 1957
+    }
+   ],
+   "source": {
+    "title": "History of programming languages",
+    "publisher": "IEEE Computer Society",
+    "year": 2024,
+    "url": "https://www.computer.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-lang-036-x05",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien die Programmiersprache?",
+    "en": "When did the programming language appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "C#",
+      "en": "C#"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "TypeScript",
+      "en": "TypeScript"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "C",
+      "en": "C"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Fortran",
+      "en": "Fortran"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Pascal",
+      "en": "Pascal"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Go",
+      "en": "Go"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Swift",
+      "en": "Swift"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Perl",
+      "en": "Perl"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "R",
+      "en": "R"
+     },
+     "value": 1993
+    }
+   ],
+   "source": {
+    "title": "History of programming languages",
+    "publisher": "IEEE Computer Society",
+    "year": 2024,
+    "url": "https://www.computer.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-chip-041-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Transistoren hat der Chip?",
+    "en": "How many transistors does the chip have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Transistoren",
+    "en": "transistors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Apple M2 (2022)",
+      "en": "Apple M2 (2022)"
+     },
+     "value": 20000000000
+    },
+    {
+     "name": {
+      "de": "Intel 8080 (1974)",
+      "en": "Intel 8080 (1974)"
+     },
+     "value": 6000
+    },
+    {
+     "name": {
+      "de": "Intel Core i7 (2008)",
+      "en": "Intel Core i7 (2008)"
+     },
+     "value": 731000000
+    },
+    {
+     "name": {
+      "de": "Intel 80486 (1989)",
+      "en": "Intel 80486 (1989)"
+     },
+     "value": 1200000
+    },
+    {
+     "name": {
+      "de": "Zilog Z80 (1976)",
+      "en": "Zilog Z80 (1976)"
+     },
+     "value": 8500
+    },
+    {
+     "name": {
+      "de": "Motorola 68000 (1979)",
+      "en": "Motorola 68000 (1979)"
+     },
+     "value": 68000
+    },
+    {
+     "name": {
+      "de": "Apple M1 (2020)",
+      "en": "Apple M1 (2020)"
+     },
+     "value": 16000000000
+    },
+    {
+     "name": {
+      "de": "Intel 4004 (1971)",
+      "en": "Intel 4004 (1971)"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Intel Pentium 4 (2000)",
+      "en": "Intel Pentium 4 (2000)"
+     },
+     "value": 42000000
+    },
+    {
+     "name": {
+      "de": "Intel 80386 (1985)",
+      "en": "Intel 80386 (1985)"
+     },
+     "value": 275000
+    }
+   ],
+   "source": {
+    "title": "Microprocessor transistor counts",
+    "publisher": "Computer History Museum",
+    "year": 2024,
+    "url": "https://www.computerhistory.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-chip-041-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Transistoren hat der Chip?",
+    "en": "How many transistors does the chip have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Transistoren",
+    "en": "transistors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Apple M2 (2022)",
+      "en": "Apple M2 (2022)"
+     },
+     "value": 20000000000
+    },
+    {
+     "name": {
+      "de": "Intel 8080 (1974)",
+      "en": "Intel 8080 (1974)"
+     },
+     "value": 6000
+    },
+    {
+     "name": {
+      "de": "Zilog Z80 (1976)",
+      "en": "Zilog Z80 (1976)"
+     },
+     "value": 8500
+    },
+    {
+     "name": {
+      "de": "Intel Pentium (1993)",
+      "en": "Intel Pentium (1993)"
+     },
+     "value": 3100000
+    },
+    {
+     "name": {
+      "de": "MOS 6502 (1975)",
+      "en": "MOS 6502 (1975)"
+     },
+     "value": 3510
+    },
+    {
+     "name": {
+      "de": "Apple A14 (2020)",
+      "en": "Apple A14 (2020)"
+     },
+     "value": 11800000000
+    },
+    {
+     "name": {
+      "de": "Intel Core 2 Duo (2006)",
+      "en": "Intel Core 2 Duo (2006)"
+     },
+     "value": 291000000
+    },
+    {
+     "name": {
+      "de": "NVIDIA H100 (2022)",
+      "en": "NVIDIA H100 (2022)"
+     },
+     "value": 80000000000
+    },
+    {
+     "name": {
+      "de": "Intel Core i7 (2008)",
+      "en": "Intel Core i7 (2008)"
+     },
+     "value": 731000000
+    },
+    {
+     "name": {
+      "de": "Intel 8086 (1978)",
+      "en": "Intel 8086 (1978)"
+     },
+     "value": 29000
+    }
+   ],
+   "source": {
+    "title": "Microprocessor transistor counts",
+    "publisher": "Computer History Museum",
+    "year": 2024,
+    "url": "https://www.computerhistory.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-chip-041-x03",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Transistoren hat der Chip?",
+    "en": "How many transistors does the chip have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Transistoren",
+    "en": "transistors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Intel Core i7 (2008)",
+      "en": "Intel Core i7 (2008)"
+     },
+     "value": 731000000
+    },
+    {
+     "name": {
+      "de": "Apple M1 (2020)",
+      "en": "Apple M1 (2020)"
+     },
+     "value": 16000000000
+    },
+    {
+     "name": {
+      "de": "NVIDIA H100 (2022)",
+      "en": "NVIDIA H100 (2022)"
+     },
+     "value": 80000000000
+    },
+    {
+     "name": {
+      "de": "Intel 8086 (1978)",
+      "en": "Intel 8086 (1978)"
+     },
+     "value": 29000
+    },
+    {
+     "name": {
+      "de": "Intel Pentium (1993)",
+      "en": "Intel Pentium (1993)"
+     },
+     "value": 3100000
+    },
+    {
+     "name": {
+      "de": "Intel 80386 (1985)",
+      "en": "Intel 80386 (1985)"
+     },
+     "value": 275000
+    },
+    {
+     "name": {
+      "de": "Intel 80486 (1989)",
+      "en": "Intel 80486 (1989)"
+     },
+     "value": 1200000
+    },
+    {
+     "name": {
+      "de": "Zilog Z80 (1976)",
+      "en": "Zilog Z80 (1976)"
+     },
+     "value": 8500
+    },
+    {
+     "name": {
+      "de": "Apple M2 (2022)",
+      "en": "Apple M2 (2022)"
+     },
+     "value": 20000000000
+    }
+   ],
+   "source": {
+    "title": "Microprocessor transistor counts",
+    "publisher": "Computer History Museum",
+    "year": 2024,
+    "url": "https://www.computerhistory.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-chip-041-x04",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Transistoren hat der Chip?",
+    "en": "How many transistors does the chip have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Transistoren",
+    "en": "transistors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Intel 80486 (1989)",
+      "en": "Intel 80486 (1989)"
+     },
+     "value": 1200000
+    },
+    {
+     "name": {
+      "de": "Motorola 68000 (1979)",
+      "en": "Motorola 68000 (1979)"
+     },
+     "value": 68000
+    },
+    {
+     "name": {
+      "de": "Apple A14 (2020)",
+      "en": "Apple A14 (2020)"
+     },
+     "value": 11800000000
+    },
+    {
+     "name": {
+      "de": "MOS 6502 (1975)",
+      "en": "MOS 6502 (1975)"
+     },
+     "value": 3510
+    },
+    {
+     "name": {
+      "de": "Intel Core 2 Duo (2006)",
+      "en": "Intel Core 2 Duo (2006)"
+     },
+     "value": 291000000
+    },
+    {
+     "name": {
+      "de": "Intel Pentium 4 (2000)",
+      "en": "Intel Pentium 4 (2000)"
+     },
+     "value": 42000000
+    },
+    {
+     "name": {
+      "de": "Intel 8080 (1974)",
+      "en": "Intel 8080 (1974)"
+     },
+     "value": 6000
+    },
+    {
+     "name": {
+      "de": "Intel 4004 (1971)",
+      "en": "Intel 4004 (1971)"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Intel Core i7 (2008)",
+      "en": "Intel Core i7 (2008)"
+     },
+     "value": 731000000
+    }
+   ],
+   "source": {
+    "title": "Microprocessor transistor counts",
+    "publisher": "Computer History Museum",
+    "year": 2024,
+    "url": "https://www.computerhistory.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-chip-041-x05",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Transistoren hat der Chip?",
+    "en": "How many transistors does the chip have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Transistoren",
+    "en": "transistors"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zilog Z80 (1976)",
+      "en": "Zilog Z80 (1976)"
+     },
+     "value": 8500
+    },
+    {
+     "name": {
+      "de": "NVIDIA H100 (2022)",
+      "en": "NVIDIA H100 (2022)"
+     },
+     "value": 80000000000
+    },
+    {
+     "name": {
+      "de": "Apple M1 (2020)",
+      "en": "Apple M1 (2020)"
+     },
+     "value": 16000000000
+    },
+    {
+     "name": {
+      "de": "Intel 80486 (1989)",
+      "en": "Intel 80486 (1989)"
+     },
+     "value": 1200000
+    },
+    {
+     "name": {
+      "de": "Intel Core 2 Duo (2006)",
+      "en": "Intel Core 2 Duo (2006)"
+     },
+     "value": 291000000
+    },
+    {
+     "name": {
+      "de": "Apple A14 (2020)",
+      "en": "Apple A14 (2020)"
+     },
+     "value": 11800000000
+    },
+    {
+     "name": {
+      "de": "Apple M2 (2022)",
+      "en": "Apple M2 (2022)"
+     },
+     "value": 20000000000
+    },
+    {
+     "name": {
+      "de": "Intel Pentium 4 (2000)",
+      "en": "Intel Pentium 4 (2000)"
+     },
+     "value": 42000000
+    },
+    {
+     "name": {
+      "de": "Intel 80386 (1985)",
+      "en": "Intel 80386 (1985)"
+     },
+     "value": 275000
+    }
+   ],
+   "source": {
+    "title": "Microprocessor transistor counts",
+    "publisher": "Computer History Museum",
+    "year": 2024,
+    "url": "https://www.computerhistory.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "tec-x-comp-001-x01",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde das Unternehmen gegründet?",
+    "en": "In which year was the company founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tesla",
+      "en": "Tesla"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Zeiss",
+      "en": "Zeiss"
+     },
+     "value": 1846
+    },
+    {
+     "name": {
+      "de": "Intel",
+      "en": "Intel"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Nokia",
+      "en": "Nokia"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Telefunken",
+      "en": "Telefunken"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Apple",
+      "en": "Apple"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Bosch",
+      "en": "Bosch"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Huawei",
+      "en": "Huawei"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Samsung",
+      "en": "Samsung"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Amazon",
+      "en": "Amazon"
+     },
+     "value": 1994
+    }
+   ],
+   "source": {
+    "title": "Unternehmensgeschichte (Gründungsjahre laut Unternehmensangaben)",
+    "publisher": "Unternehmen, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/money/topic/company",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-x-comp-001-x02",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde das Unternehmen gegründet?",
+    "en": "In which year was the company founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Google",
+      "en": "Google"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Telefunken",
+      "en": "Telefunken"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Nintendo",
+      "en": "Nintendo"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "SAP",
+      "en": "SAP"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Philips",
+      "en": "Philips"
+     },
+     "value": 1891
+    },
+    {
+     "name": {
+      "de": "Nokia",
+      "en": "Nokia"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Apple",
+      "en": "Apple"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Siemens",
+      "en": "Siemens"
+     },
+     "value": 1847
+    },
+    {
+     "name": {
+      "de": "Tesla",
+      "en": "Tesla"
+     },
+     "value": 2003
+    }
+   ],
+   "source": {
+    "title": "Unternehmensgeschichte (Gründungsjahre laut Unternehmensangaben)",
+    "publisher": "Unternehmen, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/money/topic/company",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "tec-x-comp-001-x03",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde das Unternehmen gegründet?",
+    "en": "In which year was the company founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Amazon",
+      "en": "Amazon"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Google",
+      "en": "Google"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "SAP",
+      "en": "SAP"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Bosch",
+      "en": "Bosch"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Sony",
+      "en": "Sony"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Nokia",
+      "en": "Nokia"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Philips",
+      "en": "Philips"
+     },
+     "value": 1891
+    },
+    {
+     "name": {
+      "de": "Tesla",
+      "en": "Tesla"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Intel",
+      "en": "Intel"
+     },
+     "value": 1968
+    }
+   ],
+   "source": {
+    "title": "Unternehmensgeschichte (Gründungsjahre laut Unternehmensangaben)",
+    "publisher": "Unternehmen, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.britannica.com/money/topic/company",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
   }
  ]
 }

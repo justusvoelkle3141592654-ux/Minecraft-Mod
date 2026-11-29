@@ -60,9 +60,17 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.draw.blur
+import androidx.compose.ui.unit.IntOffset
+import de.schaetzit.app.data.BackgroundPattern
+import de.schaetzit.app.data.CardLook
+import de.schaetzit.app.data.DesignStyle
+import de.schaetzit.app.ui.theme.LocalAnim
+import de.schaetzit.app.ui.theme.LocalLook
 import de.schaetzit.app.ui.theme.LocalPalette
 import de.schaetzit.app.ui.theme.LocalReduceMotion
 import de.schaetzit.app.ui.theme.Type
+import de.schaetzit.app.ui.theme.onColor
 import de.schaetzit.core.model.BlockColor
 import de.schaetzit.core.model.BlockSymbol
 import kotlin.math.PI
@@ -70,170 +78,232 @@ import kotlin.math.cos
 import kotlin.math.sin
 import kotlin.random.Random
 
-/** Background: warm cream (light) or petrol felt (dark) with soft, slowly moving light spots. */
+/**
+ * Background of every screen. Pattern, particles, brightness and glass blur follow the design
+ * settings ([LocalLook]); light spots move slowly unless animations are reduced.
+ */
 @Composable
 fun AppBackground(content: @Composable BoxScope.() -> Unit) {
     val p = LocalPalette.current
-    val reduce = LocalReduceMotion.current
+    val look = LocalLook.current
+    val anim = LocalAnim.current
     val t = rememberInfiniteTransition(label = "bg")
-    val phase by t.animateFloat(0f, 1f, infiniteRepeatable(tween(16000, easing = LinearEasing)), label = "phase")
-    val ph = if (reduce) 0.2f else phase
-    // Felt texture: fixed pseudo-random fibres (computed once, no allocation while drawing).
-    val fibres = remember { val r = Random(7); FloatArray(900) { r.nextFloat() } }
-    Box(
-        Modifier
-            .fillMaxSize()
-            .background(Brush.verticalGradient(listOf(p.bgTop, p.bgBottom)))
-            .drawBehind {
+    val phase by t.animateFloat(0f, 1f, infiniteRepeatable(tween(if (anim.max) 11000 else 16000, easing = LinearEasing)), label = "phase")
+    val ph = if (anim.reduced) 0.2f else phase
+    val seeds = remember { val r = Random(7); FloatArray(900) { r.nextFloat() } }
+    Box(Modifier.fillMaxSize().background(if (look.pattern == BackgroundPattern.PLAIN) Brush.verticalGradient(listOf(p.bgTop, p.bgTop)) else Brush.verticalGradient(listOf(p.bgTop, p.bgBottom)))) {
+        // Light spots in their own layer so the glass blur only softens the lights, not the content.
+        if (look.pattern == BackgroundPattern.GLOW || look.pattern == BackgroundPattern.GRADIENT) {
+            val blur = if (look.style == DesignStyle.GLASS && android.os.Build.VERSION.SDK_INT >= 31) (40 * look.glass).dp else 0.dp
+            Canvas(Modifier.fillMaxSize().then(if (blur > 0.dp) Modifier.blur(blur) else Modifier)) {
                 val a = ph * 2 * PI.toFloat()
+                val strength = if (look.pattern == BackgroundPattern.GRADIENT) 0.6f else 1f
+                val glassBoost = if (look.style == DesignStyle.GLASS) 1.25f else 1f
                 val c1 = Offset(size.width * (0.2f + 0.08f * cos(a)), size.height * (0.12f + 0.04f * sin(a)))
-                drawCircle(Brush.radialGradient(listOf(p.glow1.copy(alpha = 0.30f), Color.Transparent), center = c1, radius = size.width * 0.8f), size.width * 0.8f, c1)
+                drawCircle(Brush.radialGradient(listOf(p.glow1.copy(alpha = 0.30f * strength * glassBoost), Color.Transparent), center = c1, radius = size.width * 0.8f), size.width * 0.8f, c1)
                 val c2 = Offset(size.width * (0.85f - 0.08f * sin(a)), size.height * (0.82f + 0.04f * cos(a)))
-                drawCircle(Brush.radialGradient(listOf(p.glow2.copy(alpha = 0.22f), Color.Transparent), center = c2, radius = size.width * 0.9f), size.width * 0.9f, c2)
-                val fibre = if (p.dark) Color.White.copy(alpha = 0.035f) else Color(0xFF8A5A2B).copy(alpha = 0.04f)
-                for (i in 0 until 300) {
-                    val x = fibres[i * 3] * size.width
-                    val y = fibres[i * 3 + 1] * size.height
-                    val ang = fibres[i * 3 + 2] * 6.28f
-                    drawLine(fibre, Offset(x, y), Offset(x + cos(ang) * 14f, y + sin(ang) * 14f), 1.5f)
+                drawCircle(Brush.radialGradient(listOf(p.glow2.copy(alpha = 0.22f * strength * glassBoost), Color.Transparent), center = c2, radius = size.width * 0.9f), size.width * 0.9f, c2)
+                if (look.style == DesignStyle.PARTY && look.pattern == BackgroundPattern.GLOW) {
+                    val fibre = if (p.dark) Color.White.copy(alpha = 0.035f) else Color(0xFF8A5A2B).copy(alpha = 0.04f)
+                    for (i in 0 until 300) {
+                        val x = seeds[i * 3] * size.width; val y = seeds[i * 3 + 1] * size.height; val ang = seeds[i * 3 + 2] * 6.28f
+                        drawLine(fibre, Offset(x, y), Offset(x + cos(ang) * 14f, y + sin(ang) * 14f), 1.5f)
+                    }
                 }
-            },
-        content = content,
-    )
+            }
+        }
+        if (look.pattern == BackgroundPattern.DOTS || look.pattern == BackgroundPattern.GRID) {
+            Canvas(Modifier.fillMaxSize()) {
+                val ink = p.onSurface.copy(alpha = if (p.dark) 0.13f else 0.12f)
+                val step = 18.dp.toPx()
+                if (look.pattern == BackgroundPattern.DOTS) {
+                    var y = step / 2
+                    while (y < size.height) { var x = step / 2; while (x < size.width) { drawCircle(ink, 1.2.dp.toPx(), Offset(x, y)); x += step }; y += step }
+                } else {
+                    val g = step * 2
+                    var x = 0f; while (x < size.width) { drawLine(ink.copy(alpha = ink.alpha * 0.7f), Offset(x, 0f), Offset(x, size.height), 1f); x += g }
+                    var y = 0f; while (y < size.height) { drawLine(ink.copy(alpha = ink.alpha * 0.7f), Offset(0f, y), Offset(size.width, y), 1f); y += g }
+                }
+            }
+        }
+        if (look.particles && !anim.reduced) {
+            Canvas(Modifier.fillMaxSize()) {
+                val n = if (anim.max) 40 else if (anim.rich) 28 else 18
+                for (i in 0 until n) {
+                    val sx = seeds[300 + i * 3]; val sy = seeds[301 + i * 3]; val sz = seeds[302 + i * 3]
+                    val y = ((sy - ph * (0.3f + sz * 0.5f)) % 1f + 1f) % 1f
+                    val x = sx + 0.02f * sin((ph * 6.28f) + i)
+                    val c = when (look.style) { DesignStyle.MINIMAL -> p.onSurface; DesignStyle.GLASS -> Color.White; DesignStyle.PARTY -> if (i % 2 == 0) p.glow1 else p.glow2 }
+                    drawCircle(c.copy(alpha = 0.10f + 0.12f * sz), (1.5f + 3f * sz).dp.toPx(), Offset(x * size.width, y * size.height))
+                }
+            }
+        }
+        content()
+    }
 }
 
-/** Plastic 3D button with depth, sheen and press animation (min. 48 dp touch target). */
+/** Main button: plastic 3D (Party), translucent glass pill (Glass) or flat technical bar (Minimal). */
 @Composable
 fun GlossyButton(
     text: String,
     modifier: Modifier = Modifier,
     color: Color = LocalPalette.current.accent,
-    textColor: Color = Color(0xFF2B2B3A),
+    textColor: Color = onColor(color),
     icon: ImageVector? = null,
     enabled: Boolean = true,
     height: Dp = 56.dp,
     onClick: () -> Unit,
 ) {
+    val look = LocalLook.current
+    val p = LocalPalette.current
     val interaction = remember { MutableInteractionSource() }
     val pressed by interaction.collectIsPressedAsState()
     val depth by animateFloatAsState(if (pressed) 1f else 5f, spring(stiffness = Spring.StiffnessHigh), label = "depth")
+    val press by animateFloatAsState(if (pressed) 0.96f else 1f, spring(0.5f, Spring.StiffnessMedium), label = "press")
     val c = if (enabled) color else Color(0xFF9C97A8)
-    val shape = RoundedCornerShape(16.dp)
-    Box(
-        modifier
-            .heightIn(min = maxOf(height, 48.dp))
-            .alpha(if (enabled) 1f else 0.6f)
-            .clickable(interaction, null, enabled = enabled, role = Role.Button, onClick = onClick),
-    ) {
-        Box(Modifier.matchParentSize().offset(y = 5.dp).clip(shape).background(lerp(c, Color.Black, 0.32f)))
-        Box(
-            Modifier
-                .matchParentSize()
-                .offset(y = (5f - depth).dp)
-                .shadow(if (pressed) 2.dp else 8.dp, shape, ambientColor = c, spotColor = c)
-                .clip(shape)
-                .background(Brush.verticalGradient(listOf(lerp(c, Color.White, 0.28f), c, lerp(c, Color.Black, 0.08f))))
-                .drawBehind {
-                    drawRoundRect(
-                        Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.55f), Color.White.copy(alpha = 0f)), endY = size.height * 0.55f),
-                        topLeft = Offset(size.width * 0.05f, size.height * 0.08f), size = Size(size.width * 0.9f, size.height * 0.40f),
-                        cornerRadius = CornerRadius(size.height * 0.25f),
-                    )
-                },
-        )
-        Row(
-            Modifier.align(Alignment.Center).heightIn(min = height).offset(y = (5f - depth).dp).padding(horizontal = 20.dp),
-            horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
-        ) {
-            if (icon != null) { Icon(icon, null, tint = textColor, modifier = Modifier.size(22.dp)); Spacer(Modifier.width(10.dp)) }
-            Text(text, style = Type.button, color = textColor, textAlign = TextAlign.Center)
+    val shape = RoundedCornerShape(look.r(16.dp))
+    val content: @Composable (Modifier, Color) -> Unit = { m, tc ->
+        Row(m.heightIn(min = height).padding(horizontal = 20.dp), horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
+            if (icon != null) { Icon(icon, null, tint = tc, modifier = Modifier.size(21.dp)); Spacer(Modifier.width(10.dp)) }
+            Text(if (look.style == DesignStyle.MINIMAL) text.uppercase() else text, style = Type.button, color = tc, textAlign = TextAlign.Center)
+        }
+    }
+    val base = modifier.heightIn(min = maxOf(height, 48.dp)).alpha(if (enabled) 1f else 0.55f).scale(press)
+        .clickable(interaction, null, enabled = enabled, role = Role.Button, onClick = onClick)
+    when (look.style) {
+        DesignStyle.PARTY -> Box(base) {
+            if (look.isFlat) {
+                Box(Modifier.matchParentSize().clip(shape).background(c))
+                content(Modifier.align(Alignment.Center), textColor)
+            } else {
+                Box(Modifier.matchParentSize().offset(y = 5.dp).clip(shape).background(lerp(c, Color.Black, 0.32f)))
+                Box(
+                    Modifier.matchParentSize().offset { IntOffset(0, (5f - depth).dp.roundToPx()) }
+                        .shadow(look.shadowDp(if (pressed) 2.dp else 8.dp), shape, ambientColor = c, spotColor = c).clip(shape)
+                        .background(Brush.verticalGradient(listOf(lerp(c, Color.White, 0.28f), c, lerp(c, Color.Black, 0.08f))))
+                        .drawBehind {
+                            drawRoundRect(Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.55f), Color.White.copy(alpha = 0f)), endY = size.height * 0.55f),
+                                topLeft = Offset(size.width * 0.05f, size.height * 0.08f), size = Size(size.width * 0.9f, size.height * 0.40f), cornerRadius = CornerRadius(size.height * 0.25f))
+                        },
+                )
+                content(Modifier.align(Alignment.Center).offset { IntOffset(0, (5f - depth).dp.roundToPx()) }, textColor)
+            }
+        }
+        DesignStyle.GLASS -> {
+            val pill = RoundedCornerShape(look.r(22.dp))
+            Box(
+                base.shadow(look.shadowDp(10.dp), pill, ambientColor = c.copy(alpha = 0.5f), spotColor = c.copy(alpha = 0.5f)).clip(pill)
+                    .background(Brush.verticalGradient(listOf(c.copy(alpha = 0.92f), lerp(c, Color.Black, 0.18f).copy(alpha = 0.92f))))
+                    .drawBehind {
+                        // soft top reflection and thin bright rim = glass edge
+                        drawRect(Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.32f * look.glass), Color.Transparent), endY = size.height * 0.5f))
+                    }
+                    .border(1.dp, Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.55f), Color.White.copy(alpha = 0.05f))), pill),
+            ) { content(Modifier.align(Alignment.Center), textColor) }
+        }
+        DesignStyle.MINIMAL -> {
+            val sq = RoundedCornerShape(look.r(10.dp))
+            val filled = c != p.surfaceHi && c != p.surface
+            Box(
+                base.clip(sq).background(if (filled) c else Color.Transparent)
+                    .border(1.dp, if (filled) c else p.onSurface.copy(alpha = 0.6f), sq),
+            ) { content(Modifier.align(Alignment.Center), if (filled) textColor else p.onSurface) }
         }
     }
 }
 
-/** Rounded card panel. */
+/** Card panel: plastic, frosted glass, flat or outlined depending on the design. */
 @Composable
-fun Panel(modifier: Modifier = Modifier, padding: Dp = 18.dp, content: @Composable ColumnScope.() -> Unit) {
+fun Panel(modifier: Modifier = Modifier, padding: Dp = 16.dp, content: @Composable ColumnScope.() -> Unit) {
     val p = LocalPalette.current
-    val shape = RoundedCornerShape(20.dp)
-    Column(
-        modifier
-            .shadow(10.dp, shape, ambientColor = Color.Black.copy(alpha = 0.3f))
-            .clip(shape)
-            .background(Brush.verticalGradient(listOf(p.surfaceHi, p.surface)))
+    val look = LocalLook.current
+    val shape = RoundedCornerShape(look.r(20.dp))
+    val a = look.panelAlpha
+    val m = when {
+        look.isGlass -> modifier.shadow(look.shadowDp(12.dp), shape, ambientColor = Color.Black.copy(alpha = 0.4f)).clip(shape)
+            .background(Brush.verticalGradient(listOf(p.surfaceHi.copy(alpha = a), p.surface.copy(alpha = a * 0.85f))))
+            .drawBehind {
+                drawRect(Brush.linearGradient(listOf(Color.White.copy(alpha = 0.14f * look.glass), Color.Transparent), start = Offset.Zero, end = Offset(size.width * 0.6f, size.height * 0.6f)))
+            }
+            .border(1.dp, Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.30f + 0.2f * look.glass), Color.White.copy(alpha = 0.04f))), shape)
+        look.cardLook == CardLook.OUTLINE -> modifier.clip(shape).background(p.surface.copy(alpha = a)).border(1.dp, p.onSurface.copy(alpha = 0.22f), shape)
+        look.cardLook == CardLook.FLAT -> modifier.shadow(look.shadowDp(3.dp), shape).clip(shape).background(p.surface.copy(alpha = a))
+        else -> modifier.shadow(look.shadowDp(10.dp), shape, ambientColor = Color.Black.copy(alpha = 0.3f)).clip(shape)
+            .background(Brush.verticalGradient(listOf(p.surfaceHi.copy(alpha = a), p.surface.copy(alpha = a))))
             .border(1.dp, Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.6f), Color.White.copy(alpha = 0.04f))), shape)
-            .padding(padding),
-        content = content,
-    )
+    }
+    Column(m.padding(padding), content = content)
 }
 
 @Composable
 fun ChoiceChip(text: String, selected: Boolean, modifier: Modifier = Modifier, color: Color = LocalPalette.current.accent3, enabled: Boolean = true, onClick: () -> Unit) {
     val p = LocalPalette.current
-    val scale by animateFloatAsState(if (selected) 1.03f else 1f, label = "chip")
-    val shape = RoundedCornerShape(14.dp)
+    val look = LocalLook.current
+    val scale by animateFloatAsState(if (selected && look.style == DesignStyle.PARTY) 1.03f else 1f, label = "chip")
+    val shape = RoundedCornerShape(look.r(14.dp))
+    val bg = when {
+        selected && look.style == DesignStyle.GLASS -> Brush.verticalGradient(listOf(color.copy(alpha = 0.85f), color.copy(alpha = 0.7f)))
+        selected && look.style == DesignStyle.MINIMAL -> Brush.verticalGradient(listOf(color, color))
+        selected -> Brush.verticalGradient(listOf(lerp(color, Color.White, 0.2f), color))
+        else -> Brush.verticalGradient(listOf(p.surfaceHi.copy(alpha = look.panelAlpha), p.surface.copy(alpha = look.panelAlpha)))
+    }
     Box(
-        modifier
-            .scale(scale)
-            .heightIn(min = 48.dp)
-            .alpha(if (enabled) 1f else 0.5f)
-            .clip(shape)
-            .background(if (selected) Brush.verticalGradient(listOf(lerp(color, Color.White, 0.2f), color)) else Brush.verticalGradient(listOf(p.surfaceHi, p.surface)))
-            .border(1.5.dp, if (selected) Color.White.copy(alpha = 0.6f) else p.muted.copy(alpha = 0.35f), shape)
+        modifier.scale(scale).heightIn(min = 46.dp).alpha(if (enabled) 1f else 0.45f).clip(shape).background(bg)
+            .border(if (look.style == DesignStyle.MINIMAL) 1.dp else 1.5.dp, if (selected) Color.White.copy(alpha = if (look.style == DesignStyle.MINIMAL) 0f else 0.55f) else p.muted.copy(alpha = 0.35f), shape)
             .clickable(enabled = enabled, role = Role.Checkbox, onClick = onClick)
-            .padding(horizontal = 14.dp, vertical = 10.dp),
+            .padding(horizontal = 13.dp, vertical = 9.dp),
         contentAlignment = Alignment.Center,
     ) {
-        Text(text, style = Type.bodyBold, color = if (selected) Color.White else p.onSurface, textAlign = TextAlign.Center)
+        Text(text, style = Type.bodyBold, color = if (selected) onColor(color) else p.onSurface, textAlign = TextAlign.Center)
     }
 }
 
 /** Round colour dot / player avatar. */
 @Composable
 fun ColorDot(color: Color, size: Dp = 28.dp, selected: Boolean = false, label: String? = null, description: String? = null, onClick: (() -> Unit)? = null) {
+    val look = LocalLook.current
     val s by animateFloatAsState(if (selected) 1.15f else 1f, label = "dot")
-    Box(
-        Modifier
-            .size(if (onClick != null) maxOf(size, 48.dp) else size),
-        contentAlignment = Alignment.Center,
-    ) {
+    Box(Modifier.size(if (onClick != null) maxOf(size, 48.dp) else size), contentAlignment = Alignment.Center) {
+        val fill = if (look.isFlat) Brush.verticalGradient(listOf(color, color))
+                   else Brush.radialGradient(listOf(lerp(color, Color.White, 0.45f), color, lerp(color, Color.Black, 0.2f)), center = Offset(size.value * 0.9f, size.value * 0.8f))
         Box(
-            Modifier
-                .size(size)
-                .scale(s)
-                .shadow(if (selected) 8.dp else 3.dp, CircleShape, spotColor = color)
-                .clip(CircleShape)
-                .background(Brush.radialGradient(listOf(lerp(color, Color.White, 0.45f), color, lerp(color, Color.Black, 0.2f)), center = Offset(size.value * 0.9f, size.value * 0.8f)))
-                .border(if (selected) 3.dp else 0.dp, Color.White, CircleShape)
+            Modifier.size(size).scale(s).shadow(look.shadowDp(if (selected) 8.dp else 3.dp), CircleShape, spotColor = color).clip(CircleShape)
+                .background(fill)
+                .border(if (selected) 3.dp else 0.dp, if (look.style == DesignStyle.MINIMAL) LocalPalette.current.onSurface else Color.White, CircleShape)
                 .then(if (onClick != null) Modifier.clickable(role = Role.Button, onClick = onClick) else Modifier)
                 .then(if (description != null) Modifier.semantics { contentDescription = description } else Modifier),
             contentAlignment = Alignment.Center,
-        ) {
-            if (label != null) Text(label, style = Type.smallBold, color = Color.White)
-        }
+        ) { if (label != null) Text(label, style = Type.smallBold, color = Color.White) }
     }
 }
 
 @Composable
 fun StepIndicator(count: Int, current: Int, modifier: Modifier = Modifier) {
     val p = LocalPalette.current
+    val look = LocalLook.current
     Row(modifier, horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
         repeat(count) { i ->
-            val w by animateFloatAsState(if (i == current) 26f else 9f, label = "step")
-            Box(Modifier.height(9.dp).width(w.dp).clip(CircleShape).background(if (i <= current) p.accent else p.muted.copy(alpha = 0.35f)))
+            val w by animateFloatAsState(if (i == current) (if (look.style == DesignStyle.MINIMAL) 9f else 26f) else 9f, label = "step")
+            val shape = if (look.style == DesignStyle.MINIMAL) RoundedCornerShape(2.dp) else CircleShape
+            Box(Modifier.height(if (look.style == DesignStyle.MINIMAL) 7.dp else 9.dp).width(w.dp).clip(shape)
+                .background(if (i == current && look.style == DesignStyle.MINIMAL) p.accent2 else if (i <= current) p.accent else p.muted.copy(alpha = 0.35f)))
         }
     }
 }
 
 @Composable
-fun ScreenTitle(text: String, modifier: Modifier = Modifier) = Text(text, style = Type.title, color = LocalPalette.current.onSurface, modifier = modifier)
+fun ScreenTitle(text: String, modifier: Modifier = Modifier) =
+    Text(if (LocalLook.current.style == DesignStyle.MINIMAL) text.uppercase() else text, style = Type.title, color = LocalPalette.current.onSurface, modifier = modifier)
 
 @Composable
 fun IconCircleButton(icon: ImageVector, contentDescription: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
     val p = LocalPalette.current
+    val look = LocalLook.current
+    val shape = if (look.style == DesignStyle.MINIMAL) RoundedCornerShape(look.r(10.dp)) else CircleShape
     Box(
-        modifier.size(48.dp).shadow(6.dp, CircleShape).clip(CircleShape)
-            .background(Brush.verticalGradient(listOf(p.surfaceHi, p.surface)))
+        modifier.size(46.dp).shadow(look.shadowDp(6.dp), shape).clip(shape)
+            .background(Brush.verticalGradient(listOf(p.surfaceHi.copy(alpha = look.panelAlpha), p.surface.copy(alpha = look.panelAlpha))))
+            .then(if (look.style != DesignStyle.PARTY) Modifier.border(1.dp, p.onSurface.copy(alpha = if (look.style == DesignStyle.GLASS) 0.15f else 0.4f), shape) else Modifier)
             .clickable(onClick = onClick, role = Role.Button),
         contentAlignment = Alignment.Center,
     ) { Icon(icon, contentDescription, tint = p.onSurface) }
@@ -295,25 +365,56 @@ fun DrawScope.drawBlockSymbol(symbol: BlockSymbol, color: Color, center: Offset,
     }
 }
 
-/** A plastic 3D block with symbol: base, side face, gloss, soft shadow (light from top left). */
+/**
+ * A game block with symbol (double coding for colour-blind players). Plastic 3D (default), glass
+ * (translucent with reflection), flat or outlined – following the card look of the design.
+ */
 @Composable
 fun BlockView(color: BlockColor, size: Dp, modifier: Modifier = Modifier, lifted: Boolean = false, glow: Boolean = false) {
     val base = blockColor(color)
+    val look = LocalLook.current
     val reduce = LocalReduceMotion.current
+    val ink = LocalPalette.current.onSurface
     val t = rememberInfiniteTransition(label = "glow")
     val pulse by t.animateFloat(0.3f, 1f, infiniteRepeatable(tween(700), RepeatMode.Reverse), label = "pulse")
     Canvas(modifier.size(size)) {
         val w = this.size.width
         val h = this.size.height
-        val depth = h * 0.14f
+        val rr = CornerRadius(w * 0.2f * look.corners.coerceIn(0.3f, 1.4f))
         val lift = if (lifted) h * 0.08f else 0f
         if (glow) drawRoundRect(Color.White.copy(alpha = if (reduce) 0.6f else 0.3f + 0.45f * pulse), Offset(-w * 0.08f, -h * 0.08f - lift), Size(w * 1.16f, h * 1.16f), CornerRadius(w * 0.26f))
-        drawRoundRect(Color.Black.copy(alpha = if (lifted) 0.18f else 0.30f), Offset(w * 0.08f + lift, h * 0.12f + lift * 2.5f), Size(w * 0.94f, h * 0.9f), CornerRadius(w * 0.2f))
-        drawRoundRect(lerp(base, Color.Black, 0.35f), Offset(0f, depth - lift), Size(w, h - depth), CornerRadius(w * 0.2f))
-        drawRoundRect(Brush.linearGradient(listOf(lerp(base, Color.White, 0.35f), base, lerp(base, Color.Black, 0.1f)), Offset(0f, -lift), Offset(w, h - depth - lift)),
-            Offset(0f, -lift), Size(w, h - depth), CornerRadius(w * 0.2f))
-        drawRoundRect(Color.White.copy(alpha = 0.38f), Offset(w * 0.1f, h * 0.06f - lift), Size(w * 0.8f, h * 0.18f), CornerRadius(w * 0.12f))
-        drawBlockSymbol(color.symbol, Color.White.copy(alpha = 0.96f), Offset(w / 2, (h - depth) / 2 - lift + h * 0.02f), w * 0.22f)
+        when (look.cardLook) {
+            CardLook.FLAT, CardLook.OUTLINE -> {
+                if (look.shadow > 0f) drawRoundRect(Color.Black.copy(alpha = 0.18f * look.shadow), Offset(w * 0.04f, h * 0.06f + lift), Size(w, h * 0.94f), rr)
+                if (look.cardLook == CardLook.FLAT) {
+                    drawRoundRect(base, Offset(0f, -lift), Size(w, h * 0.94f), rr)
+                    drawBlockSymbol(color.symbol, Color.White, Offset(w / 2, h * 0.47f - lift), w * 0.24f)
+                } else {
+                    drawRoundRect(base.copy(alpha = 0.16f), Offset(0f, -lift), Size(w, h * 0.94f), rr)
+                    drawRoundRect(base, Offset(0f, -lift), Size(w, h * 0.94f), rr, style = Stroke(w * 0.07f))
+                    drawBlockSymbol(color.symbol, base, Offset(w / 2, h * 0.47f - lift), w * 0.24f)
+                }
+            }
+            CardLook.GLASS -> {
+                drawRoundRect(Color.Black.copy(alpha = 0.22f * look.shadow), Offset(w * 0.06f + lift, h * 0.10f + lift * 2f), Size(w * 0.94f, h * 0.9f), rr)
+                drawRoundRect(Brush.linearGradient(listOf(lerp(base, Color.White, 0.25f).copy(alpha = 0.95f), base.copy(alpha = 0.78f)), Offset(0f, -lift), Offset(w, h - lift)),
+                    Offset(0f, -lift), Size(w, h * 0.92f), rr)
+                drawRoundRect(Brush.linearGradient(listOf(Color.White.copy(alpha = 0.55f * look.glass + 0.1f), Color.Transparent), Offset(0f, -lift), Offset(w * 0.6f, h * 0.5f - lift)),
+                    Offset(w * 0.06f, h * 0.05f - lift), Size(w * 0.88f, h * 0.42f), CornerRadius(w * 0.14f))
+                drawRoundRect(Color.White.copy(alpha = 0.5f), Offset(0f, -lift), Size(w, h * 0.92f), rr, style = Stroke(w * 0.025f))
+                drawBlockSymbol(color.symbol, Color.White.copy(alpha = 0.95f), Offset(w / 2, h * 0.46f - lift), w * 0.22f)
+            }
+            else -> {
+                val depth = h * 0.14f
+                drawRoundRect(Color.Black.copy(alpha = (if (lifted) 0.18f else 0.30f) * look.shadow.coerceAtMost(1.5f)), Offset(w * 0.08f + lift, h * 0.12f + lift * 2.5f), Size(w * 0.94f, h * 0.9f), rr)
+                drawRoundRect(lerp(base, Color.Black, 0.35f), Offset(0f, depth - lift), Size(w, h - depth), rr)
+                drawRoundRect(Brush.linearGradient(listOf(lerp(base, Color.White, 0.35f), base, lerp(base, Color.Black, 0.1f)), Offset(0f, -lift), Offset(w, h - depth - lift)),
+                    Offset(0f, -lift), Size(w, h - depth), rr)
+                drawRoundRect(Color.White.copy(alpha = 0.38f), Offset(w * 0.1f, h * 0.06f - lift), Size(w * 0.8f, h * 0.18f), CornerRadius(w * 0.12f))
+                drawBlockSymbol(color.symbol, Color.White.copy(alpha = 0.96f), Offset(w / 2, (h - depth) / 2 - lift + h * 0.02f), w * 0.22f)
+            }
+        }
+        if (glow && look.style == DesignStyle.MINIMAL) drawRoundRect(ink, Offset(-w * 0.06f, -h * 0.06f - lift), Size(w * 1.12f, h * 1.06f), rr, style = Stroke(2f))
     }
 }
 
@@ -339,8 +440,11 @@ fun LabeledSwitchRow(label: String, checked: Boolean, sub: String? = null, onCha
             if (sub != null) Text(sub, style = Type.small, color = p.muted)
         }
         val x by animateFloatAsState(if (checked) 1f else 0f, label = "sw")
-        Box(Modifier.width(54.dp).height(32.dp).clip(CircleShape).background(lerp(p.muted.copy(alpha = 0.4f), p.good, x)).padding(4.dp)) {
-            Box(Modifier.offset(x = (22 * x).dp).size(24.dp).shadow(3.dp, CircleShape).clip(CircleShape).background(Color.White))
+        val look = LocalLook.current
+        val trackOn = if (look.style == DesignStyle.PARTY) p.good else p.accent
+        val knob = if (look.style == DesignStyle.MINIMAL && x > 0.5f) onColor(trackOn) else Color.White
+        Box(Modifier.width(52.dp).height(30.dp).clip(CircleShape).background(lerp(p.muted.copy(alpha = 0.4f), trackOn, x)).padding(4.dp)) {
+            Box(Modifier.offset { IntOffset((22 * x).dp.roundToPx(), 0) }.size(22.dp).shadow(look.shadowDp(3.dp), CircleShape).clip(CircleShape).background(knob))
         }
     }
 }
