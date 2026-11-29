@@ -1,6 +1,6 @@
 plugins {
-    id("org.jetbrains.kotlin.jvm")
-    id("org.jetbrains.kotlin.plugin.serialization")
+    alias(libs.plugins.kotlin.jvm)
+    alias(libs.plugins.kotlin.serialization)
     application
 }
 
@@ -10,23 +10,23 @@ java {
 }
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
 
-val ktor = "2.3.12"
-
 dependencies {
     implementation(project(":core"))
-    implementation("io.ktor:ktor-server-core:$ktor")
-    implementation("io.ktor:ktor-server-netty:$ktor")
-    implementation("io.ktor:ktor-server-websockets:$ktor")
-    implementation("ch.qos.logback:logback-classic:1.5.12")
+    implementation(libs.ktor.server.core)
+    implementation(libs.ktor.server.netty)
+    implementation(libs.ktor.server.websockets)
+    implementation(libs.logback)
+    implementation(libs.kotlinx.coroutines.core)
     testImplementation(kotlin("test"))
-    testImplementation("junit:junit:4.13.2")
-    testImplementation("io.ktor:ktor-server-test-host:$ktor")
-    testImplementation("io.ktor:ktor-client-websockets:$ktor")
+    testImplementation(libs.junit)
+    testImplementation(libs.ktor.server.test.host)
+    testImplementation(libs.ktor.client.websockets)
+    testImplementation(libs.okhttp)
 }
 
 application { mainClass.set("de.schaetzit.server.MainKt") }
 
-tasks.test { useJUnit() }
+tasks.test { useJUnit(); maxHeapSize = "2g" }
 
 tasks.register<Jar>("fatJar") {
     archiveFileName.set("schaetzit-server.jar")

@@ -1,0 +1,4792 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "his-mix-001",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Baubeginn des Hadrianswalls",
+      "en": "Construction of Hadrian's Wall begins"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Beginn des Ersten Kreuzzugs",
+      "en": "Start of the First Crusade"
+     },
+     "value": 1096
+    },
+    {
+     "name": {
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
+     },
+     "value": 1618
+    },
+    {
+     "name": {
+      "de": "Fall Konstantinopels",
+      "en": "Fall of Constantinople"
+     },
+     "value": 1453
+    },
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Marathon",
+      "en": "Battle of Marathon"
+     },
+     "value": -490
+    },
+    {
+     "name": {
+      "de": "Tod von Königin Elisabeth II.",
+      "en": "Death of Queen Elizabeth II"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Beginn des Ersten Weltkriegs",
+      "en": "Start of World War I"
+     },
+     "value": 1914
+    },
+    {
+     "name": {
+      "de": "Erste Olympische Spiele der Neuzeit",
+      "en": "First modern Olympic Games"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Pariser Klimaabkommen",
+      "en": "Paris Climate Agreement"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Unabhängigkeit Indiens",
+      "en": "Independence of India"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Erster Motorflug der Brüder Wright",
+      "en": "Wright brothers' first powered flight"
+     },
+     "value": 1903
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-mix-002",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pariser Klimaabkommen",
+      "en": "Paris Climate Agreement"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Hannibal überquert die Alpen",
+      "en": "Hannibal crosses the Alps"
+     },
+     "value": -218
+    },
+    {
+     "name": {
+      "de": "Erster Motorflug der Brüder Wright",
+      "en": "Wright brothers' first powered flight"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
+    },
+    {
+     "name": {
+      "de": "Bau der Berliner Mauer",
+      "en": "Construction of the Berlin Wall"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Erdbeben von Lissabon",
+      "en": "Lisbon earthquake"
+     },
+     "value": 1755
+    },
+    {
+     "name": {
+      "de": "Russische Oktoberrevolution",
+      "en": "Russian October Revolution"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Fall Konstantinopels",
+      "en": "Fall of Constantinople"
+     },
+     "value": 1453
+    },
+    {
+     "name": {
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
+     },
+     "value": -753
+    },
+    {
+     "name": {
+      "de": "Nachweis des Higgs-Bosons",
+      "en": "Discovery of the Higgs boson"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela wird Präsident Südafrikas",
+      "en": "Nelson Mandela becomes President of South Africa"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Einweihung der Freiheitsstatue",
+      "en": "Statue of Liberty dedicated"
+     },
+     "value": 1886
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-mix-003",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Qin Shihuangdi einigt China",
+      "en": "Qin Shi Huang unifies China"
+     },
+     "value": -221
+    },
+    {
+     "name": {
+      "de": "Tod des Sokrates",
+      "en": "Death of Socrates"
+     },
+     "value": -399
+    },
+    {
+     "name": {
+      "de": "Ende des Zweiten Weltkriegs",
+      "en": "End of World War II"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Pariser Klimaabkommen",
+      "en": "Paris Climate Agreement"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Angela Merkel wird erste Bundeskanzlerin",
+      "en": "Angela Merkel becomes the first female German chancellor"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Die Pest erreicht Europa",
+      "en": "The Black Death reaches Europe"
+     },
+     "value": 1347
+    },
+    {
+     "name": {
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
+     },
+     "value": 1386
+    },
+    {
+     "name": {
+      "de": "Ende des Weströmischen Reiches",
+      "en": "End of the Western Roman Empire"
+     },
+     "value": 476
+    },
+    {
+     "name": {
+      "de": "Darwins „Über die Entstehung der Arten“",
+      "en": "Darwin's On the Origin of Species"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Fleming entdeckt das Penicillin",
+      "en": "Fleming discovers penicillin"
+     },
+     "value": 1928
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-mix-004",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
+     },
+     "value": 1648
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Hastings",
+      "en": "Battle of Hastings"
+     },
+     "value": 1066
+    },
+    {
+     "name": {
+      "de": "EU-Osterweiterung um zehn Staaten",
+      "en": "EU enlargement by ten countries"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Unabhängigkeitserklärung der USA",
+      "en": "US Declaration of Independence"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
+     },
+     "value": 1386
+    },
+    {
+     "name": {
+      "de": "Tod der Jeanne d'Arc",
+      "en": "Death of Joan of Arc"
+     },
+     "value": 1431
+    },
+    {
+     "name": {
+      "de": "Untergang der Titanic",
+      "en": "Sinking of the Titanic"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Tod Alexanders des Großen",
+      "en": "Death of Alexander the Great"
+     },
+     "value": -323
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Unterzeichnung des Vertrags von Maastricht",
+      "en": "Maastricht Treaty signed"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Russische Oktoberrevolution",
+      "en": "Russian October Revolution"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Baubeginn des Hadrianswalls",
+      "en": "Construction of Hadrian's Wall begins"
+     },
+     "value": 122
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-mix-005",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tod der Jeanne d'Arc",
+      "en": "Death of Joan of Arc"
+     },
+     "value": 1431
+    },
+    {
+     "name": {
+      "de": "Erste Olympische Spiele der Neuzeit",
+      "en": "First modern Olympic Games"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Die Pest erreicht Europa",
+      "en": "The Black Death reaches Europe"
+     },
+     "value": 1347
+    },
+    {
+     "name": {
+      "de": "Rücktritt von Papst Benedikt XVI.",
+      "en": "Resignation of Pope Benedict XVI"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Ende des Zweiten Weltkriegs",
+      "en": "End of World War II"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Unterzeichnung des Vertrags von Maastricht",
+      "en": "Maastricht Treaty signed"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    },
+    {
+     "name": {
+      "de": "Gründung des Roten Kreuzes",
+      "en": "Founding of the Red Cross"
+     },
+     "value": 1863
+    },
+    {
+     "name": {
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
+     },
+     "value": -753
+    },
+    {
+     "name": {
+      "de": "Galilei wird verurteilt",
+      "en": "Galileo is convicted"
+     },
+     "value": 1633
+    },
+    {
+     "name": {
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
+     },
+     "value": 1648
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-mix-006",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nelson Mandela wird Präsident Südafrikas",
+      "en": "Nelson Mandela becomes President of South Africa"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Erstes iPhone wird vorgestellt",
+      "en": "First iPhone unveiled"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Tod von Königin Elisabeth II.",
+      "en": "Death of Queen Elizabeth II"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Börsenkrach in New York",
+      "en": "Wall Street Crash"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Eröffnung des Suezkanals",
+      "en": "Opening of the Suez Canal"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Die Pest erreicht Europa",
+      "en": "The Black Death reaches Europe"
+     },
+     "value": 1347
+    },
+    {
+     "name": {
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
+     },
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Newtons „Principia“ erscheinen",
+      "en": "Newton's Principia published"
+     },
+     "value": 1687
+    },
+    {
+     "name": {
+      "de": "Unabhängigkeitserklärung der USA",
+      "en": "US Declaration of Independence"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "Landung von Philae auf einem Kometen",
+      "en": "Philae lands on a comet"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Hastings",
+      "en": "Battle of Hastings"
+     },
+     "value": 1066
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-mix-007",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Start von Sputnik 1",
+      "en": "Launch of Sputnik 1"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Brexit-Referendum",
+      "en": "Brexit referendum"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Ende des Weströmischen Reiches",
+      "en": "End of the Western Roman Empire"
+     },
+     "value": 476
+    },
+    {
+     "name": {
+      "de": "Untergang der Spanischen Armada",
+      "en": "Defeat of the Spanish Armada"
+     },
+     "value": 1588
+    },
+    {
+     "name": {
+      "de": "Tod von Königin Elisabeth II.",
+      "en": "Death of Queen Elizabeth II"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Fall Konstantinopels",
+      "en": "Fall of Constantinople"
+     },
+     "value": 1453
+    },
+    {
+     "name": {
+      "de": "Russische Oktoberrevolution",
+      "en": "Russian October Revolution"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Erste überlieferte Olympische Spiele",
+      "en": "First recorded Olympic Games"
+     },
+     "value": -776
+    },
+    {
+     "name": {
+      "de": "Newtons „Principia“ erscheinen",
+      "en": "Newton's Principia published"
+     },
+     "value": 1687
+    },
+    {
+     "name": {
+      "de": "Fleming entdeckt das Penicillin",
+      "en": "Fleming discovers penicillin"
+     },
+     "value": 1928
+    },
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-mix-008",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tod des Sokrates",
+      "en": "Death of Socrates"
+     },
+     "value": -399
+    },
+    {
+     "name": {
+      "de": "Start des James-Webb-Teleskops",
+      "en": "Launch of the James Webb Space Telescope"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    },
+    {
+     "name": {
+      "de": "Ende des Zweiten Weltkriegs",
+      "en": "End of World War II"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Bau der Berliner Mauer",
+      "en": "Construction of the Berlin Wall"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Hannibal überquert die Alpen",
+      "en": "Hannibal crosses the Alps"
+     },
+     "value": -218
+    },
+    {
+     "name": {
+      "de": "Einsteins Spezielle Relativitätstheorie",
+      "en": "Einstein's special relativity"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Pariser Klimaabkommen",
+      "en": "Paris Climate Agreement"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Eröffnung des Suezkanals",
+      "en": "Opening of the Suez Canal"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Darwins „Über die Entstehung der Arten“",
+      "en": "Darwin's On the Origin of Species"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Unabhängigkeit Indiens",
+      "en": "Independence of India"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
+     },
+     "value": 1895
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-mix-009",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Unabhängigkeit Indiens",
+      "en": "Independence of India"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
+     },
+     "value": -753
+    },
+    {
+     "name": {
+      "de": "Untergang der Spanischen Armada",
+      "en": "Defeat of the Spanish Armada"
+     },
+     "value": 1588
+    },
+    {
+     "name": {
+      "de": "Ende des Zweiten Weltkriegs",
+      "en": "End of World War II"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Erster Motorflug der Brüder Wright",
+      "en": "Wright brothers' first powered flight"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Hannibal überquert die Alpen",
+      "en": "Hannibal crosses the Alps"
+     },
+     "value": -218
+    },
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
+    },
+    {
+     "name": {
+      "de": "Ausbruch des Eyjafjallajökull legt den Flugverkehr lahm",
+      "en": "Eyjafjallajökull eruption grounds air traffic"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Magellans Flotte bricht zur Weltumsegelung auf",
+      "en": "Magellan's fleet sets out to circle the globe"
+     },
+     "value": 1519
+    },
+    {
+     "name": {
+      "de": "Brexit-Referendum",
+      "en": "Brexit referendum"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Ende des Weströmischen Reiches",
+      "en": "End of the Western Roman Empire"
+     },
+     "value": 476
+    },
+    {
+     "name": {
+      "de": "Mailänder Toleranzedikt",
+      "en": "Edict of Milan"
+     },
+     "value": 313
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-anc-010",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es in der Antike?",
+    "en": "When did it happen in antiquity?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ende des Weströmischen Reiches",
+      "en": "End of the Western Roman Empire"
+     },
+     "value": 476
+    },
+    {
+     "name": {
+      "de": "Hannibal überquert die Alpen",
+      "en": "Hannibal crosses the Alps"
+     },
+     "value": -218
+    },
+    {
+     "name": {
+      "de": "Tod des Sokrates",
+      "en": "Death of Socrates"
+     },
+     "value": -399
+    },
+    {
+     "name": {
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
+     },
+     "value": -753
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Vesuv begräbt Pompeji",
+      "en": "Vesuvius buries Pompeii"
+     },
+     "value": 79
+    },
+    {
+     "name": {
+      "de": "Baubeginn des Hadrianswalls",
+      "en": "Construction of Hadrian's Wall begins"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Erste überlieferte Olympische Spiele",
+      "en": "First recorded Olympic Games"
+     },
+     "value": -776
+    },
+    {
+     "name": {
+      "de": "Beginn des Peloponnesischen Krieges",
+      "en": "Start of the Peloponnesian War"
+     },
+     "value": -431
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Mailänder Toleranzedikt",
+      "en": "Edict of Milan"
+     },
+     "value": 313
+    },
+    {
+     "name": {
+      "de": "Bau der Cheops-Pyramide vollendet",
+      "en": "Great Pyramid of Giza completed"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-anc-011",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es in der Antike?",
+    "en": "When did it happen in antiquity?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste überlieferte Olympische Spiele",
+      "en": "First recorded Olympic Games"
+     },
+     "value": -776
+    },
+    {
+     "name": {
+      "de": "Hannibal überquert die Alpen",
+      "en": "Hannibal crosses the Alps"
+     },
+     "value": -218
+    },
+    {
+     "name": {
+      "de": "Sagenhafte Gründung Roms",
+      "en": "Legendary founding of Rome"
+     },
+     "value": -753
+    },
+    {
+     "name": {
+      "de": "Bau der Cheops-Pyramide vollendet",
+      "en": "Great Pyramid of Giza completed"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Vesuv begräbt Pompeji",
+      "en": "Vesuvius buries Pompeii"
+     },
+     "value": 79
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Codex Hammurapi entsteht",
+      "en": "Code of Hammurabi written"
+     },
+     "value": -1754,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Baubeginn des Hadrianswalls",
+      "en": "Construction of Hadrian's Wall begins"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Ende des Weströmischen Reiches",
+      "en": "End of the Western Roman Empire"
+     },
+     "value": 476
+    },
+    {
+     "name": {
+      "de": "Ermordung Julius Caesars",
+      "en": "Assassination of Julius Caesar"
+     },
+     "value": -44
+    },
+    {
+     "name": {
+      "de": "Tod Alexanders des Großen",
+      "en": "Death of Alexander the Great"
+     },
+     "value": -323
+    },
+    {
+     "name": {
+      "de": "Tod Kleopatras",
+      "en": "Death of Cleopatra"
+     },
+     "value": -30
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-med-012",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es im Mittelalter?",
+    "en": "When did it happen in the Middle Ages?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schlacht auf dem Lechfeld",
+      "en": "Battle of Lechfeld"
+     },
+     "value": 955
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Hastings",
+      "en": "Battle of Hastings"
+     },
+     "value": 1066
+    },
+    {
+     "name": {
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
+     },
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Kolumbus erreicht Amerika",
+      "en": "Columbus reaches the Americas"
+     },
+     "value": 1492
+    },
+    {
+     "name": {
+      "de": "Magna Carta",
+      "en": "Magna Carta"
+     },
+     "value": 1215
+    },
+    {
+     "name": {
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
+     },
+     "value": 1386
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Ottos I.",
+      "en": "Coronation of Otto I"
+     },
+     "value": 962
+    },
+    {
+     "name": {
+      "de": "Fall Konstantinopels",
+      "en": "Fall of Constantinople"
+     },
+     "value": 1453
+    },
+    {
+     "name": {
+      "de": "Beginn des Ersten Kreuzzugs",
+      "en": "Start of the First Crusade"
+     },
+     "value": 1096
+    },
+    {
+     "name": {
+      "de": "Die Pest erreicht Europa",
+      "en": "The Black Death reaches Europe"
+     },
+     "value": 1347
+    },
+    {
+     "name": {
+      "de": "Tod der Jeanne d'Arc",
+      "en": "Death of Joan of Arc"
+     },
+     "value": 1431
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-med-013",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es im Mittelalter?",
+    "en": "When did it happen in the Middle Ages?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schlacht auf dem Lechfeld",
+      "en": "Battle of Lechfeld"
+     },
+     "value": 955
+    },
+    {
+     "name": {
+      "de": "Die Pest erreicht Europa",
+      "en": "The Black Death reaches Europe"
+     },
+     "value": 1347
+    },
+    {
+     "name": {
+      "de": "Tod der Jeanne d'Arc",
+      "en": "Death of Joan of Arc"
+     },
+     "value": 1431
+    },
+    {
+     "name": {
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
+     },
+     "value": 1386
+    },
+    {
+     "name": {
+      "de": "Kolumbus erreicht Amerika",
+      "en": "Columbus reaches the Americas"
+     },
+     "value": 1492
+    },
+    {
+     "name": {
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
+     },
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Hastings",
+      "en": "Battle of Hastings"
+     },
+     "value": 1066
+    },
+    {
+     "name": {
+      "de": "Fall Konstantinopels",
+      "en": "Fall of Constantinople"
+     },
+     "value": 1453
+    },
+    {
+     "name": {
+      "de": "Magna Carta",
+      "en": "Magna Carta"
+     },
+     "value": 1215
+    },
+    {
+     "name": {
+      "de": "Vasco da Gama erreicht Indien",
+      "en": "Vasco da Gama reaches India"
+     },
+     "value": 1498
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Ottos I.",
+      "en": "Coronation of Otto I"
+     },
+     "value": 962
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-early-014",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es in der frühen Neuzeit?",
+    "en": "When did it happen in the early modern period?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Unabhängigkeitserklärung der USA",
+      "en": "US Declaration of Independence"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "Untergang der Spanischen Armada",
+      "en": "Defeat of the Spanish Armada"
+     },
+     "value": 1588
+    },
+    {
+     "name": {
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
+     },
+     "value": 1648
+    },
+    {
+     "name": {
+      "de": "Kopernikus veröffentlicht sein Hauptwerk",
+      "en": "Copernicus publishes his main work"
+     },
+     "value": 1543
+    },
+    {
+     "name": {
+      "de": "Gründung von Sankt Petersburg",
+      "en": "Founding of Saint Petersburg"
+     },
+     "value": 1703
+    },
+    {
+     "name": {
+      "de": "Französische Revolution",
+      "en": "French Revolution"
+     },
+     "value": 1789
+    },
+    {
+     "name": {
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
+     },
+     "value": 1618
+    },
+    {
+     "name": {
+      "de": "Magellans Flotte bricht zur Weltumsegelung auf",
+      "en": "Magellan's fleet sets out to circle the globe"
+     },
+     "value": 1519
+    },
+    {
+     "name": {
+      "de": "Erdbeben von Lissabon",
+      "en": "Lisbon earthquake"
+     },
+     "value": 1755
+    },
+    {
+     "name": {
+      "de": "Augsburger Religionsfrieden",
+      "en": "Peace of Augsburg"
+     },
+     "value": 1555
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    },
+    {
+     "name": {
+      "de": "Galilei wird verurteilt",
+      "en": "Galileo is convicted"
+     },
+     "value": 1633
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-early-015",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es in der frühen Neuzeit?",
+    "en": "When did it happen in the early modern period?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Untergang der Spanischen Armada",
+      "en": "Defeat of the Spanish Armada"
+     },
+     "value": 1588
+    },
+    {
+     "name": {
+      "de": "Augsburger Religionsfrieden",
+      "en": "Peace of Augsburg"
+     },
+     "value": 1555
+    },
+    {
+     "name": {
+      "de": "Galilei wird verurteilt",
+      "en": "Galileo is convicted"
+     },
+     "value": 1633
+    },
+    {
+     "name": {
+      "de": "Magellans Flotte bricht zur Weltumsegelung auf",
+      "en": "Magellan's fleet sets out to circle the globe"
+     },
+     "value": 1519
+    },
+    {
+     "name": {
+      "de": "Erdbeben von Lissabon",
+      "en": "Lisbon earthquake"
+     },
+     "value": 1755
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    },
+    {
+     "name": {
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
+     },
+     "value": 1648
+    },
+    {
+     "name": {
+      "de": "Unabhängigkeitserklärung der USA",
+      "en": "US Declaration of Independence"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "Gründung von Sankt Petersburg",
+      "en": "Founding of Saint Petersburg"
+     },
+     "value": 1703
+    },
+    {
+     "name": {
+      "de": "Newtons „Principia“ erscheinen",
+      "en": "Newton's Principia published"
+     },
+     "value": 1687
+    },
+    {
+     "name": {
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
+     },
+     "value": 1618
+    },
+    {
+     "name": {
+      "de": "Französische Revolution",
+      "en": "French Revolution"
+     },
+     "value": 1789
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-c19-016",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es im 19. Jahrhundert?",
+    "en": "When did it happen in the 19th century?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eröffnung des Suezkanals",
+      "en": "Opening of the Suez Canal"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Darwins „Über die Entstehung der Arten“",
+      "en": "Darwin's On the Origin of Species"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Erste Olympische Spiele der Neuzeit",
+      "en": "First modern Olympic Games"
+     },
+     "value": 1896
+    },
+    {
+     "name": {
+      "de": "Gründung des Roten Kreuzes",
+      "en": "Founding of the Red Cross"
+     },
+     "value": 1863
+    },
+    {
+     "name": {
+      "de": "Erste deutsche Eisenbahn (Nürnberg–Fürth)",
+      "en": "First German railway (Nuremberg–Fürth)"
+     },
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "Hambacher Fest",
+      "en": "Hambach Festival"
+     },
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "Beginn des Amerikanischen Bürgerkriegs",
+      "en": "Start of the American Civil War"
+     },
+     "value": 1861
+    },
+    {
+     "name": {
+      "de": "Napoleon krönt sich zum Kaiser",
+      "en": "Napoleon crowns himself emperor"
+     },
+     "value": 1804
+    },
+    {
+     "name": {
+      "de": "Einweihung der Freiheitsstatue",
+      "en": "Statue of Liberty dedicated"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Märzrevolution",
+      "en": "March Revolution"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Abschaffung der Sklaverei in den USA",
+      "en": "Abolition of slavery in the USA"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Schlacht bei Waterloo",
+      "en": "Battle of Waterloo"
+     },
+     "value": 1815
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-c20a-017",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es zwischen 1900 und 1945?",
+    "en": "When did it happen between 1900 and 1945?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Untergang der Titanic",
+      "en": "Sinking of the Titanic"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Russische Oktoberrevolution",
+      "en": "Russian October Revolution"
+     },
+     "value": 1917
+    },
+    {
+     "name": {
+      "de": "Beginn des Zweiten Weltkriegs",
+      "en": "Start of World War II"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Erster abendfüllender Tonfilm",
+      "en": "First feature-length sound film"
+     },
+     "value": 1927
+    },
+    {
+     "name": {
+      "de": "Beginn des Ersten Weltkriegs",
+      "en": "Start of World War I"
+     },
+     "value": 1914
+    },
+    {
+     "name": {
+      "de": "Einsteins Spezielle Relativitätstheorie",
+      "en": "Einstein's special relativity"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Erster Motorflug der Brüder Wright",
+      "en": "Wright brothers' first powered flight"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Ende des Zweiten Weltkriegs",
+      "en": "End of World War II"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Börsenkrach in New York",
+      "en": "Wall Street Crash"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Weimarer Verfassung",
+      "en": "Weimar Constitution"
+     },
+     "value": 1919
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-c20b-018",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es zwischen 1945 und 2000?",
+    "en": "When did it happen between 1945 and 2000?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Unterzeichnung des Vertrags von Maastricht",
+      "en": "Maastricht Treaty signed"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Erstes „Retortenbaby“ geboren",
+      "en": "First IVF baby born"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Reaktorunglück von Tschernobyl",
+      "en": "Chernobyl disaster"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Kubakrise",
+      "en": "Cuban Missile Crisis"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Unabhängigkeit Indiens",
+      "en": "Independence of India"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Start von Sputnik 1",
+      "en": "Launch of Sputnik 1"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Gründung der Bundesrepublik Deutschland",
+      "en": "Founding of West Germany"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Fall der Berliner Mauer",
+      "en": "Fall of the Berlin Wall"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Erste Mondlandung",
+      "en": "First Moon landing"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela wird Präsident Südafrikas",
+      "en": "Nelson Mandela becomes President of South Africa"
+     },
+     "value": 1994
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-c20b-019",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es zwischen 1945 und 2000?",
+    "en": "When did it happen between 1945 and 2000?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Unterzeichnung des Vertrags von Maastricht",
+      "en": "Maastricht Treaty signed"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Erste Mondlandung",
+      "en": "First Moon landing"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Fall der Berliner Mauer",
+      "en": "Fall of the Berlin Wall"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Erstes „Retortenbaby“ geboren",
+      "en": "First IVF baby born"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Gründung der Bundesrepublik Deutschland",
+      "en": "Founding of West Germany"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Reaktorunglück von Tschernobyl",
+      "en": "Chernobyl disaster"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela wird Präsident Südafrikas",
+      "en": "Nelson Mandela becomes President of South Africa"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Unabhängigkeit Indiens",
+      "en": "Independence of India"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Bau der Berliner Mauer",
+      "en": "Construction of the Berlin Wall"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Start von Sputnik 1",
+      "en": "Launch of Sputnik 1"
+     },
+     "value": 1957
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-c21-020",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es im 21. Jahrhundert?",
+    "en": "When did it happen in the 21st century?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nachweis des Higgs-Bosons",
+      "en": "Discovery of the Higgs boson"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Angela Merkel wird erste Bundeskanzlerin",
+      "en": "Angela Merkel becomes the first female German chancellor"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Die WHO erklärt COVID-19 zur Pandemie",
+      "en": "WHO declares COVID-19 a pandemic"
+     },
+     "value": 2020
+    },
+    {
+     "name": {
+      "de": "Tod von Königin Elisabeth II.",
+      "en": "Death of Queen Elizabeth II"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Euro-Bargeld wird eingeführt",
+      "en": "Euro banknotes and coins introduced"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Erstes iPhone wird vorgestellt",
+      "en": "First iPhone unveiled"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Brexit-Referendum",
+      "en": "Brexit referendum"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Landung von Philae auf einem Kometen",
+      "en": "Philae lands on a comet"
+     },
+     "value": 2014
+    },
+    {
+     "name": {
+      "de": "Ausbruch des Eyjafjallajökull legt den Flugverkehr lahm",
+      "en": "Eyjafjallajökull eruption grounds air traffic"
+     },
+     "value": 2010
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-de-021",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es in der deutschen Geschichte?",
+    "en": "When did it happen in German history?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fall der Berliner Mauer",
+      "en": "Fall of the Berlin Wall"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
+     },
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Gründung des Deutschen Kaiserreichs",
+      "en": "Founding of the German Empire"
+     },
+     "value": 1871
+    },
+    {
+     "name": {
+      "de": "Westfälischer Frieden",
+      "en": "Peace of Westphalia"
+     },
+     "value": 1648
+    },
+    {
+     "name": {
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Ottos I.",
+      "en": "Coronation of Otto I"
+     },
+     "value": 962
+    },
+    {
+     "name": {
+      "de": "Euro-Bargeld wird eingeführt",
+      "en": "Euro banknotes and coins introduced"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
+     },
+     "value": 1618
+    },
+    {
+     "name": {
+      "de": "Hambacher Fest",
+      "en": "Hambach Festival"
+     },
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "Weimarer Verfassung",
+      "en": "Weimar Constitution"
+     },
+     "value": 1919
+    },
+    {
+     "name": {
+      "de": "Angela Merkel wird erste Bundeskanzlerin",
+      "en": "Angela Merkel becomes the first female German chancellor"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Gründung der Universität Heidelberg",
+      "en": "Founding of Heidelberg University"
+     },
+     "value": 1386
+    }
+   ],
+   "source": {
+    "title": "Chronik der deutschen Geschichte (LeMO – Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum / Haus der Geschichte",
+    "year": 2024,
+    "url": "https://www.dhm.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-de-022",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann geschah es in der deutschen Geschichte?",
+    "en": "When did it happen in German history?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
+     },
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Hambacher Fest",
+      "en": "Hambach Festival"
+     },
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "Deutsche Wiedervereinigung",
+      "en": "German reunification"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Märzrevolution",
+      "en": "March Revolution"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Bau der Berliner Mauer",
+      "en": "Construction of the Berlin Wall"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Gründung des Deutschen Kaiserreichs",
+      "en": "Founding of the German Empire"
+     },
+     "value": 1871
+    },
+    {
+     "name": {
+      "de": "Weimarer Verfassung",
+      "en": "Weimar Constitution"
+     },
+     "value": 1919
+    },
+    {
+     "name": {
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
+     },
+     "value": 1618
+    },
+    {
+     "name": {
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    }
+   ],
+   "source": {
+    "title": "Chronik der deutschen Geschichte (LeMO – Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum / Haus der Geschichte",
+    "year": 2024,
+    "url": "https://www.dhm.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-de-023",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann geschah es in der deutschen Geschichte?",
+    "en": "When did it happen in German history?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Goldene Bulle",
+      "en": "Golden Bull of 1356"
+     },
+     "value": 1356
+    },
+    {
+     "name": {
+      "de": "Luthers 95 Thesen",
+      "en": "Luther's 95 Theses"
+     },
+     "value": 1517
+    },
+    {
+     "name": {
+      "de": "Kaiserkrönung Karls des Großen",
+      "en": "Coronation of Charlemagne"
+     },
+     "value": 800
+    },
+    {
+     "name": {
+      "de": "Schlacht auf dem Lechfeld",
+      "en": "Battle of Lechfeld"
+     },
+     "value": 955
+    },
+    {
+     "name": {
+      "de": "Beginn des Dreißigjährigen Krieges",
+      "en": "Start of the Thirty Years' War"
+     },
+     "value": 1618
+    },
+    {
+     "name": {
+      "de": "Fall der Berliner Mauer",
+      "en": "Fall of the Berlin Wall"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Angela Merkel wird erste Bundeskanzlerin",
+      "en": "Angela Merkel becomes the first female German chancellor"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Röntgen entdeckt die X-Strahlen",
+      "en": "Röntgen discovers X-rays"
+     },
+     "value": 1895
+    },
+    {
+     "name": {
+      "de": "Gründung des Deutschen Kaiserreichs",
+      "en": "Founding of the German Empire"
+     },
+     "value": 1871
+    },
+    {
+     "name": {
+      "de": "Bau der Berliner Mauer",
+      "en": "Construction of the Berlin Wall"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Hambacher Fest",
+      "en": "Hambach Festival"
+     },
+     "value": 1832
+    }
+   ],
+   "source": {
+    "title": "Chronik der deutschen Geschichte (LeMO – Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum / Haus der Geschichte",
+    "year": 2024,
+    "url": "https://www.dhm.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-024",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde die Person geboren?",
+    "en": "In which year was the person born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Albrecht Dürer",
+      "en": "Albrecht Dürer"
+     },
+     "value": 1471
+    },
+    {
+     "name": {
+      "de": "Agatha Christie",
+      "en": "Agatha Christie"
+     },
+     "value": 1890
+    },
+    {
+     "name": {
+      "de": "Richard Wagner",
+      "en": "Richard Wagner"
+     },
+     "value": 1813
+    },
+    {
+     "name": {
+      "de": "Immanuel Kant",
+      "en": "Immanuel Kant"
+     },
+     "value": 1724
+    },
+    {
+     "name": {
+      "de": "Carl Benz",
+      "en": "Carl Benz"
+     },
+     "value": 1844
+    },
+    {
+     "name": {
+      "de": "Willy Brandt",
+      "en": "Willy Brandt"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+     },
+     "value": 1853
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 1926
+    },
+    {
+     "name": {
+      "de": "William Shakespeare",
+      "en": "William Shakespeare"
+     },
+     "value": 1564
+    },
+    {
+     "name": {
+      "de": "Johann Strauss (Sohn)",
+      "en": "Johann Strauss II"
+     },
+     "value": 1825
+    },
+    {
+     "name": {
+      "de": "Carl Friedrich Gauß",
+      "en": "Carl Friedrich Gauss"
+     },
+     "value": 1777
+    },
+    {
+     "name": {
+      "de": "Isaac Newton",
+      "en": "Isaac Newton"
+     },
+     "value": 1643
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-025",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "In welchem Jahr wurde die Person geboren?",
+    "en": "In which year was the person born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Johann Sebastian Bach",
+      "en": "Johann Sebastian Bach"
+     },
+     "value": 1685
+    },
+    {
+     "name": {
+      "de": "Agatha Christie",
+      "en": "Agatha Christie"
+     },
+     "value": 1890
+    },
+    {
+     "name": {
+      "de": "Kleopatra VII.",
+      "en": "Cleopatra VII"
+     },
+     "value": -69
+    },
+    {
+     "name": {
+      "de": "Isaac Newton",
+      "en": "Isaac Newton"
+     },
+     "value": 1643
+    },
+    {
+     "name": {
+      "de": "Antonio Vivaldi",
+      "en": "Antonio Vivaldi"
+     },
+     "value": 1678
+    },
+    {
+     "name": {
+      "de": "Carl Benz",
+      "en": "Carl Benz"
+     },
+     "value": 1844
+    },
+    {
+     "name": {
+      "de": "Elvis Presley",
+      "en": "Elvis Presley"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Nikolaus Kopernikus",
+      "en": "Nicolaus Copernicus"
+     },
+     "value": 1473
+    },
+    {
+     "name": {
+      "de": "Konrad Zuse",
+      "en": "Konrad Zuse"
+     },
+     "value": 1910
+    },
+    {
+     "name": {
+      "de": "Jacob Grimm",
+      "en": "Jacob Grimm"
+     },
+     "value": 1785
+    },
+    {
+     "name": {
+      "de": "Leo Tolstoi",
+      "en": "Leo Tolstoy"
+     },
+     "value": 1828
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 1926
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-026",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "In welchem Jahr wurde die Person geboren?",
+    "en": "In which year was the person born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Martin Luther",
+      "en": "Martin Luther"
+     },
+     "value": 1483
+    },
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Konrad Adenauer",
+      "en": "Konrad Adenauer"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Freddie Mercury",
+      "en": "Freddie Mercury"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Giuseppe Verdi",
+      "en": "Giuseppe Verdi"
+     },
+     "value": 1813
+    },
+    {
+     "name": {
+      "de": "Martin Luther King",
+      "en": "Martin Luther King Jr."
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Friedrich Schiller",
+      "en": "Friedrich Schiller"
+     },
+     "value": 1759
+    },
+    {
+     "name": {
+      "de": "Leo Tolstoi",
+      "en": "Leo Tolstoy"
+     },
+     "value": 1828
+    },
+    {
+     "name": {
+      "de": "Elisabeth I.",
+      "en": "Elizabeth I"
+     },
+     "value": 1533
+    },
+    {
+     "name": {
+      "de": "Marie Curie",
+      "en": "Marie Curie"
+     },
+     "value": 1867
+    },
+    {
+     "name": {
+      "de": "Jacob Grimm",
+      "en": "Jacob Grimm"
+     },
+     "value": 1785
+    },
+    {
+     "name": {
+      "de": "Frédéric Chopin",
+      "en": "Frédéric Chopin"
+     },
+     "value": 1810
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-027",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "In welchem Jahr wurde die Person geboren?",
+    "en": "In which year was the person born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Astrid Lindgren",
+      "en": "Astrid Lindgren"
+     },
+     "value": 1907
+    },
+    {
+     "name": {
+      "de": "Ludwig XIV.",
+      "en": "Louis XIV"
+     },
+     "value": 1638
+    },
+    {
+     "name": {
+      "de": "Pablo Picasso",
+      "en": "Pablo Picasso"
+     },
+     "value": 1881
+    },
+    {
+     "name": {
+      "de": "Friedrich Nietzsche",
+      "en": "Friedrich Nietzsche"
+     },
+     "value": 1844
+    },
+    {
+     "name": {
+      "de": "Alfred Hitchcock",
+      "en": "Alfred Hitchcock"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Heinrich VIII.",
+      "en": "Henry VIII"
+     },
+     "value": 1491
+    },
+    {
+     "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 1732
+    },
+    {
+     "name": {
+      "de": "Nikola Tesla",
+      "en": "Nikola Tesla"
+     },
+     "value": 1856
+    },
+    {
+     "name": {
+      "de": "Charlie Chaplin",
+      "en": "Charlie Chaplin"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Salvador Dalí",
+      "en": "Salvador Dalí"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Rembrandt",
+      "en": "Rembrandt"
+     },
+     "value": 1606
+    },
+    {
+     "name": {
+      "de": "Friedrich der Große",
+      "en": "Frederick the Great"
+     },
+     "value": 1712
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-028",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde der Musiker bzw. die Musikerin geboren?",
+    "en": "When was the musician born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
+     },
+     "value": 1797
+    },
+    {
+     "name": {
+      "de": "Frédéric Chopin",
+      "en": "Frédéric Chopin"
+     },
+     "value": 1810
+    },
+    {
+     "name": {
+      "de": "Wolfgang Amadeus Mozart",
+      "en": "Wolfgang Amadeus Mozart"
+     },
+     "value": 1756
+    },
+    {
+     "name": {
+      "de": "Giuseppe Verdi",
+      "en": "Giuseppe Verdi"
+     },
+     "value": 1813
+    },
+    {
+     "name": {
+      "de": "Elvis Presley",
+      "en": "Elvis Presley"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Antonio Vivaldi",
+      "en": "Antonio Vivaldi"
+     },
+     "value": 1678
+    },
+    {
+     "name": {
+      "de": "Freddie Mercury",
+      "en": "Freddie Mercury"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Johann Strauss (Sohn)",
+      "en": "Johann Strauss II"
+     },
+     "value": 1825
+    },
+    {
+     "name": {
+      "de": "Ludwig van Beethoven",
+      "en": "Ludwig van Beethoven"
+     },
+     "value": 1770
+    },
+    {
+     "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 1732
+    },
+    {
+     "name": {
+      "de": "Michael Jackson",
+      "en": "Michael Jackson"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Johann Sebastian Bach",
+      "en": "Johann Sebastian Bach"
+     },
+     "value": 1685
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-029",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde der Musiker bzw. die Musikerin geboren?",
+    "en": "When was the musician born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
+     },
+     "value": 1797
+    },
+    {
+     "name": {
+      "de": "Richard Wagner",
+      "en": "Richard Wagner"
+     },
+     "value": 1813
+    },
+    {
+     "name": {
+      "de": "Johann Sebastian Bach",
+      "en": "Johann Sebastian Bach"
+     },
+     "value": 1685
+    },
+    {
+     "name": {
+      "de": "Ludwig van Beethoven",
+      "en": "Ludwig van Beethoven"
+     },
+     "value": 1770
+    },
+    {
+     "name": {
+      "de": "Johann Strauss (Sohn)",
+      "en": "Johann Strauss II"
+     },
+     "value": 1825
+    },
+    {
+     "name": {
+      "de": "Elvis Presley",
+      "en": "Elvis Presley"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Michael Jackson",
+      "en": "Michael Jackson"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Frédéric Chopin",
+      "en": "Frédéric Chopin"
+     },
+     "value": 1810
+    },
+    {
+     "name": {
+      "de": "Freddie Mercury",
+      "en": "Freddie Mercury"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 1732
+    },
+    {
+     "name": {
+      "de": "John Lennon",
+      "en": "John Lennon"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Wolfgang Amadeus Mozart",
+      "en": "Wolfgang Amadeus Mozart"
+     },
+     "value": 1756
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-030",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde die Forscherin bzw. der Forscher geboren?",
+    "en": "When was the scientist born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Albert Einstein",
+      "en": "Albert Einstein"
+     },
+     "value": 1879
+    },
+    {
+     "name": {
+      "de": "Stephen Hawking",
+      "en": "Stephen Hawking"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Alexander von Humboldt",
+      "en": "Alexander von Humboldt"
+     },
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Isaac Newton",
+      "en": "Isaac Newton"
+     },
+     "value": 1643
+    },
+    {
+     "name": {
+      "de": "Johannes Kepler",
+      "en": "Johannes Kepler"
+     },
+     "value": 1571
+    },
+    {
+     "name": {
+      "de": "Charles Darwin",
+      "en": "Charles Darwin"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Ada Lovelace",
+      "en": "Ada Lovelace"
+     },
+     "value": 1815
+    },
+    {
+     "name": {
+      "de": "Carl Friedrich Gauß",
+      "en": "Carl Friedrich Gauss"
+     },
+     "value": 1777
+    },
+    {
+     "name": {
+      "de": "Galileo Galilei",
+      "en": "Galileo Galilei"
+     },
+     "value": 1564
+    },
+    {
+     "name": {
+      "de": "Nikola Tesla",
+      "en": "Nikola Tesla"
+     },
+     "value": 1856
+    },
+    {
+     "name": {
+      "de": "Marie Curie",
+      "en": "Marie Curie"
+     },
+     "value": 1867
+    },
+    {
+     "name": {
+      "de": "Robert Koch",
+      "en": "Robert Koch"
+     },
+     "value": 1843
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-031",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde die Forscherin bzw. der Forscher geboren?",
+    "en": "When was the scientist born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Johannes Kepler",
+      "en": "Johannes Kepler"
+     },
+     "value": 1571
+    },
+    {
+     "name": {
+      "de": "Marie Curie",
+      "en": "Marie Curie"
+     },
+     "value": 1867
+    },
+    {
+     "name": {
+      "de": "Albert Einstein",
+      "en": "Albert Einstein"
+     },
+     "value": 1879
+    },
+    {
+     "name": {
+      "de": "Ada Lovelace",
+      "en": "Ada Lovelace"
+     },
+     "value": 1815
+    },
+    {
+     "name": {
+      "de": "Robert Koch",
+      "en": "Robert Koch"
+     },
+     "value": 1843
+    },
+    {
+     "name": {
+      "de": "Stephen Hawking",
+      "en": "Stephen Hawking"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Nikola Tesla",
+      "en": "Nikola Tesla"
+     },
+     "value": 1856
+    },
+    {
+     "name": {
+      "de": "Galileo Galilei",
+      "en": "Galileo Galilei"
+     },
+     "value": 1564
+    },
+    {
+     "name": {
+      "de": "Isaac Newton",
+      "en": "Isaac Newton"
+     },
+     "value": 1643
+    },
+    {
+     "name": {
+      "de": "Nikolaus Kopernikus",
+      "en": "Nicolaus Copernicus"
+     },
+     "value": 1473
+    },
+    {
+     "name": {
+      "de": "Charles Darwin",
+      "en": "Charles Darwin"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Thomas Edison",
+      "en": "Thomas Edison"
+     },
+     "value": 1847
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-032",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde die Autorin bzw. der Autor geboren?",
+    "en": "When was the writer born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Thomas Mann",
+      "en": "Thomas Mann"
+     },
+     "value": 1875
+    },
+    {
+     "name": {
+      "de": "Mark Twain",
+      "en": "Mark Twain"
+     },
+     "value": 1835
+    },
+    {
+     "name": {
+      "de": "Leo Tolstoi",
+      "en": "Leo Tolstoy"
+     },
+     "value": 1828
+    },
+    {
+     "name": {
+      "de": "William Shakespeare",
+      "en": "William Shakespeare"
+     },
+     "value": 1564
+    },
+    {
+     "name": {
+      "de": "Agatha Christie",
+      "en": "Agatha Christie"
+     },
+     "value": 1890
+    },
+    {
+     "name": {
+      "de": "Jane Austen",
+      "en": "Jane Austen"
+     },
+     "value": 1775
+    },
+    {
+     "name": {
+      "de": "Franz Kafka",
+      "en": "Franz Kafka"
+     },
+     "value": 1883
+    },
+    {
+     "name": {
+      "de": "Jacob Grimm",
+      "en": "Jacob Grimm"
+     },
+     "value": 1785
+    },
+    {
+     "name": {
+      "de": "Johann Wolfgang von Goethe",
+      "en": "Johann Wolfgang von Goethe"
+     },
+     "value": 1749
+    },
+    {
+     "name": {
+      "de": "Friedrich Schiller",
+      "en": "Friedrich Schiller"
+     },
+     "value": 1759
+    },
+    {
+     "name": {
+      "de": "Astrid Lindgren",
+      "en": "Astrid Lindgren"
+     },
+     "value": 1907
+    },
+    {
+     "name": {
+      "de": "Charles Dickens",
+      "en": "Charles Dickens"
+     },
+     "value": 1812
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-033",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde die Künstlerin bzw. der Künstler geboren?",
+    "en": "When was the artist born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Michelangelo",
+      "en": "Michelangelo"
+     },
+     "value": 1475
+    },
+    {
+     "name": {
+      "de": "Andy Warhol",
+      "en": "Andy Warhol"
+     },
+     "value": 1928
+    },
+    {
+     "name": {
+      "de": "Albrecht Dürer",
+      "en": "Albrecht Dürer"
+     },
+     "value": 1471
+    },
+    {
+     "name": {
+      "de": "Salvador Dalí",
+      "en": "Salvador Dalí"
+     },
+     "value": 1904
+    },
+    {
+     "name": {
+      "de": "Rembrandt",
+      "en": "Rembrandt"
+     },
+     "value": 1606
+    },
+    {
+     "name": {
+      "de": "Claude Monet",
+      "en": "Claude Monet"
+     },
+     "value": 1840
+    },
+    {
+     "name": {
+      "de": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+     },
+     "value": 1853
+    },
+    {
+     "name": {
+      "de": "Leonardo da Vinci",
+      "en": "Leonardo da Vinci"
+     },
+     "value": 1452
+    },
+    {
+     "name": {
+      "de": "Frida Kahlo",
+      "en": "Frida Kahlo"
+     },
+     "value": 1907
+    },
+    {
+     "name": {
+      "de": "Pablo Picasso",
+      "en": "Pablo Picasso"
+     },
+     "value": 1881
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-034",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde die Herrscherin bzw. der Politiker geboren?",
+    "en": "When was the ruler or politician born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Friedrich der Große",
+      "en": "Frederick the Great"
+     },
+     "value": 1712
+    },
+    {
+     "name": {
+      "de": "Konrad Adenauer",
+      "en": "Konrad Adenauer"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Queen Victoria",
+      "en": "Queen Victoria"
+     },
+     "value": 1819
+    },
+    {
+     "name": {
+      "de": "Otto von Bismarck",
+      "en": "Otto von Bismarck"
+     },
+     "value": 1815
+    },
+    {
+     "name": {
+      "de": "Julius Caesar",
+      "en": "Julius Caesar"
+     },
+     "value": -100
+    },
+    {
+     "name": {
+      "de": "Martin Luther",
+      "en": "Martin Luther"
+     },
+     "value": 1483
+    },
+    {
+     "name": {
+      "de": "Abraham Lincoln",
+      "en": "Abraham Lincoln"
+     },
+     "value": 1809
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 1717
+    },
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 1926
+    },
+    {
+     "name": {
+      "de": "Willy Brandt",
+      "en": "Willy Brandt"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Kleopatra VII.",
+      "en": "Cleopatra VII"
+     },
+     "value": -69
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-035",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde die Herrscherin bzw. der Politiker geboren?",
+    "en": "When was the ruler or politician born?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 1926
+    },
+    {
+     "name": {
+      "de": "Heinrich VIII.",
+      "en": "Henry VIII"
+     },
+     "value": 1491
+    },
+    {
+     "name": {
+      "de": "Queen Victoria",
+      "en": "Queen Victoria"
+     },
+     "value": 1819
+    },
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": -356
+    },
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 1769
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 1717
+    },
+    {
+     "name": {
+      "de": "Martin Luther",
+      "en": "Martin Luther"
+     },
+     "value": 1483
+    },
+    {
+     "name": {
+      "de": "Martin Luther King",
+      "en": "Martin Luther King Jr."
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Mahatma Gandhi",
+      "en": "Mahatma Gandhi"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela",
+      "en": "Nelson Mandela"
+     },
+     "value": 1918
+    },
+    {
+     "name": {
+      "de": "Kleopatra VII.",
+      "en": "Cleopatra VII"
+     },
+     "value": -69
+    },
+    {
+     "name": {
+      "de": "Otto von Bismarck",
+      "en": "Otto von Bismarck"
+     },
+     "value": 1815
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-born-036",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde die Person geboren (Technik, Film, Philosophie)?",
+    "en": "When was the person born (technology, film, philosophy)?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Karl Marx",
+      "en": "Karl Marx"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Walt Disney",
+      "en": "Walt Disney"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Charlie Chaplin",
+      "en": "Charlie Chaplin"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Steve Jobs",
+      "en": "Steve Jobs"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Marilyn Monroe",
+      "en": "Marilyn Monroe"
+     },
+     "value": 1926
+    },
+    {
+     "name": {
+      "de": "Otto Lilienthal",
+      "en": "Otto Lilienthal"
+     },
+     "value": 1848
+    },
+    {
+     "name": {
+      "de": "Immanuel Kant",
+      "en": "Immanuel Kant"
+     },
+     "value": 1724
+    },
+    {
+     "name": {
+      "de": "Alfred Hitchcock",
+      "en": "Alfred Hitchcock"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Carl Benz",
+      "en": "Carl Benz"
+     },
+     "value": 1844
+    },
+    {
+     "name": {
+      "de": "Konrad Zuse",
+      "en": "Konrad Zuse"
+     },
+     "value": 1910
+    },
+    {
+     "name": {
+      "de": "Alfred Nobel",
+      "en": "Alfred Nobel"
+     },
+     "value": 1833
+    },
+    {
+     "name": {
+      "de": "Sigmund Freud",
+      "en": "Sigmund Freud"
+     },
+     "value": 1856
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-build-037",
+   "category": "HISTORY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde das Bauwerk fertiggestellt?",
+    "en": "When was the structure completed?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 1372
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Hagia Sophia",
+      "en": "Hagia Sophia"
+     },
+     "value": 537
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Schloss Versailles (Hauptbau)",
+      "en": "Palace of Versailles (main building)"
+     },
+     "value": 1682
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Taj Mahal",
+      "en": "Taj Mahal"
+     },
+     "value": 1653,
+     "valueNote": {
+      "de": "Hauptarbeiten bis ca. 1653",
+      "en": "main works until approx. 1653"
+     }
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Atomium",
+      "en": "Atomium"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris",
+      "en": "Notre-Dame de Paris"
+     },
+     "value": 1345
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Bauwerken (Fertigstellung/Eröffnung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-build-038",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde das Bauwerk fertiggestellt?",
+    "en": "When was the structure completed?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Empire State Building",
+      "en": "Empire State Building"
+     },
+     "value": 1931
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Elbphilharmonie",
+      "en": "Elbphilharmonie"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster (Turm)",
+      "en": "Ulm Minster (spire)"
+     },
+     "value": 1890
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 1372
+    },
+    {
+     "name": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Taj Mahal",
+      "en": "Taj Mahal"
+     },
+     "value": 1653,
+     "valueNote": {
+      "de": "Hauptarbeiten bis ca. 1653",
+      "en": "main works until approx. 1653"
+     }
+    },
+    {
+     "name": {
+      "de": "Oper von Sydney",
+      "en": "Sydney Opera House"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Parthenon",
+      "en": "Parthenon"
+     },
+     "value": -432
+    },
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue",
+      "en": "Statue of Liberty"
+     },
+     "value": 1886
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Bauwerken (Fertigstellung/Eröffnung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-build-039",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Bauwerk fertiggestellt?",
+    "en": "When was the structure completed?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tower Bridge",
+      "en": "Tower Bridge"
+     },
+     "value": 1894
+    },
+    {
+     "name": {
+      "de": "Notre-Dame de Paris",
+      "en": "Notre-Dame de Paris"
+     },
+     "value": 1345
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": -2560,
+     "valueNote": {
+      "de": "ca. (Jahr nicht exakt überliefert)",
+      "en": "approx. (year not known exactly)"
+     }
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Petersdom",
+      "en": "St. Peter's Basilica"
+     },
+     "value": 1626
+    },
+    {
+     "name": {
+      "de": "Parthenon",
+      "en": "Parthenon"
+     },
+     "value": -432
+    },
+    {
+     "name": {
+      "de": "Elizabeth Tower (Big Ben)",
+      "en": "Elizabeth Tower (Big Ben)"
+     },
+     "value": 1859
+    },
+    {
+     "name": {
+      "de": "Chrysler Building",
+      "en": "Chrysler Building"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Atomium",
+      "en": "Atomium"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 2010
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Bauwerken (Fertigstellung/Eröffnung)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "his-dur-040",
+   "category": "HISTORY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Jahre dauerte es?",
+    "en": "How many years did it last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Berliner Mauer (Bestehen)",
+      "en": "Berlin Wall (existence)"
+     },
+     "value": 28
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Queen Victoria",
+      "en": "Reign of Queen Victoria"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Römische Republik (509–27 v. Chr.)",
+      "en": "Roman Republic (509–27 BC)"
+     },
+     "value": 482
+    },
+    {
+     "name": {
+      "de": "Zweiter Weltkrieg",
+      "en": "World War II"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Kanzlerschaft Helmut Kohls",
+      "en": "Helmut Kohl's chancellorship"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Weimarer Republik",
+      "en": "Weimar Republic"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Elisabeth II.",
+      "en": "Reign of Elizabeth II"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Byzantinisches Reich (395–1453)",
+      "en": "Byzantine Empire (395–1453)"
+     },
+     "value": 1058
+    },
+    {
+     "name": {
+      "de": "Amerikanischer Bürgerkrieg",
+      "en": "American Civil War"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Siebenjähriger Krieg",
+      "en": "Seven Years' War"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "DDR",
+      "en": "East Germany (GDR)"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Hundertjähriger Krieg",
+      "en": "Hundred Years' War"
+     },
+     "value": 116
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "his-dur-041",
+   "category": "HISTORY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Jahre dauerte es?",
+    "en": "How many years did it last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Siebenjähriger Krieg",
+      "en": "Seven Years' War"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Queen Victoria",
+      "en": "Reign of Queen Victoria"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Regentschaft von Ludwig XIV.",
+      "en": "Reign of Louis XIV"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Erster Weltkrieg",
+      "en": "World War I"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Römische Republik (509–27 v. Chr.)",
+      "en": "Roman Republic (509–27 BC)"
+     },
+     "value": 482
+    },
+    {
+     "name": {
+      "de": "Deutsches Kaiserreich (1871–1918)",
+      "en": "German Empire (1871–1918)"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Dreißigjähriger Krieg",
+      "en": "Thirty Years' War"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Weimarer Republik",
+      "en": "Weimar Republic"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Byzantinisches Reich (395–1453)",
+      "en": "Byzantine Empire (395–1453)"
+     },
+     "value": 1058
+    },
+    {
+     "name": {
+      "de": "Heiliges Römisches Reich (962–1806)",
+      "en": "Holy Roman Empire (962–1806)"
+     },
+     "value": 844
+    },
+    {
+     "name": {
+      "de": "DDR",
+      "en": "East Germany (GDR)"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Zweiter Weltkrieg",
+      "en": "World War II"
+     },
+     "value": 6
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den jeweiligen Ereignissen",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

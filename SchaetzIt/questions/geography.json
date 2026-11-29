@@ -1,0 +1,5026 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "geo-area-001",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Europa)?",
+    "en": "How large is the country's area (Europe)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Irland",
+      "en": "Ireland"
+     },
+     "value": 70273
+    },
+    {
+     "name": {
+      "de": "Spanien",
+      "en": "Spain"
+     },
+     "value": 505990
+    },
+    {
+     "name": {
+      "de": "Island",
+      "en": "Iceland"
+     },
+     "value": 103000
+    },
+    {
+     "name": {
+      "de": "Österreich",
+      "en": "Austria"
+     },
+     "value": 83879
+    },
+    {
+     "name": {
+      "de": "Griechenland",
+      "en": "Greece"
+     },
+     "value": 131957
+    },
+    {
+     "name": {
+      "de": "Slowakei",
+      "en": "Slovakia"
+     },
+     "value": 49035
+    },
+    {
+     "name": {
+      "de": "Niederlande",
+      "en": "Netherlands"
+     },
+     "value": 41850
+    },
+    {
+     "name": {
+      "de": "Vereinigtes Königreich",
+      "en": "United Kingdom"
+     },
+     "value": 243610
+    },
+    {
+     "name": {
+      "de": "Luxemburg",
+      "en": "Luxembourg"
+     },
+     "value": 2586
+    },
+    {
+     "name": {
+      "de": "San Marino",
+      "en": "San Marino"
+     },
+     "value": 61
+    },
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 357588
+    },
+    {
+     "name": {
+      "de": "Schweden",
+      "en": "Sweden"
+     },
+     "value": 450295
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-002",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Europa)?",
+    "en": "How large is the country's area (Europe)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Österreich",
+      "en": "Austria"
+     },
+     "value": 83879
+    },
+    {
+     "name": {
+      "de": "Lettland",
+      "en": "Latvia"
+     },
+     "value": 64589
+    },
+    {
+     "name": {
+      "de": "Malta",
+      "en": "Malta"
+     },
+     "value": 316
+    },
+    {
+     "name": {
+      "de": "Slowenien",
+      "en": "Slovenia"
+     },
+     "value": 20271
+    },
+    {
+     "name": {
+      "de": "Rumänien",
+      "en": "Romania"
+     },
+     "value": 238397
+    },
+    {
+     "name": {
+      "de": "Monaco",
+      "en": "Monaco"
+     },
+     "value": 2.02
+    },
+    {
+     "name": {
+      "de": "Schweiz",
+      "en": "Switzerland"
+     },
+     "value": 41285
+    },
+    {
+     "name": {
+      "de": "Albanien",
+      "en": "Albania"
+     },
+     "value": 28748
+    },
+    {
+     "name": {
+      "de": "Schweden",
+      "en": "Sweden"
+     },
+     "value": 450295
+    },
+    {
+     "name": {
+      "de": "Ungarn",
+      "en": "Hungary"
+     },
+     "value": 93030
+    },
+    {
+     "name": {
+      "de": "Island",
+      "en": "Iceland"
+     },
+     "value": 103000
+    },
+    {
+     "name": {
+      "de": "Kroatien",
+      "en": "Croatia"
+     },
+     "value": 56594
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-003",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Europa)?",
+    "en": "How large is the country's area (Europe)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ungarn",
+      "en": "Hungary"
+     },
+     "value": 93030
+    },
+    {
+     "name": {
+      "de": "Malta",
+      "en": "Malta"
+     },
+     "value": 316
+    },
+    {
+     "name": {
+      "de": "Liechtenstein",
+      "en": "Liechtenstein"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Schweiz",
+      "en": "Switzerland"
+     },
+     "value": 41285
+    },
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 357588
+    },
+    {
+     "name": {
+      "de": "San Marino",
+      "en": "San Marino"
+     },
+     "value": 61
+    },
+    {
+     "name": {
+      "de": "Italien",
+      "en": "Italy"
+     },
+     "value": 302068
+    },
+    {
+     "name": {
+      "de": "Island",
+      "en": "Iceland"
+     },
+     "value": 103000
+    },
+    {
+     "name": {
+      "de": "Andorra",
+      "en": "Andorra"
+     },
+     "value": 468
+    },
+    {
+     "name": {
+      "de": "Luxemburg",
+      "en": "Luxembourg"
+     },
+     "value": 2586
+    },
+    {
+     "name": {
+      "de": "Griechenland",
+      "en": "Greece"
+     },
+     "value": 131957
+    },
+    {
+     "name": {
+      "de": "Montenegro",
+      "en": "Montenegro"
+     },
+     "value": 13812
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-004",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Asien)?",
+    "en": "How large is the country's area (Asia)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nepal",
+      "en": "Nepal"
+     },
+     "value": 147181
+    },
+    {
+     "name": {
+      "de": "Irak",
+      "en": "Iraq"
+     },
+     "value": 438317
+    },
+    {
+     "name": {
+      "de": "Kasachstan",
+      "en": "Kazakhstan"
+     },
+     "value": 2724900
+    },
+    {
+     "name": {
+      "de": "Iran",
+      "en": "Iran"
+     },
+     "value": 1648195
+    },
+    {
+     "name": {
+      "de": "Philippinen",
+      "en": "Philippines"
+     },
+     "value": 300000
+    },
+    {
+     "name": {
+      "de": "Bhutan",
+      "en": "Bhutan"
+     },
+     "value": 38394
+    },
+    {
+     "name": {
+      "de": "Indonesien",
+      "en": "Indonesia"
+     },
+     "value": 1904569
+    },
+    {
+     "name": {
+      "de": "Katar",
+      "en": "Qatar"
+     },
+     "value": 11586
+    },
+    {
+     "name": {
+      "de": "Saudi-Arabien",
+      "en": "Saudi Arabia"
+     },
+     "value": 2149690
+    },
+    {
+     "name": {
+      "de": "Russland",
+      "en": "Russia"
+     },
+     "value": 17098246
+    },
+    {
+     "name": {
+      "de": "Myanmar",
+      "en": "Myanmar"
+     },
+     "value": 676578
+    },
+    {
+     "name": {
+      "de": "Malaysia",
+      "en": "Malaysia"
+     },
+     "value": 330803
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-005",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Asien)?",
+    "en": "How large is the country's area (Asia)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Philippinen",
+      "en": "Philippines"
+     },
+     "value": 300000
+    },
+    {
+     "name": {
+      "de": "Singapur",
+      "en": "Singapore"
+     },
+     "value": 728
+    },
+    {
+     "name": {
+      "de": "Nepal",
+      "en": "Nepal"
+     },
+     "value": 147181
+    },
+    {
+     "name": {
+      "de": "Iran",
+      "en": "Iran"
+     },
+     "value": 1648195
+    },
+    {
+     "name": {
+      "de": "Thailand",
+      "en": "Thailand"
+     },
+     "value": 513120
+    },
+    {
+     "name": {
+      "de": "Katar",
+      "en": "Qatar"
+     },
+     "value": 11586
+    },
+    {
+     "name": {
+      "de": "Malaysia",
+      "en": "Malaysia"
+     },
+     "value": 330803
+    },
+    {
+     "name": {
+      "de": "Israel",
+      "en": "Israel"
+     },
+     "value": 22072
+    },
+    {
+     "name": {
+      "de": "Malediven",
+      "en": "Maldives"
+     },
+     "value": 298
+    },
+    {
+     "name": {
+      "de": "Saudi-Arabien",
+      "en": "Saudi Arabia"
+     },
+     "value": 2149690
+    },
+    {
+     "name": {
+      "de": "Bhutan",
+      "en": "Bhutan"
+     },
+     "value": 38394
+    },
+    {
+     "name": {
+      "de": "Myanmar",
+      "en": "Myanmar"
+     },
+     "value": 676578
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-006",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Afrika)?",
+    "en": "How large is the country's area (Africa)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Namibia",
+      "en": "Namibia"
+     },
+     "value": 825615
+    },
+    {
+     "name": {
+      "de": "Gambia",
+      "en": "Gambia"
+     },
+     "value": 11295
+    },
+    {
+     "name": {
+      "de": "Nigeria",
+      "en": "Nigeria"
+     },
+     "value": 923768
+    },
+    {
+     "name": {
+      "de": "Südafrika",
+      "en": "South Africa"
+     },
+     "value": 1221037
+    },
+    {
+     "name": {
+      "de": "Senegal",
+      "en": "Senegal"
+     },
+     "value": 196722
+    },
+    {
+     "name": {
+      "de": "Uganda",
+      "en": "Uganda"
+     },
+     "value": 241550
+    },
+    {
+     "name": {
+      "de": "DR Kongo",
+      "en": "DR Congo"
+     },
+     "value": 2344858
+    },
+    {
+     "name": {
+      "de": "Marokko",
+      "en": "Morocco"
+     },
+     "value": 446550
+    },
+    {
+     "name": {
+      "de": "Madagaskar",
+      "en": "Madagascar"
+     },
+     "value": 587041
+    },
+    {
+     "name": {
+      "de": "Tunesien",
+      "en": "Tunisia"
+     },
+     "value": 163610
+    },
+    {
+     "name": {
+      "de": "Liberia",
+      "en": "Liberia"
+     },
+     "value": 111369
+    },
+    {
+     "name": {
+      "de": "Kap Verde",
+      "en": "Cape Verde"
+     },
+     "value": 4033
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-007",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Afrika)?",
+    "en": "How large is the country's area (Africa)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tunesien",
+      "en": "Tunisia"
+     },
+     "value": 163610
+    },
+    {
+     "name": {
+      "de": "Madagaskar",
+      "en": "Madagascar"
+     },
+     "value": 587041
+    },
+    {
+     "name": {
+      "de": "Seychellen",
+      "en": "Seychelles"
+     },
+     "value": 455
+    },
+    {
+     "name": {
+      "de": "Äthiopien",
+      "en": "Ethiopia"
+     },
+     "value": 1104300
+    },
+    {
+     "name": {
+      "de": "Liberia",
+      "en": "Liberia"
+     },
+     "value": 111369
+    },
+    {
+     "name": {
+      "de": "Tschad",
+      "en": "Chad"
+     },
+     "value": 1284000
+    },
+    {
+     "name": {
+      "de": "Uganda",
+      "en": "Uganda"
+     },
+     "value": 241550
+    },
+    {
+     "name": {
+      "de": "Kamerun",
+      "en": "Cameroon"
+     },
+     "value": 475442
+    },
+    {
+     "name": {
+      "de": "Sudan",
+      "en": "Sudan"
+     },
+     "value": 1861484
+    },
+    {
+     "name": {
+      "de": "Tansania",
+      "en": "Tanzania"
+     },
+     "value": 945087
+    },
+    {
+     "name": {
+      "de": "Mosambik",
+      "en": "Mozambique"
+     },
+     "value": 801590
+    },
+    {
+     "name": {
+      "de": "DR Kongo",
+      "en": "DR Congo"
+     },
+     "value": 2344858
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-008",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Amerika)?",
+    "en": "How large is the country's area (the Americas)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Jamaika",
+      "en": "Jamaica"
+     },
+     "value": 10991
+    },
+    {
+     "name": {
+      "de": "Kuba",
+      "en": "Cuba"
+     },
+     "value": 109884
+    },
+    {
+     "name": {
+      "de": "Peru",
+      "en": "Peru"
+     },
+     "value": 1285216
+    },
+    {
+     "name": {
+      "de": "Bolivien",
+      "en": "Bolivia"
+     },
+     "value": 1098581
+    },
+    {
+     "name": {
+      "de": "Barbados",
+      "en": "Barbados"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Uruguay",
+      "en": "Uruguay"
+     },
+     "value": 176215
+    },
+    {
+     "name": {
+      "de": "Panama",
+      "en": "Panama"
+     },
+     "value": 75417
+    },
+    {
+     "name": {
+      "de": "Venezuela",
+      "en": "Venezuela"
+     },
+     "value": 916445
+    },
+    {
+     "name": {
+      "de": "Mexiko",
+      "en": "Mexico"
+     },
+     "value": 1964375
+    },
+    {
+     "name": {
+      "de": "Trinidad und Tobago",
+      "en": "Trinidad and Tobago"
+     },
+     "value": 5128
+    },
+    {
+     "name": {
+      "de": "Kanada",
+      "en": "Canada"
+     },
+     "value": 9984670
+    },
+    {
+     "name": {
+      "de": "Bahamas",
+      "en": "Bahamas"
+     },
+     "value": 13943
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-009",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Amerika)?",
+    "en": "How large is the country's area (the Americas)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Trinidad und Tobago",
+      "en": "Trinidad and Tobago"
+     },
+     "value": 5128
+    },
+    {
+     "name": {
+      "de": "Kuba",
+      "en": "Cuba"
+     },
+     "value": 109884
+    },
+    {
+     "name": {
+      "de": "Kolumbien",
+      "en": "Colombia"
+     },
+     "value": 1141748
+    },
+    {
+     "name": {
+      "de": "Jamaika",
+      "en": "Jamaica"
+     },
+     "value": 10991
+    },
+    {
+     "name": {
+      "de": "Chile",
+      "en": "Chile"
+     },
+     "value": 756102
+    },
+    {
+     "name": {
+      "de": "Nicaragua",
+      "en": "Nicaragua"
+     },
+     "value": 130373
+    },
+    {
+     "name": {
+      "de": "Bahamas",
+      "en": "Bahamas"
+     },
+     "value": 13943
+    },
+    {
+     "name": {
+      "de": "Haiti",
+      "en": "Haiti"
+     },
+     "value": 27750
+    },
+    {
+     "name": {
+      "de": "Ecuador",
+      "en": "Ecuador"
+     },
+     "value": 283561
+    },
+    {
+     "name": {
+      "de": "Venezuela",
+      "en": "Venezuela"
+     },
+     "value": 916445
+    },
+    {
+     "name": {
+      "de": "Panama",
+      "en": "Panama"
+     },
+     "value": 75417
+    },
+    {
+     "name": {
+      "de": "Barbados",
+      "en": "Barbados"
+     },
+     "value": 430
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-010",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes (Ozeanien)?",
+    "en": "How large is the country's area (Oceania)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tuvalu",
+      "en": "Tuvalu"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Palau",
+      "en": "Palau"
+     },
+     "value": 459
+    },
+    {
+     "name": {
+      "de": "Fidschi",
+      "en": "Fiji"
+     },
+     "value": 18274
+    },
+    {
+     "name": {
+      "de": "Neuseeland",
+      "en": "New Zealand"
+     },
+     "value": 268021
+    },
+    {
+     "name": {
+      "de": "Kiribati",
+      "en": "Kiribati"
+     },
+     "value": 811
+    },
+    {
+     "name": {
+      "de": "Vanuatu",
+      "en": "Vanuatu"
+     },
+     "value": 12189
+    },
+    {
+     "name": {
+      "de": "Papua-Neuguinea",
+      "en": "Papua New Guinea"
+     },
+     "value": 462840
+    },
+    {
+     "name": {
+      "de": "Nauru",
+      "en": "Nauru"
+     },
+     "value": 21
+    },
+    {
+     "name": {
+      "de": "Samoa",
+      "en": "Samoa"
+     },
+     "value": 2842
+    },
+    {
+     "name": {
+      "de": "Australien",
+      "en": "Australia"
+     },
+     "value": 7692024
+    },
+    {
+     "name": {
+      "de": "Salomonen",
+      "en": "Solomon Islands"
+     },
+     "value": 28896
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-011",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes?",
+    "en": "How large is the country's area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Türkei",
+      "en": "Türkiye"
+     },
+     "value": 783562
+    },
+    {
+     "name": {
+      "de": "Island",
+      "en": "Iceland"
+     },
+     "value": 103000
+    },
+    {
+     "name": {
+      "de": "Rumänien",
+      "en": "Romania"
+     },
+     "value": 238397
+    },
+    {
+     "name": {
+      "de": "Paraguay",
+      "en": "Paraguay"
+     },
+     "value": 406752
+    },
+    {
+     "name": {
+      "de": "Argentinien",
+      "en": "Argentina"
+     },
+     "value": 2780400
+    },
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 357588
+    },
+    {
+     "name": {
+      "de": "Thailand",
+      "en": "Thailand"
+     },
+     "value": 513120
+    },
+    {
+     "name": {
+      "de": "Tschechien",
+      "en": "Czechia"
+     },
+     "value": 78871
+    },
+    {
+     "name": {
+      "de": "Bangladesch",
+      "en": "Bangladesh"
+     },
+     "value": 147570
+    },
+    {
+     "name": {
+      "de": "Ungarn",
+      "en": "Hungary"
+     },
+     "value": 93030
+    },
+    {
+     "name": {
+      "de": "Schweden",
+      "en": "Sweden"
+     },
+     "value": 450295
+    },
+    {
+     "name": {
+      "de": "USA",
+      "en": "United States"
+     },
+     "value": 9833517
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-012",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes?",
+    "en": "How large is the country's area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "USA",
+      "en": "United States"
+     },
+     "value": 9833517
+    },
+    {
+     "name": {
+      "de": "Sudan",
+      "en": "Sudan"
+     },
+     "value": 1861484
+    },
+    {
+     "name": {
+      "de": "Nordkorea",
+      "en": "North Korea"
+     },
+     "value": 120540
+    },
+    {
+     "name": {
+      "de": "Algerien",
+      "en": "Algeria"
+     },
+     "value": 2381741
+    },
+    {
+     "name": {
+      "de": "Vatikanstadt",
+      "en": "Vatican City"
+     },
+     "value": 0.44
+    },
+    {
+     "name": {
+      "de": "Spanien",
+      "en": "Spain"
+     },
+     "value": 505990
+    },
+    {
+     "name": {
+      "de": "Brasilien",
+      "en": "Brazil"
+     },
+     "value": 8515767
+    },
+    {
+     "name": {
+      "de": "Pakistan",
+      "en": "Pakistan"
+     },
+     "value": 881913
+    },
+    {
+     "name": {
+      "de": "Katar",
+      "en": "Qatar"
+     },
+     "value": 11586
+    },
+    {
+     "name": {
+      "de": "Slowenien",
+      "en": "Slovenia"
+     },
+     "value": 20271
+    },
+    {
+     "name": {
+      "de": "Nepal",
+      "en": "Nepal"
+     },
+     "value": 147181
+    },
+    {
+     "name": {
+      "de": "Tuvalu",
+      "en": "Tuvalu"
+     },
+     "value": 26
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-area-013",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Fläche des Landes?",
+    "en": "How large is the country's area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Samoa",
+      "en": "Samoa"
+     },
+     "value": 2842
+    },
+    {
+     "name": {
+      "de": "Österreich",
+      "en": "Austria"
+     },
+     "value": 83879
+    },
+    {
+     "name": {
+      "de": "Iran",
+      "en": "Iran"
+     },
+     "value": 1648195
+    },
+    {
+     "name": {
+      "de": "Panama",
+      "en": "Panama"
+     },
+     "value": 75417
+    },
+    {
+     "name": {
+      "de": "Tansania",
+      "en": "Tanzania"
+     },
+     "value": 945087
+    },
+    {
+     "name": {
+      "de": "Schweden",
+      "en": "Sweden"
+     },
+     "value": 450295
+    },
+    {
+     "name": {
+      "de": "Brasilien",
+      "en": "Brazil"
+     },
+     "value": 8515767
+    },
+    {
+     "name": {
+      "de": "Island",
+      "en": "Iceland"
+     },
+     "value": 103000
+    },
+    {
+     "name": {
+      "de": "Vatikanstadt",
+      "en": "Vatican City"
+     },
+     "value": 0.44
+    },
+    {
+     "name": {
+      "de": "Fidschi",
+      "en": "Fiji"
+     },
+     "value": 18274
+    },
+    {
+     "name": {
+      "de": "Saudi-Arabien",
+      "en": "Saudi Arabia"
+     },
+     "value": 2149690
+    },
+    {
+     "name": {
+      "de": "Frankreich",
+      "en": "France"
+     },
+     "value": 551695
+    }
+   ],
+   "source": {
+    "title": "The World Factbook – Country Comparisons: Area",
+    "publisher": "Central Intelligence Agency (CIA)",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-014",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Europa, ca. 2023)?",
+    "en": "How many people live in the country (Europe, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Slowenien",
+      "en": "Slovenia"
+     },
+     "value": 2.1
+    },
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 84.5
+    },
+    {
+     "name": {
+      "de": "Lettland",
+      "en": "Latvia"
+     },
+     "value": 1.9
+    },
+    {
+     "name": {
+      "de": "Liechtenstein",
+      "en": "Liechtenstein"
+     },
+     "value": 0.04
+    },
+    {
+     "name": {
+      "de": "Litauen",
+      "en": "Lithuania"
+     },
+     "value": 2.9
+    },
+    {
+     "name": {
+      "de": "Vereinigtes Königreich",
+      "en": "United Kingdom"
+     },
+     "value": 68.4
+    },
+    {
+     "name": {
+      "de": "Polen",
+      "en": "Poland"
+     },
+     "value": 37.6
+    },
+    {
+     "name": {
+      "de": "Finnland",
+      "en": "Finland"
+     },
+     "value": 5.6
+    },
+    {
+     "name": {
+      "de": "Schweden",
+      "en": "Sweden"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Italien",
+      "en": "Italy"
+     },
+     "value": 58.9
+    },
+    {
+     "name": {
+      "de": "Ungarn",
+      "en": "Hungary"
+     },
+     "value": 9.6
+    },
+    {
+     "name": {
+      "de": "Montenegro",
+      "en": "Montenegro"
+     },
+     "value": 0.62
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-015",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Europa, ca. 2023)?",
+    "en": "How many people live in the country (Europe, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 84.5
+    },
+    {
+     "name": {
+      "de": "Griechenland",
+      "en": "Greece"
+     },
+     "value": 10.4
+    },
+    {
+     "name": {
+      "de": "Island",
+      "en": "Iceland"
+     },
+     "value": 0.39
+    },
+    {
+     "name": {
+      "de": "Spanien",
+      "en": "Spain"
+     },
+     "value": 48.3
+    },
+    {
+     "name": {
+      "de": "Slowenien",
+      "en": "Slovenia"
+     },
+     "value": 2.1
+    },
+    {
+     "name": {
+      "de": "Italien",
+      "en": "Italy"
+     },
+     "value": 58.9
+    },
+    {
+     "name": {
+      "de": "Monaco",
+      "en": "Monaco"
+     },
+     "value": 0.038
+    },
+    {
+     "name": {
+      "de": "Schweiz",
+      "en": "Switzerland"
+     },
+     "value": 8.9
+    },
+    {
+     "name": {
+      "de": "Bulgarien",
+      "en": "Bulgaria"
+     },
+     "value": 6.4
+    },
+    {
+     "name": {
+      "de": "Vatikanstadt",
+      "en": "Vatican City"
+     },
+     "value": 0.0008
+    },
+    {
+     "name": {
+      "de": "Albanien",
+      "en": "Albania"
+     },
+     "value": 2.8
+    },
+    {
+     "name": {
+      "de": "Andorra",
+      "en": "Andorra"
+     },
+     "value": 0.08
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-016",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Europa, ca. 2023)?",
+    "en": "How many people live in the country (Europe, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vatikanstadt",
+      "en": "Vatican City"
+     },
+     "value": 0.0008
+    },
+    {
+     "name": {
+      "de": "Italien",
+      "en": "Italy"
+     },
+     "value": 58.9
+    },
+    {
+     "name": {
+      "de": "Belgien",
+      "en": "Belgium"
+     },
+     "value": 11.8
+    },
+    {
+     "name": {
+      "de": "Luxemburg",
+      "en": "Luxembourg"
+     },
+     "value": 0.67
+    },
+    {
+     "name": {
+      "de": "Schweden",
+      "en": "Sweden"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Österreich",
+      "en": "Austria"
+     },
+     "value": 9.1
+    },
+    {
+     "name": {
+      "de": "Irland",
+      "en": "Ireland"
+     },
+     "value": 5.3
+    },
+    {
+     "name": {
+      "de": "Spanien",
+      "en": "Spain"
+     },
+     "value": 48.3
+    },
+    {
+     "name": {
+      "de": "Lettland",
+      "en": "Latvia"
+     },
+     "value": 1.9
+    },
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 84.5
+    },
+    {
+     "name": {
+      "de": "Serbien",
+      "en": "Serbia"
+     },
+     "value": 6.6
+    },
+    {
+     "name": {
+      "de": "Rumänien",
+      "en": "Romania"
+     },
+     "value": 19.0
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-017",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Asien, ca. 2023)?",
+    "en": "How many people live in the country (Asia, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Russland",
+      "en": "Russia"
+     },
+     "value": 144.4
+    },
+    {
+     "name": {
+      "de": "Myanmar",
+      "en": "Myanmar"
+     },
+     "value": 54.1
+    },
+    {
+     "name": {
+      "de": "Nepal",
+      "en": "Nepal"
+     },
+     "value": 30.9
+    },
+    {
+     "name": {
+      "de": "Singapur",
+      "en": "Singapore"
+     },
+     "value": 5.9
+    },
+    {
+     "name": {
+      "de": "Malaysia",
+      "en": "Malaysia"
+     },
+     "value": 34.3
+    },
+    {
+     "name": {
+      "de": "Mongolei",
+      "en": "Mongolia"
+     },
+     "value": 3.4
+    },
+    {
+     "name": {
+      "de": "Nordkorea",
+      "en": "North Korea"
+     },
+     "value": 26.2
+    },
+    {
+     "name": {
+      "de": "Thailand",
+      "en": "Thailand"
+     },
+     "value": 71.8
+    },
+    {
+     "name": {
+      "de": "Afghanistan",
+      "en": "Afghanistan"
+     },
+     "value": 42.2
+    },
+    {
+     "name": {
+      "de": "Sri Lanka",
+      "en": "Sri Lanka"
+     },
+     "value": 22.0
+    },
+    {
+     "name": {
+      "de": "Iran",
+      "en": "Iran"
+     },
+     "value": 89.2
+    },
+    {
+     "name": {
+      "de": "Jordanien",
+      "en": "Jordan"
+     },
+     "value": 11.3
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-018",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Asien, ca. 2023)?",
+    "en": "How many people live in the country (Asia, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Japan",
+      "en": "Japan"
+     },
+     "value": 124
+    },
+    {
+     "name": {
+      "de": "Afghanistan",
+      "en": "Afghanistan"
+     },
+     "value": 42.2
+    },
+    {
+     "name": {
+      "de": "Indien",
+      "en": "India"
+     },
+     "value": 1430
+    },
+    {
+     "name": {
+      "de": "Südkorea",
+      "en": "South Korea"
+     },
+     "value": 51.7
+    },
+    {
+     "name": {
+      "de": "Kasachstan",
+      "en": "Kazakhstan"
+     },
+     "value": 20.0
+    },
+    {
+     "name": {
+      "de": "Pakistan",
+      "en": "Pakistan"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Jordanien",
+      "en": "Jordan"
+     },
+     "value": 11.3
+    },
+    {
+     "name": {
+      "de": "Israel",
+      "en": "Israel"
+     },
+     "value": 9.7
+    },
+    {
+     "name": {
+      "de": "Nordkorea",
+      "en": "North Korea"
+     },
+     "value": 26.2
+    },
+    {
+     "name": {
+      "de": "Bhutan",
+      "en": "Bhutan"
+     },
+     "value": 0.78
+    },
+    {
+     "name": {
+      "de": "Katar",
+      "en": "Qatar"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Saudi-Arabien",
+      "en": "Saudi Arabia"
+     },
+     "value": 36.9
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-019",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Afrika, ca. 2023)?",
+    "en": "How many people live in the country (Africa, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "DR Kongo",
+      "en": "DR Congo"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "Kamerun",
+      "en": "Cameroon"
+     },
+     "value": 28.6
+    },
+    {
+     "name": {
+      "de": "Kap Verde",
+      "en": "Cape Verde"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Angola",
+      "en": "Angola"
+     },
+     "value": 36.7
+    },
+    {
+     "name": {
+      "de": "Ruanda",
+      "en": "Rwanda"
+     },
+     "value": 14.1
+    },
+    {
+     "name": {
+      "de": "Mali",
+      "en": "Mali"
+     },
+     "value": 23.3
+    },
+    {
+     "name": {
+      "de": "Liberia",
+      "en": "Liberia"
+     },
+     "value": 5.4
+    },
+    {
+     "name": {
+      "de": "Äthiopien",
+      "en": "Ethiopia"
+     },
+     "value": 126
+    },
+    {
+     "name": {
+      "de": "Tansania",
+      "en": "Tanzania"
+     },
+     "value": 67.4
+    },
+    {
+     "name": {
+      "de": "Südafrika",
+      "en": "South Africa"
+     },
+     "value": 60.4
+    },
+    {
+     "name": {
+      "de": "Uganda",
+      "en": "Uganda"
+     },
+     "value": 48.6
+    },
+    {
+     "name": {
+      "de": "Tschad",
+      "en": "Chad"
+     },
+     "value": 18.3
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-020",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Afrika, ca. 2023)?",
+    "en": "How many people live in the country (Africa, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Südafrika",
+      "en": "South Africa"
+     },
+     "value": 60.4
+    },
+    {
+     "name": {
+      "de": "Niger",
+      "en": "Niger"
+     },
+     "value": 27.2
+    },
+    {
+     "name": {
+      "de": "Gambia",
+      "en": "Gambia"
+     },
+     "value": 2.8
+    },
+    {
+     "name": {
+      "de": "Mali",
+      "en": "Mali"
+     },
+     "value": 23.3
+    },
+    {
+     "name": {
+      "de": "Algerien",
+      "en": "Algeria"
+     },
+     "value": 45.6
+    },
+    {
+     "name": {
+      "de": "Kap Verde",
+      "en": "Cape Verde"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Ägypten",
+      "en": "Egypt"
+     },
+     "value": 112
+    },
+    {
+     "name": {
+      "de": "Angola",
+      "en": "Angola"
+     },
+     "value": 36.7
+    },
+    {
+     "name": {
+      "de": "Libyen",
+      "en": "Libya"
+     },
+     "value": 6.9
+    },
+    {
+     "name": {
+      "de": "Ruanda",
+      "en": "Rwanda"
+     },
+     "value": 14.1
+    },
+    {
+     "name": {
+      "de": "DR Kongo",
+      "en": "DR Congo"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "Äthiopien",
+      "en": "Ethiopia"
+     },
+     "value": 126
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-021",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Amerika, ca. 2023)?",
+    "en": "How many people live in the country (the Americas, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Haiti",
+      "en": "Haiti"
+     },
+     "value": 11.7
+    },
+    {
+     "name": {
+      "de": "Ecuador",
+      "en": "Ecuador"
+     },
+     "value": 18.2
+    },
+    {
+     "name": {
+      "de": "USA",
+      "en": "United States"
+     },
+     "value": 335
+    },
+    {
+     "name": {
+      "de": "Uruguay",
+      "en": "Uruguay"
+     },
+     "value": 3.4
+    },
+    {
+     "name": {
+      "de": "Trinidad und Tobago",
+      "en": "Trinidad and Tobago"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Kanada",
+      "en": "Canada"
+     },
+     "value": 39.3
+    },
+    {
+     "name": {
+      "de": "Paraguay",
+      "en": "Paraguay"
+     },
+     "value": 6.9
+    },
+    {
+     "name": {
+      "de": "Costa Rica",
+      "en": "Costa Rica"
+     },
+     "value": 5.2
+    },
+    {
+     "name": {
+      "de": "Peru",
+      "en": "Peru"
+     },
+     "value": 34.4
+    },
+    {
+     "name": {
+      "de": "Bahamas",
+      "en": "Bahamas"
+     },
+     "value": 0.41
+    },
+    {
+     "name": {
+      "de": "Panama",
+      "en": "Panama"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Venezuela",
+      "en": "Venezuela"
+     },
+     "value": 28.8
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-022",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (Amerika, ca. 2023)?",
+    "en": "How many people live in the country (the Americas, approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Barbados",
+      "en": "Barbados"
+     },
+     "value": 0.28
+    },
+    {
+     "name": {
+      "de": "Nicaragua",
+      "en": "Nicaragua"
+     },
+     "value": 7.0
+    },
+    {
+     "name": {
+      "de": "Kuba",
+      "en": "Cuba"
+     },
+     "value": 11.1
+    },
+    {
+     "name": {
+      "de": "Bolivien",
+      "en": "Bolivia"
+     },
+     "value": 12.4
+    },
+    {
+     "name": {
+      "de": "Chile",
+      "en": "Chile"
+     },
+     "value": 19.6
+    },
+    {
+     "name": {
+      "de": "Jamaika",
+      "en": "Jamaica"
+     },
+     "value": 2.8
+    },
+    {
+     "name": {
+      "de": "USA",
+      "en": "United States"
+     },
+     "value": 335
+    },
+    {
+     "name": {
+      "de": "Costa Rica",
+      "en": "Costa Rica"
+     },
+     "value": 5.2
+    },
+    {
+     "name": {
+      "de": "Peru",
+      "en": "Peru"
+     },
+     "value": 34.4
+    },
+    {
+     "name": {
+      "de": "Trinidad und Tobago",
+      "en": "Trinidad and Tobago"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Kanada",
+      "en": "Canada"
+     },
+     "value": 39.3
+    },
+    {
+     "name": {
+      "de": "Argentinien",
+      "en": "Argentina"
+     },
+     "value": 45.8
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-023",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (ca. 2023)?",
+    "en": "How many people live in the country (approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Saudi-Arabien",
+      "en": "Saudi Arabia"
+     },
+     "value": 36.9
+    },
+    {
+     "name": {
+      "de": "Kroatien",
+      "en": "Croatia"
+     },
+     "value": 3.9
+    },
+    {
+     "name": {
+      "de": "Niederlande",
+      "en": "Netherlands"
+     },
+     "value": 17.9
+    },
+    {
+     "name": {
+      "de": "Sri Lanka",
+      "en": "Sri Lanka"
+     },
+     "value": 22.0
+    },
+    {
+     "name": {
+      "de": "Singapur",
+      "en": "Singapore"
+     },
+     "value": 5.9
+    },
+    {
+     "name": {
+      "de": "Trinidad und Tobago",
+      "en": "Trinidad and Tobago"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Montenegro",
+      "en": "Montenegro"
+     },
+     "value": 0.62
+    },
+    {
+     "name": {
+      "de": "Nauru",
+      "en": "Nauru"
+     },
+     "value": 0.0126
+    },
+    {
+     "name": {
+      "de": "Indonesien",
+      "en": "Indonesia"
+     },
+     "value": 278
+    },
+    {
+     "name": {
+      "de": "Nordkorea",
+      "en": "North Korea"
+     },
+     "value": 26.2
+    },
+    {
+     "name": {
+      "de": "Tschechien",
+      "en": "Czechia"
+     },
+     "value": 10.9
+    },
+    {
+     "name": {
+      "de": "Nicaragua",
+      "en": "Nicaragua"
+     },
+     "value": 7.0
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-024",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (ca. 2023)?",
+    "en": "How many people live in the country (approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Peru",
+      "en": "Peru"
+     },
+     "value": 34.4
+    },
+    {
+     "name": {
+      "de": "Ecuador",
+      "en": "Ecuador"
+     },
+     "value": 18.2
+    },
+    {
+     "name": {
+      "de": "San Marino",
+      "en": "San Marino"
+     },
+     "value": 0.034
+    },
+    {
+     "name": {
+      "de": "Panama",
+      "en": "Panama"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Marokko",
+      "en": "Morocco"
+     },
+     "value": 37.8
+    },
+    {
+     "name": {
+      "de": "Schweiz",
+      "en": "Switzerland"
+     },
+     "value": 8.9
+    },
+    {
+     "name": {
+      "de": "Israel",
+      "en": "Israel"
+     },
+     "value": 9.7
+    },
+    {
+     "name": {
+      "de": "Montenegro",
+      "en": "Montenegro"
+     },
+     "value": 0.62
+    },
+    {
+     "name": {
+      "de": "Slowenien",
+      "en": "Slovenia"
+     },
+     "value": 2.1
+    },
+    {
+     "name": {
+      "de": "Russland",
+      "en": "Russia"
+     },
+     "value": 144.4
+    },
+    {
+     "name": {
+      "de": "Irak",
+      "en": "Iraq"
+     },
+     "value": 45.5
+    },
+    {
+     "name": {
+      "de": "Finnland",
+      "en": "Finland"
+     },
+     "value": 5.6
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-pop-025",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen leben in dem Land (ca. 2023)?",
+    "en": "How many people live in the country (approx. 2023)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Einwohner",
+    "en": "million people"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Südafrika",
+      "en": "South Africa"
+     },
+     "value": 60.4
+    },
+    {
+     "name": {
+      "de": "Marokko",
+      "en": "Morocco"
+     },
+     "value": 37.8
+    },
+    {
+     "name": {
+      "de": "Panama",
+      "en": "Panama"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Slowenien",
+      "en": "Slovenia"
+     },
+     "value": 2.1
+    },
+    {
+     "name": {
+      "de": "Thailand",
+      "en": "Thailand"
+     },
+     "value": 71.8
+    },
+    {
+     "name": {
+      "de": "Nicaragua",
+      "en": "Nicaragua"
+     },
+     "value": 7.0
+    },
+    {
+     "name": {
+      "de": "Finnland",
+      "en": "Finland"
+     },
+     "value": 5.6
+    },
+    {
+     "name": {
+      "de": "Nigeria",
+      "en": "Nigeria"
+     },
+     "value": 224
+    },
+    {
+     "name": {
+      "de": "Rumänien",
+      "en": "Romania"
+     },
+     "value": 19.0
+    },
+    {
+     "name": {
+      "de": "Belgien",
+      "en": "Belgium"
+     },
+     "value": 11.8
+    },
+    {
+     "name": {
+      "de": "Afghanistan",
+      "en": "Afghanistan"
+     },
+     "value": 42.2
+    },
+    {
+     "name": {
+      "de": "Südkorea",
+      "en": "South Korea"
+     },
+     "value": 51.7
+    }
+   ],
+   "source": {
+    "title": "World Population Prospects 2024 – Total population by country",
+    "publisher": "United Nations, DESA, Population Division",
+    "year": 2024,
+    "url": "https://population.un.org/wpp/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-lat-026",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie weit nördlich bzw. südlich liegt die Hauptstadt?",
+    "en": "How far north or south is the capital?"
+   },
+   "from": {
+    "de": "Norden",
+    "en": "north"
+   },
+   "to": {
+    "de": "Süden",
+    "en": "south"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "° Breite",
+    "en": "° latitude"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Budapest",
+      "en": "Budapest"
+     },
+     "value": 47.5
+    },
+    {
+     "name": {
+      "de": "Neu-Delhi",
+      "en": "New Delhi"
+     },
+     "value": 28.61
+    },
+    {
+     "name": {
+      "de": "Washington, D.C.",
+      "en": "Washington, D.C."
+     },
+     "value": 38.9
+    },
+    {
+     "name": {
+      "de": "Singapur",
+      "en": "Singapore"
+     },
+     "value": 1.35
+    },
+    {
+     "name": {
+      "de": "Bogotá",
+      "en": "Bogotá"
+     },
+     "value": 4.71
+    },
+    {
+     "name": {
+      "de": "Bangkok",
+      "en": "Bangkok"
+     },
+     "value": 13.75
+    },
+    {
+     "name": {
+      "de": "Windhoek",
+      "en": "Windhoek"
+     },
+     "value": -22.56
+    },
+    {
+     "name": {
+      "de": "Abu Dhabi",
+      "en": "Abu Dhabi"
+     },
+     "value": 24.45
+    },
+    {
+     "name": {
+      "de": "Buenos Aires",
+      "en": "Buenos Aires"
+     },
+     "value": -34.6
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 52.52
+    },
+    {
+     "name": {
+      "de": "Pretoria",
+      "en": "Pretoria"
+     },
+     "value": -25.75
+    },
+    {
+     "name": {
+      "de": "Antananarivo",
+      "en": "Antananarivo"
+     },
+     "value": -18.88
+    }
+   ],
+   "source": {
+    "title": "GeoNames geographical database – capital coordinates",
+    "publisher": "GeoNames",
+    "year": 2024,
+    "url": "https://www.geonames.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-lat-027",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit nördlich bzw. südlich liegt die Hauptstadt?",
+    "en": "How far north or south is the capital?"
+   },
+   "from": {
+    "de": "Norden",
+    "en": "north"
+   },
+   "to": {
+    "de": "Süden",
+    "en": "south"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "° Breite",
+    "en": "° latitude"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Santiago de Chile",
+      "en": "Santiago"
+     },
+     "value": -33.45
+    },
+    {
+     "name": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City"
+     },
+     "value": 19.43
+    },
+    {
+     "name": {
+      "de": "Windhoek",
+      "en": "Windhoek"
+     },
+     "value": -22.56
+    },
+    {
+     "name": {
+      "de": "Nairobi",
+      "en": "Nairobi"
+     },
+     "value": -1.29
+    },
+    {
+     "name": {
+      "de": "Wellington",
+      "en": "Wellington"
+     },
+     "value": -41.29
+    },
+    {
+     "name": {
+      "de": "Athen",
+      "en": "Athens"
+     },
+     "value": 37.98
+    },
+    {
+     "name": {
+      "de": "Antananarivo",
+      "en": "Antananarivo"
+     },
+     "value": -18.88
+    },
+    {
+     "name": {
+      "de": "Kopenhagen",
+      "en": "Copenhagen"
+     },
+     "value": 55.68
+    },
+    {
+     "name": {
+      "de": "Riad",
+      "en": "Riyadh"
+     },
+     "value": 24.71
+    },
+    {
+     "name": {
+      "de": "Wien",
+      "en": "Vienna"
+     },
+     "value": 48.21
+    },
+    {
+     "name": {
+      "de": "Dakar",
+      "en": "Dakar"
+     },
+     "value": 14.69
+    },
+    {
+     "name": {
+      "de": "Rom",
+      "en": "Rome"
+     },
+     "value": 41.9
+    }
+   ],
+   "source": {
+    "title": "GeoNames geographical database – capital coordinates",
+    "publisher": "GeoNames",
+    "year": 2024,
+    "url": "https://www.geonames.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-lat-028",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit nördlich bzw. südlich liegt die Hauptstadt?",
+    "en": "How far north or south is the capital?"
+   },
+   "from": {
+    "de": "Norden",
+    "en": "north"
+   },
+   "to": {
+    "de": "Süden",
+    "en": "south"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "° Breite",
+    "en": "° latitude"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Brasília",
+      "en": "Brasília"
+     },
+     "value": -15.79
+    },
+    {
+     "name": {
+      "de": "Ottawa",
+      "en": "Ottawa"
+     },
+     "value": 45.42
+    },
+    {
+     "name": {
+      "de": "Havanna",
+      "en": "Havana"
+     },
+     "value": 23.11
+    },
+    {
+     "name": {
+      "de": "Singapur",
+      "en": "Singapore"
+     },
+     "value": 1.35
+    },
+    {
+     "name": {
+      "de": "Santiago de Chile",
+      "en": "Santiago"
+     },
+     "value": -33.45
+    },
+    {
+     "name": {
+      "de": "Peking",
+      "en": "Beijing"
+     },
+     "value": 39.9
+    },
+    {
+     "name": {
+      "de": "London",
+      "en": "London"
+     },
+     "value": 51.51
+    },
+    {
+     "name": {
+      "de": "Bangkok",
+      "en": "Bangkok"
+     },
+     "value": 13.75
+    },
+    {
+     "name": {
+      "de": "Nairobi",
+      "en": "Nairobi"
+     },
+     "value": -1.29
+    },
+    {
+     "name": {
+      "de": "Jakarta",
+      "en": "Jakarta"
+     },
+     "value": -6.21
+    },
+    {
+     "name": {
+      "de": "Oslo",
+      "en": "Oslo"
+     },
+     "value": 59.91
+    },
+    {
+     "name": {
+      "de": "Neu-Delhi",
+      "en": "New Delhi"
+     },
+     "value": 28.61
+    }
+   ],
+   "source": {
+    "title": "GeoNames geographical database – capital coordinates",
+    "publisher": "GeoNames",
+    "year": 2024,
+    "url": "https://www.geonames.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-lat-029",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie weit nördlich bzw. südlich liegt die Hauptstadt?",
+    "en": "How far north or south is the capital?"
+   },
+   "from": {
+    "de": "Norden",
+    "en": "north"
+   },
+   "to": {
+    "de": "Süden",
+    "en": "south"
+   },
+   "order": "desc",
+   "unit": {
+    "de": "° Breite",
+    "en": "° latitude"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Havanna",
+      "en": "Havana"
+     },
+     "value": 23.11
+    },
+    {
+     "name": {
+      "de": "Windhoek",
+      "en": "Windhoek"
+     },
+     "value": -22.56
+    },
+    {
+     "name": {
+      "de": "Kampala",
+      "en": "Kampala"
+     },
+     "value": 0.35
+    },
+    {
+     "name": {
+      "de": "Bern",
+      "en": "Bern"
+     },
+     "value": 46.95
+    },
+    {
+     "name": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City"
+     },
+     "value": 19.43
+    },
+    {
+     "name": {
+      "de": "Reykjavík",
+      "en": "Reykjavík"
+     },
+     "value": 64.15
+    },
+    {
+     "name": {
+      "de": "Tokio",
+      "en": "Tokyo"
+     },
+     "value": 35.68
+    },
+    {
+     "name": {
+      "de": "Singapur",
+      "en": "Singapore"
+     },
+     "value": 1.35
+    },
+    {
+     "name": {
+      "de": "Nairobi",
+      "en": "Nairobi"
+     },
+     "value": -1.29
+    },
+    {
+     "name": {
+      "de": "Rom",
+      "en": "Rome"
+     },
+     "value": 41.9
+    },
+    {
+     "name": {
+      "de": "Buenos Aires",
+      "en": "Buenos Aires"
+     },
+     "value": -34.6
+    },
+    {
+     "name": {
+      "de": "Kairo",
+      "en": "Cairo"
+     },
+     "value": 30.04
+    }
+   ],
+   "source": {
+    "title": "GeoNames geographical database – capital coordinates",
+    "publisher": "GeoNames",
+    "year": 2024,
+    "url": "https://www.geonames.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-mount-030",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist der Berg (über dem Meeresspiegel)?",
+    "en": "How high is the mountain (above sea level)?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Großglockner",
+      "en": "Grossglockner"
+     },
+     "value": 3798
+    },
+    {
+     "name": {
+      "de": "Jungfrau",
+      "en": "Jungfrau"
+     },
+     "value": 4158
+    },
+    {
+     "name": {
+      "de": "Huascarán",
+      "en": "Huascarán"
+     },
+     "value": 6768
+    },
+    {
+     "name": {
+      "de": "Melibokus",
+      "en": "Melibokus"
+     },
+     "value": 517
+    },
+    {
+     "name": {
+      "de": "Hohe Acht",
+      "en": "Hohe Acht"
+     },
+     "value": 747
+    },
+    {
+     "name": {
+      "de": "Schneekoppe",
+      "en": "Sněžka"
+     },
+     "value": 1603
+    },
+    {
+     "name": {
+      "de": "Kahler Asten",
+      "en": "Kahler Asten"
+     },
+     "value": 842
+    },
+    {
+     "name": {
+      "de": "Fichtelberg",
+      "en": "Fichtelberg"
+     },
+     "value": 1215
+    },
+    {
+     "name": {
+      "de": "Mount Everest",
+      "en": "Mount Everest"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Pico de Orizaba",
+      "en": "Pico de Orizaba"
+     },
+     "value": 5636
+    },
+    {
+     "name": {
+      "de": "Annapurna I",
+      "en": "Annapurna I"
+     },
+     "value": 8091
+    },
+    {
+     "name": {
+      "de": "Ätna",
+      "en": "Mount Etna"
+     },
+     "value": 3357
+    }
+   ],
+   "source": {
+    "title": "Liste der höchsten Berge der Erde / Höhenangaben der Einzelartikel",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_h%C3%B6chsten_Berge_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-mount-031",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist der Berg (über dem Meeresspiegel)?",
+    "en": "How high is the mountain (above sea level)?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Huascarán",
+      "en": "Huascarán"
+     },
+     "value": 6768
+    },
+    {
+     "name": {
+      "de": "Teide",
+      "en": "Teide"
+     },
+     "value": 3715
+    },
+    {
+     "name": {
+      "de": "Mount Logan",
+      "en": "Mount Logan"
+     },
+     "value": 5959
+    },
+    {
+     "name": {
+      "de": "Mount Vinson",
+      "en": "Mount Vinson"
+     },
+     "value": 4892
+    },
+    {
+     "name": {
+      "de": "Melibokus",
+      "en": "Melibokus"
+     },
+     "value": 517
+    },
+    {
+     "name": {
+      "de": "Wasserkuppe",
+      "en": "Wasserkuppe"
+     },
+     "value": 950
+    },
+    {
+     "name": {
+      "de": "Schneekoppe",
+      "en": "Sněžka"
+     },
+     "value": 1603
+    },
+    {
+     "name": {
+      "de": "Mount Whitney",
+      "en": "Mount Whitney"
+     },
+     "value": 4421
+    },
+    {
+     "name": {
+      "de": "Vesuv",
+      "en": "Mount Vesuvius"
+     },
+     "value": 1281
+    },
+    {
+     "name": {
+      "de": "Hesselberg",
+      "en": "Hesselberg"
+     },
+     "value": 689
+    },
+    {
+     "name": {
+      "de": "Piz Bernina",
+      "en": "Piz Bernina"
+     },
+     "value": 4049
+    },
+    {
+     "name": {
+      "de": "K2",
+      "en": "K2"
+     },
+     "value": 8611
+    }
+   ],
+   "source": {
+    "title": "Liste der höchsten Berge der Erde / Höhenangaben der Einzelartikel",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_h%C3%B6chsten_Berge_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-mount-032",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist der Berg in Alpen und Mittelgebirgen?",
+    "en": "How high is the mountain in the Alps and German uplands?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pilatus",
+      "en": "Mount Pilatus"
+     },
+     "value": 2128
+    },
+    {
+     "name": {
+      "de": "Triglav",
+      "en": "Triglav"
+     },
+     "value": 2864
+    },
+    {
+     "name": {
+      "de": "Hohe Acht",
+      "en": "Hohe Acht"
+     },
+     "value": 747
+    },
+    {
+     "name": {
+      "de": "Großglockner",
+      "en": "Grossglockner"
+     },
+     "value": 3798
+    },
+    {
+     "name": {
+      "de": "Jungfrau",
+      "en": "Jungfrau"
+     },
+     "value": 4158
+    },
+    {
+     "name": {
+      "de": "Dufourspitze",
+      "en": "Dufourspitze"
+     },
+     "value": 4634
+    },
+    {
+     "name": {
+      "de": "Großer Feldberg (Taunus)",
+      "en": "Großer Feldberg (Taunus)"
+     },
+     "value": 879
+    },
+    {
+     "name": {
+      "de": "Säntis",
+      "en": "Säntis"
+     },
+     "value": 2502
+    },
+    {
+     "name": {
+      "de": "Melibokus",
+      "en": "Melibokus"
+     },
+     "value": 517
+    },
+    {
+     "name": {
+      "de": "Großer Arber",
+      "en": "Großer Arber"
+     },
+     "value": 1456
+    },
+    {
+     "name": {
+      "de": "Fichtelberg",
+      "en": "Fichtelberg"
+     },
+     "value": 1215
+    }
+   ],
+   "source": {
+    "title": "Liste der höchsten Berge der Erde / Höhenangaben der Einzelartikel",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_h%C3%B6chsten_Berge_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-mount-033",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist der Berg in Europa?",
+    "en": "How high is the mountain in Europe?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Brocken",
+      "en": "Brocken"
+     },
+     "value": 1141
+    },
+    {
+     "name": {
+      "de": "Teide",
+      "en": "Teide"
+     },
+     "value": 3715
+    },
+    {
+     "name": {
+      "de": "Watzmann",
+      "en": "Watzmann"
+     },
+     "value": 2713
+    },
+    {
+     "name": {
+      "de": "Vesuv",
+      "en": "Mount Vesuvius"
+     },
+     "value": 1281
+    },
+    {
+     "name": {
+      "de": "Kahler Asten",
+      "en": "Kahler Asten"
+     },
+     "value": 842
+    },
+    {
+     "name": {
+      "de": "Elbrus",
+      "en": "Elbrus"
+     },
+     "value": 5642
+    },
+    {
+     "name": {
+      "de": "Ätna",
+      "en": "Mount Etna"
+     },
+     "value": 3357
+    },
+    {
+     "name": {
+      "de": "Hesselberg",
+      "en": "Hesselberg"
+     },
+     "value": 689
+    },
+    {
+     "name": {
+      "de": "Schneekoppe",
+      "en": "Sněžka"
+     },
+     "value": 1603
+    },
+    {
+     "name": {
+      "de": "Zugspitze",
+      "en": "Zugspitze"
+     },
+     "value": 2962
+    },
+    {
+     "name": {
+      "de": "Dufourspitze",
+      "en": "Dufourspitze"
+     },
+     "value": 4634
+    },
+    {
+     "name": {
+      "de": "Jungfrau",
+      "en": "Jungfrau"
+     },
+     "value": 4158
+    }
+   ],
+   "source": {
+    "title": "Liste der höchsten Berge der Erde / Höhenangaben der Einzelartikel",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_h%C3%B6chsten_Berge_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-river-034",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist der Fluss?",
+    "en": "How long is the river?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Dnepr",
+      "en": "Dnieper"
+     },
+     "value": 2201
+    },
+    {
+     "name": {
+      "de": "Main",
+      "en": "Main"
+     },
+     "value": 527
+    },
+    {
+     "name": {
+      "de": "Seine",
+      "en": "Seine"
+     },
+     "value": 777
+    },
+    {
+     "name": {
+      "de": "Ems",
+      "en": "Ems"
+     },
+     "value": 371
+    },
+    {
+     "name": {
+      "de": "Jangtse",
+      "en": "Yangtze"
+     },
+     "value": 6300
+    },
+    {
+     "name": {
+      "de": "Indus",
+      "en": "Indus"
+     },
+     "value": 3180
+    },
+    {
+     "name": {
+      "de": "Rhein",
+      "en": "Rhine"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Kongo",
+      "en": "Congo"
+     },
+     "value": 4700
+    },
+    {
+     "name": {
+      "de": "Niger",
+      "en": "Niger"
+     },
+     "value": 4180
+    },
+    {
+     "name": {
+      "de": "Sambesi",
+      "en": "Zambezi"
+     },
+     "value": 2574
+    },
+    {
+     "name": {
+      "de": "Elbe",
+      "en": "Elbe"
+     },
+     "value": 1094
+    },
+    {
+     "name": {
+      "de": "Oder",
+      "en": "Oder"
+     },
+     "value": 866
+    }
+   ],
+   "source": {
+    "title": "Liste der längsten Flüsse der Erde",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-river-035",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist der Fluss?",
+    "en": "How long is the river?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wolga",
+      "en": "Volga"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "Rhein",
+      "en": "Rhine"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Isar",
+      "en": "Isar"
+     },
+     "value": 292
+    },
+    {
+     "name": {
+      "de": "Themse",
+      "en": "Thames"
+     },
+     "value": 346
+    },
+    {
+     "name": {
+      "de": "Main",
+      "en": "Main"
+     },
+     "value": 527
+    },
+    {
+     "name": {
+      "de": "Niger",
+      "en": "Niger"
+     },
+     "value": 4180
+    },
+    {
+     "name": {
+      "de": "Weichsel",
+      "en": "Vistula"
+     },
+     "value": 1047
+    },
+    {
+     "name": {
+      "de": "Rio Grande",
+      "en": "Rio Grande"
+     },
+     "value": 3051
+    },
+    {
+     "name": {
+      "de": "Colorado",
+      "en": "Colorado River"
+     },
+     "value": 2330
+    },
+    {
+     "name": {
+      "de": "Spree",
+      "en": "Spree"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Weser",
+      "en": "Weser"
+     },
+     "value": 452
+    },
+    {
+     "name": {
+      "de": "Kongo",
+      "en": "Congo"
+     },
+     "value": 4700
+    }
+   ],
+   "source": {
+    "title": "Liste der längsten Flüsse der Erde",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-river-036",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Fluss?",
+    "en": "How long is the river?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mississippi",
+      "en": "Mississippi"
+     },
+     "value": 3730
+    },
+    {
+     "name": {
+      "de": "Loire",
+      "en": "Loire"
+     },
+     "value": 1006
+    },
+    {
+     "name": {
+      "de": "Neckar",
+      "en": "Neckar"
+     },
+     "value": 362
+    },
+    {
+     "name": {
+      "de": "Weser",
+      "en": "Weser"
+     },
+     "value": 452
+    },
+    {
+     "name": {
+      "de": "Sambesi",
+      "en": "Zambezi"
+     },
+     "value": 2574
+    },
+    {
+     "name": {
+      "de": "Niger",
+      "en": "Niger"
+     },
+     "value": 4180
+    },
+    {
+     "name": {
+      "de": "Donau",
+      "en": "Danube"
+     },
+     "value": 2850
+    },
+    {
+     "name": {
+      "de": "Mosel",
+      "en": "Moselle"
+     },
+     "value": 544
+    },
+    {
+     "name": {
+      "de": "Elbe",
+      "en": "Elbe"
+     },
+     "value": 1094
+    },
+    {
+     "name": {
+      "de": "Amazonas",
+      "en": "Amazon"
+     },
+     "value": 6400,
+     "valueNote": {
+      "de": "Länge je nach Quelle umstritten",
+      "en": "length disputed between sources"
+     }
+    },
+    {
+     "name": {
+      "de": "Dnepr",
+      "en": "Dnieper"
+     },
+     "value": 2201
+    },
+    {
+     "name": {
+      "de": "Oder",
+      "en": "Oder"
+     },
+     "value": 866
+    }
+   ],
+   "source": {
+    "title": "Liste der längsten Flüsse der Erde",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-lake-037",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Fläche des Sees?",
+    "en": "How large is the lake's surface area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ontariosee",
+      "en": "Lake Ontario"
+     },
+     "value": 18960
+    },
+    {
+     "name": {
+      "de": "Lago Maggiore",
+      "en": "Lake Maggiore"
+     },
+     "value": 212
+    },
+    {
+     "name": {
+      "de": "Huronsee",
+      "en": "Lake Huron"
+     },
+     "value": 59600
+    },
+    {
+     "name": {
+      "de": "Eriesee",
+      "en": "Lake Erie"
+     },
+     "value": 25700
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 31500
+    },
+    {
+     "name": {
+      "de": "Gardasee",
+      "en": "Lake Garda"
+     },
+     "value": 370
+    },
+    {
+     "name": {
+      "de": "Neusiedler See",
+      "en": "Lake Neusiedl"
+     },
+     "value": 315
+    },
+    {
+     "name": {
+      "de": "Kaspisches Meer",
+      "en": "Caspian Sea"
+     },
+     "value": 371000
+    },
+    {
+     "name": {
+      "de": "Vänern",
+      "en": "Vänern"
+     },
+     "value": 5650
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 536
+    },
+    {
+     "name": {
+      "de": "Loch Ness",
+      "en": "Loch Ness"
+     },
+     "value": 56.4
+    },
+    {
+     "name": {
+      "de": "Titicacasee",
+      "en": "Lake Titicaca"
+     },
+     "value": 8372
+    }
+   ],
+   "source": {
+    "title": "Liste der größten Seen der Erde",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-lake-038",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Fläche des Sees?",
+    "en": "How large is the lake's surface area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Neusiedler See",
+      "en": "Lake Neusiedl"
+     },
+     "value": 315
+    },
+    {
+     "name": {
+      "de": "Ladogasee",
+      "en": "Lake Ladoga"
+     },
+     "value": 17700
+    },
+    {
+     "name": {
+      "de": "Oberer See",
+      "en": "Lake Superior"
+     },
+     "value": 82100
+    },
+    {
+     "name": {
+      "de": "Chiemsee",
+      "en": "Chiemsee"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Müritz",
+      "en": "Müritz"
+     },
+     "value": 113
+    },
+    {
+     "name": {
+      "de": "Vänern",
+      "en": "Vänern"
+     },
+     "value": 5650
+    },
+    {
+     "name": {
+      "de": "Genfersee",
+      "en": "Lake Geneva"
+     },
+     "value": 580
+    },
+    {
+     "name": {
+      "de": "Tanganjikasee",
+      "en": "Lake Tanganyika"
+     },
+     "value": 32900
+    },
+    {
+     "name": {
+      "de": "Comer See",
+      "en": "Lake Como"
+     },
+     "value": 146
+    },
+    {
+     "name": {
+      "de": "Starnberger See",
+      "en": "Lake Starnberg"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Gardasee",
+      "en": "Lake Garda"
+     },
+     "value": 370
+    },
+    {
+     "name": {
+      "de": "Eriesee",
+      "en": "Lake Erie"
+     },
+     "value": 25700
+    }
+   ],
+   "source": {
+    "title": "Liste der größten Seen der Erde",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-island-039",
+   "category": "GEOGRAPHY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist die Insel?",
+    "en": "How large is the island?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sylt",
+      "en": "Sylt"
+     },
+     "value": 99
+    },
+    {
+     "name": {
+      "de": "Helgoland",
+      "en": "Heligoland"
+     },
+     "value": 1.7
+    },
+    {
+     "name": {
+      "de": "Borneo",
+      "en": "Borneo"
+     },
+     "value": 743330
+    },
+    {
+     "name": {
+      "de": "Mallorca",
+      "en": "Majorca"
+     },
+     "value": 3640
+    },
+    {
+     "name": {
+      "de": "Zypern",
+      "en": "Cyprus"
+     },
+     "value": 9251
+    },
+    {
+     "name": {
+      "de": "Baffininsel",
+      "en": "Baffin Island"
+     },
+     "value": 507451
+    },
+    {
+     "name": {
+      "de": "Luzon",
+      "en": "Luzon"
+     },
+     "value": 109965
+    },
+    {
+     "name": {
+      "de": "Teneriffa",
+      "en": "Tenerife"
+     },
+     "value": 2034
+    },
+    {
+     "name": {
+      "de": "Madagaskar",
+      "en": "Madagascar"
+     },
+     "value": 587041
+    },
+    {
+     "name": {
+      "de": "Usedom",
+      "en": "Usedom"
+     },
+     "value": 445
+    },
+    {
+     "name": {
+      "de": "Tasmanien",
+      "en": "Tasmania"
+     },
+     "value": 64519
+    },
+    {
+     "name": {
+      "de": "Honshu",
+      "en": "Honshu"
+     },
+     "value": 227960
+    }
+   ],
+   "source": {
+    "title": "Liste der größten Inseln der Erde",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Inseln_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-island-040",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Insel?",
+    "en": "How large is the island?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Usedom",
+      "en": "Usedom"
+     },
+     "value": 445
+    },
+    {
+     "name": {
+      "de": "Sylt",
+      "en": "Sylt"
+     },
+     "value": 99
+    },
+    {
+     "name": {
+      "de": "Java",
+      "en": "Java"
+     },
+     "value": 128297
+    },
+    {
+     "name": {
+      "de": "Borneo",
+      "en": "Borneo"
+     },
+     "value": 743330
+    },
+    {
+     "name": {
+      "de": "Sri Lanka",
+      "en": "Sri Lanka"
+     },
+     "value": 65610
+    },
+    {
+     "name": {
+      "de": "Sumatra",
+      "en": "Sumatra"
+     },
+     "value": 473481
+    },
+    {
+     "name": {
+      "de": "Helgoland",
+      "en": "Heligoland"
+     },
+     "value": 1.7
+    },
+    {
+     "name": {
+      "de": "Kuba",
+      "en": "Cuba"
+     },
+     "value": 105006
+    },
+    {
+     "name": {
+      "de": "Hispaniola",
+      "en": "Hispaniola"
+     },
+     "value": 76192
+    },
+    {
+     "name": {
+      "de": "Zypern",
+      "en": "Cyprus"
+     },
+     "value": 9251
+    },
+    {
+     "name": {
+      "de": "Sizilien",
+      "en": "Sicily"
+     },
+     "value": 25711
+    },
+    {
+     "name": {
+      "de": "Honshu",
+      "en": "Honshu"
+     },
+     "value": 227960
+    }
+   ],
+   "source": {
+    "title": "Liste der größten Inseln der Erde",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Inseln_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-island-041",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Insel?",
+    "en": "How large is the island?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sri Lanka",
+      "en": "Sri Lanka"
+     },
+     "value": 65610
+    },
+    {
+     "name": {
+      "de": "Java",
+      "en": "Java"
+     },
+     "value": 128297
+    },
+    {
+     "name": {
+      "de": "Sylt",
+      "en": "Sylt"
+     },
+     "value": 99
+    },
+    {
+     "name": {
+      "de": "Baffininsel",
+      "en": "Baffin Island"
+     },
+     "value": 507451
+    },
+    {
+     "name": {
+      "de": "Großbritannien",
+      "en": "Great Britain"
+     },
+     "value": 209331
+    },
+    {
+     "name": {
+      "de": "Zypern",
+      "en": "Cyprus"
+     },
+     "value": 9251
+    },
+    {
+     "name": {
+      "de": "Luzon",
+      "en": "Luzon"
+     },
+     "value": 109965
+    },
+    {
+     "name": {
+      "de": "Teneriffa",
+      "en": "Tenerife"
+     },
+     "value": 2034
+    },
+    {
+     "name": {
+      "de": "Helgoland",
+      "en": "Heligoland"
+     },
+     "value": 1.7
+    },
+    {
+     "name": {
+      "de": "Borneo",
+      "en": "Borneo"
+     },
+     "value": 743330
+    },
+    {
+     "name": {
+      "de": "Honshu",
+      "en": "Honshu"
+     },
+     "value": 227960
+    },
+    {
+     "name": {
+      "de": "Kreta",
+      "en": "Crete"
+     },
+     "value": 8336
+    }
+   ],
+   "source": {
+    "title": "Liste der größten Inseln der Erde",
+    "publisher": "Wikipedia (de), Wikimedia Foundation",
+    "year": 2024,
+    "url": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Inseln_der_Erde",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-elev-042",
+   "category": "GEOGRAPHY",
+   "difficulty": 3,
+   "question": {
+    "de": "Auf welcher Höhe liegt die Stadt?",
+    "en": "At what altitude is the city?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m ü. NN",
+    "en": "m above sea level"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Innsbruck",
+      "en": "Innsbruck"
+     },
+     "value": 574
+    },
+    {
+     "name": {
+      "de": "Baku",
+      "en": "Baku"
+     },
+     "value": -28
+    },
+    {
+     "name": {
+      "de": "Denver",
+      "en": "Denver"
+     },
+     "value": 1609
+    },
+    {
+     "name": {
+      "de": "Jericho",
+      "en": "Jericho"
+     },
+     "value": -258
+    },
+    {
+     "name": {
+      "de": "München",
+      "en": "Munich"
+     },
+     "value": 519
+    },
+    {
+     "name": {
+      "de": "Quito",
+      "en": "Quito"
+     },
+     "value": 2850
+    },
+    {
+     "name": {
+      "de": "Teheran",
+      "en": "Tehran"
+     },
+     "value": 1190
+    },
+    {
+     "name": {
+      "de": "Johannesburg",
+      "en": "Johannesburg"
+     },
+     "value": 1753
+    },
+    {
+     "name": {
+      "de": "Cusco",
+      "en": "Cusco"
+     },
+     "value": 3399
+    },
+    {
+     "name": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City"
+     },
+     "value": 2240
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Zürich",
+      "en": "Zurich"
+     },
+     "value": 408
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – city articles (elevation)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "geo-elev-043",
+   "category": "GEOGRAPHY",
+   "difficulty": 2,
+   "question": {
+    "de": "Auf welcher Höhe liegt die Stadt?",
+    "en": "At what altitude is the city?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m ü. NN",
+    "en": "m above sea level"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Madrid",
+      "en": "Madrid"
+     },
+     "value": 657
+    },
+    {
+     "name": {
+      "de": "Zürich",
+      "en": "Zurich"
+     },
+     "value": 408
+    },
+    {
+     "name": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City"
+     },
+     "value": 2240
+    },
+    {
+     "name": {
+      "de": "Jericho",
+      "en": "Jericho"
+     },
+     "value": -258
+    },
+    {
+     "name": {
+      "de": "Johannesburg",
+      "en": "Johannesburg"
+     },
+     "value": 1753
+    },
+    {
+     "name": {
+      "de": "Denver",
+      "en": "Denver"
+     },
+     "value": 1609
+    },
+    {
+     "name": {
+      "de": "Bogotá",
+      "en": "Bogotá"
+     },
+     "value": 2640
+    },
+    {
+     "name": {
+      "de": "La Paz",
+      "en": "La Paz"
+     },
+     "value": 3640
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Baku",
+      "en": "Baku"
+     },
+     "value": -28
+    },
+    {
+     "name": {
+      "de": "Wien",
+      "en": "Vienna"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "München",
+      "en": "Munich"
+     },
+     "value": 519
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – city articles (elevation)",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

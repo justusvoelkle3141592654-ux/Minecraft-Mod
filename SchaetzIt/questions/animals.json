@@ -1,0 +1,4860 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "ani-w-001",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel wiegt ein ausgewachsenes Tier durchschnittlich?",
+    "en": "How much does an adult animal weigh on average?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Walross",
+      "en": "Walrus"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Weißkopfseeadler",
+      "en": "Bald eagle"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Rothirsch",
+      "en": "Red deer"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Reh",
+      "en": "Roe deer"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Großer Panda",
+      "en": "Giant panda"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Kaiserpinguin",
+      "en": "Emperor penguin"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Roter Thun",
+      "en": "Atlantic bluefin tuna"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Etruskerspitzmaus",
+      "en": "Etruscan shrew"
+     },
+     "value": 0.002
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Komodowaran",
+      "en": "Komodo dragon"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Walhai",
+      "en": "Whale shark"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Stadttaube",
+      "en": "Feral pigeon"
+     },
+     "value": 0.35
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-002",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel wiegt ein ausgewachsenes Tier durchschnittlich?",
+    "en": "How much does an adult animal weigh on average?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Labrador",
+      "en": "Labrador"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Honigbiene",
+      "en": "Honey bee"
+     },
+     "value": 0.0001
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Höckerschwan",
+      "en": "Mute swan"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Strauß",
+      "en": "Ostrich"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Weißstorch",
+      "en": "White stork"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Elch",
+      "en": "Moose"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Flusspferd",
+      "en": "Hippopotamus"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Stadttaube",
+      "en": "Feral pigeon"
+     },
+     "value": 0.35
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Braunbär",
+      "en": "Brown bear"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 50
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-003",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel wiegt ein ausgewachsenes Tier durchschnittlich?",
+    "en": "How much does an adult animal weigh on average?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Eichhörnchen",
+      "en": "Red squirrel"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Flusspferd",
+      "en": "Hippopotamus"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Breitmaulnashorn",
+      "en": "White rhinoceros"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Galápagos-Riesenschildkröte",
+      "en": "Galápagos giant tortoise"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Etruskerspitzmaus",
+      "en": "Etruscan shrew"
+     },
+     "value": 0.002
+    },
+    {
+     "name": {
+      "de": "Elch",
+      "en": "Moose"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Komodowaran",
+      "en": "Komodo dragon"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Reh",
+      "en": "Roe deer"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Hausschwein (Mastschwein)",
+      "en": "Domestic pig (fattened)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Löwe",
+      "en": "Lion"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Haussperling",
+      "en": "House sparrow"
+     },
+     "value": 0.03
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-004",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel wiegt ein ausgewachsenes Tier durchschnittlich?",
+    "en": "How much does an adult animal weigh on average?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Igel",
+      "en": "Hedgehog"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Hausschwein (Mastschwein)",
+      "en": "Domestic pig (fattened)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Hausziege",
+      "en": "Domestic goat"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Emu",
+      "en": "Emu"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Andenkondor",
+      "en": "Andean condor"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Biber",
+      "en": "Beaver"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Kaiserpinguin",
+      "en": "Emperor penguin"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Weißstorch",
+      "en": "White stork"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Rubinkehlkolibri",
+      "en": "Ruby-throated hummingbird"
+     },
+     "value": 0.003
+    },
+    {
+     "name": {
+      "de": "Walhai",
+      "en": "Whale shark"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 6000
+    },
+    {
+     "name": {
+      "de": "See-Elefant (Männchen)",
+      "en": "Elephant seal (male)"
+     },
+     "value": 3000
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-005",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel wiegt ein ausgewachsenes Tier durchschnittlich?",
+    "en": "How much does an adult animal weigh on average?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Grüner Leguan",
+      "en": "Green iguana"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Rotes Riesenkänguru",
+      "en": "Red kangaroo"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Galápagos-Riesenschildkröte",
+      "en": "Galápagos giant tortoise"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Honigbiene",
+      "en": "Honey bee"
+     },
+     "value": 0.0001
+    },
+    {
+     "name": {
+      "de": "Braunbär",
+      "en": "Brown bear"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant",
+      "en": "Asian elephant"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Haussperling",
+      "en": "House sparrow"
+     },
+     "value": 0.03
+    },
+    {
+     "name": {
+      "de": "Eichhörnchen",
+      "en": "Red squirrel"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Gorilla (Männchen)",
+      "en": "Gorilla (male)"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Kaiserpinguin",
+      "en": "Emperor penguin"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Walhai",
+      "en": "Whale shark"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 0.02
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-006",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel wiegt ein ausgewachsenes Tier durchschnittlich?",
+    "en": "How much does an adult animal weigh on average?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Seehund",
+      "en": "Harbour seal"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Roter Thun",
+      "en": "Atlantic bluefin tuna"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Emu",
+      "en": "Emu"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Schwertwal (Orca)",
+      "en": "Orca"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant",
+      "en": "Asian elephant"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Wildschwein",
+      "en": "Wild boar"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Breitmaulnashorn",
+      "en": "White rhinoceros"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Blaumeise",
+      "en": "Blue tit"
+     },
+     "value": 0.011
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Mondfisch",
+      "en": "Ocean sunfish"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Hausschwein (Mastschwein)",
+      "en": "Domestic pig (fattened)"
+     },
+     "value": 120
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-007",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel wiegt ein ausgewachsenes Tier durchschnittlich?",
+    "en": "How much does an adult animal weigh on average?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Andenkondor",
+      "en": "Andean condor"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Tiger",
+      "en": "Tiger"
+     },
+     "value": 220
+    },
+    {
+     "name": {
+      "de": "Strauß",
+      "en": "Ostrich"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Milchkuh",
+      "en": "Dairy cow"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Reh",
+      "en": "Roe deer"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Leistenkrokodil",
+      "en": "Saltwater crocodile"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Wolf",
+      "en": "Wolf"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Eichhörnchen",
+      "en": "Red squirrel"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Elch",
+      "en": "Moose"
+     },
+     "value": 450
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-008",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel wiegt ein ausgewachsenes Tier durchschnittlich?",
+    "en": "How much does an adult animal weigh on average?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schimpanse",
+      "en": "Chimpanzee"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Wildschwein",
+      "en": "Wild boar"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Roter Thun",
+      "en": "Atlantic bluefin tuna"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Rotfuchs",
+      "en": "Red fox"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Großer Panda",
+      "en": "Giant panda"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Eisbär",
+      "en": "Polar bear"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Flusspferd",
+      "en": "Hippopotamus"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Gorilla (Männchen)",
+      "en": "Gorilla (male)"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Etruskerspitzmaus",
+      "en": "Etruscan shrew"
+     },
+     "value": 0.002
+    },
+    {
+     "name": {
+      "de": "Kaiserpinguin",
+      "en": "Emperor penguin"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Schaf",
+      "en": "Sheep"
+     },
+     "value": 70
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-009",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Landsäugetiere)?",
+    "en": "How much does the animal weigh (land mammals)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Reh",
+      "en": "Roe deer"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Kaffernbüffel",
+      "en": "African buffalo"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Großer Panda",
+      "en": "Giant panda"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Elch",
+      "en": "Moose"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Wolf",
+      "en": "Wolf"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant",
+      "en": "Asian elephant"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Wildschwein",
+      "en": "Wild boar"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Igel",
+      "en": "Hedgehog"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Flusspferd",
+      "en": "Hippopotamus"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Rotfuchs",
+      "en": "Red fox"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 6000
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-010",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Landsäugetiere)?",
+    "en": "How much does the animal weigh (land mammals)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Braunbär",
+      "en": "Brown bear"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Wolf",
+      "en": "Wolf"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant",
+      "en": "Asian elephant"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Breitmaulnashorn",
+      "en": "White rhinoceros"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Dachs",
+      "en": "Badger"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Reh",
+      "en": "Roe deer"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Eichhörnchen",
+      "en": "Red squirrel"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Etruskerspitzmaus",
+      "en": "Etruscan shrew"
+     },
+     "value": 0.002
+    },
+    {
+     "name": {
+      "de": "Koala",
+      "en": "Koala"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 1000
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-011",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Landsäugetiere)?",
+    "en": "How much does the animal weigh (land mammals)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 6000
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Gorilla (Männchen)",
+      "en": "Gorilla (male)"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Eichhörnchen",
+      "en": "Red squirrel"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Schimpanse",
+      "en": "Chimpanzee"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant",
+      "en": "Asian elephant"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Etruskerspitzmaus",
+      "en": "Etruscan shrew"
+     },
+     "value": 0.002
+    },
+    {
+     "name": {
+      "de": "Rotfuchs",
+      "en": "Red fox"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Braunbär",
+      "en": "Brown bear"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Großer Panda",
+      "en": "Giant panda"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Wolf",
+      "en": "Wolf"
+     },
+     "value": 40
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-012",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Landsäugetiere)?",
+    "en": "How much does the animal weigh (land mammals)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Dachs",
+      "en": "Badger"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Wolf",
+      "en": "Wolf"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Rotes Riesenkänguru",
+      "en": "Red kangaroo"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Breitmaulnashorn",
+      "en": "White rhinoceros"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Flusspferd",
+      "en": "Hippopotamus"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Wildschwein",
+      "en": "Wild boar"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Biber",
+      "en": "Beaver"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 6000
+    },
+    {
+     "name": {
+      "de": "Tiger",
+      "en": "Tiger"
+     },
+     "value": 220
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 0.02
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-013",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Meerestiere)?",
+    "en": "How much does the animal weigh (sea creatures)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pottwal",
+      "en": "Sperm whale"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "Walross",
+      "en": "Walrus"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Weißer Hai",
+      "en": "Great white shark"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Mondfisch",
+      "en": "Ocean sunfish"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Walhai",
+      "en": "Whale shark"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "See-Elefant (Männchen)",
+      "en": "Elephant seal (male)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Schwertwal (Orca)",
+      "en": "Orca"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Roter Thun",
+      "en": "Atlantic bluefin tuna"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Seehund",
+      "en": "Harbour seal"
+     },
+     "value": 100
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-014",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Meerestiere)?",
+    "en": "How much does the animal weigh (sea creatures)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Pottwal",
+      "en": "Sperm whale"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "Schwertwal (Orca)",
+      "en": "Orca"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Walhai",
+      "en": "Whale shark"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Weißer Hai",
+      "en": "Great white shark"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "See-Elefant (Männchen)",
+      "en": "Elephant seal (male)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Roter Thun",
+      "en": "Atlantic bluefin tuna"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Mondfisch",
+      "en": "Ocean sunfish"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Walross",
+      "en": "Walrus"
+     },
+     "value": 1200
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-015",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Vögel)?",
+    "en": "How much does the animal weigh (birds)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kaiserpinguin",
+      "en": "Emperor penguin"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Emu",
+      "en": "Emu"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Rubinkehlkolibri",
+      "en": "Ruby-throated hummingbird"
+     },
+     "value": 0.003
+    },
+    {
+     "name": {
+      "de": "Andenkondor",
+      "en": "Andean condor"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Haussperling",
+      "en": "House sparrow"
+     },
+     "value": 0.03
+    },
+    {
+     "name": {
+      "de": "Weißstorch",
+      "en": "White stork"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Blaumeise",
+      "en": "Blue tit"
+     },
+     "value": 0.011
+    },
+    {
+     "name": {
+      "de": "Höckerschwan",
+      "en": "Mute swan"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Weißkopfseeadler",
+      "en": "Bald eagle"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Strauß",
+      "en": "Ostrich"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Stadttaube",
+      "en": "Feral pigeon"
+     },
+     "value": 0.35
+    },
+    {
+     "name": {
+      "de": "Uhu",
+      "en": "Eagle owl"
+     },
+     "value": 2.5
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-016",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Vögel)?",
+    "en": "How much does the animal weigh (birds)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Amsel",
+      "en": "Blackbird"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Stadttaube",
+      "en": "Feral pigeon"
+     },
+     "value": 0.35
+    },
+    {
+     "name": {
+      "de": "Kaiserpinguin",
+      "en": "Emperor penguin"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Emu",
+      "en": "Emu"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Andenkondor",
+      "en": "Andean condor"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Höckerschwan",
+      "en": "Mute swan"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Haussperling",
+      "en": "House sparrow"
+     },
+     "value": 0.03
+    },
+    {
+     "name": {
+      "de": "Strauß",
+      "en": "Ostrich"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Weißstorch",
+      "en": "White stork"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Rubinkehlkolibri",
+      "en": "Ruby-throated hummingbird"
+     },
+     "value": 0.003
+    },
+    {
+     "name": {
+      "de": "Weißkopfseeadler",
+      "en": "Bald eagle"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Blaumeise",
+      "en": "Blue tit"
+     },
+     "value": 0.011
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-017",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Haus- und Nutztiere)?",
+    "en": "How much does the animal weigh (pets and farm animals)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hausziege",
+      "en": "Domestic goat"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Gans",
+      "en": "Goose"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Haushuhn",
+      "en": "Chicken"
+     },
+     "value": 2.5
+    },
+    {
+     "name": {
+      "de": "Schaf",
+      "en": "Sheep"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Labrador",
+      "en": "Labrador"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Wellensittich",
+      "en": "Budgerigar"
+     },
+     "value": 0.035
+    },
+    {
+     "name": {
+      "de": "Esel",
+      "en": "Donkey"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Hauskatze",
+      "en": "House cat"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Goldhamster",
+      "en": "Golden hamster"
+     },
+     "value": 0.13
+    },
+    {
+     "name": {
+      "de": "Hausschwein (Mastschwein)",
+      "en": "Domestic pig (fattened)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 500
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-w-018",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel wiegt das Tier (Haus- und Nutztiere)?",
+    "en": "How much does the animal weigh (pets and farm animals)?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Milchkuh",
+      "en": "Dairy cow"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Hauskatze",
+      "en": "House cat"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Wellensittich",
+      "en": "Budgerigar"
+     },
+     "value": 0.035
+    },
+    {
+     "name": {
+      "de": "Labrador",
+      "en": "Labrador"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Haushuhn",
+      "en": "Chicken"
+     },
+     "value": 2.5
+    },
+    {
+     "name": {
+      "de": "Goldhamster",
+      "en": "Golden hamster"
+     },
+     "value": 0.13
+    },
+    {
+     "name": {
+      "de": "Gans",
+      "en": "Goose"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Schaf",
+      "en": "Sheep"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Hausziege",
+      "en": "Domestic goat"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Esel",
+      "en": "Donkey"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Hausschwein (Mastschwein)",
+      "en": "Domestic pig (fattened)"
+     },
+     "value": 120
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-speed-019",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell kann das Tier höchstens sein?",
+    "en": "What is the animal's top speed?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Löwe (Sprint)",
+      "en": "Lion (sprint)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Mensch (gehend)",
+      "en": "Human (walking)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    },
+    {
+     "name": {
+      "de": "Weinbergschnecke",
+      "en": "Roman snail"
+     },
+     "value": 0.005
+    },
+    {
+     "name": {
+      "de": "Faultier (am Boden)",
+      "en": "Sloth (on the ground)"
+     },
+     "value": 0.24
+    },
+    {
+     "name": {
+      "de": "Rennpferd (Galopp)",
+      "en": "Racehorse (gallop)"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Libelle (ca.)",
+      "en": "Dragonfly (approx.)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Haushuhn",
+      "en": "Chicken"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Riesenschildkröte",
+      "en": "Giant tortoise"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Grizzlybär",
+      "en": "Grizzly bear"
+     },
+     "value": 55
+    }
+   ],
+   "source": {
+    "title": "Fastest animals – Übersicht der Spitzengeschwindigkeiten",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/list/the-fastest-animals-on-earth",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-speed-020",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell kann das Tier höchstens sein?",
+    "en": "What is the animal's top speed?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wanderfalke (Sturzflug)",
+      "en": "Peregrine falcon (dive)"
+     },
+     "value": 320
+    },
+    {
+     "name": {
+      "de": "Libelle (ca.)",
+      "en": "Dragonfly (approx.)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Löwe (Sprint)",
+      "en": "Lion (sprint)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Haushuhn",
+      "en": "Chicken"
+     },
+     "value": 14
+    },
+    {
+     "name": {
+      "de": "Rennpferd (Galopp)",
+      "en": "Racehorse (gallop)"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Mensch (gehend)",
+      "en": "Human (walking)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Riesenschildkröte",
+      "en": "Giant tortoise"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Grizzlybär",
+      "en": "Grizzly bear"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Faultier (am Boden)",
+      "en": "Sloth (on the ground)"
+     },
+     "value": 0.24
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    }
+   ],
+   "source": {
+    "title": "Fastest animals – Übersicht der Spitzengeschwindigkeiten",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/list/the-fastest-animals-on-earth",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-speed-021",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schnell kann das Tier höchstens sein?",
+    "en": "What is the animal's top speed?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Faultier (am Boden)",
+      "en": "Sloth (on the ground)"
+     },
+     "value": 0.24
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Libelle (ca.)",
+      "en": "Dragonfly (approx.)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Weinbergschnecke",
+      "en": "Roman snail"
+     },
+     "value": 0.005
+    },
+    {
+     "name": {
+      "de": "Grizzlybär",
+      "en": "Grizzly bear"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Riesenschildkröte",
+      "en": "Giant tortoise"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Löwe (Sprint)",
+      "en": "Lion (sprint)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Wanderfalke (Sturzflug)",
+      "en": "Peregrine falcon (dive)"
+     },
+     "value": 320
+    },
+    {
+     "name": {
+      "de": "Gabelbock",
+      "en": "Pronghorn"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 40
+    }
+   ],
+   "source": {
+    "title": "Fastest animals – Übersicht der Spitzengeschwindigkeiten",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/list/the-fastest-animals-on-earth",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-speed-022",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schnell kann das Tier höchstens sein?",
+    "en": "What is the animal's top speed?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mensch (gehend)",
+      "en": "Human (walking)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Libelle (ca.)",
+      "en": "Dragonfly (approx.)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Strauß",
+      "en": "Ostrich"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    },
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Weinbergschnecke",
+      "en": "Roman snail"
+     },
+     "value": 0.005
+    },
+    {
+     "name": {
+      "de": "Riesenschildkröte",
+      "en": "Giant tortoise"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Löwe (Sprint)",
+      "en": "Lion (sprint)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Grizzlybär",
+      "en": "Grizzly bear"
+     },
+     "value": 55
+    }
+   ],
+   "source": {
+    "title": "Fastest animals – Übersicht der Spitzengeschwindigkeiten",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/list/the-fastest-animals-on-earth",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-speed-023",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schnell kann das Tier höchstens sein?",
+    "en": "What is the animal's top speed?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Riesenschildkröte",
+      "en": "Giant tortoise"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Löwe (Sprint)",
+      "en": "Lion (sprint)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Faultier (am Boden)",
+      "en": "Sloth (on the ground)"
+     },
+     "value": 0.24
+    },
+    {
+     "name": {
+      "de": "Grizzlybär",
+      "en": "Grizzly bear"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Rennpferd (Galopp)",
+      "en": "Racehorse (gallop)"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Libelle (ca.)",
+      "en": "Dragonfly (approx.)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    },
+    {
+     "name": {
+      "de": "Mensch (gehend)",
+      "en": "Human (walking)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 110
+    }
+   ],
+   "source": {
+    "title": "Fastest animals – Übersicht der Spitzengeschwindigkeiten",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/list/the-fastest-animals-on-earth",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-gest-024",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange dauert die Tragzeit bzw. Schwangerschaft?",
+    "en": "How long is the pregnancy (gestation period)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tiger",
+      "en": "Tiger"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Goldhamster",
+      "en": "Golden hamster"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Mensch",
+      "en": "Human"
+     },
+     "value": 280
+    },
+    {
+     "name": {
+      "de": "Wolf",
+      "en": "Wolf"
+     },
+     "value": 63.5
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Nordopossum",
+      "en": "Virginia opossum"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 645
+    },
+    {
+     "name": {
+      "de": "Eisbär (inkl. Keimruhe)",
+      "en": "Polar bear (incl. delayed implantation)"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Schaf",
+      "en": "Sheep"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Breitmaulnashorn",
+      "en": "White rhinoceros"
+     },
+     "value": 490
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-gest-025",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange dauert die Tragzeit bzw. Schwangerschaft?",
+    "en": "How long is the pregnancy (gestation period)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nordopossum",
+      "en": "Virginia opossum"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Schaf",
+      "en": "Sheep"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Tiger",
+      "en": "Tiger"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Hund",
+      "en": "Dog"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Goldhamster",
+      "en": "Golden hamster"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 645
+    },
+    {
+     "name": {
+      "de": "Eisbär (inkl. Keimruhe)",
+      "en": "Polar bear (incl. delayed implantation)"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Mensch",
+      "en": "Human"
+     },
+     "value": 280
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 340
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-gest-026",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert die Tragzeit bzw. Schwangerschaft?",
+    "en": "How long is the pregnancy (gestation period)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Wolf",
+      "en": "Wolf"
+     },
+     "value": 63.5
+    },
+    {
+     "name": {
+      "de": "Nordopossum",
+      "en": "Virginia opossum"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Schaf",
+      "en": "Sheep"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Breitmaulnashorn",
+      "en": "White rhinoceros"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "Gorilla",
+      "en": "Gorilla"
+     },
+     "value": 257
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Hausschwein",
+      "en": "Domestic pig"
+     },
+     "value": 114
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Goldhamster",
+      "en": "Golden hamster"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 645
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-gest-027",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange dauert die Tragzeit bzw. Schwangerschaft?",
+    "en": "How long is the pregnancy (gestation period)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Goldhamster",
+      "en": "Golden hamster"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Löwe",
+      "en": "Lion"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Breitmaulnashorn",
+      "en": "White rhinoceros"
+     },
+     "value": 490
+    },
+    {
+     "name": {
+      "de": "Schaf",
+      "en": "Sheep"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Gorilla",
+      "en": "Gorilla"
+     },
+     "value": 257
+    },
+    {
+     "name": {
+      "de": "Hund",
+      "en": "Dog"
+     },
+     "value": 63
+    },
+    {
+     "name": {
+      "de": "Nordopossum",
+      "en": "Virginia opossum"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 340
+    },
+    {
+     "name": {
+      "de": "Mensch",
+      "en": "Human"
+     },
+     "value": 280
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 645
+    },
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 31
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-age-028",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Welches Höchstalter wurde nachgewiesen?",
+    "en": "What maximum age has been recorded?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Grönlandwal",
+      "en": "Bowhead whale"
+     },
+     "value": 211,
+     "valueNote": {
+      "de": "Schätzung",
+      "en": "estimate"
+     }
+    },
+    {
+     "name": {
+      "de": "Seychellen-Riesenschildkröte „Jonathan“ (ca.)",
+      "en": "Seychelles giant tortoise \"Jonathan\" (approx.)"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Hund „Bluey“",
+      "en": "Dog \"Bluey\""
+     },
+     "value": 29
+    },
+    {
+     "name": {
+      "de": "Kaninchen „Flopsy“",
+      "en": "Rabbit \"Flopsy\""
+     },
+     "value": 18.8
+    },
+    {
+     "name": {
+      "de": "Mensch (Jeanne Calment)",
+      "en": "Human (Jeanne Calment)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Kakadu „Cookie“",
+      "en": "Cockatoo \"Cookie\""
+     },
+     "value": 83
+    },
+    {
+     "name": {
+      "de": "Hausmaus (Labor-Rekord)",
+      "en": "House mouse (lab record)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Islandmuschel „Ming“",
+      "en": "Ocean quahog \"Ming\""
+     },
+     "value": 507
+    },
+    {
+     "name": {
+      "de": "Goldfisch „Tish“",
+      "en": "Goldfish \"Tish\""
+     },
+     "value": 43
+    },
+    {
+     "name": {
+      "de": "Hauskatze „Creme Puff“",
+      "en": "House cat \"Creme Puff\""
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Pferd „Old Billy“",
+      "en": "Horse \"Old Billy\""
+     },
+     "value": 62
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Oldest animals (Rekordalter)",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-age-029",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Welches Höchstalter wurde nachgewiesen?",
+    "en": "What maximum age has been recorded?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hauskatze „Creme Puff“",
+      "en": "House cat \"Creme Puff\""
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Seychellen-Riesenschildkröte „Jonathan“ (ca.)",
+      "en": "Seychelles giant tortoise \"Jonathan\" (approx.)"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Grönlandwal",
+      "en": "Bowhead whale"
+     },
+     "value": 211,
+     "valueNote": {
+      "de": "Schätzung",
+      "en": "estimate"
+     }
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant „Lin Wang“",
+      "en": "Asian elephant \"Lin Wang\""
+     },
+     "value": 86
+    },
+    {
+     "name": {
+      "de": "Mensch (Jeanne Calment)",
+      "en": "Human (Jeanne Calment)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Kaninchen „Flopsy“",
+      "en": "Rabbit \"Flopsy\""
+     },
+     "value": 18.8
+    },
+    {
+     "name": {
+      "de": "Hausmaus (Labor-Rekord)",
+      "en": "House mouse (lab record)"
+     },
+     "value": 4
+    },
+    {
+     "name": {
+      "de": "Goldfisch „Tish“",
+      "en": "Goldfish \"Tish\""
+     },
+     "value": 43
+    },
+    {
+     "name": {
+      "de": "Pferd „Old Billy“",
+      "en": "Horse \"Old Billy\""
+     },
+     "value": 62
+    },
+    {
+     "name": {
+      "de": "Islandmuschel „Ming“",
+      "en": "Ocean quahog \"Ming\""
+     },
+     "value": 507
+    },
+    {
+     "name": {
+      "de": "Hund „Bluey“",
+      "en": "Dog \"Bluey\""
+     },
+     "value": 29
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Oldest animals (Rekordalter)",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-len-030",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang wird das Tier (Körperlänge)?",
+    "en": "How long does the animal grow (body length)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hauskatze (ohne Schwanz)",
+      "en": "House cat (without tail)"
+     },
+     "value": 0.46
+    },
+    {
+     "name": {
+      "de": "Kaiserpinguin (Größe)",
+      "en": "Emperor penguin (height)"
+     },
+     "value": 1.15
+    },
+    {
+     "name": {
+      "de": "Eisbär",
+      "en": "Polar bear"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "Schwertwal (Orca)",
+      "en": "Orca"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Pottwal (Männchen)",
+      "en": "Sperm whale (male)"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Weißer Hai",
+      "en": "Great white shark"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Hausmaus (ohne Schwanz)",
+      "en": "House mouse (without tail)"
+     },
+     "value": 0.08
+    },
+    {
+     "name": {
+      "de": "Leistenkrokodil (Männchen)",
+      "en": "Saltwater crocodile (male)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Walhai",
+      "en": "Whale shark"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Riesenkalmar (mit Fangarmen)",
+      "en": "Giant squid (incl. tentacles)"
+     },
+     "value": 12.5,
+     "valueNote": {
+      "de": "Größenordnung",
+      "en": "order of magnitude"
+     }
+    },
+    {
+     "name": {
+      "de": "Honigbiene",
+      "en": "Honey bee"
+     },
+     "value": 0.013
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-len-031",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang wird das Tier (Körperlänge)?",
+    "en": "How long does the animal grow (body length)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eisbär",
+      "en": "Polar bear"
+     },
+     "value": 2.4
+    },
+    {
+     "name": {
+      "de": "Hausmaus (ohne Schwanz)",
+      "en": "House mouse (without tail)"
+     },
+     "value": 0.08
+    },
+    {
+     "name": {
+      "de": "Walhai",
+      "en": "Whale shark"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Leistenkrokodil (Männchen)",
+      "en": "Saltwater crocodile (male)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Weißer Hai",
+      "en": "Great white shark"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Kaiserpinguin (Größe)",
+      "en": "Emperor penguin (height)"
+     },
+     "value": 1.15
+    },
+    {
+     "name": {
+      "de": "Schwertwal (Orca)",
+      "en": "Orca"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Pottwal (Männchen)",
+      "en": "Sperm whale (male)"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Hauskatze (ohne Schwanz)",
+      "en": "House cat (without tail)"
+     },
+     "value": 0.46
+    },
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Riesenkalmar (mit Fangarmen)",
+      "en": "Giant squid (incl. tentacles)"
+     },
+     "value": 12.5,
+     "valueNote": {
+      "de": "Größenordnung",
+      "en": "order of magnitude"
+     }
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-egg-032",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist ein Ei des Vogels?",
+    "en": "How heavy is one of the bird's eggs?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wachtel",
+      "en": "Quail"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Kaiserpinguin",
+      "en": "Emperor penguin"
+     },
+     "value": 460
+    },
+    {
+     "name": {
+      "de": "Stadttaube",
+      "en": "Pigeon"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Gans",
+      "en": "Goose"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Ente",
+      "en": "Duck"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Haushuhn",
+      "en": "Chicken"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Emu",
+      "en": "Emu"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Kolibri",
+      "en": "Hummingbird"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Amsel",
+      "en": "Blackbird"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Strauß",
+      "en": "Ostrich"
+     },
+     "value": 1400
+    },
+    {
+     "name": {
+      "de": "Truthahn",
+      "en": "Turkey"
+     },
+     "value": 80
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-egg-033",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein Ei des Vogels?",
+    "en": "How heavy is one of the bird's eggs?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Stadttaube",
+      "en": "Pigeon"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Kolibri",
+      "en": "Hummingbird"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Haushuhn",
+      "en": "Chicken"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Gans",
+      "en": "Goose"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Strauß",
+      "en": "Ostrich"
+     },
+     "value": 1400
+    },
+    {
+     "name": {
+      "de": "Ente",
+      "en": "Duck"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Truthahn",
+      "en": "Turkey"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Amsel",
+      "en": "Blackbird"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Emu",
+      "en": "Emu"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Wachtel",
+      "en": "Quail"
+     },
+     "value": 10
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-sleep-034",
+   "category": "ANIMALS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Stunden schläft das Tier pro Tag?",
+    "en": "How many hours a day does the animal sleep?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 1.9
+    },
+    {
+     "name": {
+      "de": "Eichhörnchen",
+      "en": "Squirrel"
+     },
+     "value": 14.9
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 2.9
+    },
+    {
+     "name": {
+      "de": "Riesengürteltier",
+      "en": "Giant armadillo"
+     },
+     "value": 18.1
+    },
+    {
+     "name": {
+      "de": "Schwein",
+      "en": "Pig"
+     },
+     "value": 7.8
+    },
+    {
+     "name": {
+      "de": "Hauskatze",
+      "en": "House cat"
+     },
+     "value": 12.1
+    },
+    {
+     "name": {
+      "de": "Löwe",
+      "en": "Lion"
+     },
+     "value": 13.5
+    },
+    {
+     "name": {
+      "de": "Hund",
+      "en": "Dog"
+     },
+     "value": 10.1
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant",
+      "en": "Asian elephant"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Kuh",
+      "en": "Cow"
+     },
+     "value": 4.0
+    },
+    {
+     "name": {
+      "de": "Kleine Braune Fledermaus",
+      "en": "Little brown bat"
+     },
+     "value": 19.9
+    }
+   ],
+   "source": {
+    "title": "Siegel, J. M.: Clues to the functions of mammalian sleep (Nature 437, Schlafzeiten von Säugetieren)",
+    "publisher": "Nature Publishing Group",
+    "year": 2005,
+    "url": "https://www.nature.com/articles/nature04285",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-sleep-035",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Stunden schläft das Tier pro Tag?",
+    "en": "How many hours a day does the animal sleep?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schwein",
+      "en": "Pig"
+     },
+     "value": 7.8
+    },
+    {
+     "name": {
+      "de": "Eichhörnchen",
+      "en": "Squirrel"
+     },
+     "value": 14.9
+    },
+    {
+     "name": {
+      "de": "Jaguar",
+      "en": "Jaguar"
+     },
+     "value": 10.8
+    },
+    {
+     "name": {
+      "de": "Riesengürteltier",
+      "en": "Giant armadillo"
+     },
+     "value": 18.1
+    },
+    {
+     "name": {
+      "de": "Kuh",
+      "en": "Cow"
+     },
+     "value": 4.0
+    },
+    {
+     "name": {
+      "de": "Kleine Braune Fledermaus",
+      "en": "Little brown bat"
+     },
+     "value": 19.9
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant",
+      "en": "Asian elephant"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Hauskatze",
+      "en": "House cat"
+     },
+     "value": 12.1
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 1.9
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 2.9
+    },
+    {
+     "name": {
+      "de": "Löwe",
+      "en": "Lion"
+     },
+     "value": 13.5
+    }
+   ],
+   "source": {
+    "title": "Siegel, J. M.: Clues to the functions of mammalian sleep (Nature 437, Schlafzeiten von Säugetieren)",
+    "publisher": "Nature Publishing Group",
+    "year": 2005,
+    "url": "https://www.nature.com/articles/nature04285",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-sleep-036",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Stunden schläft das Tier pro Tag?",
+    "en": "How many hours a day does the animal sleep?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hund",
+      "en": "Dog"
+     },
+     "value": 10.1
+    },
+    {
+     "name": {
+      "de": "Kleine Braune Fledermaus",
+      "en": "Little brown bat"
+     },
+     "value": 19.9
+    },
+    {
+     "name": {
+      "de": "Hauskatze",
+      "en": "House cat"
+     },
+     "value": 12.1
+    },
+    {
+     "name": {
+      "de": "Eichhörnchen",
+      "en": "Squirrel"
+     },
+     "value": 14.9
+    },
+    {
+     "name": {
+      "de": "Nordopossum",
+      "en": "Virginia opossum"
+     },
+     "value": 18.0
+    },
+    {
+     "name": {
+      "de": "Mensch (Erwachsener)",
+      "en": "Human (adult)"
+     },
+     "value": 8.0
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 2.9
+    },
+    {
+     "name": {
+      "de": "Kuh",
+      "en": "Cow"
+     },
+     "value": 4.0
+    },
+    {
+     "name": {
+      "de": "Giraffe",
+      "en": "Giraffe"
+     },
+     "value": 1.9
+    },
+    {
+     "name": {
+      "de": "Asiatischer Elefant",
+      "en": "Asian elephant"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Löwe",
+      "en": "Lion"
+     },
+     "value": 13.5
+    }
+   ],
+   "source": {
+    "title": "Siegel, J. M.: Clues to the functions of mammalian sleep (Nature 437, Schlafzeiten von Säugetieren)",
+    "publisher": "Nature Publishing Group",
+    "year": 2005,
+    "url": "https://www.nature.com/articles/nature04285",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-heart-037",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie oft schlägt das Herz in Ruhe pro Minute?",
+    "en": "How many times per minute does the heart beat at rest?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Schläge/min",
+    "en": "beats/min"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hauskatze",
+      "en": "House cat"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Hund (mittelgroß)",
+      "en": "Dog (medium-sized)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Kolibri",
+      "en": "Hummingbird"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Mensch",
+      "en": "Human"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Haushuhn",
+      "en": "Chicken"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 600
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 200
+    }
+   ],
+   "source": {
+    "title": "Physiologische Normwerte bei Tieren (Herzfrequenz)",
+    "publisher": "Merck Veterinary Manual / MSD",
+    "year": 2024,
+    "url": "https://www.msdvetmanual.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-brain-038",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schwer ist das Gehirn?",
+    "en": "How heavy is the brain?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hausmaus",
+      "en": "House mouse"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Kaninchen",
+      "en": "Rabbit"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Pottwal",
+      "en": "Sperm whale"
+     },
+     "value": 7800
+    },
+    {
+     "name": {
+      "de": "Mensch",
+      "en": "Human"
+     },
+     "value": 1350
+    },
+    {
+     "name": {
+      "de": "Löwe",
+      "en": "Lion"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Ratte",
+      "en": "Rat"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Hauskatze",
+      "en": "House cat"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Pferd",
+      "en": "Horse"
+     },
+     "value": 530
+    },
+    {
+     "name": {
+      "de": "Großer Tümmler",
+      "en": "Bottlenose dolphin"
+     },
+     "value": 1600
+    },
+    {
+     "name": {
+      "de": "Schimpanse",
+      "en": "Chimpanzee"
+     },
+     "value": 390
+    },
+    {
+     "name": {
+      "de": "Hund (mittelgroß)",
+      "en": "Dog (medium-sized)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant",
+      "en": "African elephant"
+     },
+     "value": 4800
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-wing-039",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Flügelspannweite?",
+    "en": "How large is the wingspan?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Steinadler",
+      "en": "Golden eagle"
+     },
+     "value": 2.1
+    },
+    {
+     "name": {
+      "de": "Rubinkehlkolibri",
+      "en": "Ruby-throated hummingbird"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Flughund (Kalong)",
+      "en": "Large flying fox"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Zwergfledermaus",
+      "en": "Common pipistrelle"
+     },
+     "value": 0.21
+    },
+    {
+     "name": {
+      "de": "Amsel",
+      "en": "Blackbird"
+     },
+     "value": 0.37
+    },
+    {
+     "name": {
+      "de": "Mäusebussard",
+      "en": "Common buzzard"
+     },
+     "value": 1.2
+    },
+    {
+     "name": {
+      "de": "Höckerschwan",
+      "en": "Mute swan"
+     },
+     "value": 2.3
+    },
+    {
+     "name": {
+      "de": "Stadttaube",
+      "en": "Pigeon"
+     },
+     "value": 0.65
+    },
+    {
+     "name": {
+      "de": "Wanderalbatros",
+      "en": "Wandering albatross"
+     },
+     "value": 3.4
+    },
+    {
+     "name": {
+      "de": "Uhu",
+      "en": "Eagle owl"
+     },
+     "value": 1.7
+    },
+    {
+     "name": {
+      "de": "Wanderfalke",
+      "en": "Peregrine falcon"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Haussperling",
+      "en": "House sparrow"
+     },
+     "value": 0.23
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-wing-040",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist die Flügelspannweite?",
+    "en": "How large is the wingspan?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zwergfledermaus",
+      "en": "Common pipistrelle"
+     },
+     "value": 0.21
+    },
+    {
+     "name": {
+      "de": "Amsel",
+      "en": "Blackbird"
+     },
+     "value": 0.37
+    },
+    {
+     "name": {
+      "de": "Steinadler",
+      "en": "Golden eagle"
+     },
+     "value": 2.1
+    },
+    {
+     "name": {
+      "de": "Mäusebussard",
+      "en": "Common buzzard"
+     },
+     "value": 1.2
+    },
+    {
+     "name": {
+      "de": "Wanderfalke",
+      "en": "Peregrine falcon"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Haussperling",
+      "en": "House sparrow"
+     },
+     "value": 0.23
+    },
+    {
+     "name": {
+      "de": "Uhu",
+      "en": "Eagle owl"
+     },
+     "value": 1.7
+    },
+    {
+     "name": {
+      "de": "Wanderalbatros",
+      "en": "Wandering albatross"
+     },
+     "value": 3.4
+    },
+    {
+     "name": {
+      "de": "Rubinkehlkolibri",
+      "en": "Ruby-throated hummingbird"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Höckerschwan",
+      "en": "Mute swan"
+     },
+     "value": 2.3
+    },
+    {
+     "name": {
+      "de": "Stadttaube",
+      "en": "Pigeon"
+     },
+     "value": 0.65
+    },
+    {
+     "name": {
+      "de": "Andenkondor",
+      "en": "Andean condor"
+     },
+     "value": 3.1
+    }
+   ],
+   "source": {
+    "title": "Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung)",
+    "publisher": "University of Michigan, Museum of Zoology",
+    "year": 2024,
+    "url": "https://animaldiversity.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ani-ext-041",
+   "category": "ANIMALS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann starb die Tierart aus?",
+    "en": "When did the species become extinct?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Auerochse",
+      "en": "Aurochs"
+     },
+     "value": 1627
+    },
+    {
+     "name": {
+      "de": "Beutelwolf",
+      "en": "Thylacine"
+     },
+     "value": 1936
+    },
+    {
+     "name": {
+      "de": "Quagga",
+      "en": "Quagga"
+     },
+     "value": 1883
+    },
+    {
+     "name": {
+      "de": "Kaspischer Tiger",
+      "en": "Caspian tiger"
+     },
+     "value": 1970,
+     "valueNote": {
+      "de": "letzte gesicherte Nachweise",
+      "en": "last confirmed records"
+     }
+    },
+    {
+     "name": {
+      "de": "Riesenalk",
+      "en": "Great auk"
+     },
+     "value": 1844
+    },
+    {
+     "name": {
+      "de": "Wandertaube („Martha“)",
+      "en": "Passenger pigeon (\"Martha\")"
+     },
+     "value": 1914
+    },
+    {
+     "name": {
+      "de": "Westliches Spitzmaulnashorn (für ausgestorben erklärt)",
+      "en": "Western black rhinoceros (declared extinct)"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Stellersche Seekuh",
+      "en": "Steller's sea cow"
+     },
+     "value": 1768
+    },
+    {
+     "name": {
+      "de": "Pyrenäen-Steinbock",
+      "en": "Pyrenean ibex"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Dodo (letzte Sichtung)",
+      "en": "Dodo (last sighting)"
+     },
+     "value": 1662
+    },
+    {
+     "name": {
+      "de": "Karolinasittich",
+      "en": "Carolina parakeet"
+     },
+     "value": 1918
+    },
+    {
+     "name": {
+      "de": "Wollhaarmammut (letzte, Wrangel-Insel)",
+      "en": "Woolly mammoth (last, Wrangel Island)"
+     },
+     "value": -2000,
+     "valueNote": {
+      "de": "ca.",
+      "en": "approx."
+     }
+    }
+   ],
+   "source": {
+    "title": "The IUCN Red List of Threatened Species",
+    "publisher": "International Union for Conservation of Nature (IUCN)",
+    "year": 2024,
+    "url": "https://www.iucnredlist.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ani-species-042",
+   "category": "ANIMALS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Arten sind ungefähr bekannt?",
+    "en": "Roughly how many species are known?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Arten",
+    "en": "species"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Amphibien",
+      "en": "Amphibians"
+     },
+     "value": 8700
+    },
+    {
+     "name": {
+      "de": "Vögel",
+      "en": "Birds"
+     },
+     "value": 11000
+    },
+    {
+     "name": {
+      "de": "Käfer",
+      "en": "Beetles"
+     },
+     "value": 400000
+    },
+    {
+     "name": {
+      "de": "Fische",
+      "en": "Fish"
+     },
+     "value": 36000
+    },
+    {
+     "name": {
+      "de": "Großkatzen (Gattung Panthera)",
+      "en": "Big cats (genus Panthera)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Säugetiere",
+      "en": "Mammals"
+     },
+     "value": 6500
+    },
+    {
+     "name": {
+      "de": "Bären",
+      "en": "Bears"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Ameisen",
+      "en": "Ants"
+     },
+     "value": 14000
+    },
+    {
+     "name": {
+      "de": "Elefanten",
+      "en": "Elephants"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Schmetterlinge",
+      "en": "Butterflies and moths"
+     },
+     "value": 160000
+    },
+    {
+     "name": {
+      "de": "Haie",
+      "en": "Sharks"
+     },
+     "value": 540
+    },
+    {
+     "name": {
+      "de": "Pinguine",
+      "en": "Penguins"
+     },
+     "value": 18
+    }
+   ],
+   "source": {
+    "title": "Catalogue of Life – Artenzahlen",
+    "publisher": "Catalogue of Life (Species 2000 & ITIS)",
+    "year": 2024,
+    "url": "https://www.catalogueoflife.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

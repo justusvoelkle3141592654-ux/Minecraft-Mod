@@ -1,21 +1,24 @@
-package de.schaetzit.core
+package de.schaetzit.core.model
 
 import kotlinx.serialization.Serializable
 
-/** The nine coloured blocks. Each item on a card is linked to one block colour. */
-enum class BlockColor(val argb: Long, val symbol: BlockSymbol) {
-    CORAL(0xFFFF5A5F, BlockSymbol.CIRCLE),
-    SUN(0xFFFFC93C, BlockSymbol.TRIANGLE),
-    MINT(0xFF2BD9A6, BlockSymbol.SQUARE),
-    SKY(0xFF3FA9FF, BlockSymbol.DIAMOND),
-    GRAPE(0xFF9B5DE5, BlockSymbol.STAR),
-    TANGERINE(0xFFFF8A2B, BlockSymbol.PLUS),
-    BUBBLEGUM(0xFFFF6FC8, BlockSymbol.HEART),
-    LIME(0xFFA4E636, BlockSymbol.HEXAGON),
-    SLATE(0xFF8A94A6, BlockSymbol.CROSS);
+/**
+ * The nine coloured blocks. Each dealt item of a card is linked to one block.
+ * Colour and symbol always belong together (double coding for colour-blind players).
+ */
+enum class BlockColor(val argb: Long, val symbol: BlockSymbol, val label: L10n) {
+    CORAL(0xFFFF5A5F, BlockSymbol.HEART, L10n("Koralle/Herz", "coral/heart")),
+    SUN(0xFFFFC93C, BlockSymbol.STAR, L10n("Gelb/Stern", "yellow/star")),
+    TURQUOISE(0xFF2EC4B6, BlockSymbol.DROP, L10n("Türkis/Tropfen", "turquoise/drop")),
+    SKY(0xFF3FA7FF, BlockSymbol.MOON, L10n("Blau/Mond", "blue/moon")),
+    VIOLET(0xFF8E6CFF, BlockSymbol.BOLT, L10n("Violett/Blitz", "violet/bolt")),
+    ORANGE(0xFFFF8A2B, BlockSymbol.TRIANGLE, L10n("Orange/Dreieck", "orange/triangle")),
+    PINK(0xFFFF6FC8, BlockSymbol.DIAMOND, L10n("Pink/Raute", "pink/diamond")),
+    LEAF(0xFF6BBF3F, BlockSymbol.LEAF, L10n("Grün/Blatt", "green/leaf")),
+    GRAPHITE(0xFF5D6475, BlockSymbol.CIRCLE, L10n("Grau/Kreis", "grey/circle"));
 }
 
-enum class BlockSymbol { CIRCLE, TRIANGLE, SQUARE, DIAMOND, STAR, PLUS, HEART, HEXAGON, CROSS }
+enum class BlockSymbol { HEART, STAR, DROP, MOON, BOLT, TRIANGLE, DIAMOND, LEAF, CIRCLE }
 
 @Serializable
 enum class PlayerKind { HUMAN, AI }
@@ -35,26 +38,38 @@ data class Player(
 )
 
 /**
- * Configurable rules. Defaults follow the printed rulebook (moses. Verlag, 2. Auflage 2024).
- * Values marked ASSUMPTION are not specified by the rulebook.
+ * Configurable rules. Defaults follow the printed rulebook (moses. Verlag, Art.-Nr. 90152,
+ * 2. Auflage 2024). Values marked ANNAHME are not specified by the rulebook (see docs/RULES.md).
  */
 @Serializable
 data class RuleConfig(
     /** "Habt ihr alle einmal eine Runde begonnen, endet das Spiel. Natürlich könnt ihr euch auch auf mehr Durchgänge einigen." */
     val cycles: Int = 1,
-    /** Optional final doubt after the ninth item ("Ein letztes Mal anzweifeln?"). Rulebook: on. */
+    /** Final doubt after the ninth item ("Ein letztes Mal anzweifeln?"). Rulebook: yes. */
     val finalDoubt: Boolean = true,
-    /** ASSUMPTION: the score track starts at "Start"; by default nobody can drop below 0. */
+    /** ANNAHME: the score track starts at "Start"; by default nobody drops below 0. */
     val allowNegativeScore: Boolean = false,
+    /** Wave through: previous player gets these points. Rulebook: 2. */
     val pointsWave: Int = 2,
+    /** Justified doubt: doubter gets these points. Rulebook: 1. */
     val pointsCorrectDoubt: Int = 1,
+    /** Unjustified doubt: doubter gets these points. Rulebook: −1. */
     val pointsWrongDoubt: Int = -1,
+    /** Unjustified doubt: previous player gets these points. Rulebook: 2. */
     val pointsDoubtedButCorrect: Int = 2,
+    /** Successful re-sort after the final doubt. Rulebook: 1. */
     val pointsFinalResort: Int = 1,
 ) {
+    fun problems(): List<String> = buildList {
+        if (cycles !in 1..MAX_CYCLES) add("bad_cycles")
+        listOf(pointsWave, pointsCorrectDoubt, pointsDoubtedButCorrect, pointsFinalResort).forEach { if (it !in 0..5) add("bad_points") }
+        if (pointsWrongDoubt !in -5..0) add("bad_points")
+    }.distinct()
+
     companion object {
         const val MIN_PLAYERS = 2
         const val MAX_PLAYERS = 5
+        const val MAX_CYCLES = 5
     }
 }
 
@@ -63,43 +78,22 @@ data class GameConfig(
     val players: List<Player>,
     val rules: RuleConfig = RuleConfig(),
     val categories: Set<Category> = Category.entries.toSet(),
-    /** Allowed difficulties (1..3). */
+    /** Allowed difficulties (1..3). All three = "gemischt". */
     val difficulties: Set<Int> = setOf(1, 2, 3),
     /** Index of the player who starts the first round ("wer sich zuletzt gehörig verschätzt hat"). */
     val firstStarter: Int = 0,
+    /** All randomness of a game (deck, dealt items, colours) is derived from this seed. */
     val seed: Long = 0L,
+    /** Wall clock time of the game start (set by the app; only used for statistics). */
+    val createdAt: Long = 0L,
 )
 
 /** Physical steps and decisions of a round. */
 @Serializable
 enum class Phase {
-    /** Starter must pull the bottom card from the question stack. */
-    DRAW_CARD,
-    /** Starter must turn the card holder to its back side. */
-    FLIP_TO_BACK,
-    /** Starter must slide the card from below into the holder. */
-    INSERT_CARD,
-    /** Starter must turn the card holder to the front again. */
-    FLIP_TO_FRONT,
-    /** Starter must close the control window with the wooden beam. */
-    CLOSE_WINDOW,
-    /** Starter pushes the card up until the question and two items are visible. */
-    REVEAL_FIRST,
-    /** Active player places the new block(s) on the arrow field. */
-    PLACE,
-    /** Active player decides: doubt (remove the beam) or wave through (push the card on). */
-    DECIDE,
-    /** Doubt was justified. Doubter must sort the blocks correctly and close the window. */
-    CORRECT_BLOCKS,
-    /** Doubt was unjustified. Doubter must close the window again. */
-    CLOSE_AFTER_WRONG_DOUBT,
-    /** After the doubt has been resolved, the active player pushes the card on to the next item. */
-    ADVANCE,
-    /** Final doubt was justified: doubter may rearrange any blocks, then opens the window. */
-    FINAL_RESORT,
-    /** Card is complete; it can be pulled out and the values are shown. */
-    ROUND_END,
-    GAME_OVER,
+    DRAW_CARD, FLIP_TO_BACK, INSERT_CARD, FLIP_TO_FRONT, CLOSE_WINDOW, REVEAL_FIRST,
+    PLACE, DECIDE, CORRECT_BLOCKS, CLOSE_AFTER_WRONG_DOUBT, ADVANCE, FINAL_RESORT,
+    ROUND_END, GAME_OVER,
 }
 
 @Serializable
@@ -108,11 +102,15 @@ enum class ScoreReason { WAVED, CORRECT_DOUBT, WRONG_DOUBT, DOUBTED_BUT_CORRECT,
 @Serializable
 data class ScoreEvent(
     val playerId: String,
+    /** Points actually applied (may be smaller than the rule value when the score is floored at 0). */
     val delta: Int,
     val reason: ScoreReason,
     val round: Int,
     val seq: Int,
 )
+
+@Serializable
+data class CategoryStat(val placements: Int = 0, val correct: Int = 0)
 
 /** Per-player counters of one game, used for statistics. */
 @Serializable
@@ -122,8 +120,11 @@ data class PlayerGameStats(
     val doubts: Int = 0,
     val correctDoubts: Int = 0,
     val waves: Int = 0,
+    /** Waves where the waved row was in fact correct. */
+    val correctWaves: Int = 0,
     val finalResorts: Int = 0,
     val correctFinalResorts: Int = 0,
+    val byCategory: Map<Category, CategoryStat> = emptyMap(),
 )
 
 /** Outcome of the latest doubt (used by the UI for dramatic reveal animations). */
@@ -139,7 +140,7 @@ data class DoubtResult(
 @Serializable
 data class GameState(
     val config: GameConfig,
-    /** Question ids in draw order (index 0 = bottom of the stack = drawn next). */
+    /** Question ids in draw order (index 0 = bottom of the stack = drawn first). */
     val deck: List<String>,
     val scores: Map<String, Int>,
     /** 0-based round number. */
@@ -150,9 +151,11 @@ data class GameState(
     val current: Int,
     val phase: Phase = Phase.DRAW_CARD,
     val questionId: String? = null,
+    /** Indices into the question's item pool that were dealt for this card, in reveal order. */
+    val cardItems: List<Int> = emptyList(),
     /** Number of items currently visible on the card (0 before the card is pushed up). */
     val revealed: Int = 0,
-    /** Block arrangement on the arrow field: item indices from left to right. */
+    /** Block arrangement on the arrow field: dealt item indices (0..8) from left to right. */
     val arrangement: List<Int> = emptyList(),
     /** Items the active player still has to place this turn. */
     val pendingItems: List<Int> = emptyList(),
@@ -166,9 +169,9 @@ data class GameState(
     val lastDoubt: DoubtResult? = null,
     val events: List<ScoreEvent> = emptyList(),
     val stats: Map<String, PlayerGameStats> = emptyMap(),
-    /** Monotonic counter, increases with each accepted action (used for sync). */
+    /** Monotonic counter, increases with each accepted action (used for sync and consistency checks). */
     val version: Int = 0,
-    /** Colour assignment item index -> block colour ordinal for the current card. */
+    /** Colour assignment: dealt item index -> block colour ordinal for the current card. */
     val itemColors: List<Int> = emptyList(),
 ) {
     val players get() = config.players
@@ -176,8 +179,19 @@ data class GameState(
     fun player(id: String) = players.first { it.id == id }
     fun indexOf(id: String) = players.indexOfFirst { it.id == id }
 
-    /** Items that are visible on the card but whose block is not on the arrow field yet. */
     val isFinalDecision get() = phase == Phase.DECIDE && revealed == Question.CARD_SIZE && pendingItems.isEmpty()
+
+    /** Scores after each round (for "Punkteentwicklung pro Runde"). */
+    fun scoresByRound(): List<Map<String, Int>> {
+        val result = mutableListOf<Map<String, Int>>()
+        val running = players.associate { it.id to 0 }.toMutableMap()
+        val lastRound = if (phase == Phase.GAME_OVER) totalRounds - 1 else round
+        for (r in 0..lastRound) {
+            events.filter { it.round == r }.forEach { running[it.playerId] = (running[it.playerId] ?: 0) + it.delta }
+            result += running.toMap()
+        }
+        return result
+    }
 }
 
 /** All actions a player can perform. Physical gestures in the UI map 1:1 to these. */
@@ -192,9 +206,9 @@ sealed interface GameAction {
     @Serializable data class CloseWindow(override val playerId: String) : GameAction
     /** Push the card up by one item (also used to reveal the first two items). In DECIDE this means "Alles korrekt!". */
     @Serializable data class AdvanceCard(override val playerId: String) : GameAction
-    /** Place a pending block or move one of this turn's blocks to [position] (0 = leftmost). */
+    /** Place a pending block or move a movable block to [position] (0 = leftmost). */
     @Serializable data class PlaceBlock(override val playerId: String, val item: Int, val position: Int) : GameAction
-    /** End the placement turn. */
+    /** End the placement turn ("Reihe festlegen"). */
     @Serializable data class ConfirmPlacement(override val playerId: String) : GameAction
     /** Remove the wooden beam: "Ich hege Zweifel!" */
     @Serializable data class Doubt(override val playerId: String) : GameAction
