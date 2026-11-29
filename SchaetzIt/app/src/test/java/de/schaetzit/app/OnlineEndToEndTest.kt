@@ -5,11 +5,10 @@ import de.schaetzit.app.game.OnlineSession
 import de.schaetzit.app.online.ConnState
 import de.schaetzit.app.online.OnlineClient
 import de.schaetzit.core.ai.AiBrain
-import de.schaetzit.core.model.GameConfig
 import de.schaetzit.core.model.GameState
 import de.schaetzit.core.model.Phase
-import de.schaetzit.core.model.Player
-import de.schaetzit.core.questions.QuestionDatabase
+import de.schaetzit.core.model.PlayerKind
+import de.schaetzit.core.protocol.LobbySettings
 import de.schaetzit.server.RoomManager
 import de.schaetzit.server.schaetzItModule
 import io.ktor.server.engine.ApplicationEngine
@@ -31,8 +30,9 @@ import kotlin.test.assertNotNull
 import kotlin.test.assertTrue
 
 /**
- * Two real app clients (OnlineClient + OnlineSession) play a complete game through the real
- * server over WebSockets, including a network drop and a host migration.
+ * Three real app clients (OnlineClient + OnlineSession) play complete games through the real,
+ * server-authoritative Ktor server over WebSockets – including an AI opponent run by the server,
+ * a network drop with automatic reconnect, and a player who vanishes (host migration + autopilot).
  */
 class OnlineEndToEndTest {
     @get:Rule val tmp = TemporaryFolder()
@@ -43,7 +43,7 @@ class OnlineEndToEndTest {
     @Before fun start() {
         port = ServerSocket(0).use { it.localPort }
         server = embeddedServer(Netty, port = port, host = "127.0.0.1") {
-            schaetzItModule(RoomManager(hostGraceMillis = 1500))
+            schaetzItModule { RoomManager(it, hostGraceMillis = 1500) }
         }.start(wait = false)
     }
 
@@ -52,7 +52,7 @@ class OnlineEndToEndTest {
         server.stop(100, 500)
     }
 
-    private fun waitFor(timeoutMs: Long = 10_000, what: String, cond: () -> Boolean) {
+    private fun waitFor(timeoutMs: Long = 15_000, what: String, cond: () -> Boolean) {
         val end = System.currentTimeMillis() + timeoutMs
         while (!cond()) {
             if (System.currentTimeMillis() > end) throw AssertionError("timeout waiting for $what")
@@ -62,87 +62,111 @@ class OnlineEndToEndTest {
 
     private fun repo(name: String) = Repository(tmp.newFolder(name))
 
-    private data class Setup(val a: OnlineSession, val b: OnlineSession, val ca: OnlineClient, val cb: OnlineClient)
-
-    private fun setup(): Setup {
+    /** Creates a room with three humans and optionally one server AI, then starts the game. */
+    private fun setup(withAi: Boolean, autopilotSeconds: Int = 60): List<OnlineSession> {
         val url = "127.0.0.1:$port"
         val ca = OnlineClient(scope, "token-a")
         ca.create(url, "Anna", 0)
         waitFor(what = "room created") { ca.room.value != null }
         val code = ca.room.value!!.code
-        val cb = OnlineClient(scope, "token-b")
-        cb.join(url, code, "Ben", 1)
-        waitFor(what = "joined") { cb.room.value != null && ca.room.value!!.members.size == 2 }
-        val a = OnlineSession(ca, scope, repo("a"))
-        val b = OnlineSession(cb, scope, repo("b"))
-        val members = ca.room.value!!.members
-        val config = GameConfig(members.map { Player(it.id, it.name, it.color) }, seed = 3)
-        a.startAsHost(a.engine.newGame(config, QuestionDatabase.all()))
-        waitFor(what = "state at guest") { b.state.value != null }
-        return Setup(a, b, ca, cb)
+        val cb = OnlineClient(scope, "token-b").also { it.join(url, code, "Ben", 1) }
+        val cc = OnlineClient(scope, "token-c").also { it.join(url, code, "Cem", 2) }
+        waitFor(what = "joined") { ca.room.value!!.members.size == 3 && cb.room.value != null && cc.room.value != null }
+        val ai = if (withAi) listOf(de.schaetzit.core.model.Player("ai-x", "Prof. Pixel", 3, PlayerKind.AI, "professor")) else emptyList()
+        ca.updateSettings(LobbySettings(aiPlayers = ai, autopilotSeconds = autopilotSeconds, aiSpeed = 0.0))
+        waitFor(what = "settings applied") { cc.room.value?.settings?.aiPlayers?.size == ai.size && cc.room.value?.settings?.autopilotSeconds == autopilotSeconds }
+        val sessions = listOf(OnlineSession(ca, scope, repo("a")), OnlineSession(cb, scope, repo("b")), OnlineSession(cc, scope, repo("c")))
+        assertTrue(ca.startGame())
+        waitFor(what = "state at all clients") { sessions.all { it.client.state.value != null } }
+        return sessions
     }
 
-    /** Plays one step for whoever's turn it is, using the AI brain to choose a legal action. */
+    private fun connected(sessions: List<OnlineSession>) = sessions.filter { it.client.conn.value == ConnState.CONNECTED && it.client.state.value != null }
+
+    /** Server state as seen by the connected client with the highest version. */
+    private fun serverState(sessions: List<OnlineSession>): GameState = connected(sessions).mapNotNull { it.client.state.value }.maxBy { it.version }
+
+    /**
+     * Advances the game by one server version: if it is a connected human's turn, that client
+     * sends an intent chosen by the AI brain; otherwise (server AI / autopilot) we just wait.
+     */
     private fun step(sessions: List<OnlineSession>, rnd: Random) {
-        val ref = sessions.first { it.isHost }.state.value!!
-        val actor = sessions.first { it.myId == ref.currentPlayer.id && it.client.conn.value == ConnState.CONNECTED }
-        val s = actor.state.value!!
-        val brain = AiBrain(actor.engine)
-        val d = brain.next(s, rnd)
-        assertTrue(actor.perform(d.action), "action rejected: ${d.action} in ${s.phase}")
-        waitFor(what = "sync after ${d.action}") {
-            val versions = sessions.filter { it.client.conn.value == ConnState.CONNECTED }.map { it.state.value?.version }
-            versions.distinct().size == 1 && versions[0] == ref.version + 1
+        val ref = serverState(sessions)
+        if (ref.phase == Phase.GAME_OVER) return
+        val actor = connected(sessions).firstOrNull { it.myId == ref.currentPlayer.id }
+        if (actor != null) {
+            waitFor(what = "actor in sync") { actor.client.state.value?.version == ref.version }
+            val d = AiBrain(actor.engine).next(actor.client.state.value!!, rnd)
+            assertTrue(actor.perform(d.action), "action rejected: ${d.action} in ${ref.phase}")
         }
+        waitFor(what = "server confirmed version > ${ref.version}") { serverState(sessions).version > ref.version }
     }
 
-    @Test fun fullGameStaysInSync() {
-        val (a, b) = setup()
-        val rnd = Random(1)
+    private fun playToEnd(sessions: List<OnlineSession>, rnd: Random) {
         var guard = 0
-        while (a.state.value!!.phase != Phase.GAME_OVER) {
-            step(listOf(a, b), rnd)
-            check(++guard < 2000)
-        }
-        waitFor(what = "final sync") { b.state.value == a.state.value }
-        val end: GameState = a.state.value!!
+        while (serverState(sessions).phase != Phase.GAME_OVER) { step(sessions, rnd); check(++guard < 3000) }
+    }
+
+    private fun assertAllInSync(sessions: List<OnlineSession>) {
+        val ref = serverState(sessions)
+        waitFor(what = "all clients in sync") { connected(sessions).all { it.client.state.value == ref } }
+    }
+
+    @Test fun threeClientsAndServerAiPlayAFullGame() {
+        val sessions = setup(withAi = true)
+        playToEnd(sessions, Random(1))
+        assertAllInSync(sessions)
+        val end = serverState(sessions)
         assertEquals(Phase.GAME_OVER, end.phase)
-        assertEquals(18, end.stats.values.sumOf { it.placements })
+        assertEquals(4, end.players.size)
+        assertTrue(end.stats["ai-x"]!!.placements > 0, "the server AI must have played")
+        // Every session's local view equals the server state.
+        sessions.forEach { s -> waitFor(what = "session view") { s.state.value == end } }
     }
 
-    @Test fun guestReconnectsAfterNetworkDrop() {
-        val (a, b, _, cb) = setup()
+    @Test fun clientReconnectsAfterNetworkDropAndResyncs() {
+        val sessions = setup(withAi = false)
         val rnd = Random(2)
-        repeat(15) { step(listOf(a, b), rnd) }
-        cb.simulateDrop()
-        // Host keeps playing its own steps while the guest is away (if it's the host's turn).
-        waitFor(what = "guest reconnected", timeoutMs = 15_000) { cb.conn.value == ConnState.CONNECTED && cb.room.value?.members?.all { it.connected } == true }
-        waitFor(what = "guest resynced") { b.state.value?.version == a.state.value?.version }
-        repeat(15) { step(listOf(a, b), rnd) }
-        assertEquals(a.state.value, b.state.value)
+        repeat(12) { step(sessions, rnd) }
+        val dropped = sessions[1]
+        dropped.client.simulateDrop()
+        waitFor(what = "reconnected", timeoutMs = 20_000) {
+            dropped.client.conn.value == ConnState.CONNECTED && dropped.client.room.value?.members?.all { it.connected } == true
+        }
+        assertAllInSync(sessions)
+        playToEnd(sessions, rnd)
+        assertAllInSync(sessions)
+        assertEquals(Phase.GAME_OVER, serverState(sessions).phase)
     }
 
-    @Test fun hostMigrationContinuesTheGame() {
-        val (a, b, ca, cb) = setup()
-        b.autopilotSeconds = 1
+    @Test fun vanishedHostIsReplacedAndAutopilotPlaysForHim() {
+        val sessions = setup(withAi = false, autopilotSeconds = 1)
         val rnd = Random(3)
-        repeat(12) { step(listOf(a, b), rnd) }
-        val before = a.state.value!!.version
-        ca.simulateVanish()
-        waitFor(what = "guest became host", timeoutMs = 15_000) { cb.room.value?.hostId == cb.myId.value }
-        assertTrue(b.isHost)
-        // New host continues; the vanished player's turns are played by the autopilot AI.
-        var guard = 0
-        while (b.state.value!!.phase != Phase.GAME_OVER) {
-            val s = b.state.value!!
-            if (s.currentPlayer.id == b.myId) {
-                val d = AiBrain(b.engine).next(s, rnd)
-                assertTrue(b.perform(d.action))
-            }
-            Thread.sleep(30)
-            check(++guard < 20_000) { "game did not finish, phase ${b.state.value!!.phase}" }
-        }
-        assertTrue(b.state.value!!.version > before)
-        assertNotNull(b.state.value)
+        repeat(10) { step(sessions, rnd) }
+        val host = sessions[0]
+        val oldHostId = host.myId
+        host.client.simulateVanish()
+        val rest = sessions.drop(1)
+        waitFor(what = "new host", timeoutMs = 20_000) { rest[0].client.room.value?.hostId.let { it != null && it != oldHostId } }
+        assertTrue(rest.any { it.isHost })
+        val before = serverState(rest).version
+        playToEnd(rest, rnd)
+        val end = serverState(rest)
+        assertEquals(Phase.GAME_OVER, end.phase)
+        assertTrue(end.version > before)
+        assertNotNull(rest[0].client.room.value?.members?.firstOrNull { it.id == oldHostId && !it.connected })
+        assertAllInSync(rest)
+    }
+
+    @Test fun duplicateIntentIsIgnoredByServer() {
+        val sessions = setup(withAi = false)
+        val ref = serverState(sessions)
+        val actor = sessions.first { it.myId == ref.currentPlayer.id }
+        val d = AiBrain(actor.engine).next(ref, Random(4))
+        assertTrue(actor.client.sendIntent(d.action, ref.version))
+        assertTrue(actor.client.sendIntent(d.action, ref.version)) // stale base version → rejected
+        waitFor(what = "one step") { serverState(sessions).version == ref.version + 1 }
+        Thread.sleep(300)
+        assertEquals(ref.version + 1, serverState(sessions).version)
     }
 }

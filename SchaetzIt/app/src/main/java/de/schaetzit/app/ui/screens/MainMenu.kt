@@ -60,6 +60,7 @@ import de.schaetzit.app.ui.theme.tr
 import de.schaetzit.core.model.BlockColor
 import de.schaetzit.core.stats.GameMode
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import java.text.DateFormat
 import java.util.Date
 import kotlin.math.sin
@@ -72,7 +73,7 @@ fun SplashScreen(vm: AppViewModel) {
     val drops = remember { List(5) { Animatable(if (reduce) 1f else 0f) } }
     val title = remember { Animatable(if (reduce) 1f else 0f) }
     LaunchedEffect(Unit) {
-        drops.forEachIndexed { i, a -> kotlinx.coroutines.launch { delay(i * 110L); a.animateTo(1f, spring(0.45f, 260f)) } }
+        drops.forEachIndexed { i, a -> launch { delay(i * 110L); a.animateTo(1f, spring(0.45f, 260f)) } }
         delay(600); title.animateTo(1f, spring(0.55f, 200f))
         delay(if (reduce) 300 else 900)
         vm.replaceTop(Screen.Menu)

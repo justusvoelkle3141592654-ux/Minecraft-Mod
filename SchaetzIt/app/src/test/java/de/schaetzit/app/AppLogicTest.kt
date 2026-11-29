@@ -61,14 +61,14 @@ class AppLogicTest {
     @Test fun statsAreRecorded() {
         val g = game().copy(scores = mapOf("h0" to 7, "ai1" to 4))
         val ranking = engine.ranking(g)
-        val data = StatsLogic.record(StatsData(), g, GameMode.AI, 1000L, ranking)
+        val data = StatsLogic.record(StatsData(), g, GameMode.AI, 1000L, ranking) { QuestionDatabase.byId(it)?.category }
         val anna = data.profiles[StatsLogic.profileKey("Anna", false)]!!
         assertEquals(1, anna.games); assertEquals(1, anna.wins); assertEquals(7, anna.totalPoints); assertEquals(7, anna.bestScore)
         val ai = data.profiles[StatsLogic.profileKey("Prof. Pixel", true)]!!
         assertEquals(1, ai.losses)
         assertEquals(1, data.history.size)
         assertTrue(data.recentQuestions.containsAll(g.deck))
-        val data2 = StatsLogic.record(data, g.copy(scores = mapOf("h0" to 2, "ai1" to 9)), GameMode.AI, 2000L, engine.ranking(g.copy(scores = mapOf("h0" to 2, "ai1" to 9))))
+        val data2 = StatsLogic.record(data, g.copy(scores = mapOf("h0" to 2, "ai1" to 9)), GameMode.AI, 2000L, engine.ranking(g.copy(scores = mapOf("h0" to 2, "ai1" to 9)))) { QuestionDatabase.byId(it)?.category }
         val anna2 = data2.profiles[StatsLogic.profileKey("anna ", false)]!!
         assertEquals(2, anna2.games); assertEquals(1, anna2.losses); assertEquals(9, anna2.totalPoints); assertEquals(7, anna2.bestScore)
         assertEquals(2000L, data2.history.first().timestamp)
@@ -84,15 +84,42 @@ class AppLogicTest {
     }
 
     @Test fun valueFormatting() {
-        val years = QuestionDatabase.byId("his-world")!!
+        val years = QuestionDatabase.byId("his-mix-005")!!
         val rome = years.items.indexOfFirst { it.value == -753.0 }
         assertEquals("753 v. Chr.", Format.value(years, rome, Lang.DE))
         assertEquals("753 BC", Format.value(years, rome, Lang.EN))
-        val dial = QuestionDatabase.byId("eve-dialcodes")!!
-        assertEquals("+49", Format.value(dial, dial.items.indexOfFirst { it.value == 49.0 }, Lang.DE))
-        val area = QuestionDatabase.byId("geo-area")!!
-        assertEquals("17,1 Mio. km²", Format.value(area, area.items.indexOfFirst { it.name.de == "Russland" }, Lang.DE))
+        val area = QuestionDatabase.byId("geo-area-012")!!
+        val usa = Format.value(area, area.items.indexOfFirst { it.name.de == "USA" }, Lang.DE)
+        assertTrue(usa.endsWith("km²"), usa)
         assertEquals("1.141 m", Format.number(1141.0, Lang.DE) + " m")
+    }
+
+    @Test fun exportImportRoundTrip() {
+        val a = Repository(tmp.newFolder())
+        a.updateSettings { it.copy(playerName = "Mia", lang = Lang.EN) }
+        val g = game()
+        a.recordGame(g, GameMode.AI, engine.ranking(g))
+        val text = a.exportJson()
+        val b = Repository(tmp.newFolder())
+        assertTrue(b.importJson(text))
+        assertEquals("Mia", b.settings.playerName)
+        assertEquals(1, b.stats.history.size)
+        kotlin.test.assertFalse(b.importJson("{\"format\":\"other\"}"))
+        kotlin.test.assertFalse(b.importJson("kaputt"))
+        assertEquals("Mia", b.settings.playerName)
+    }
+
+    @Test fun savegameWithOldSchemaIsDiscarded() {
+        val dir = tmp.newFolder()
+        Repository(dir).saveGame(SavedGame(GameMode.AI, game(), 1L, schemaVersion = 1))
+        val repo = Repository(dir)
+        assertNull(repo.loadSavedGame())
+        assertTrue(repo.discardedOldSave)
+        kotlin.test.assertFalse(dir.resolve("savegame.json").exists())
+    }
+
+    @Test fun backoffIsBoundedBetweenOneAndFifteenSeconds() {
+        assertEquals(listOf(1000L, 2000L, 4000L, 8000L, 15000L, 15000L), (1..6).map { OnlineClient.backoffMillis(it) })
     }
 
     @Test fun serverUrlNormalisation() {

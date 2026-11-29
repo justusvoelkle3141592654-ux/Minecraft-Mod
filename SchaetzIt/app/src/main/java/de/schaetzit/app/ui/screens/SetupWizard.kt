@@ -418,7 +418,7 @@ fun RuleEditor(rules: RuleConfig, showPoints: Boolean = true, onChange: (RuleCon
     Text(tr("Spiellänge (Durchgänge)", "Game length (cycles)"), style = Type.heading, color = p.onSurface)
     Text(tr("Ein Durchgang: Jeder beginnt einmal eine Runde (Standard laut Regel).", "One cycle: everyone starts one round (rulebook default)."), style = Type.small, color = p.muted)
     Spacer(Modifier.height(6.dp))
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { (1..3).forEach { c -> ChoiceChip("$c", rules.cycles == c, Modifier.weight(1f)) { onChange(rules.copy(cycles = c)) } } }
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { (1..RuleConfig.MAX_CYCLES).forEach { c -> ChoiceChip("$c", rules.cycles == c, Modifier.weight(1f)) { onChange(rules.copy(cycles = c)) } } }
     Spacer(Modifier.height(8.dp))
     LabeledSwitchRow(tr("Ein letztes Mal anzweifeln", "One last doubt"), rules.finalDoubt,
         tr("Nach dem neunten Begriff darf noch einmal angezweifelt werden (Spielregel).", "After the ninth item there is one more chance to doubt (rulebook).")) { onChange(rules.copy(finalDoubt = it)) }

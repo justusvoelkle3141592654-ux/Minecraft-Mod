@@ -17,6 +17,7 @@ import androidx.compose.ui.test.getBoundsInRoot
 import androidx.compose.ui.unit.center
 import androidx.test.core.app.ApplicationProvider
 import de.schaetzit.core.stats.GameMode
+import de.schaetzit.app.data.ThemeMode
 import de.schaetzit.core.model.GameAction
 import de.schaetzit.core.model.GameConfig
 import de.schaetzit.core.model.Lang
@@ -33,7 +34,7 @@ import kotlin.test.assertEquals
 
 /**
  * Drives the real Compose UI with touch gestures (no buttons) through a complete round setup
- * and the first turns, and stores screenshots in build/screenshots for visual review.
+ * and the first turns, and stores screenshots in docs/screenshots for visual review.
  */
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -41,7 +42,8 @@ import kotlin.test.assertEquals
 class UiFlowTest {
     @get:Rule val rule = androidx.compose.ui.test.junit4.createAndroidComposeRule<androidx.activity.ComponentActivity>()
 
-    private val outDir = File("build/screenshots").apply { mkdirs() }
+    /** Screenshots go to docs/screenshots (relative to the app module) for the documentation. */
+    private val outDir = File("../docs/screenshots").apply { mkdirs() }
 
     private fun shot(name: String) {
         rule.mainClock.advanceTimeBy(1500)
@@ -56,18 +58,44 @@ class UiFlowTest {
         return AppViewModel(app).also { it.updateSettings { s -> s.copy(music = false, sfx = false, lang = Lang.DE) } }
     }
 
-    @Test fun menuAndScreens() {
+    @Test fun splashLeadsToMenu() {
         val vm = vm()
         rule.mainClock.autoAdvance = false
         rule.setContent { App(vm) }
-        shot("01_menu")
-        vm.navigate(Screen.Wizard()); shot("02_wizard_mode")
-        vm.back(); vm.navigate(Screen.Stats); shot("03_stats")
-        vm.back(); vm.navigate(Screen.SettingsScreen); shot("04_settings")
-        vm.back(); vm.navigate(Screen.Rules); shot("05_rules")
-        vm.back(); vm.navigate(Screen.OnlineLobby); shot("06_online")
-        vm.back(); vm.navigate(Screen.Categories); shot("07_categories")
-        vm.back(); vm.navigate(Screen.About); shot("08_about")
+        assertEquals(Screen.Splash, vm.stack.value.last())
+        shot("00_splash")
+        rule.mainClock.advanceTimeBy(4000)
+        assertEquals(Screen.Menu, vm.stack.value.last())
+        rule.onNodeWithText("Spiel starten").assertExists()
+        rule.onNodeWithText("Statistiken").assertExists()
+    }
+
+    @Test fun menuAndScreensLightDe() = screens("de_light", Lang.DE, ThemeMode.LIGHT)
+
+    @Test fun menuAndScreensDarkEn() = screens("en_dark", Lang.EN, ThemeMode.DARK)
+
+    @Test @Config(qualifiers = "w891dp-h411dp-land-xxhdpi")
+    fun landscapeScreens() = screens("land", Lang.DE, ThemeMode.LIGHT, game = true)
+
+    private fun screens(tag: String, lang: Lang, theme: ThemeMode, game: Boolean = false) {
+        val vm = vm()
+        vm.updateSettings { it.copy(lang = lang, theme = theme) }
+        rule.mainClock.autoAdvance = false
+        rule.setContent { App(vm) }
+        vm.home()
+        shot("${tag}_01_menu")
+        vm.navigate(Screen.Wizard()); shot("${tag}_02_wizard_mode")
+        vm.back(); vm.navigate(Screen.Wizard(overview = true)); shot("${tag}_03_wizard_overview")
+        vm.back(); vm.navigate(Screen.Stats); shot("${tag}_04_stats")
+        vm.back(); vm.navigate(Screen.SettingsScreen); shot("${tag}_05_settings")
+        vm.back(); vm.navigate(Screen.Rules); shot("${tag}_06_rules")
+        vm.back(); vm.navigate(Screen.OnlineLobby); shot("${tag}_07_online")
+        vm.back(); vm.navigate(Screen.Categories); shot("${tag}_08_categories")
+        vm.back(); vm.navigate(Screen.About); shot("${tag}_09_about")
+        if (game) {
+            vm.startLocalGame(GameConfig(listOf(Player("h0", "Anna", 0), Player("h1", "Ben", 3)), firstStarter = 0, seed = 11), GameMode.LOCAL)
+            shot("${tag}_10_game")
+        }
     }
 
     @Test fun roundIsPlayedWithGestures() {
@@ -130,7 +158,7 @@ class UiFlowTest {
         dragToRail(1, true)
         assertEquals(2, session.state.value!!.arrangement.size)
         shot("14_placed")
-        rule.onNodeWithText("Fertig – weitergeben").performClick()
+        rule.onNodeWithText("Reihe festlegen – weitergeben").performClick()
         rule.mainClock.advanceTimeBy(1000)
         assertEquals(Phase.DECIDE, phase())
         assertEquals(1, session.state.value!!.current)
