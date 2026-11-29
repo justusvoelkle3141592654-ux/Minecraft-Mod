@@ -1,0 +1,36 @@
+# Spielregeln: Bestätigt vs. Annahme
+
+Grundlage: offizielle Spielanleitung „Schätz it“, moses. Verlag, Art.-Nr. 90152,
+2. Auflage 2024 (PDF auf moses-verlag.de). Die App formuliert die Regeln mit eigenen Worten.
+
+## Bestätigt durch die Anleitung (so umgesetzt)
+
+| Regel | Umsetzung |
+|---|---|
+| 2–5 Spieler | `RuleConfig.MIN_PLAYERS/MAX_PLAYERS`, Assistent verhindert andere Werte |
+| Material: Kartenhalter mit Kontrollfenster, Holzbalken, 9 Klötzchen, Fragenstapel | Spielbrett-Elemente |
+| Rundenstart: unterste Karte ziehen, Halter umdrehen, Karte von unten einschieben, zurückdrehen, Kontrollfenster mit Balken schließen, Karte hochschieben bis Frage + 2 Begriffe sichtbar | Phasen `DRAW_CARD` … `REVEAL_FIRST`, jede Phase ist eine eigene Geste |
+| Beginner ordnet die ersten zwei Klötzchen | Phase `PLACE` mit zwei offenen Klötzchen |
+| Nächste Person: durchwinken oder anzweifeln, danach neuen Begriff einordnen | `DECIDE` → `PLACE` |
+| Durchwinken: Person davor +2, auch wenn später ein Fehler auffällt | `pointsWave = 2` |
+| Zweifel berechtigt: Zweifler +1, Person davor 0, Klötzchen korrekt sortieren | `pointsCorrectDoubt = 1`, Phase `CORRECT_BLOCKS` (Fenster schließen erst bei korrekter Reihe) |
+| Zweifel unberechtigt: Zweifler −1, Person davor +2 | `pointsWrongDoubt = -1`, `pointsDoubtedButCorrect = 2` |
+| Nach dem 9. Begriff: ein letztes Mal anzweifeln; angezweifelte Person prüft heimlich; bei falscher Reihe darf neu sortiert werden, +1 bei Erfolg | `finalDoubt = true`, Phase `FINAL_RESORT`, `pointsFinalResort = 1` |
+| Nächste Runde beginnt die Person links vom letzten Beginner | `GameEngine.nextRound` |
+| Spielende, wenn jeder einmal begonnen hat; mehr Durchgänge möglich | `cycles` (1–3 im Assistenten) |
+| Gleichstand = geteilter Sieg | `GameEngine.winners/ranking` |
+| Stapel nach Schwierigkeit vorsortiert | Deck wird nach Schwierigkeit sortiert (leicht zuerst) |
+
+## Annahmen (nicht in der Anleitung geregelt)
+
+| Punkt | Annahme in der App | Änderbar |
+|---|---|---|
+| Kann der Punktestand unter 0 fallen? Die Punkteleiste beginnt bei „Start“. | Nein (Standard). | Einstellung „Negative Punktestände erlauben“ |
+| Wer beginnt die erste Runde? („wer sich zuletzt gehörig verschätzt hat“) | Zufall oder Auswahl im Assistenten | ja |
+| Darf man beim eigenen Zug bereits liegende Klötzchen verschieben? | Nein, nur die in diesem Zug gelegten (Tipp betrifft nur den neuen Begriff). Ausnahme: nach berechtigtem Zweifel und beim letzten Neu-Sortieren dürfen alle bewegt werden. | Code (`GameEngine.place`) |
+| „Heimliches Prüfen“ beim letzten Zweifel | Die App prüft automatisch und zeigt nur „korrekt/falsch“ an; die Lösung bleibt verdeckt. | – |
+| Zählweise „richtige Schätzung“ für die Statistik | Ein gelegtes Klötzchen steht relativ zu allen anderen richtig. | – |
+| Farbzuordnung der Klötzchen zu den Begriffen | Pro Karte zufällig, aber fest. | – |
+| Kartenanzahl | Die Originalkarten werden nicht verwendet; eigene Datenbank mit 62 Karten. | `tools/build_questions.py` |
+
+Alle Punktwerte stehen in `RuleConfig` und lassen sich zentral ändern.
