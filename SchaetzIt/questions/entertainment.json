@@ -1,0 +1,5029 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "ent-film-001",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann kam der Film heraus?",
+    "en": "When was the film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mary Poppins",
+      "en": "Mary Poppins"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Das Leben der Anderen",
+      "en": "The Lives of Others"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Zurück in die Zukunft",
+      "en": "Back to the Future"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Good Bye, Lenin!",
+      "en": "Good Bye, Lenin!"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Alien",
+      "en": "Alien"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Metropolis",
+      "en": "Metropolis"
+     },
+     "value": 1927
+    },
+    {
+     "name": {
+      "de": "Jurassic Park",
+      "en": "Jurassic Park"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Im Westen nichts Neues (Netflix)",
+      "en": "All Quiet on the Western Front (Netflix)"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Inception",
+      "en": "Inception"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "James Bond jagt Dr. No",
+      "en": "Dr. No"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Avengers: Endgame",
+      "en": "Avengers: Endgame"
+     },
+     "value": 2019
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-film-002",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann kam der Film heraus?",
+    "en": "When was the film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Metropolis",
+      "en": "Metropolis"
+     },
+     "value": 1927
+    },
+    {
+     "name": {
+      "de": "Barbie",
+      "en": "Barbie"
+     },
+     "value": 2023
+    },
+    {
+     "name": {
+      "de": "Harry Potter und der Stein der Weisen (Film)",
+      "en": "Harry Potter and the Philosopher's Stone (film)"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 1999
+    },
+    {
+     "name": {
+      "de": "Kevin – Allein zu Haus",
+      "en": "Home Alone"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Avengers: Endgame",
+      "en": "Avengers: Endgame"
+     },
+     "value": 2019
+    },
+    {
+     "name": {
+      "de": "James Bond jagt Dr. No",
+      "en": "Dr. No"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Das Boot",
+      "en": "Das Boot"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Mary Poppins",
+      "en": "Mary Poppins"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Krieg der Sterne",
+      "en": "Star Wars"
+     },
+     "value": 1977
+    },
+    {
+     "name": {
+      "de": "Zurück in die Zukunft",
+      "en": "Back to the Future"
+     },
+     "value": 1985
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-film-003",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann kam der Film heraus?",
+    "en": "When was the film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "James Bond jagt Dr. No",
+      "en": "Dr. No"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Harry Potter und der Stein der Weisen (Film)",
+      "en": "Harry Potter and the Philosopher's Stone (film)"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "2001: Odyssee im Weltraum",
+      "en": "2001: A Space Odyssey"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Barbie",
+      "en": "Barbie"
+     },
+     "value": 2023
+    },
+    {
+     "name": {
+      "de": "Psycho",
+      "en": "Psycho"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Der weiße Hai",
+      "en": "Jaws"
+     },
+     "value": 1975
+    },
+    {
+     "name": {
+      "de": "Casablanca",
+      "en": "Casablanca"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Avatar",
+      "en": "Avatar"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Avengers: Endgame",
+      "en": "Avengers: Endgame"
+     },
+     "value": 2019
+    },
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 1999
+    },
+    {
+     "name": {
+      "de": "Krieg der Sterne",
+      "en": "Star Wars"
+     },
+     "value": 1977
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-film-004",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam der Film heraus?",
+    "en": "When was the film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Im Westen nichts Neues (Netflix)",
+      "en": "All Quiet on the Western Front (Netflix)"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "King Kong und die weiße Frau",
+      "en": "King Kong"
+     },
+     "value": 1933
+    },
+    {
+     "name": {
+      "de": "Forrest Gump",
+      "en": "Forrest Gump"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Die unendliche Geschichte (Film)",
+      "en": "The NeverEnding Story (film)"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Inception",
+      "en": "Inception"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Kevin – Allein zu Haus",
+      "en": "Home Alone"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Psycho",
+      "en": "Psycho"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "E.T. – Der Außerirdische",
+      "en": "E.T. the Extra-Terrestrial"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "Das Leben der Anderen",
+      "en": "The Lives of Others"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Good Bye, Lenin!",
+      "en": "Good Bye, Lenin!"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Alien",
+      "en": "Alien"
+     },
+     "value": 1979
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-film-005",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam der Film heraus?",
+    "en": "When was the film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zurück in die Zukunft",
+      "en": "Back to the Future"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Mary Poppins",
+      "en": "Mary Poppins"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Kevin – Allein zu Haus",
+      "en": "Home Alone"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Lola rennt",
+      "en": "Run Lola Run"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Alien",
+      "en": "Alien"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Harry Potter und der Stein der Weisen (Film)",
+      "en": "Harry Potter and the Philosopher's Stone (film)"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Metropolis",
+      "en": "Metropolis"
+     },
+     "value": 1927
+    },
+    {
+     "name": {
+      "de": "Barbie",
+      "en": "Barbie"
+     },
+     "value": 2023
+    },
+    {
+     "name": {
+      "de": "Avatar",
+      "en": "Avatar"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "King Kong und die weiße Frau",
+      "en": "King Kong"
+     },
+     "value": 1933
+    },
+    {
+     "name": {
+      "de": "Der weiße Hai",
+      "en": "Jaws"
+     },
+     "value": 1975
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-film-006",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam der Film heraus?",
+    "en": "When was the film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Das Boot",
+      "en": "Das Boot"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Casablanca",
+      "en": "Casablanca"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Barbie",
+      "en": "Barbie"
+     },
+     "value": 2023
+    },
+    {
+     "name": {
+      "de": "Mary Poppins",
+      "en": "Mary Poppins"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Zurück in die Zukunft",
+      "en": "Back to the Future"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Avatar",
+      "en": "Avatar"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Jurassic Park",
+      "en": "Jurassic Park"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Alien",
+      "en": "Alien"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Kevin – Allein zu Haus",
+      "en": "Home Alone"
+     },
+     "value": 1990
+    },
+    {
+     "name": {
+      "de": "Dirty Dancing",
+      "en": "Dirty Dancing"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Metropolis",
+      "en": "Metropolis"
+     },
+     "value": 1927
+    },
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 1999
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-film-007",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam der Film heraus?",
+    "en": "When was the film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vom Winde verweht",
+      "en": "Gone with the Wind"
+     },
+     "value": 1939
+    },
+    {
+     "name": {
+      "de": "Krieg der Sterne",
+      "en": "Star Wars"
+     },
+     "value": 1977
+    },
+    {
+     "name": {
+      "de": "Sissi",
+      "en": "Sissi"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Dirty Dancing",
+      "en": "Dirty Dancing"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "2001: Odyssee im Weltraum",
+      "en": "2001: A Space Odyssey"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Das Boot",
+      "en": "Das Boot"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Der Pate",
+      "en": "The Godfather"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Mary Poppins",
+      "en": "Mary Poppins"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "James Bond jagt Dr. No",
+      "en": "Dr. No"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Alien",
+      "en": "Alien"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Jurassic Park",
+      "en": "Jurassic Park"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Avengers: Endgame",
+      "en": "Avengers: Endgame"
+     },
+     "value": 2019
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-film-008",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam der Film heraus?",
+    "en": "When was the film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "King Kong und die weiße Frau",
+      "en": "King Kong"
+     },
+     "value": 1933
+    },
+    {
+     "name": {
+      "de": "Casablanca",
+      "en": "Casablanca"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Psycho",
+      "en": "Psycho"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Zurück in die Zukunft",
+      "en": "Back to the Future"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Jurassic Park",
+      "en": "Jurassic Park"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Barbie",
+      "en": "Barbie"
+     },
+     "value": 2023
+    },
+    {
+     "name": {
+      "de": "Dirty Dancing",
+      "en": "Dirty Dancing"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "E.T. – Der Außerirdische",
+      "en": "E.T. the Extra-Terrestrial"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 1999
+    },
+    {
+     "name": {
+      "de": "Ist das Leben nicht schön?",
+      "en": "It's a Wonderful Life"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Das Leben der Anderen",
+      "en": "The Lives of Others"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "2001: Odyssee im Weltraum",
+      "en": "2001: A Space Odyssey"
+     },
+     "value": 1968
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-music-009",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde das Werk veröffentlicht bzw. uraufgeführt?",
+    "en": "When was the work released or premiered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Britney Spears: …Baby One More Time",
+      "en": "Britney Spears: …Baby One More Time"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Elvis Presley: Heartbreak Hotel",
+      "en": "Elvis Presley: Heartbreak Hotel"
+     },
+     "value": 1956
+    },
+    {
+     "name": {
+      "de": "ABBA: Waterloo (ESC-Sieg)",
+      "en": "ABBA: Waterloo (Eurovision win)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Helene Fischer: Atemlos durch die Nacht",
+      "en": "Helene Fischer: Atemlos durch die Nacht"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Beethoven: 9. Sinfonie",
+      "en": "Beethoven: Symphony No. 9"
+     },
+     "value": 1824
+    },
+    {
+     "name": {
+      "de": "The Rolling Stones: Satisfaction",
+      "en": "The Rolling Stones: Satisfaction"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "Spice Girls: Wannabe",
+      "en": "Spice Girls: Wannabe"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "AC/DC: Highway to Hell",
+      "en": "AC/DC: Highway to Hell"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "John Lennon: Imagine",
+      "en": "John Lennon: Imagine"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Mozart: Die Zauberflöte",
+      "en": "Mozart: The Magic Flute"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "Hamilton (Musical)",
+      "en": "Hamilton (musical)"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Nirvana: Nevermind",
+      "en": "Nirvana: Nevermind"
+     },
+     "value": 1991
+    }
+   ],
+   "source": {
+    "title": "Discogs – Veröffentlichungsdaten / Werkverzeichnisse",
+    "publisher": "Discogs / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.discogs.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-music-010",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde das Werk veröffentlicht bzw. uraufgeführt?",
+    "en": "When was the work released or premiered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bernstein: West Side Story (Musical)",
+      "en": "Bernstein: West Side Story (musical)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Nirvana: Nevermind",
+      "en": "Nirvana: Nevermind"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "ABBA: Waterloo (ESC-Sieg)",
+      "en": "ABBA: Waterloo (Eurovision win)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Luis Fonsi: Despacito",
+      "en": "Luis Fonsi: Despacito"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Beyoncé: Crazy in Love",
+      "en": "Beyoncé: Crazy in Love"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Psy: Gangnam Style",
+      "en": "Psy: Gangnam Style"
+     },
+     "value": 2012
+    },
+    {
+     "name": {
+      "de": "Das Phantom der Oper (Musical)",
+      "en": "The Phantom of the Opera (musical)"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "The Beatles: Please Please Me (Album)",
+      "en": "The Beatles: Please Please Me (album)"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Michael Jackson: Thriller",
+      "en": "Michael Jackson: Thriller"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "Tschaikowsky: Schwanensee",
+      "en": "Tchaikovsky: Swan Lake"
+     },
+     "value": 1877
+    },
+    {
+     "name": {
+      "de": "The Beatles: Abbey Road",
+      "en": "The Beatles: Abbey Road"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Taylor Swift: Anti-Hero",
+      "en": "Taylor Swift: Anti-Hero"
+     },
+     "value": 2022
+    }
+   ],
+   "source": {
+    "title": "Discogs – Veröffentlichungsdaten / Werkverzeichnisse",
+    "publisher": "Discogs / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.discogs.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-music-011",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde das Werk veröffentlicht bzw. uraufgeführt?",
+    "en": "When was the work released or premiered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "ABBA: Waterloo (ESC-Sieg)",
+      "en": "ABBA: Waterloo (Eurovision win)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Helene Fischer: Atemlos durch die Nacht",
+      "en": "Helene Fischer: Atemlos durch die Nacht"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Elvis Presley: Heartbreak Hotel",
+      "en": "Elvis Presley: Heartbreak Hotel"
+     },
+     "value": 1956
+    },
+    {
+     "name": {
+      "de": "Nirvana: Nevermind",
+      "en": "Nirvana: Nevermind"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Hamilton (Musical)",
+      "en": "Hamilton (musical)"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Lena: Satellite (ESC-Sieg)",
+      "en": "Lena: Satellite (Eurovision win)"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Madonna: Like a Virgin",
+      "en": "Madonna: Like a Virgin"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Britney Spears: …Baby One More Time",
+      "en": "Britney Spears: …Baby One More Time"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "The Beatles: Please Please Me (Album)",
+      "en": "The Beatles: Please Please Me (album)"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "The Beatles: Abbey Road",
+      "en": "The Beatles: Abbey Road"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Michael Jackson: Thriller",
+      "en": "Michael Jackson: Thriller"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "Tschaikowsky: Schwanensee",
+      "en": "Tchaikovsky: Swan Lake"
+     },
+     "value": 1877
+    }
+   ],
+   "source": {
+    "title": "Discogs – Veröffentlichungsdaten / Werkverzeichnisse",
+    "publisher": "Discogs / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.discogs.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-music-012",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde das Werk veröffentlicht bzw. uraufgeführt?",
+    "en": "When was the work released or premiered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cats (Musical, London)",
+      "en": "Cats (musical, London)"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Helene Fischer: Atemlos durch die Nacht",
+      "en": "Helene Fischer: Atemlos durch die Nacht"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Britney Spears: …Baby One More Time",
+      "en": "Britney Spears: …Baby One More Time"
+     },
+     "value": 1998
+    },
+    {
+     "name": {
+      "de": "Luis Fonsi: Despacito",
+      "en": "Luis Fonsi: Despacito"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Lena: Satellite (ESC-Sieg)",
+      "en": "Lena: Satellite (Eurovision win)"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "The Beatles: Abbey Road",
+      "en": "The Beatles: Abbey Road"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Nirvana: Nevermind",
+      "en": "Nirvana: Nevermind"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Madonna: Like a Virgin",
+      "en": "Madonna: Like a Virgin"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "The Rolling Stones: Satisfaction",
+      "en": "The Rolling Stones: Satisfaction"
+     },
+     "value": 1965
+    },
+    {
+     "name": {
+      "de": "AC/DC: Highway to Hell",
+      "en": "AC/DC: Highway to Hell"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Bernstein: West Side Story (Musical)",
+      "en": "Bernstein: West Side Story (musical)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Tschaikowsky: Schwanensee",
+      "en": "Tchaikovsky: Swan Lake"
+     },
+     "value": 1877
+    }
+   ],
+   "source": {
+    "title": "Discogs – Veröffentlichungsdaten / Werkverzeichnisse",
+    "publisher": "Discogs / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.discogs.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-music-013",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Werk veröffentlicht bzw. uraufgeführt?",
+    "en": "When was the work released or premiered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tschaikowsky: Schwanensee",
+      "en": "Tchaikovsky: Swan Lake"
+     },
+     "value": 1877
+    },
+    {
+     "name": {
+      "de": "Helene Fischer: Atemlos durch die Nacht",
+      "en": "Helene Fischer: Atemlos durch die Nacht"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Elvis Presley: Heartbreak Hotel",
+      "en": "Elvis Presley: Heartbreak Hotel"
+     },
+     "value": 1956
+    },
+    {
+     "name": {
+      "de": "Nirvana: Nevermind",
+      "en": "Nirvana: Nevermind"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Das Phantom der Oper (Musical)",
+      "en": "The Phantom of the Opera (musical)"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "The Beatles: Please Please Me (Album)",
+      "en": "The Beatles: Please Please Me (album)"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Beyoncé: Crazy in Love",
+      "en": "Beyoncé: Crazy in Love"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Spice Girls: Wannabe",
+      "en": "Spice Girls: Wannabe"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "John Lennon: Imagine",
+      "en": "John Lennon: Imagine"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Cats (Musical, London)",
+      "en": "Cats (musical, London)"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Luis Fonsi: Despacito",
+      "en": "Luis Fonsi: Despacito"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Hamilton (Musical)",
+      "en": "Hamilton (musical)"
+     },
+     "value": 2015
+    }
+   ],
+   "source": {
+    "title": "Discogs – Veröffentlichungsdaten / Werkverzeichnisse",
+    "publisher": "Discogs / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.discogs.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-music-014",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde das Werk veröffentlicht bzw. uraufgeführt?",
+    "en": "When was the work released or premiered?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mozart: Die Zauberflöte",
+      "en": "Mozart: The Magic Flute"
+     },
+     "value": 1791
+    },
+    {
+     "name": {
+      "de": "ABBA: Waterloo (ESC-Sieg)",
+      "en": "ABBA: Waterloo (Eurovision win)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Das Phantom der Oper (Musical)",
+      "en": "The Phantom of the Opera (musical)"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Bernstein: West Side Story (Musical)",
+      "en": "Bernstein: West Side Story (musical)"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "The Beatles: Abbey Road",
+      "en": "The Beatles: Abbey Road"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Nena: 99 Luftballons",
+      "en": "Nena: 99 Luftballons"
+     },
+     "value": 1983
+    },
+    {
+     "name": {
+      "de": "Helene Fischer: Atemlos durch die Nacht",
+      "en": "Helene Fischer: Atemlos durch die Nacht"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Lena: Satellite (ESC-Sieg)",
+      "en": "Lena: Satellite (Eurovision win)"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Cats (Musical, London)",
+      "en": "Cats (musical, London)"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Tschaikowsky: Schwanensee",
+      "en": "Tchaikovsky: Swan Lake"
+     },
+     "value": 1877
+    },
+    {
+     "name": {
+      "de": "Luis Fonsi: Despacito",
+      "en": "Luis Fonsi: Despacito"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Spice Girls: Wannabe",
+      "en": "Spice Girls: Wannabe"
+     },
+     "value": 1996
+    }
+   ],
+   "source": {
+    "title": "Discogs – Veröffentlichungsdaten / Werkverzeichnisse",
+    "publisher": "Discogs / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.discogs.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-book-015",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann erschien das Buch zum ersten Mal?",
+    "en": "When was the book first published?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ende: Momo",
+      "en": "Ende: Momo"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Collins: Die Tribute von Panem",
+      "en": "Collins: The Hunger Games"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Doyle: Eine Studie in Scharlachrot",
+      "en": "Doyle: A Study in Scarlet"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "Saint-Exupéry: Der kleine Prinz",
+      "en": "Saint-Exupéry: The Little Prince"
+     },
+     "value": 1943
+    },
+    {
+     "name": {
+      "de": "Ende: Jim Knopf und Lukas der Lokomotivführer",
+      "en": "Ende: Jim Button and Luke the Engine Driver"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Spyri: Heidi",
+      "en": "Spyri: Heidi"
+     },
+     "value": 1880
+    },
+    {
+     "name": {
+      "de": "Busch: Max und Moritz",
+      "en": "Busch: Max and Moritz"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Funke: Tintenherz",
+      "en": "Funke: Inkheart"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Grimms Kinder- und Hausmärchen",
+      "en": "Grimms' Fairy Tales"
+     },
+     "value": 1812
+    },
+    {
+     "name": {
+      "de": "Rowling: Harry Potter und der Stein der Weisen",
+      "en": "Rowling: Harry Potter and the Philosopher's Stone"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Defoe: Robinson Crusoe",
+      "en": "Defoe: Robinson Crusoe"
+     },
+     "value": 1719
+    },
+    {
+     "name": {
+      "de": "Goethe: Die Leiden des jungen Werthers",
+      "en": "Goethe: The Sorrows of Young Werther"
+     },
+     "value": 1774
+    }
+   ],
+   "source": {
+    "title": "Katalog der Deutschen Nationalbibliothek / Erstausgaben",
+    "publisher": "Deutsche Nationalbibliothek / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-book-016",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann erschien das Buch zum ersten Mal?",
+    "en": "When was the book first published?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tolkien: Der Hobbit",
+      "en": "Tolkien: The Hobbit"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Rowling: Harry Potter und der Stein der Weisen",
+      "en": "Rowling: Harry Potter and the Philosopher's Stone"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Goethe: Faust I",
+      "en": "Goethe: Faust, Part One"
+     },
+     "value": 1808
+    },
+    {
+     "name": {
+      "de": "Eco: Der Name der Rose",
+      "en": "Eco: The Name of the Rose"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Shelley: Frankenstein",
+      "en": "Shelley: Frankenstein"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Tolstoi: Krieg und Frieden",
+      "en": "Tolstoy: War and Peace"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Kinney: Gregs Tagebuch",
+      "en": "Kinney: Diary of a Wimpy Kid"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Stevenson: Die Schatzinsel",
+      "en": "Stevenson: Treasure Island"
+     },
+     "value": 1883
+    },
+    {
+     "name": {
+      "de": "Goethe: Die Leiden des jungen Werthers",
+      "en": "Goethe: The Sorrows of Young Werther"
+     },
+     "value": 1774
+    },
+    {
+     "name": {
+      "de": "Süskind: Das Parfum",
+      "en": "Süskind: Perfume"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Spyri: Heidi",
+      "en": "Spyri: Heidi"
+     },
+     "value": 1880
+    },
+    {
+     "name": {
+      "de": "Mann: Der Zauberberg",
+      "en": "Mann: The Magic Mountain"
+     },
+     "value": 1924
+    }
+   ],
+   "source": {
+    "title": "Katalog der Deutschen Nationalbibliothek / Erstausgaben",
+    "publisher": "Deutsche Nationalbibliothek / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-book-017",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien das Buch zum ersten Mal?",
+    "en": "When was the book first published?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Funke: Tintenherz",
+      "en": "Funke: Inkheart"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Rowling: Harry Potter und der Stein der Weisen",
+      "en": "Rowling: Harry Potter and the Philosopher's Stone"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Orwell: 1984",
+      "en": "Orwell: Nineteen Eighty-Four"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Busch: Max und Moritz",
+      "en": "Busch: Max and Moritz"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Dickens: Oliver Twist",
+      "en": "Dickens: Oliver Twist"
+     },
+     "value": 1838
+    },
+    {
+     "name": {
+      "de": "Kästner: Emil und die Detektive",
+      "en": "Kästner: Emil and the Detectives"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Ende: Die unendliche Geschichte",
+      "en": "Ende: The Neverending Story"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Stevenson: Die Schatzinsel",
+      "en": "Stevenson: Treasure Island"
+     },
+     "value": 1883
+    },
+    {
+     "name": {
+      "de": "Ende: Jim Knopf und Lukas der Lokomotivführer",
+      "en": "Ende: Jim Button and Luke the Engine Driver"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Spyri: Heidi",
+      "en": "Spyri: Heidi"
+     },
+     "value": 1880
+    },
+    {
+     "name": {
+      "de": "Saint-Exupéry: Der kleine Prinz",
+      "en": "Saint-Exupéry: The Little Prince"
+     },
+     "value": 1943
+    },
+    {
+     "name": {
+      "de": "Lindgren: Pippi Langstrumpf",
+      "en": "Lindgren: Pippi Longstocking"
+     },
+     "value": 1945
+    }
+   ],
+   "source": {
+    "title": "Katalog der Deutschen Nationalbibliothek / Erstausgaben",
+    "publisher": "Deutsche Nationalbibliothek / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-book-018",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien das Buch zum ersten Mal?",
+    "en": "When was the book first published?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cervantes: Don Quijote (Teil 1)",
+      "en": "Cervantes: Don Quixote (part 1)"
+     },
+     "value": 1605
+    },
+    {
+     "name": {
+      "de": "Dickens: Oliver Twist",
+      "en": "Dickens: Oliver Twist"
+     },
+     "value": 1838
+    },
+    {
+     "name": {
+      "de": "Busch: Max und Moritz",
+      "en": "Busch: Max and Moritz"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Ende: Die unendliche Geschichte",
+      "en": "Ende: The Neverending Story"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Saint-Exupéry: Der kleine Prinz",
+      "en": "Saint-Exupéry: The Little Prince"
+     },
+     "value": 1943
+    },
+    {
+     "name": {
+      "de": "Defoe: Robinson Crusoe",
+      "en": "Defoe: Robinson Crusoe"
+     },
+     "value": 1719
+    },
+    {
+     "name": {
+      "de": "Stevenson: Die Schatzinsel",
+      "en": "Stevenson: Treasure Island"
+     },
+     "value": 1883
+    },
+    {
+     "name": {
+      "de": "Shelley: Frankenstein",
+      "en": "Shelley: Frankenstein"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Ende: Momo",
+      "en": "Ende: Momo"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Swift: Gullivers Reisen",
+      "en": "Swift: Gulliver's Travels"
+     },
+     "value": 1726
+    },
+    {
+     "name": {
+      "de": "Spyri: Heidi",
+      "en": "Spyri: Heidi"
+     },
+     "value": 1880
+    },
+    {
+     "name": {
+      "de": "Kästner: Emil und die Detektive",
+      "en": "Kästner: Emil and the Detectives"
+     },
+     "value": 1929
+    }
+   ],
+   "source": {
+    "title": "Katalog der Deutschen Nationalbibliothek / Erstausgaben",
+    "publisher": "Deutsche Nationalbibliothek / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-book-019",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann erschien das Buch zum ersten Mal?",
+    "en": "When was the book first published?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Grimms Kinder- und Hausmärchen",
+      "en": "Grimms' Fairy Tales"
+     },
+     "value": 1812
+    },
+    {
+     "name": {
+      "de": "Mann: Der Zauberberg",
+      "en": "Mann: The Magic Mountain"
+     },
+     "value": 1924
+    },
+    {
+     "name": {
+      "de": "Stevenson: Die Schatzinsel",
+      "en": "Stevenson: Treasure Island"
+     },
+     "value": 1883
+    },
+    {
+     "name": {
+      "de": "Tolstoi: Krieg und Frieden",
+      "en": "Tolstoy: War and Peace"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Funke: Tintenherz",
+      "en": "Funke: Inkheart"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Defoe: Robinson Crusoe",
+      "en": "Defoe: Robinson Crusoe"
+     },
+     "value": 1719
+    },
+    {
+     "name": {
+      "de": "Stoker: Dracula",
+      "en": "Stoker: Dracula"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Eco: Der Name der Rose",
+      "en": "Eco: The Name of the Rose"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Tolkien: Die Gefährten",
+      "en": "Tolkien: The Fellowship of the Ring"
+     },
+     "value": 1954
+    },
+    {
+     "name": {
+      "de": "Doyle: Eine Studie in Scharlachrot",
+      "en": "Doyle: A Study in Scarlet"
+     },
+     "value": 1887
+    },
+    {
+     "name": {
+      "de": "Swift: Gullivers Reisen",
+      "en": "Swift: Gulliver's Travels"
+     },
+     "value": 1726
+    },
+    {
+     "name": {
+      "de": "Orwell: 1984",
+      "en": "Orwell: Nineteen Eighty-Four"
+     },
+     "value": 1949
+    }
+   ],
+   "source": {
+    "title": "Katalog der Deutschen Nationalbibliothek / Erstausgaben",
+    "publisher": "Deutsche Nationalbibliothek / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-book-020",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann erschien das Buch zum ersten Mal?",
+    "en": "When was the book first published?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Süskind: Das Parfum",
+      "en": "Süskind: Perfume"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Lindgren: Pippi Langstrumpf",
+      "en": "Lindgren: Pippi Longstocking"
+     },
+     "value": 1945
+    },
+    {
+     "name": {
+      "de": "Cervantes: Don Quijote (Teil 1)",
+      "en": "Cervantes: Don Quixote (part 1)"
+     },
+     "value": 1605
+    },
+    {
+     "name": {
+      "de": "Ende: Momo",
+      "en": "Ende: Momo"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Shelley: Frankenstein",
+      "en": "Shelley: Frankenstein"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Busch: Max und Moritz",
+      "en": "Busch: Max and Moritz"
+     },
+     "value": 1865
+    },
+    {
+     "name": {
+      "de": "Tolkien: Die Gefährten",
+      "en": "Tolkien: The Fellowship of the Ring"
+     },
+     "value": 1954
+    },
+    {
+     "name": {
+      "de": "Stoker: Dracula",
+      "en": "Stoker: Dracula"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Spyri: Heidi",
+      "en": "Spyri: Heidi"
+     },
+     "value": 1880
+    },
+    {
+     "name": {
+      "de": "Collins: Die Tribute von Panem",
+      "en": "Collins: The Hunger Games"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Tolstoi: Krieg und Frieden",
+      "en": "Tolstoy: War and Peace"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Kästner: Emil und die Detektive",
+      "en": "Kästner: Emil and the Detectives"
+     },
+     "value": 1929
+    }
+   ],
+   "source": {
+    "title": "Katalog der Deutschen Nationalbibliothek / Erstausgaben",
+    "publisher": "Deutsche Nationalbibliothek / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-book-021",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann erschien das Buch zum ersten Mal?",
+    "en": "When was the book first published?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cervantes: Don Quijote (Teil 1)",
+      "en": "Cervantes: Don Quixote (part 1)"
+     },
+     "value": 1605
+    },
+    {
+     "name": {
+      "de": "Orwell: 1984",
+      "en": "Orwell: Nineteen Eighty-Four"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Rowling: Harry Potter und der Stein der Weisen",
+      "en": "Rowling: Harry Potter and the Philosopher's Stone"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Funke: Tintenherz",
+      "en": "Funke: Inkheart"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Kästner: Emil und die Detektive",
+      "en": "Kästner: Emil and the Detectives"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Saint-Exupéry: Der kleine Prinz",
+      "en": "Saint-Exupéry: The Little Prince"
+     },
+     "value": 1943
+    },
+    {
+     "name": {
+      "de": "Stevenson: Die Schatzinsel",
+      "en": "Stevenson: Treasure Island"
+     },
+     "value": 1883
+    },
+    {
+     "name": {
+      "de": "Tolstoi: Krieg und Frieden",
+      "en": "Tolstoy: War and Peace"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Ende: Die unendliche Geschichte",
+      "en": "Ende: The Neverending Story"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Ende: Momo",
+      "en": "Ende: Momo"
+     },
+     "value": 1973
+    },
+    {
+     "name": {
+      "de": "Swift: Gullivers Reisen",
+      "en": "Swift: Gulliver's Travels"
+     },
+     "value": 1726
+    },
+    {
+     "name": {
+      "de": "Busch: Max und Moritz",
+      "en": "Busch: Max and Moritz"
+     },
+     "value": 1865
+    }
+   ],
+   "source": {
+    "title": "Katalog der Deutschen Nationalbibliothek / Erstausgaben",
+    "publisher": "Deutsche Nationalbibliothek / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-tv-022",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann lief die erste Folge?",
+    "en": "When did the first episode air?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Big Brother (Deutschland)",
+      "en": "Big Brother (Germany)"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Wetten, dass..?",
+      "en": "Wetten, dass..?"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Game of Thrones",
+      "en": "Game of Thrones"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Friends",
+      "en": "Friends"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Tatort",
+      "en": "Tatort"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Die Simpsons",
+      "en": "The Simpsons"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Doctor Who",
+      "en": "Doctor Who"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Deutschland sucht den Superstar",
+      "en": "Deutschland sucht den Superstar"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Squid Game",
+      "en": "Squid Game"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Gute Zeiten, schlechte Zeiten",
+      "en": "Gute Zeiten, schlechte Zeiten"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Stranger Things",
+      "en": "Stranger Things"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Bonanza",
+      "en": "Bonanza"
+     },
+     "value": 1959
+    }
+   ],
+   "source": {
+    "title": "Fernsehlexikon – Erstausstrahlungen",
+    "publisher": "fernsehserien.de / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.fernsehserien.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-tv-023",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann lief die erste Folge?",
+    "en": "When did the first episode air?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Deutschland sucht den Superstar",
+      "en": "Deutschland sucht den Superstar"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Die Muppet Show",
+      "en": "The Muppet Show"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Bonanza",
+      "en": "Bonanza"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Stranger Things",
+      "en": "Stranger Things"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Dallas",
+      "en": "Dallas"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Friends",
+      "en": "Friends"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Die Simpsons",
+      "en": "The Simpsons"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Raumschiff Enterprise",
+      "en": "Star Trek"
+     },
+     "value": 1966
+    },
+    {
+     "name": {
+      "de": "Game of Thrones",
+      "en": "Game of Thrones"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Lindenstraße",
+      "en": "Lindenstraße"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Die Sendung mit der Maus",
+      "en": "Die Sendung mit der Maus"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Big Brother (Deutschland)",
+      "en": "Big Brother (Germany)"
+     },
+     "value": 2000
+    }
+   ],
+   "source": {
+    "title": "Fernsehlexikon – Erstausstrahlungen",
+    "publisher": "fernsehserien.de / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.fernsehserien.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-tv-024",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann lief die erste Folge?",
+    "en": "When did the first episode air?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Big Brother (Deutschland)",
+      "en": "Big Brother (Germany)"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Wetten, dass..?",
+      "en": "Wetten, dass..?"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Die Sendung mit der Maus",
+      "en": "Die Sendung mit der Maus"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Dallas",
+      "en": "Dallas"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Unser Sandmännchen",
+      "en": "Unser Sandmännchen"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Game of Thrones",
+      "en": "Game of Thrones"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Sesamstraße (USA)",
+      "en": "Sesame Street (USA)"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Lindenstraße",
+      "en": "Lindenstraße"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Lost",
+      "en": "Lost"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Gute Zeiten, schlechte Zeiten",
+      "en": "Gute Zeiten, schlechte Zeiten"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Die Simpsons",
+      "en": "The Simpsons"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Deutschland sucht den Superstar",
+      "en": "Deutschland sucht den Superstar"
+     },
+     "value": 2002
+    }
+   ],
+   "source": {
+    "title": "Fernsehlexikon – Erstausstrahlungen",
+    "publisher": "fernsehserien.de / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.fernsehserien.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-tv-025",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann lief die erste Folge?",
+    "en": "When did the first episode air?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Deutschland sucht den Superstar",
+      "en": "Deutschland sucht den Superstar"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Lost",
+      "en": "Lost"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Die Muppet Show",
+      "en": "The Muppet Show"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Tagesschau",
+      "en": "Tagesschau"
+     },
+     "value": 1952
+    },
+    {
+     "name": {
+      "de": "Die Sendung mit der Maus",
+      "en": "Die Sendung mit der Maus"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Breaking Bad",
+      "en": "Breaking Bad"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Doctor Who",
+      "en": "Doctor Who"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Sesamstraße (USA)",
+      "en": "Sesame Street (USA)"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Wetten, dass..?",
+      "en": "Wetten, dass..?"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Lindenstraße",
+      "en": "Lindenstraße"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Unser Sandmännchen",
+      "en": "Unser Sandmännchen"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Die Simpsons",
+      "en": "The Simpsons"
+     },
+     "value": 1989
+    }
+   ],
+   "source": {
+    "title": "Fernsehlexikon – Erstausstrahlungen",
+    "publisher": "fernsehserien.de / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.fernsehserien.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-tv-026",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann lief die erste Folge?",
+    "en": "When did the first episode air?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lost",
+      "en": "Lost"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Squid Game",
+      "en": "Squid Game"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Deutschland sucht den Superstar",
+      "en": "Deutschland sucht den Superstar"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Wetten, dass..?",
+      "en": "Wetten, dass..?"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Bonanza",
+      "en": "Bonanza"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Game of Thrones",
+      "en": "Game of Thrones"
+     },
+     "value": 2011
+    },
+    {
+     "name": {
+      "de": "Lindenstraße",
+      "en": "Lindenstraße"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Friends",
+      "en": "Friends"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Breaking Bad",
+      "en": "Breaking Bad"
+     },
+     "value": 2008
+    },
+    {
+     "name": {
+      "de": "Doctor Who",
+      "en": "Doctor Who"
+     },
+     "value": 1963
+    },
+    {
+     "name": {
+      "de": "Stranger Things",
+      "en": "Stranger Things"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Tagesschau",
+      "en": "Tagesschau"
+     },
+     "value": 1952
+    }
+   ],
+   "source": {
+    "title": "Fernsehlexikon – Erstausstrahlungen",
+    "publisher": "fernsehserien.de / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.fernsehserien.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-game-027",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann erschien das Spiel?",
+    "en": "When was the game released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Die Siedler von Catan",
+      "en": "The Settlers of Catan"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Jenga",
+      "en": "Jenga"
+     },
+     "value": 1983
+    },
+    {
+     "name": {
+      "de": "Mensch ärgere Dich nicht",
+      "en": "Mensch ärgere Dich nicht"
+     },
+     "value": 1914
+    },
+    {
+     "name": {
+      "de": "Carcassonne",
+      "en": "Carcassonne"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Uno",
+      "en": "Uno"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Fortnite",
+      "en": "Fortnite"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Scrabble (als „Criss-Crosswords“, Verkauf)",
+      "en": "Scrabble (sold as Criss-Crosswords)"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Monopoly",
+      "en": "Monopoly"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Wii Sports",
+      "en": "Wii Sports"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Grand Theft Auto",
+      "en": "Grand Theft Auto"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Spiel des Lebens",
+      "en": "The Game of Life"
+     },
+     "value": 1960
+    }
+   ],
+   "source": {
+    "title": "Spiele- und Videospielgeschichte (Erstveröffentlichung)",
+    "publisher": "Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-game-028",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann erschien das Spiel?",
+    "en": "When was the game released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tetris",
+      "en": "Tetris"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "Pong",
+      "en": "Pong"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Carcassonne",
+      "en": "Carcassonne"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Scrabble (als „Criss-Crosswords“, Verkauf)",
+      "en": "Scrabble (sold as Criss-Crosswords)"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Space Invaders",
+      "en": "Space Invaders"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Minecraft (erste Version)",
+      "en": "Minecraft (first version)"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Pokémon Rot und Grün",
+      "en": "Pokémon Red and Green"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "World of Warcraft",
+      "en": "World of Warcraft"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Among Us",
+      "en": "Among Us"
+     },
+     "value": 2018
+    },
+    {
+     "name": {
+      "de": "Spiel des Lebens",
+      "en": "The Game of Life"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Mensch ärgere Dich nicht",
+      "en": "Mensch ärgere Dich nicht"
+     },
+     "value": 1914
+    }
+   ],
+   "source": {
+    "title": "Spiele- und Videospielgeschichte (Erstveröffentlichung)",
+    "publisher": "Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-game-029",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann erschien das Spiel?",
+    "en": "When was the game released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tetris",
+      "en": "Tetris"
+     },
+     "value": 1984
+    },
+    {
+     "name": {
+      "de": "The Legend of Zelda",
+      "en": "The Legend of Zelda"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Wii Sports",
+      "en": "Wii Sports"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Carcassonne",
+      "en": "Carcassonne"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Fortnite",
+      "en": "Fortnite"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Grand Theft Auto",
+      "en": "Grand Theft Auto"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Space Invaders",
+      "en": "Space Invaders"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Minecraft (erste Version)",
+      "en": "Minecraft (first version)"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Pong",
+      "en": "Pong"
+     },
+     "value": 1972
+    },
+    {
+     "name": {
+      "de": "Risiko",
+      "en": "Risk"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Spiel des Lebens",
+      "en": "The Game of Life"
+     },
+     "value": 1960
+    }
+   ],
+   "source": {
+    "title": "Spiele- und Videospielgeschichte (Erstveröffentlichung)",
+    "publisher": "Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-game-030",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann erschien das Spiel?",
+    "en": "When was the game released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Carcassonne",
+      "en": "Carcassonne"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Fortnite",
+      "en": "Fortnite"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Wii Sports",
+      "en": "Wii Sports"
+     },
+     "value": 2006
+    },
+    {
+     "name": {
+      "de": "Uno",
+      "en": "Uno"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Space Invaders",
+      "en": "Space Invaders"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Super Mario Bros.",
+      "en": "Super Mario Bros."
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Grand Theft Auto",
+      "en": "Grand Theft Auto"
+     },
+     "value": 1997
+    },
+    {
+     "name": {
+      "de": "Scrabble (als „Criss-Crosswords“, Verkauf)",
+      "en": "Scrabble (sold as Criss-Crosswords)"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Monopoly",
+      "en": "Monopoly"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Spiel des Lebens",
+      "en": "The Game of Life"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Die Siedler von Catan",
+      "en": "The Settlers of Catan"
+     },
+     "value": 1995
+    }
+   ],
+   "source": {
+    "title": "Spiele- und Videospielgeschichte (Erstveröffentlichung)",
+    "publisher": "Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-game-031",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann erschien das Spiel?",
+    "en": "When was the game released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pac-Man",
+      "en": "Pac-Man"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Fortnite",
+      "en": "Fortnite"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "Spiel des Lebens",
+      "en": "The Game of Life"
+     },
+     "value": 1960
+    },
+    {
+     "name": {
+      "de": "Carcassonne",
+      "en": "Carcassonne"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Pokémon Rot und Grün",
+      "en": "Pokémon Red and Green"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Risiko",
+      "en": "Risk"
+     },
+     "value": 1957
+    },
+    {
+     "name": {
+      "de": "Monopoly",
+      "en": "Monopoly"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Super Mario Bros.",
+      "en": "Super Mario Bros."
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Uno",
+      "en": "Uno"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Space Invaders",
+      "en": "Space Invaders"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "World of Warcraft",
+      "en": "World of Warcraft"
+     },
+     "value": 2004
+    },
+    {
+     "name": {
+      "de": "Jenga",
+      "en": "Jenga"
+     },
+     "value": 1983
+    }
+   ],
+   "source": {
+    "title": "Spiele- und Videospielgeschichte (Erstveröffentlichung)",
+    "publisher": "Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin",
+    "year": 2024,
+    "url": "https://www.computerspielemuseum.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-anim-032",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann kam der Animationsfilm ins Kino?",
+    "en": "When was the animated film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Die Schöne und das Biest",
+      "en": "Beauty and the Beast"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Toy Story",
+      "en": "Toy Story"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Oben",
+      "en": "Up"
+     },
+     "value": 2009
+    },
+    {
+     "name": {
+      "de": "Arielle, die Meerjungfrau",
+      "en": "The Little Mermaid"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Encanto",
+      "en": "Encanto"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Pinocchio",
+      "en": "Pinocchio"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Susi und Strolch",
+      "en": "Lady and the Tramp"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Shrek",
+      "en": "Shrek"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Cinderella",
+      "en": "Cinderella"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Die Eiskönigin",
+      "en": "Frozen"
+     },
+     "value": 2013
+    },
+    {
+     "name": {
+      "de": "Schneewittchen und die sieben Zwerge",
+      "en": "Snow White and the Seven Dwarfs"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Findet Nemo",
+      "en": "Finding Nemo"
+     },
+     "value": 2003
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-anim-033",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam der Animationsfilm ins Kino?",
+    "en": "When was the animated film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Findet Nemo",
+      "en": "Finding Nemo"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Shrek",
+      "en": "Shrek"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Susi und Strolch",
+      "en": "Lady and the Tramp"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Aladdin",
+      "en": "Aladdin"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Encanto",
+      "en": "Encanto"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Bambi",
+      "en": "Bambi"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Das Dschungelbuch",
+      "en": "The Jungle Book"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Arielle, die Meerjungfrau",
+      "en": "The Little Mermaid"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Ratatouille",
+      "en": "Ratatouille"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Toy Story",
+      "en": "Toy Story"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Cinderella",
+      "en": "Cinderella"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Schneewittchen und die sieben Zwerge",
+      "en": "Snow White and the Seven Dwarfs"
+     },
+     "value": 1937
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-anim-034",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann kam der Animationsfilm ins Kino?",
+    "en": "When was the animated film released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Toy Story",
+      "en": "Toy Story"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Encanto",
+      "en": "Encanto"
+     },
+     "value": 2021
+    },
+    {
+     "name": {
+      "de": "Aladdin",
+      "en": "Aladdin"
+     },
+     "value": 1992
+    },
+    {
+     "name": {
+      "de": "Zoomania",
+      "en": "Zootopia"
+     },
+     "value": 2016
+    },
+    {
+     "name": {
+      "de": "Shrek",
+      "en": "Shrek"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Aristocats",
+      "en": "The Aristocats"
+     },
+     "value": 1970
+    },
+    {
+     "name": {
+      "de": "Das Dschungelbuch",
+      "en": "The Jungle Book"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Findet Nemo",
+      "en": "Finding Nemo"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Susi und Strolch",
+      "en": "Lady and the Tramp"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Bambi",
+      "en": "Bambi"
+     },
+     "value": 1942
+    },
+    {
+     "name": {
+      "de": "Arielle, die Meerjungfrau",
+      "en": "The Little Mermaid"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Pinocchio",
+      "en": "Pinocchio"
+     },
+     "value": 1940
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-runtime-035",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist der Film (Kinofassung)?",
+    "en": "How long is the film (theatrical cut)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Minuten",
+    "en": "minutes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Avatar",
+      "en": "Avatar"
+     },
+     "value": 162
+    },
+    {
+     "name": {
+      "de": "Die Eiskönigin",
+      "en": "Frozen"
+     },
+     "value": 102
+    },
+    {
+     "name": {
+      "de": "Matrix",
+      "en": "The Matrix"
+     },
+     "value": 136
+    },
+    {
+     "name": {
+      "de": "E.T. – Der Außerirdische",
+      "en": "E.T. the Extra-Terrestrial"
+     },
+     "value": 115
+    },
+    {
+     "name": {
+      "de": "Toy Story",
+      "en": "Toy Story"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Lawrence von Arabien",
+      "en": "Lawrence of Arabia"
+     },
+     "value": 222
+    },
+    {
+     "name": {
+      "de": "Titanic",
+      "en": "Titanic"
+     },
+     "value": 194
+    },
+    {
+     "name": {
+      "de": "Kurzfilm-Oscar-Grenze (max.)",
+      "en": "Short film Oscar limit (max.)"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Fantasia",
+      "en": "Fantasia"
+     },
+     "value": 125
+    }
+   ],
+   "source": {
+    "title": "Filmportal / Internet Movie Database – Erstaufführung",
+    "publisher": "filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb",
+    "year": 2024,
+    "url": "https://www.filmportal.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "ent-paint-036",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann entstand das Kunstwerk?",
+    "en": "When was the artwork created?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Friedrich: Der Wanderer über dem Nebelmeer (ca.)",
+      "en": "Friedrich: Wanderer above the Sea of Fog (approx.)"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Hokusai: Die große Welle vor Kanagawa (ca.)",
+      "en": "Hokusai: The Great Wave off Kanagawa (approx.)"
+     },
+     "value": 1831
+    },
+    {
+     "name": {
+      "de": "Picasso: Guernica",
+      "en": "Picasso: Guernica"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
+      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
+     },
+     "value": 1665
+    },
+    {
+     "name": {
+      "de": "Van Gogh: Die Sternennacht",
+      "en": "Van Gogh: The Starry Night"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Dürer: Junger Feldhase",
+      "en": "Dürer: Young Hare"
+     },
+     "value": 1502
+    },
+    {
+     "name": {
+      "de": "Rembrandt: Die Nachtwache",
+      "en": "Rembrandt: The Night Watch"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Klimt: Der Kuss",
+      "en": "Klimt: The Kiss"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Dalí: Die Beständigkeit der Erinnerung",
+      "en": "Dalí: The Persistence of Memory"
+     },
+     "value": 1931
+    },
+    {
+     "name": {
+      "de": "Michelangelo: Decke der Sixtinischen Kapelle (vollendet)",
+      "en": "Michelangelo: Sistine Chapel ceiling (completed)"
+     },
+     "value": 1512
+    },
+    {
+     "name": {
+      "de": "Monet: Impression, Sonnenaufgang",
+      "en": "Monet: Impression, Sunrise"
+     },
+     "value": 1872
+    },
+    {
+     "name": {
+      "de": "Botticelli: Die Geburt der Venus (ca.)",
+      "en": "Botticelli: The Birth of Venus (approx.)"
+     },
+     "value": 1485
+    }
+   ],
+   "source": {
+    "title": "Museumsdatenbanken zu den Gemälden (Entstehungsjahr)",
+    "publisher": "Louvre, MoMA, Rijksmuseum, Nationalmuseum Oslo u. a.",
+    "year": 2024,
+    "url": "https://www.britannica.com/art",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-paint-037",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann entstand das Kunstwerk?",
+    "en": "When was the artwork created?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rembrandt: Die Nachtwache",
+      "en": "Rembrandt: The Night Watch"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Leonardo: Das letzte Abendmahl (ca.)",
+      "en": "Leonardo: The Last Supper (approx.)"
+     },
+     "value": 1495
+    },
+    {
+     "name": {
+      "de": "Botticelli: Die Geburt der Venus (ca.)",
+      "en": "Botticelli: The Birth of Venus (approx.)"
+     },
+     "value": 1485
+    },
+    {
+     "name": {
+      "de": "Monet: Impression, Sonnenaufgang",
+      "en": "Monet: Impression, Sunrise"
+     },
+     "value": 1872
+    },
+    {
+     "name": {
+      "de": "Van Gogh: Die Sternennacht",
+      "en": "Van Gogh: The Starry Night"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Munch: Der Schrei",
+      "en": "Munch: The Scream"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Hokusai: Die große Welle vor Kanagawa (ca.)",
+      "en": "Hokusai: The Great Wave off Kanagawa (approx.)"
+     },
+     "value": 1831
+    },
+    {
+     "name": {
+      "de": "Dürer: Junger Feldhase",
+      "en": "Dürer: Young Hare"
+     },
+     "value": 1502
+    },
+    {
+     "name": {
+      "de": "Michelangelo: Decke der Sixtinischen Kapelle (vollendet)",
+      "en": "Michelangelo: Sistine Chapel ceiling (completed)"
+     },
+     "value": 1512
+    },
+    {
+     "name": {
+      "de": "Picasso: Guernica",
+      "en": "Picasso: Guernica"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Dalí: Die Beständigkeit der Erinnerung",
+      "en": "Dalí: The Persistence of Memory"
+     },
+     "value": 1931
+    },
+    {
+     "name": {
+      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
+      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
+     },
+     "value": 1665
+    }
+   ],
+   "source": {
+    "title": "Museumsdatenbanken zu den Gemälden (Entstehungsjahr)",
+    "publisher": "Louvre, MoMA, Rijksmuseum, Nationalmuseum Oslo u. a.",
+    "year": 2024,
+    "url": "https://www.britannica.com/art",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-paint-038",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann entstand das Kunstwerk?",
+    "en": "When was the artwork created?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Van Gogh: Die Sternennacht",
+      "en": "Van Gogh: The Starry Night"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Rembrandt: Die Nachtwache",
+      "en": "Rembrandt: The Night Watch"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Friedrich: Der Wanderer über dem Nebelmeer (ca.)",
+      "en": "Friedrich: Wanderer above the Sea of Fog (approx.)"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Picasso: Guernica",
+      "en": "Picasso: Guernica"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
+      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
+     },
+     "value": 1665
+    },
+    {
+     "name": {
+      "de": "Dalí: Die Beständigkeit der Erinnerung",
+      "en": "Dalí: The Persistence of Memory"
+     },
+     "value": 1931
+    },
+    {
+     "name": {
+      "de": "Warhol: Campbell's Soup Cans",
+      "en": "Warhol: Campbell's Soup Cans"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Leonardo: Das letzte Abendmahl (ca.)",
+      "en": "Leonardo: The Last Supper (approx.)"
+     },
+     "value": 1495
+    },
+    {
+     "name": {
+      "de": "Botticelli: Die Geburt der Venus (ca.)",
+      "en": "Botticelli: The Birth of Venus (approx.)"
+     },
+     "value": 1485
+    },
+    {
+     "name": {
+      "de": "Dürer: Junger Feldhase",
+      "en": "Dürer: Young Hare"
+     },
+     "value": 1502
+    },
+    {
+     "name": {
+      "de": "Munch: Der Schrei",
+      "en": "Munch: The Scream"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Monet: Impression, Sonnenaufgang",
+      "en": "Monet: Impression, Sunrise"
+     },
+     "value": 1872
+    }
+   ],
+   "source": {
+    "title": "Museumsdatenbanken zu den Gemälden (Entstehungsjahr)",
+    "publisher": "Louvre, MoMA, Rijksmuseum, Nationalmuseum Oslo u. a.",
+    "year": 2024,
+    "url": "https://www.britannica.com/art",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-paint-039",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann entstand das Kunstwerk?",
+    "en": "When was the artwork created?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Munch: Der Schrei",
+      "en": "Munch: The Scream"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Friedrich: Der Wanderer über dem Nebelmeer (ca.)",
+      "en": "Friedrich: Wanderer above the Sea of Fog (approx.)"
+     },
+     "value": 1818
+    },
+    {
+     "name": {
+      "de": "Dalí: Die Beständigkeit der Erinnerung",
+      "en": "Dalí: The Persistence of Memory"
+     },
+     "value": 1931
+    },
+    {
+     "name": {
+      "de": "Dürer: Junger Feldhase",
+      "en": "Dürer: Young Hare"
+     },
+     "value": 1502
+    },
+    {
+     "name": {
+      "de": "Vermeer: Das Mädchen mit dem Perlenohrring (ca.)",
+      "en": "Vermeer: Girl with a Pearl Earring (approx.)"
+     },
+     "value": 1665
+    },
+    {
+     "name": {
+      "de": "Michelangelo: Decke der Sixtinischen Kapelle (vollendet)",
+      "en": "Michelangelo: Sistine Chapel ceiling (completed)"
+     },
+     "value": 1512
+    },
+    {
+     "name": {
+      "de": "Botticelli: Die Geburt der Venus (ca.)",
+      "en": "Botticelli: The Birth of Venus (approx.)"
+     },
+     "value": 1485
+    },
+    {
+     "name": {
+      "de": "Van Gogh: Die Sternennacht",
+      "en": "Van Gogh: The Starry Night"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Hokusai: Die große Welle vor Kanagawa (ca.)",
+      "en": "Hokusai: The Great Wave off Kanagawa (approx.)"
+     },
+     "value": 1831
+    },
+    {
+     "name": {
+      "de": "Monet: Impression, Sonnenaufgang",
+      "en": "Monet: Impression, Sunrise"
+     },
+     "value": 1872
+    },
+    {
+     "name": {
+      "de": "Picasso: Guernica",
+      "en": "Picasso: Guernica"
+     },
+     "value": 1937
+    },
+    {
+     "name": {
+      "de": "Warhol: Campbell's Soup Cans",
+      "en": "Warhol: Campbell's Soup Cans"
+     },
+     "value": 1962
+    }
+   ],
+   "source": {
+    "title": "Museumsdatenbanken zu den Gemälden (Entstehungsjahr)",
+    "publisher": "Louvre, MoMA, Rijksmuseum, Nationalmuseum Oslo u. a.",
+    "year": 2024,
+    "url": "https://www.britannica.com/art",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-comic-040",
+   "category": "ENTERTAINMENT",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann hatte die Figur ihren ersten Auftritt?",
+    "en": "When did the character first appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Popeye",
+      "en": "Popeye"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Spider-Man",
+      "en": "Spider-Man"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Wonder Woman",
+      "en": "Wonder Woman"
+     },
+     "value": 1941
+    },
+    {
+     "name": {
+      "de": "Garfield",
+      "en": "Garfield"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Die Peanuts",
+      "en": "Peanuts"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Biene Maja (Buch von Bonsels)",
+      "en": "Maya the Bee (book by Bonsels)"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Superman",
+      "en": "Superman"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Die Schlümpfe",
+      "en": "The Smurfs"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Donald Duck",
+      "en": "Donald Duck"
+     },
+     "value": 1934
+    },
+    {
+     "name": {
+      "de": "Calvin und Hobbes",
+      "en": "Calvin and Hobbes"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Lucky Luke",
+      "en": "Lucky Luke"
+     },
+     "value": 1946
+    }
+   ],
+   "source": {
+    "title": "Comic-Geschichte – Erstauftritte der Figuren",
+    "publisher": "Encyclopaedia Britannica / Verlagsangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/art/comic-strip",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-comic-041",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann hatte die Figur ihren ersten Auftritt?",
+    "en": "When did the character first appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Popeye",
+      "en": "Popeye"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Wonder Woman",
+      "en": "Wonder Woman"
+     },
+     "value": 1941
+    },
+    {
+     "name": {
+      "de": "Biene Maja (Buch von Bonsels)",
+      "en": "Maya the Bee (book by Bonsels)"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Superman",
+      "en": "Superman"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Spider-Man",
+      "en": "Spider-Man"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Lucky Luke",
+      "en": "Lucky Luke"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Donald Duck",
+      "en": "Donald Duck"
+     },
+     "value": 1934
+    },
+    {
+     "name": {
+      "de": "Asterix",
+      "en": "Asterix"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Garfield",
+      "en": "Garfield"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Die Peanuts",
+      "en": "Peanuts"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Calvin und Hobbes",
+      "en": "Calvin and Hobbes"
+     },
+     "value": 1985
+    }
+   ],
+   "source": {
+    "title": "Comic-Geschichte – Erstauftritte der Figuren",
+    "publisher": "Encyclopaedia Britannica / Verlagsangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/art/comic-strip",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-comic-042",
+   "category": "ENTERTAINMENT",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann hatte die Figur ihren ersten Auftritt?",
+    "en": "When did the character first appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Pumuckl (Hörspiel)",
+      "en": "Pumuckl (radio play)"
+     },
+     "value": 1962
+    },
+    {
+     "name": {
+      "de": "Die Schlümpfe",
+      "en": "The Smurfs"
+     },
+     "value": 1958
+    },
+    {
+     "name": {
+      "de": "Lucky Luke",
+      "en": "Lucky Luke"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Wonder Woman",
+      "en": "Wonder Woman"
+     },
+     "value": 1941
+    },
+    {
+     "name": {
+      "de": "Biene Maja (Buch von Bonsels)",
+      "en": "Maya the Bee (book by Bonsels)"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Tim und Struppi",
+      "en": "Tintin"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Garfield",
+      "en": "Garfield"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Calvin und Hobbes",
+      "en": "Calvin and Hobbes"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Superman",
+      "en": "Superman"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Donald Duck",
+      "en": "Donald Duck"
+     },
+     "value": 1934
+    },
+    {
+     "name": {
+      "de": "Die Peanuts",
+      "en": "Peanuts"
+     },
+     "value": 1950
+    }
+   ],
+   "source": {
+    "title": "Comic-Geschichte – Erstauftritte der Figuren",
+    "publisher": "Encyclopaedia Britannica / Verlagsangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/art/comic-strip",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "ent-comic-043",
+   "category": "ENTERTAINMENT",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann hatte die Figur ihren ersten Auftritt?",
+    "en": "When did the character first appear?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Calvin und Hobbes",
+      "en": "Calvin and Hobbes"
+     },
+     "value": 1985
+    },
+    {
+     "name": {
+      "de": "Popeye",
+      "en": "Popeye"
+     },
+     "value": 1929
+    },
+    {
+     "name": {
+      "de": "Garfield",
+      "en": "Garfield"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Donald Duck",
+      "en": "Donald Duck"
+     },
+     "value": 1934
+    },
+    {
+     "name": {
+      "de": "Asterix",
+      "en": "Asterix"
+     },
+     "value": 1959
+    },
+    {
+     "name": {
+      "de": "Wonder Woman",
+      "en": "Wonder Woman"
+     },
+     "value": 1941
+    },
+    {
+     "name": {
+      "de": "Lucky Luke",
+      "en": "Lucky Luke"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Superman",
+      "en": "Superman"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Die Fantastischen Vier (Marvel)",
+      "en": "Fantastic Four (Marvel)"
+     },
+     "value": 1961
+    },
+    {
+     "name": {
+      "de": "Biene Maja (Buch von Bonsels)",
+      "en": "Maya the Bee (book by Bonsels)"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Die Peanuts",
+      "en": "Peanuts"
+     },
+     "value": 1950
+    }
+   ],
+   "source": {
+    "title": "Comic-Geschichte – Erstauftritte der Figuren",
+    "publisher": "Encyclopaedia Britannica / Verlagsangaben",
+    "year": 2024,
+    "url": "https://www.britannica.com/art/comic-strip",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  }
+ ]
+}

@@ -1,0 +1,4726 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "eve-dur-001",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange dauert es?",
+    "en": "How long does it take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Sekunden",
+    "en": "seconds"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "80 Lebensjahre",
+      "en": "80 years of life"
+     },
+     "value": 2524608000
+    },
+    {
+     "name": {
+      "de": "Eine Million Sekunden",
+      "en": "One million seconds"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Eine Schulstunde",
+      "en": "One school lesson"
+     },
+     "value": 2700
+    },
+    {
+     "name": {
+      "de": "Grünphase einer Fußgängerampel (typisch)",
+      "en": "Pedestrian green phase (typical)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Halbzeitpause beim Fußball",
+      "en": "Football half-time break"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Ein Monat (30 Tage)",
+      "en": "One month (30 days)"
+     },
+     "value": 2592000
+    },
+    {
+     "name": {
+      "de": "Eine Woche",
+      "en": "One week"
+     },
+     "value": 604800
+    },
+    {
+     "name": {
+      "de": "Ein Tag",
+      "en": "One day"
+     },
+     "value": 86400
+    },
+    {
+     "name": {
+      "de": "Zähneputzen (empfohlen)",
+      "en": "Brushing teeth (recommended)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Ein Fußballspiel (ohne Pause)",
+      "en": "A football match (without break)"
+     },
+     "value": 5400
+    },
+    {
+     "name": {
+      "de": "Eine Milliarde Sekunden",
+      "en": "One billion seconds"
+     },
+     "value": 1000000000
+    },
+    {
+     "name": {
+      "de": "Ein Herzschlag in Ruhe",
+      "en": "A heartbeat at rest"
+     },
+     "value": 0.8
+    }
+   ],
+   "source": {
+    "title": "Zeiteinheiten (SI) und typische Dauern",
+    "publisher": "Physikalisch-Technische Bundesanstalt (PTB)",
+    "year": 2024,
+    "url": "https://www.ptb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-dur-002",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange dauert es?",
+    "en": "How long does it take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Sekunden",
+    "en": "seconds"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Halbzeitpause beim Fußball",
+      "en": "Football half-time break"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Eine Woche",
+      "en": "One week"
+     },
+     "value": 604800
+    },
+    {
+     "name": {
+      "de": "Ein Kinofilm (typisch)",
+      "en": "A feature film (typical)"
+     },
+     "value": 6600
+    },
+    {
+     "name": {
+      "de": "Zähneputzen (empfohlen)",
+      "en": "Brushing teeth (recommended)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Eine Schulstunde",
+      "en": "One school lesson"
+     },
+     "value": 2700
+    },
+    {
+     "name": {
+      "de": "Eine Million Sekunden",
+      "en": "One million seconds"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Ein Jahr",
+      "en": "One year"
+     },
+     "value": 31536000
+    },
+    {
+     "name": {
+      "de": "Ein Wimpernschlag",
+      "en": "A blink of an eye"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Ein Ei weich kochen",
+      "en": "Soft-boiling an egg"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Eine Milliarde Sekunden",
+      "en": "One billion seconds"
+     },
+     "value": 1000000000
+    },
+    {
+     "name": {
+      "de": "80 Lebensjahre",
+      "en": "80 years of life"
+     },
+     "value": 2524608000
+    },
+    {
+     "name": {
+      "de": "Ein Herzschlag in Ruhe",
+      "en": "A heartbeat at rest"
+     },
+     "value": 0.8
+    }
+   ],
+   "source": {
+    "title": "Zeiteinheiten (SI) und typische Dauern",
+    "publisher": "Physikalisch-Technische Bundesanstalt (PTB)",
+    "year": 2024,
+    "url": "https://www.ptb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-dur-003",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauert es?",
+    "en": "How long does it take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Sekunden",
+    "en": "seconds"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "80 Lebensjahre",
+      "en": "80 years of life"
+     },
+     "value": 2524608000
+    },
+    {
+     "name": {
+      "de": "Eine Schulstunde",
+      "en": "One school lesson"
+     },
+     "value": 2700
+    },
+    {
+     "name": {
+      "de": "Ein Herzschlag in Ruhe",
+      "en": "A heartbeat at rest"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Ein Ei weich kochen",
+      "en": "Soft-boiling an egg"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Eine Million Sekunden",
+      "en": "One million seconds"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Eine Milliarde Sekunden",
+      "en": "One billion seconds"
+     },
+     "value": 1000000000
+    },
+    {
+     "name": {
+      "de": "Ein Wimpernschlag",
+      "en": "A blink of an eye"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Halbzeitpause beim Fußball",
+      "en": "Football half-time break"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Ein Monat (30 Tage)",
+      "en": "One month (30 days)"
+     },
+     "value": 2592000
+    },
+    {
+     "name": {
+      "de": "Grünphase einer Fußgängerampel (typisch)",
+      "en": "Pedestrian green phase (typical)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Zähneputzen (empfohlen)",
+      "en": "Brushing teeth (recommended)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Ein Fußballspiel (ohne Pause)",
+      "en": "A football match (without break)"
+     },
+     "value": 5400
+    }
+   ],
+   "source": {
+    "title": "Zeiteinheiten (SI) und typische Dauern",
+    "publisher": "Physikalisch-Technische Bundesanstalt (PTB)",
+    "year": 2024,
+    "url": "https://www.ptb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-dur-004",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange dauert es?",
+    "en": "How long does it take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Sekunden",
+    "en": "seconds"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eine Woche",
+      "en": "One week"
+     },
+     "value": 604800
+    },
+    {
+     "name": {
+      "de": "Ein Wimpernschlag",
+      "en": "A blink of an eye"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Eine Million Sekunden",
+      "en": "One million seconds"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Eine Milliarde Sekunden",
+      "en": "One billion seconds"
+     },
+     "value": 1000000000
+    },
+    {
+     "name": {
+      "de": "Ein Herzschlag in Ruhe",
+      "en": "A heartbeat at rest"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Ein Tag",
+      "en": "One day"
+     },
+     "value": 86400
+    },
+    {
+     "name": {
+      "de": "Ein Jahr",
+      "en": "One year"
+     },
+     "value": 31536000
+    },
+    {
+     "name": {
+      "de": "Grünphase einer Fußgängerampel (typisch)",
+      "en": "Pedestrian green phase (typical)"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Halbzeitpause beim Fußball",
+      "en": "Football half-time break"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Zähneputzen (empfohlen)",
+      "en": "Brushing teeth (recommended)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Ein Ei weich kochen",
+      "en": "Soft-boiling an egg"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "80 Lebensjahre",
+      "en": "80 years of life"
+     },
+     "value": 2524608000
+    }
+   ],
+   "source": {
+    "title": "Zeiteinheiten (SI) und typische Dauern",
+    "publisher": "Physikalisch-Technische Bundesanstalt (PTB)",
+    "year": 2024,
+    "url": "https://www.ptb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-size-005",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie groß ist es (längste Seite bzw. Durchmesser)?",
+    "en": "How big is it (longest side or diameter)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 2.325
+    },
+    {
+     "name": {
+      "de": "Postkarte DIN A6 (lange Seite)",
+      "en": "A6 postcard (long side)"
+     },
+     "value": 14.8
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 2.575
+    },
+    {
+     "name": {
+      "de": "5-Euro-Schein (Länge)",
+      "en": "5 euro note (length)"
+     },
+     "value": 12.0
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 1.625
+    },
+    {
+     "name": {
+      "de": "DIN-A0-Bogen (lange Seite)",
+      "en": "A0 sheet (long side)"
+     },
+     "value": 118.9
+    },
+    {
+     "name": {
+      "de": "5-Cent-Münze",
+      "en": "5 cent coin"
+     },
+     "value": 2.125
+    },
+    {
+     "name": {
+      "de": "Fußballtor (Höhe)",
+      "en": "Football goal (height)"
+     },
+     "value": 244
+    },
+    {
+     "name": {
+      "de": "Kreditkarte (lange Seite)",
+      "en": "Credit card (long side)"
+     },
+     "value": 8.56
+    },
+    {
+     "name": {
+      "de": "2-Cent-Münze",
+      "en": "2 cent coin"
+     },
+     "value": 1.875
+    },
+    {
+     "name": {
+      "de": "DIN-A3-Blatt (lange Seite)",
+      "en": "A3 sheet (long side)"
+     },
+     "value": 42.0
+    },
+    {
+     "name": {
+      "de": "Fußballtor (Breite)",
+      "en": "Football goal (width)"
+     },
+     "value": 732
+    }
+   ],
+   "source": {
+    "title": "Euro-Banknoten und -Münzen – technische Merkmale",
+    "publisher": "Europäische Zentralbank (EZB)",
+    "year": 2024,
+    "url": "https://www.ecb.europa.eu/euro/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-size-006",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist es (längste Seite bzw. Durchmesser)?",
+    "en": "How big is it (longest side or diameter)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "500-Euro-Schein (Länge)",
+      "en": "500 euro note (length)"
+     },
+     "value": 16.0
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 1.625
+    },
+    {
+     "name": {
+      "de": "Kreditkarte (lange Seite)",
+      "en": "Credit card (long side)"
+     },
+     "value": 8.56
+    },
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 2.325
+    },
+    {
+     "name": {
+      "de": "DIN-A4-Blatt (lange Seite)",
+      "en": "A4 sheet (long side)"
+     },
+     "value": 29.7
+    },
+    {
+     "name": {
+      "de": "Fußballtor (Breite)",
+      "en": "Football goal (width)"
+     },
+     "value": 732
+    },
+    {
+     "name": {
+      "de": "50-Euro-Schein (Länge)",
+      "en": "50 euro note (length)"
+     },
+     "value": 14.0
+    },
+    {
+     "name": {
+      "de": "DIN-A3-Blatt (lange Seite)",
+      "en": "A3 sheet (long side)"
+     },
+     "value": 42.0
+    },
+    {
+     "name": {
+      "de": "5-Euro-Schein (Länge)",
+      "en": "5 euro note (length)"
+     },
+     "value": 12.0
+    },
+    {
+     "name": {
+      "de": "2-Cent-Münze",
+      "en": "2 cent coin"
+     },
+     "value": 1.875
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 2.575
+    },
+    {
+     "name": {
+      "de": "Normtür (Höhe)",
+      "en": "Standard door (height)"
+     },
+     "value": 201
+    }
+   ],
+   "source": {
+    "title": "Euro-Banknoten und -Münzen – technische Merkmale",
+    "publisher": "Europäische Zentralbank (EZB)",
+    "year": 2024,
+    "url": "https://www.ecb.europa.eu/euro/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-size-007",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist es (längste Seite bzw. Durchmesser)?",
+    "en": "How big is it (longest side or diameter)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "2-Cent-Münze",
+      "en": "2 cent coin"
+     },
+     "value": 1.875
+    },
+    {
+     "name": {
+      "de": "Normtür (Höhe)",
+      "en": "Standard door (height)"
+     },
+     "value": 201
+    },
+    {
+     "name": {
+      "de": "5-Euro-Schein (Länge)",
+      "en": "5 euro note (length)"
+     },
+     "value": 12.0
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 2.575
+    },
+    {
+     "name": {
+      "de": "500-Euro-Schein (Länge)",
+      "en": "500 euro note (length)"
+     },
+     "value": 16.0
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 1.625
+    },
+    {
+     "name": {
+      "de": "Fußballtor (Breite)",
+      "en": "Football goal (width)"
+     },
+     "value": 732
+    },
+    {
+     "name": {
+      "de": "DIN-A0-Bogen (lange Seite)",
+      "en": "A0 sheet (long side)"
+     },
+     "value": 118.9
+    },
+    {
+     "name": {
+      "de": "Fußballtor (Höhe)",
+      "en": "Football goal (height)"
+     },
+     "value": 244
+    },
+    {
+     "name": {
+      "de": "Kreditkarte (lange Seite)",
+      "en": "Credit card (long side)"
+     },
+     "value": 8.56
+    },
+    {
+     "name": {
+      "de": "5-Cent-Münze",
+      "en": "5 cent coin"
+     },
+     "value": 2.125
+    },
+    {
+     "name": {
+      "de": "DIN-A3-Blatt (lange Seite)",
+      "en": "A3 sheet (long side)"
+     },
+     "value": 42.0
+    }
+   ],
+   "source": {
+    "title": "Euro-Banknoten und -Münzen – technische Merkmale",
+    "publisher": "Europäische Zentralbank (EZB)",
+    "year": 2024,
+    "url": "https://www.ecb.europa.eu/euro/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-size-008",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie groß ist es (längste Seite bzw. Durchmesser)?",
+    "en": "How big is it (longest side or diameter)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "DIN-A3-Blatt (lange Seite)",
+      "en": "A3 sheet (long side)"
+     },
+     "value": 42.0
+    },
+    {
+     "name": {
+      "de": "2-Cent-Münze",
+      "en": "2 cent coin"
+     },
+     "value": 1.875
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 1.625
+    },
+    {
+     "name": {
+      "de": "5-Euro-Schein (Länge)",
+      "en": "5 euro note (length)"
+     },
+     "value": 12.0
+    },
+    {
+     "name": {
+      "de": "500-Euro-Schein (Länge)",
+      "en": "500 euro note (length)"
+     },
+     "value": 16.0
+    },
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 2.325
+    },
+    {
+     "name": {
+      "de": "Kreditkarte (lange Seite)",
+      "en": "Credit card (long side)"
+     },
+     "value": 8.56
+    },
+    {
+     "name": {
+      "de": "Normtür (Höhe)",
+      "en": "Standard door (height)"
+     },
+     "value": 201
+    },
+    {
+     "name": {
+      "de": "Fußballtor (Höhe)",
+      "en": "Football goal (height)"
+     },
+     "value": 244
+    },
+    {
+     "name": {
+      "de": "50-Euro-Schein (Länge)",
+      "en": "50 euro note (length)"
+     },
+     "value": 14.0
+    },
+    {
+     "name": {
+      "de": "5-Cent-Münze",
+      "en": "5 cent coin"
+     },
+     "value": 2.125
+    },
+    {
+     "name": {
+      "de": "Fußballtor (Breite)",
+      "en": "Football goal (width)"
+     },
+     "value": 732
+    }
+   ],
+   "source": {
+    "title": "Euro-Banknoten und -Münzen – technische Merkmale",
+    "publisher": "Europäische Zentralbank (EZB)",
+    "year": 2024,
+    "url": "https://www.ecb.europa.eu/euro/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-weight-009",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist es?",
+    "en": "How heavy is it?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Briefumschlag DIN lang mit Blatt",
+      "en": "DL envelope with one sheet"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Smartphone (typisch)",
+      "en": "Smartphone (typical)"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "DIN-A4-Blatt (80 g/m²)",
+      "en": "A4 sheet (80 g/m²)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Ziegelstein (typisch)",
+      "en": "Brick (typical)"
+     },
+     "value": 2500
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 2.3
+    },
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Laptop (13 Zoll, typisch)",
+      "en": "Laptop (13 inch, typical)"
+     },
+     "value": 1300
+    },
+    {
+     "name": {
+      "de": "Waschmaschine (typisch)",
+      "en": "Washing machine (typical)"
+     },
+     "value": 70000
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 8.5
+    },
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Golfball",
+      "en": "Golf ball"
+     },
+     "value": 45.9
+    },
+    {
+     "name": {
+      "de": "Ein Liter Wasser",
+      "en": "One litre of water"
+     },
+     "value": 1000
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-weight-010",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist es?",
+    "en": "How heavy is it?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Laptop (13 Zoll, typisch)",
+      "en": "Laptop (13 inch, typical)"
+     },
+     "value": 1300
+    },
+    {
+     "name": {
+      "de": "Smartphone (typisch)",
+      "en": "Smartphone (typical)"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Voller Getränkekasten (20 × 0,5 l Glas)",
+      "en": "Full crate (20 × 0.5 l glass)"
+     },
+     "value": 17000
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 2.3
+    },
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "DIN-A4-Blatt (80 g/m²)",
+      "en": "A4 sheet (80 g/m²)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Tischtennisball",
+      "en": "Table tennis ball"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 8.5
+    },
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Ziegelstein (typisch)",
+      "en": "Brick (typical)"
+     },
+     "value": 2500
+    },
+    {
+     "name": {
+      "de": "Waschmaschine (typisch)",
+      "en": "Washing machine (typical)"
+     },
+     "value": 70000
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-weight-011",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist es?",
+    "en": "How heavy is it?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ziegelstein (typisch)",
+      "en": "Brick (typical)"
+     },
+     "value": 2500
+    },
+    {
+     "name": {
+      "de": "Laptop (13 Zoll, typisch)",
+      "en": "Laptop (13 inch, typical)"
+     },
+     "value": 1300
+    },
+    {
+     "name": {
+      "de": "DIN-A4-Blatt (80 g/m²)",
+      "en": "A4 sheet (80 g/m²)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 2.3
+    },
+    {
+     "name": {
+      "de": "Golfball",
+      "en": "Golf ball"
+     },
+     "value": 45.9
+    },
+    {
+     "name": {
+      "de": "Briefumschlag DIN lang mit Blatt",
+      "en": "DL envelope with one sheet"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 8.5
+    },
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Ein Liter Wasser",
+      "en": "One litre of water"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Waschmaschine (typisch)",
+      "en": "Washing machine (typical)"
+     },
+     "value": 70000
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-weight-012",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schwer ist es?",
+    "en": "How heavy is it?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Smartphone (typisch)",
+      "en": "Smartphone (typical)"
+     },
+     "value": 190
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Ziegelstein (typisch)",
+      "en": "Brick (typical)"
+     },
+     "value": 2500
+    },
+    {
+     "name": {
+      "de": "Voller Getränkekasten (20 × 0,5 l Glas)",
+      "en": "Full crate (20 × 0.5 l glass)"
+     },
+     "value": 17000
+    },
+    {
+     "name": {
+      "de": "Ein Liter Wasser",
+      "en": "One litre of water"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Golfball",
+      "en": "Golf ball"
+     },
+     "value": 45.9
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 8.5
+    },
+    {
+     "name": {
+      "de": "Briefumschlag DIN lang mit Blatt",
+      "en": "DL envelope with one sheet"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "DIN-A4-Blatt (80 g/m²)",
+      "en": "A4 sheet (80 g/m²)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Waschmaschine (typisch)",
+      "en": "Washing machine (typical)"
+     },
+     "value": 70000
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-vol-013",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel passt hinein?",
+    "en": "How much does it hold?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Liter",
+    "en": "litres"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Schnapsglas (2 cl)",
+      "en": "Shot glass (2 cl)"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Esslöffel",
+      "en": "Tablespoon"
+     },
+     "value": 0.015
+    },
+    {
+     "name": {
+      "de": "Espressotasse (typisch)",
+      "en": "Espresso cup (typical)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Maßkrug",
+      "en": "Beer stein (Maß)"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Badewanne (gefüllt)",
+      "en": "Bathtub (filled)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Putzeimer (typisch)",
+      "en": "Cleaning bucket (typical)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Bierfass (Standard)",
+      "en": "Beer keg (standard)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Getränkedose",
+      "en": "Drink can"
+     },
+     "value": 0.33
+    },
+    {
+     "name": {
+      "de": "Weinflasche",
+      "en": "Wine bottle"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Teelöffel",
+      "en": "Teaspoon"
+     },
+     "value": 0.005
+    },
+    {
+     "name": {
+      "de": "Regentonne (typisch)",
+      "en": "Rain barrel (typical)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Toilettenspülung (große Taste, modern)",
+      "en": "Toilet flush (large button, modern)"
+     },
+     "value": 6
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-vol-014",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel passt hinein?",
+    "en": "How much does it hold?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Liter",
+    "en": "litres"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Regentonne (typisch)",
+      "en": "Rain barrel (typical)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Teelöffel",
+      "en": "Teaspoon"
+     },
+     "value": 0.005
+    },
+    {
+     "name": {
+      "de": "Getränkedose",
+      "en": "Drink can"
+     },
+     "value": 0.33
+    },
+    {
+     "name": {
+      "de": "Weinflasche",
+      "en": "Wine bottle"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Heizöltank (Einfamilienhaus, typisch)",
+      "en": "Heating oil tank (family home, typical)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Toilettenspülung (große Taste, modern)",
+      "en": "Toilet flush (large button, modern)"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Putzeimer (typisch)",
+      "en": "Cleaning bucket (typical)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Schnapsglas (2 cl)",
+      "en": "Shot glass (2 cl)"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Kaffeetasse (typisch)",
+      "en": "Coffee cup (typical)"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Olympisches Schwimmbecken",
+      "en": "Olympic swimming pool"
+     },
+     "value": 2500000
+    },
+    {
+     "name": {
+      "de": "Esslöffel",
+      "en": "Tablespoon"
+     },
+     "value": 0.015
+    },
+    {
+     "name": {
+      "de": "Espressotasse (typisch)",
+      "en": "Espresso cup (typical)"
+     },
+     "value": 0.05
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-vol-015",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel passt hinein?",
+    "en": "How much does it hold?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Liter",
+    "en": "litres"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weinflasche",
+      "en": "Wine bottle"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Teelöffel",
+      "en": "Teaspoon"
+     },
+     "value": 0.005
+    },
+    {
+     "name": {
+      "de": "Heizöltank (Einfamilienhaus, typisch)",
+      "en": "Heating oil tank (family home, typical)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Olympisches Schwimmbecken",
+      "en": "Olympic swimming pool"
+     },
+     "value": 2500000
+    },
+    {
+     "name": {
+      "de": "Kaffeetasse (typisch)",
+      "en": "Coffee cup (typical)"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Regentonne (typisch)",
+      "en": "Rain barrel (typical)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Espressotasse (typisch)",
+      "en": "Espresso cup (typical)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Getränkedose",
+      "en": "Drink can"
+     },
+     "value": 0.33
+    },
+    {
+     "name": {
+      "de": "Bierfass (Standard)",
+      "en": "Beer keg (standard)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Maßkrug",
+      "en": "Beer stein (Maß)"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Esslöffel",
+      "en": "Tablespoon"
+     },
+     "value": 0.015
+    },
+    {
+     "name": {
+      "de": "Toilettenspülung (große Taste, modern)",
+      "en": "Toilet flush (large button, modern)"
+     },
+     "value": 6
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-vol-016",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel passt hinein?",
+    "en": "How much does it hold?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Liter",
+    "en": "litres"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Heizöltank (Einfamilienhaus, typisch)",
+      "en": "Heating oil tank (family home, typical)"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Espressotasse (typisch)",
+      "en": "Espresso cup (typical)"
+     },
+     "value": 0.05
+    },
+    {
+     "name": {
+      "de": "Teelöffel",
+      "en": "Teaspoon"
+     },
+     "value": 0.005
+    },
+    {
+     "name": {
+      "de": "Olympisches Schwimmbecken",
+      "en": "Olympic swimming pool"
+     },
+     "value": 2500000
+    },
+    {
+     "name": {
+      "de": "Regentonne (typisch)",
+      "en": "Rain barrel (typical)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Esslöffel",
+      "en": "Tablespoon"
+     },
+     "value": 0.015
+    },
+    {
+     "name": {
+      "de": "Toilettenspülung (große Taste, modern)",
+      "en": "Toilet flush (large button, modern)"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Maßkrug",
+      "en": "Beer stein (Maß)"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Bierfass (Standard)",
+      "en": "Beer keg (standard)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Schnapsglas (2 cl)",
+      "en": "Shot glass (2 cl)"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Weinflasche",
+      "en": "Wine bottle"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Putzeimer (typisch)",
+      "en": "Cleaning bucket (typical)"
+     },
+     "value": 10
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-inv-017",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. eingeführt?",
+    "en": "When was it invented or introduced?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Post-it-Zettel",
+      "en": "Post-it notes"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Klettverschluss (Patent)",
+      "en": "Hook-and-loop fastener (patent)"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Elektrische Waschmaschine",
+      "en": "Electric washing machine"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Kugelschreiber (Bíró-Patent)",
+      "en": "Ballpoint pen (Bíró patent)"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Reißverschluss (moderne Form)",
+      "en": "Zip (modern form)"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "QR-Code",
+      "en": "QR code"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Kreditkarte (Diners Club)",
+      "en": "Credit card (Diners Club)"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Büroklammer (Patent)",
+      "en": "Paper clip (patent)"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Tesafilm",
+      "en": "Sticky tape (tesa)"
+     },
+     "value": 1936
+    },
+    {
+     "name": {
+      "de": "Motorbetriebener Staubsauger",
+      "en": "Motorised vacuum cleaner"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Sicherheitsnadel",
+      "en": "Safety pin"
+     },
+     "value": 1849
+    },
+    {
+     "name": {
+      "de": "Dosenöffner",
+      "en": "Can opener"
+     },
+     "value": 1858
+    }
+   ],
+   "source": {
+    "title": "Erfindungen des Alltags",
+    "publisher": "Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten",
+    "year": 2024,
+    "url": "https://www.dpma.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "eve-inv-018",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. eingeführt?",
+    "en": "When was it invented or introduced?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Büroklammer (Patent)",
+      "en": "Paper clip (patent)"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Reißverschluss (moderne Form)",
+      "en": "Zip (modern form)"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Glühlampe (Edison)",
+      "en": "Light bulb (Edison)"
+     },
+     "value": 1879
+    },
+    {
+     "name": {
+      "de": "Kabellose Fernbedienung",
+      "en": "Wireless remote control"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Mikrowellenherd",
+      "en": "Microwave oven"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Jeans mit Nieten (Patent)",
+      "en": "Riveted jeans (patent)"
+     },
+     "value": 1873
+    },
+    {
+     "name": {
+      "de": "Strichcode (erster Scan an einer Kasse)",
+      "en": "Barcode (first checkout scan)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Kaffeefilter (Melitta)",
+      "en": "Coffee filter (Melitta)"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Tesafilm",
+      "en": "Sticky tape (tesa)"
+     },
+     "value": 1936
+    },
+    {
+     "name": {
+      "de": "Kugelschreiber (Bíró-Patent)",
+      "en": "Ballpoint pen (Bíró patent)"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Dosenöffner",
+      "en": "Can opener"
+     },
+     "value": 1858
+    },
+    {
+     "name": {
+      "de": "QR-Code",
+      "en": "QR code"
+     },
+     "value": 1994
+    }
+   ],
+   "source": {
+    "title": "Erfindungen des Alltags",
+    "publisher": "Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten",
+    "year": 2024,
+    "url": "https://www.dpma.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "eve-inv-019",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. eingeführt?",
+    "en": "When was it invented or introduced?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kabellose Fernbedienung",
+      "en": "Wireless remote control"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Jeans mit Nieten (Patent)",
+      "en": "Riveted jeans (patent)"
+     },
+     "value": 1873
+    },
+    {
+     "name": {
+      "de": "Dosenöffner",
+      "en": "Can opener"
+     },
+     "value": 1858
+    },
+    {
+     "name": {
+      "de": "Sicherheitsnadel",
+      "en": "Safety pin"
+     },
+     "value": 1849
+    },
+    {
+     "name": {
+      "de": "Aspirin",
+      "en": "Aspirin"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Elektrische Waschmaschine",
+      "en": "Electric washing machine"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Kreditkarte (Diners Club)",
+      "en": "Credit card (Diners Club)"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Strichcode (erster Scan an einer Kasse)",
+      "en": "Barcode (first checkout scan)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Motorbetriebener Staubsauger",
+      "en": "Motorised vacuum cleaner"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Büroklammer (Patent)",
+      "en": "Paper clip (patent)"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "QR-Code",
+      "en": "QR code"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Tesafilm",
+      "en": "Sticky tape (tesa)"
+     },
+     "value": 1936
+    }
+   ],
+   "source": {
+    "title": "Erfindungen des Alltags",
+    "publisher": "Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten",
+    "year": 2024,
+    "url": "https://www.dpma.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "eve-inv-020",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. eingeführt?",
+    "en": "When was it invented or introduced?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Teebeutel (Überlieferung)",
+      "en": "Tea bag (tradition)"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Klettverschluss (Patent)",
+      "en": "Hook-and-loop fastener (patent)"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Strichcode (erster Scan an einer Kasse)",
+      "en": "Barcode (first checkout scan)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Glühlampe (Edison)",
+      "en": "Light bulb (Edison)"
+     },
+     "value": 1879
+    },
+    {
+     "name": {
+      "de": "QR-Code",
+      "en": "QR code"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Reißverschluss (moderne Form)",
+      "en": "Zip (modern form)"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Mikrowellenherd",
+      "en": "Microwave oven"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Sicherheitsnadel",
+      "en": "Safety pin"
+     },
+     "value": 1849
+    },
+    {
+     "name": {
+      "de": "Büroklammer (Patent)",
+      "en": "Paper clip (patent)"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Motorbetriebener Staubsauger",
+      "en": "Motorised vacuum cleaner"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Jeans mit Nieten (Patent)",
+      "en": "Riveted jeans (patent)"
+     },
+     "value": 1873
+    },
+    {
+     "name": {
+      "de": "Dosenöffner",
+      "en": "Can opener"
+     },
+     "value": 1858
+    }
+   ],
+   "source": {
+    "title": "Erfindungen des Alltags",
+    "publisher": "Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten",
+    "year": 2024,
+    "url": "https://www.dpma.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "eve-inv-021",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. eingeführt?",
+    "en": "When was it invented or introduced?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Büroklammer (Patent)",
+      "en": "Paper clip (patent)"
+     },
+     "value": 1899
+    },
+    {
+     "name": {
+      "de": "Kreditkarte (Diners Club)",
+      "en": "Credit card (Diners Club)"
+     },
+     "value": 1950
+    },
+    {
+     "name": {
+      "de": "Reißverschluss (moderne Form)",
+      "en": "Zip (modern form)"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Glühlampe (Edison)",
+      "en": "Light bulb (Edison)"
+     },
+     "value": 1879
+    },
+    {
+     "name": {
+      "de": "Geldautomat",
+      "en": "Cash machine"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "QR-Code",
+      "en": "QR code"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Post-it-Zettel",
+      "en": "Post-it notes"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Kabellose Fernbedienung",
+      "en": "Wireless remote control"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Teebeutel (Überlieferung)",
+      "en": "Tea bag (tradition)"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Tesafilm",
+      "en": "Sticky tape (tesa)"
+     },
+     "value": 1936
+    },
+    {
+     "name": {
+      "de": "Sicherheitsnadel",
+      "en": "Safety pin"
+     },
+     "value": 1849
+    },
+    {
+     "name": {
+      "de": "Dosenöffner",
+      "en": "Can opener"
+     },
+     "value": 1858
+    }
+   ],
+   "source": {
+    "title": "Erfindungen des Alltags",
+    "publisher": "Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten",
+    "year": 2024,
+    "url": "https://www.dpma.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "eve-inv-022",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. eingeführt?",
+    "en": "When was it invented or introduced?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kaffeefilter (Melitta)",
+      "en": "Coffee filter (Melitta)"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Dosenöffner",
+      "en": "Can opener"
+     },
+     "value": 1858
+    },
+    {
+     "name": {
+      "de": "Klettverschluss (Patent)",
+      "en": "Hook-and-loop fastener (patent)"
+     },
+     "value": 1955
+    },
+    {
+     "name": {
+      "de": "Glühlampe (Edison)",
+      "en": "Light bulb (Edison)"
+     },
+     "value": 1879
+    },
+    {
+     "name": {
+      "de": "Motorbetriebener Staubsauger",
+      "en": "Motorised vacuum cleaner"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Strichcode (erster Scan an einer Kasse)",
+      "en": "Barcode (first checkout scan)"
+     },
+     "value": 1974
+    },
+    {
+     "name": {
+      "de": "Sicherheitsnadel",
+      "en": "Safety pin"
+     },
+     "value": 1849
+    },
+    {
+     "name": {
+      "de": "Reißverschluss (moderne Form)",
+      "en": "Zip (modern form)"
+     },
+     "value": 1913
+    },
+    {
+     "name": {
+      "de": "Aspirin",
+      "en": "Aspirin"
+     },
+     "value": 1897
+    },
+    {
+     "name": {
+      "de": "Mikrowellenherd",
+      "en": "Microwave oven"
+     },
+     "value": 1947
+    },
+    {
+     "name": {
+      "de": "Kugelschreiber (Bíró-Patent)",
+      "en": "Ballpoint pen (Bíró patent)"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Post-it-Zettel",
+      "en": "Post-it notes"
+     },
+     "value": 1980
+    }
+   ],
+   "source": {
+    "title": "Erfindungen des Alltags",
+    "publisher": "Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten",
+    "year": 2024,
+    "url": "https://www.dpma.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "eve-de-023",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde es in Deutschland eingeführt?",
+    "en": "When was it introduced in Germany?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sommerzeit wird (wieder) eingeführt",
+      "en": "Daylight saving time (re)introduced"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Deutschlandticket",
+      "en": "Deutschlandticket"
+     },
+     "value": 2023
+    },
+    {
+     "name": {
+      "de": "Euro-Bargeld",
+      "en": "Euro cash"
+     },
+     "value": 2002
+    },
+    {
+     "name": {
+      "de": "Start des Farbfernsehens in Deutschland",
+      "en": "Colour TV starts in Germany"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "ICE-Linienbetrieb startet",
+      "en": "ICE service starts"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Gesetzlicher Mindestlohn",
+      "en": "Statutory minimum wage"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Rechtschreibreform beschlossen",
+      "en": "Spelling reform adopted"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Fünfstellige Postleitzahlen",
+      "en": "Five-digit postcodes"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "Elektronischer Personalausweis",
+      "en": "Electronic ID card"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Führerschein auf Probe",
+      "en": "Probationary driving licence"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Gurtanlegepflicht vorne",
+      "en": "Seat belt requirement (front)"
+     },
+     "value": 1976
+    }
+   ],
+   "source": {
+    "title": "Chronik: Einführung von Regelungen in Deutschland",
+    "publisher": "Bundesregierung / Bundesgesetzblatt",
+    "year": 2024,
+    "url": "https://www.bundesregierung.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "eve-de-024",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde es in Deutschland eingeführt?",
+    "en": "When was it introduced in Germany?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Deutschlandticket",
+      "en": "Deutschlandticket"
+     },
+     "value": 2023
+    },
+    {
+     "name": {
+      "de": "Rechtschreibreform beschlossen",
+      "en": "Spelling reform adopted"
+     },
+     "value": 1996
+    },
+    {
+     "name": {
+      "de": "Pfand auf Einwegdosen",
+      "en": "Deposit on single-use cans"
+     },
+     "value": 2003
+    },
+    {
+     "name": {
+      "de": "Gesetzlicher Mindestlohn",
+      "en": "Statutory minimum wage"
+     },
+     "value": 2015
+    },
+    {
+     "name": {
+      "de": "Fünfstellige Postleitzahlen",
+      "en": "Five-digit postcodes"
+     },
+     "value": 1993
+    },
+    {
+     "name": {
+      "de": "ICE-Linienbetrieb startet",
+      "en": "ICE service starts"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Start des Farbfernsehens in Deutschland",
+      "en": "Colour TV starts in Germany"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Führerschein auf Probe",
+      "en": "Probationary driving licence"
+     },
+     "value": 1986
+    },
+    {
+     "name": {
+      "de": "Einführung der D-Mark",
+      "en": "Introduction of the Deutsche Mark"
+     },
+     "value": 1948
+    },
+    {
+     "name": {
+      "de": "Gurtanlegepflicht vorne",
+      "en": "Seat belt requirement (front)"
+     },
+     "value": 1976
+    },
+    {
+     "name": {
+      "de": "Sommerzeit wird (wieder) eingeführt",
+      "en": "Daylight saving time (re)introduced"
+     },
+     "value": 1980
+    },
+    {
+     "name": {
+      "de": "Elektronischer Personalausweis",
+      "en": "Electronic ID card"
+     },
+     "value": 2010
+    }
+   ],
+   "source": {
+    "title": "Chronik: Einführung von Regelungen in Deutschland",
+    "publisher": "Bundesregierung / Bundesgesetzblatt",
+    "year": 2024,
+    "url": "https://www.bundesregierung.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "eve-speed-025",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schnell darf bzw. kann man hier in Deutschland höchstens fahren?",
+    "en": "What is the maximum speed here in Germany?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tempo-30-Zone",
+      "en": "30 km/h zone"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Pedelec (Motorunterstützung bis)",
+      "en": "Pedelec (assistance up to)"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Lkw über 7,5 t außerorts",
+      "en": "Lorry over 7.5 t outside towns"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Schrittgeschwindigkeit (ca.)",
+      "en": "Walking pace (approx.)"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "E-Scooter (bauartbedingt)",
+      "en": "E-scooter (design limit)"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Kleinkraftrad/Moped (bauartbedingt)",
+      "en": "Moped (design limit)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Innerorts",
+      "en": "Built-up area"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Pkw außerorts (Landstraße)",
+      "en": "Car outside towns (rural road)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Lkw auf der Autobahn",
+      "en": "Lorry on the motorway"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Richtgeschwindigkeit Autobahn",
+      "en": "Recommended motorway speed"
+     },
+     "value": 130
+    }
+   ],
+   "source": {
+    "title": "Straßenverkehrs-Ordnung (StVO) und Elektrokleinstfahrzeuge-Verordnung",
+    "publisher": "Bundesministerium für Digitales und Verkehr / gesetze-im-internet.de",
+    "year": 2024,
+    "url": "https://www.gesetze-im-internet.de/stvo_2013/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-dist-026",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie weit ist es Luftlinie von Berlin entfernt?",
+    "en": "How far is it from Berlin as the crow flies?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hamburg",
+      "en": "Hamburg"
+     },
+     "value": 255
+    },
+    {
+     "name": {
+      "de": "Tokio",
+      "en": "Tokyo"
+     },
+     "value": 8918
+    },
+    {
+     "name": {
+      "de": "Leipzig",
+      "en": "Leipzig"
+     },
+     "value": 149
+    },
+    {
+     "name": {
+      "de": "Sydney",
+      "en": "Sydney"
+     },
+     "value": 16091
+    },
+    {
+     "name": {
+      "de": "München",
+      "en": "Munich"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Rom",
+      "en": "Rome"
+     },
+     "value": 1184
+    },
+    {
+     "name": {
+      "de": "London",
+      "en": "London"
+     },
+     "value": 932
+    },
+    {
+     "name": {
+      "de": "Madrid",
+      "en": "Madrid"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "New York",
+      "en": "New York"
+     },
+     "value": 6385
+    },
+    {
+     "name": {
+      "de": "Moskau",
+      "en": "Moscow"
+     },
+     "value": 1608
+    },
+    {
+     "name": {
+      "de": "Potsdam",
+      "en": "Potsdam"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Kopenhagen",
+      "en": "Copenhagen"
+     },
+     "value": 355
+    }
+   ],
+   "source": {
+    "title": "Luftlinienentfernungen (Großkreisberechnung)",
+    "publisher": "GeoNames / Großkreisformel",
+    "year": 2024,
+    "url": "https://www.geonames.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-dist-027",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie weit ist es Luftlinie von Berlin entfernt?",
+    "en": "How far is it from Berlin as the crow flies?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rom",
+      "en": "Rome"
+     },
+     "value": 1184
+    },
+    {
+     "name": {
+      "de": "Kapstadt",
+      "en": "Cape Town"
+     },
+     "value": 9580
+    },
+    {
+     "name": {
+      "de": "Hamburg",
+      "en": "Hamburg"
+     },
+     "value": 255
+    },
+    {
+     "name": {
+      "de": "Kopenhagen",
+      "en": "Copenhagen"
+     },
+     "value": 355
+    },
+    {
+     "name": {
+      "de": "Madrid",
+      "en": "Madrid"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Leipzig",
+      "en": "Leipzig"
+     },
+     "value": 149
+    },
+    {
+     "name": {
+      "de": "New York",
+      "en": "New York"
+     },
+     "value": 6385
+    },
+    {
+     "name": {
+      "de": "Moskau",
+      "en": "Moscow"
+     },
+     "value": 1608
+    },
+    {
+     "name": {
+      "de": "Paris",
+      "en": "Paris"
+     },
+     "value": 878
+    },
+    {
+     "name": {
+      "de": "München",
+      "en": "Munich"
+     },
+     "value": 504
+    },
+    {
+     "name": {
+      "de": "Sydney",
+      "en": "Sydney"
+     },
+     "value": 16091
+    },
+    {
+     "name": {
+      "de": "Potsdam",
+      "en": "Potsdam"
+     },
+     "value": 27
+    }
+   ],
+   "source": {
+    "title": "Luftlinienentfernungen (Großkreisberechnung)",
+    "publisher": "GeoNames / Großkreisformel",
+    "year": 2024,
+    "url": "https://www.geonames.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-dist-028",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie weit ist es Luftlinie von Berlin entfernt?",
+    "en": "How far is it from Berlin as the crow flies?"
+   },
+   "from": {
+    "de": "nah",
+    "en": "near"
+   },
+   "to": {
+    "de": "fern",
+    "en": "far"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Sydney",
+      "en": "Sydney"
+     },
+     "value": 16091
+    },
+    {
+     "name": {
+      "de": "Kapstadt",
+      "en": "Cape Town"
+     },
+     "value": 9580
+    },
+    {
+     "name": {
+      "de": "New York",
+      "en": "New York"
+     },
+     "value": 6385
+    },
+    {
+     "name": {
+      "de": "Köln",
+      "en": "Cologne"
+     },
+     "value": 477
+    },
+    {
+     "name": {
+      "de": "Paris",
+      "en": "Paris"
+     },
+     "value": 878
+    },
+    {
+     "name": {
+      "de": "Moskau",
+      "en": "Moscow"
+     },
+     "value": 1608
+    },
+    {
+     "name": {
+      "de": "Rom",
+      "en": "Rome"
+     },
+     "value": 1184
+    },
+    {
+     "name": {
+      "de": "Leipzig",
+      "en": "Leipzig"
+     },
+     "value": 149
+    },
+    {
+     "name": {
+      "de": "Kopenhagen",
+      "en": "Copenhagen"
+     },
+     "value": 355
+    },
+    {
+     "name": {
+      "de": "Potsdam",
+      "en": "Potsdam"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Madrid",
+      "en": "Madrid"
+     },
+     "value": 1869
+    },
+    {
+     "name": {
+      "de": "Hamburg",
+      "en": "Hamburg"
+     },
+     "value": 255
+    }
+   ],
+   "source": {
+    "title": "Luftlinienentfernungen (Großkreisberechnung)",
+    "publisher": "GeoNames / Großkreisformel",
+    "year": 2024,
+    "url": "https://www.geonames.org/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-noise-029",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie laut ist es (typisch)?",
+    "en": "How loud is it (typically)?"
+   },
+   "from": {
+    "de": "leise",
+    "en": "quiet"
+   },
+   "to": {
+    "de": "laut",
+    "en": "loud"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "dB",
+    "en": "dB"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rasenmäher (Benzin)",
+      "en": "Petrol lawnmower"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Leiser Kühlschrank",
+      "en": "Quiet fridge"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Flüstern",
+      "en": "Whispering"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Starker Straßenverkehr",
+      "en": "Heavy traffic"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Normales Atmen",
+      "en": "Normal breathing"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Rockkonzert",
+      "en": "Rock concert"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Staubsauger",
+      "en": "Vacuum cleaner"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Schmerzgrenze",
+      "en": "Threshold of pain"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Presslufthammer",
+      "en": "Jackhammer"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Normales Gespräch",
+      "en": "Normal conversation"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Blätterrauschen",
+      "en": "Rustling leaves"
+     },
+     "value": 20
+    }
+   ],
+   "source": {
+    "title": "Lärm – Geräuschpegel im Vergleich",
+    "publisher": "Umweltbundesamt (UBA)",
+    "year": 2024,
+    "url": "https://www.umweltbundesamt.de/themen/verkehr-laerm",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-noise-030",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie laut ist es (typisch)?",
+    "en": "How loud is it (typically)?"
+   },
+   "from": {
+    "de": "leise",
+    "en": "quiet"
+   },
+   "to": {
+    "de": "laut",
+    "en": "loud"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "dB",
+    "en": "dB"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Düsenflugzeug beim Start (in 50 m)",
+      "en": "Jet taking off (at 50 m)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Staubsauger",
+      "en": "Vacuum cleaner"
+     },
+     "value": 70
+    },
+    {
+     "name": {
+      "de": "Flüstern",
+      "en": "Whispering"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Leiser Kühlschrank",
+      "en": "Quiet fridge"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Rasenmäher (Benzin)",
+      "en": "Petrol lawnmower"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Normales Gespräch",
+      "en": "Normal conversation"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Blätterrauschen",
+      "en": "Rustling leaves"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Normales Atmen",
+      "en": "Normal breathing"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Presslufthammer",
+      "en": "Jackhammer"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Starker Straßenverkehr",
+      "en": "Heavy traffic"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Rockkonzert",
+      "en": "Rock concert"
+     },
+     "value": 110
+    }
+   ],
+   "source": {
+    "title": "Lärm – Geräuschpegel im Vergleich",
+    "publisher": "Umweltbundesamt (UBA)",
+    "year": 2024,
+    "url": "https://www.umweltbundesamt.de/themen/verkehr-laerm",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-noise-031",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie laut ist es (typisch)?",
+    "en": "How loud is it (typically)?"
+   },
+   "from": {
+    "de": "leise",
+    "en": "quiet"
+   },
+   "to": {
+    "de": "laut",
+    "en": "loud"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "dB",
+    "en": "dB"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Starker Straßenverkehr",
+      "en": "Heavy traffic"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Blätterrauschen",
+      "en": "Rustling leaves"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Rasenmäher (Benzin)",
+      "en": "Petrol lawnmower"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Schmerzgrenze",
+      "en": "Threshold of pain"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Normales Gespräch",
+      "en": "Normal conversation"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Flüstern",
+      "en": "Whispering"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Leiser Kühlschrank",
+      "en": "Quiet fridge"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Rockkonzert",
+      "en": "Rock concert"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Presslufthammer",
+      "en": "Jackhammer"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Staubsauger",
+      "en": "Vacuum cleaner"
+     },
+     "value": 70
+    }
+   ],
+   "source": {
+    "title": "Lärm – Geräuschpegel im Vergleich",
+    "publisher": "Umweltbundesamt (UBA)",
+    "year": 2024,
+    "url": "https://www.umweltbundesamt.de/themen/verkehr-laerm",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-power-032",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel elektrische Leistung braucht das Gerät?",
+    "en": "How much electrical power does the device draw?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Watt",
+    "en": "watts"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "WLAN-Router",
+      "en": "Wi-Fi router"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Föhn",
+      "en": "Hair dryer"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Durchlauferhitzer",
+      "en": "Instantaneous water heater"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "Fernseher (LED, typisch)",
+      "en": "LED television (typical)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Backofen (typisch)",
+      "en": "Oven (typical)"
+     },
+     "value": 3500
+    },
+    {
+     "name": {
+      "de": "Laptop (typisch)",
+      "en": "Laptop (typical)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Staubsauger (EU-Höchstwert)",
+      "en": "Vacuum cleaner (EU maximum)"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Elektrische Zahnbürste (Laden)",
+      "en": "Electric toothbrush (charging)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "Smartphone-Ladegerät (typisch)",
+      "en": "Smartphone charger (typical)"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Kühlschrank (Kompressor läuft)",
+      "en": "Fridge (compressor running)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "LED-Lampe (typisch)",
+      "en": "LED bulb (typical)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Wallbox für Elektroautos",
+      "en": "Wall box for electric cars"
+     },
+     "value": 11000
+    }
+   ],
+   "source": {
+    "title": "Stromverbrauch von Haushaltsgeräten (typische Leistung)",
+    "publisher": "co2online / Verbraucherzentrale",
+    "year": 2024,
+    "url": "https://www.co2online.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-power-033",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel elektrische Leistung braucht das Gerät?",
+    "en": "How much electrical power does the device draw?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Watt",
+    "en": "watts"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fernseher (LED, typisch)",
+      "en": "LED television (typical)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "WLAN-Router",
+      "en": "Wi-Fi router"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Föhn",
+      "en": "Hair dryer"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "Durchlauferhitzer",
+      "en": "Instantaneous water heater"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "Elektrische Zahnbürste (Laden)",
+      "en": "Electric toothbrush (charging)"
+     },
+     "value": 1.5
+    },
+    {
+     "name": {
+      "de": "LED-Lampe (typisch)",
+      "en": "LED bulb (typical)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Staubsauger (EU-Höchstwert)",
+      "en": "Vacuum cleaner (EU maximum)"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Kühlschrank (Kompressor läuft)",
+      "en": "Fridge (compressor running)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Wallbox für Elektroautos",
+      "en": "Wall box for electric cars"
+     },
+     "value": 11000
+    },
+    {
+     "name": {
+      "de": "Laptop (typisch)",
+      "en": "Laptop (typical)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Smartphone-Ladegerät (typisch)",
+      "en": "Smartphone charger (typical)"
+     },
+     "value": 20
+    }
+   ],
+   "source": {
+    "title": "Stromverbrauch von Haushaltsgeräten (typische Leistung)",
+    "publisher": "co2online / Verbraucherzentrale",
+    "year": 2024,
+    "url": "https://www.co2online.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-power-034",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel elektrische Leistung braucht das Gerät?",
+    "en": "How much electrical power does the device draw?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Watt",
+    "en": "watts"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Backofen (typisch)",
+      "en": "Oven (typical)"
+     },
+     "value": 3500
+    },
+    {
+     "name": {
+      "de": "Fernseher (LED, typisch)",
+      "en": "LED television (typical)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "WLAN-Router",
+      "en": "Wi-Fi router"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Föhn",
+      "en": "Hair dryer"
+     },
+     "value": 2000
+    },
+    {
+     "name": {
+      "de": "LED-Lampe (typisch)",
+      "en": "LED bulb (typical)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Durchlauferhitzer",
+      "en": "Instantaneous water heater"
+     },
+     "value": 21000
+    },
+    {
+     "name": {
+      "de": "Laptop (typisch)",
+      "en": "Laptop (typical)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Staubsauger (EU-Höchstwert)",
+      "en": "Vacuum cleaner (EU maximum)"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Wallbox für Elektroautos",
+      "en": "Wall box for electric cars"
+     },
+     "value": 11000
+    },
+    {
+     "name": {
+      "de": "Kühlschrank (Kompressor läuft)",
+      "en": "Fridge (compressor running)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Smartphone-Ladegerät (typisch)",
+      "en": "Smartphone charger (typical)"
+     },
+     "value": 20
+    }
+   ],
+   "source": {
+    "title": "Stromverbrauch von Haushaltsgeräten (typische Leistung)",
+    "publisher": "co2online / Verbraucherzentrale",
+    "year": 2024,
+    "url": "https://www.co2online.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-len-035",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 7300
+    },
+    {
+     "name": {
+      "de": "Baguette",
+      "en": "Baguette"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Linienbus",
+      "en": "City bus"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Neuer Bleistift",
+      "en": "New pencil"
+     },
+     "value": 17.5
+    },
+    {
+     "name": {
+      "de": "Pkw (Kompaktklasse)",
+      "en": "Car (compact class)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "ICE 4 (zwölfteilig)",
+      "en": "ICE 4 (12 cars)"
+     },
+     "value": 34600
+    },
+    {
+     "name": {
+      "de": "Fußballfeld",
+      "en": "Football pitch"
+     },
+     "value": 10500
+    },
+    {
+     "name": {
+      "de": "Schullineal",
+      "en": "School ruler"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Streichholz",
+      "en": "Matchstick"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Bett (Standardlänge)",
+      "en": "Bed (standard length)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Kreditkarte",
+      "en": "Credit card"
+     },
+     "value": 8.56
+    },
+    {
+     "name": {
+      "de": "Fahrrad (Länge)",
+      "en": "Bicycle (length)"
+     },
+     "value": 180
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-len-036",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 7300
+    },
+    {
+     "name": {
+      "de": "Kreditkarte",
+      "en": "Credit card"
+     },
+     "value": 8.56
+    },
+    {
+     "name": {
+      "de": "Schullineal",
+      "en": "School ruler"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Pkw (Kompaktklasse)",
+      "en": "Car (compact class)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Linienbus",
+      "en": "City bus"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Fußballfeld",
+      "en": "Football pitch"
+     },
+     "value": 10500
+    },
+    {
+     "name": {
+      "de": "Baguette",
+      "en": "Baguette"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Neuer Bleistift",
+      "en": "New pencil"
+     },
+     "value": 17.5
+    },
+    {
+     "name": {
+      "de": "ICE 4 (zwölfteilig)",
+      "en": "ICE 4 (12 cars)"
+     },
+     "value": 34600
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 2500
+    },
+    {
+     "name": {
+      "de": "Streichholz",
+      "en": "Matchstick"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Bett (Standardlänge)",
+      "en": "Bed (standard length)"
+     },
+     "value": 200
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-len-037",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Neuer Bleistift",
+      "en": "New pencil"
+     },
+     "value": 17.5
+    },
+    {
+     "name": {
+      "de": "Airbus A380",
+      "en": "Airbus A380"
+     },
+     "value": 7300
+    },
+    {
+     "name": {
+      "de": "Blauwal",
+      "en": "Blue whale"
+     },
+     "value": 2500
+    },
+    {
+     "name": {
+      "de": "Streichholz",
+      "en": "Matchstick"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Schullineal",
+      "en": "School ruler"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Kreditkarte",
+      "en": "Credit card"
+     },
+     "value": 8.56
+    },
+    {
+     "name": {
+      "de": "ICE 4 (zwölfteilig)",
+      "en": "ICE 4 (12 cars)"
+     },
+     "value": 34600
+    },
+    {
+     "name": {
+      "de": "Fahrrad (Länge)",
+      "en": "Bicycle (length)"
+     },
+     "value": 180
+    },
+    {
+     "name": {
+      "de": "Bett (Standardlänge)",
+      "en": "Bed (standard length)"
+     },
+     "value": 200
+    },
+    {
+     "name": {
+      "de": "Baguette",
+      "en": "Baguette"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Linienbus",
+      "en": "City bus"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Fußballfeld",
+      "en": "Football pitch"
+     },
+     "value": 10500
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-height-038",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist es?",
+    "en": "How high is it?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Normtür",
+      "en": "Standard door"
+     },
+     "value": 2.01
+    },
+    {
+     "name": {
+      "de": "Doppeldeckerbus",
+      "en": "Double-decker bus"
+     },
+     "value": 4.4
+    },
+    {
+     "name": {
+      "de": "Bordstein (typisch)",
+      "en": "Kerb (typical)"
+     },
+     "value": 0.12
+    },
+    {
+     "name": {
+      "de": "Basketballkorb",
+      "en": "Basketball hoop"
+     },
+     "value": 3.05
+    },
+    {
+     "name": {
+      "de": "Gartenzaun (typisch)",
+      "en": "Garden fence (typical)"
+     },
+     "value": 1.2
+    },
+    {
+     "name": {
+      "de": "Türklinke",
+      "en": "Door handle"
+     },
+     "value": 1.05
+    },
+    {
+     "name": {
+      "de": "Straßenlaterne (typisch)",
+      "en": "Street lamp (typical)"
+     },
+     "value": 8
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 368
+    },
+    {
+     "name": {
+      "de": "Sprungturm (höchster)",
+      "en": "Diving tower (highest)"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Ampel (Signalgeber, ca.)",
+      "en": "Traffic light (signal head, approx.)"
+     },
+     "value": 2.5
+    },
+    {
+     "name": {
+      "de": "Esstisch",
+      "en": "Dining table"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Zimmerdecke (Altbau, typisch)",
+      "en": "Ceiling (old building, typical)"
+     },
+     "value": 3.5
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-height-039",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist es?",
+    "en": "How high is it?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Esstisch",
+      "en": "Dining table"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Sprungturm (höchster)",
+      "en": "Diving tower (highest)"
+     },
+     "value": 10.5
+    },
+    {
+     "name": {
+      "de": "Zimmerdecke (Altbau, typisch)",
+      "en": "Ceiling (old building, typical)"
+     },
+     "value": 3.5
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 368
+    },
+    {
+     "name": {
+      "de": "Ampel (Signalgeber, ca.)",
+      "en": "Traffic light (signal head, approx.)"
+     },
+     "value": 2.5
+    },
+    {
+     "name": {
+      "de": "Türklinke",
+      "en": "Door handle"
+     },
+     "value": 1.05
+    },
+    {
+     "name": {
+      "de": "Gartenzaun (typisch)",
+      "en": "Garden fence (typical)"
+     },
+     "value": 1.2
+    },
+    {
+     "name": {
+      "de": "Einfamilienhaus (First, typisch)",
+      "en": "Family house (ridge, typical)"
+     },
+     "value": 9.5
+    },
+    {
+     "name": {
+      "de": "Normtür",
+      "en": "Standard door"
+     },
+     "value": 2.01
+    },
+    {
+     "name": {
+      "de": "Doppeldeckerbus",
+      "en": "Double-decker bus"
+     },
+     "value": 4.4
+    },
+    {
+     "name": {
+      "de": "Basketballkorb",
+      "en": "Basketball hoop"
+     },
+     "value": 3.05
+    },
+    {
+     "name": {
+      "de": "Bordstein (typisch)",
+      "en": "Kerb (typical)"
+     },
+     "value": 0.12
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-count-040",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stück",
+    "en": "pieces"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tasten eines Klaviers",
+      "en": "Keys on a piano"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Seiten eines Würfels",
+      "en": "Faces of a die"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Augen auf einem Würfel (zusammen)",
+      "en": "Pips on a die (total)"
+     },
+     "value": 21
+    },
+    {
+     "name": {
+      "de": "Karten im Pokerblatt (ohne Joker)",
+      "en": "Cards in a poker deck (no jokers)"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Buchstaben im deutschen Alphabet (ohne Umlaute und ß)",
+      "en": "Letters in the German alphabet (without umlauts and ß)"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Schachfiguren pro Spieler",
+      "en": "Chess pieces per player"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Felder auf dem Schachbrett",
+      "en": "Squares on a chessboard"
+     },
+     "value": 64
+    },
+    {
+     "name": {
+      "de": "Karten beim Skat",
+      "en": "Cards in a Skat deck"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Felder beim Monopoly",
+      "en": "Spaces on a Monopoly board"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Tierkreiszeichen",
+      "en": "Signs of the zodiac"
+     },
+     "value": 12
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "eve-count-041",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stück",
+    "en": "pieces"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Karten im Pokerblatt (ohne Joker)",
+      "en": "Cards in a poker deck (no jokers)"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Tasten eines Klaviers",
+      "en": "Keys on a piano"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Felder beim Monopoly",
+      "en": "Spaces on a Monopoly board"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Tierkreiszeichen",
+      "en": "Signs of the zodiac"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Steine im Domino (Doppel-Sechs)",
+      "en": "Tiles in double-six dominoes"
+     },
+     "value": 28
+    },
+    {
+     "name": {
+      "de": "Felder auf dem Schachbrett",
+      "en": "Squares on a chessboard"
+     },
+     "value": 64
+    },
+    {
+     "name": {
+      "de": "Karten beim Skat",
+      "en": "Cards in a Skat deck"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Augen auf einem Würfel (zusammen)",
+      "en": "Pips on a die (total)"
+     },
+     "value": 21
+    },
+    {
+     "name": {
+      "de": "Schachfiguren pro Spieler",
+      "en": "Chess pieces per player"
+     },
+     "value": 16
+    },
+    {
+     "name": {
+      "de": "Seiten eines Würfels",
+      "en": "Faces of a die"
+     },
+     "value": 6
+    }
+   ],
+   "source": {
+    "title": "Produktdaten und Normgrößen (Herstellerangaben, typische Werte)",
+    "publisher": "Verbraucherzentrale / Herstellerangaben",
+    "year": 2024,
+    "url": "https://www.verbraucherzentrale.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

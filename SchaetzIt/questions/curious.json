@@ -1,0 +1,5352 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "cur-age-001",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie alt wurde die Person?",
+    "en": "How old did the person become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Charles Darwin",
+      "en": "Charles Darwin"
+     },
+     "value": 73,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "John Lennon",
+      "en": "John Lennon"
+     },
+     "value": 40,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 52,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": 33,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Thomas Mann",
+      "en": "Thomas Mann"
+     },
+     "value": 80,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Charlie Chaplin",
+      "en": "Charlie Chaplin"
+     },
+     "value": 88,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Charles Dickens",
+      "en": "Charles Dickens"
+     },
+     "value": 58,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Karl Marx",
+      "en": "Karl Marx"
+     },
+     "value": 65,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 96,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Frida Kahlo",
+      "en": "Frida Kahlo"
+     },
+     "value": 47,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Marilyn Monroe",
+      "en": "Marilyn Monroe"
+     },
+     "value": 36,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-002",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie alt wurde die Person?",
+    "en": "How old did the person become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "William Shakespeare",
+      "en": "William Shakespeare"
+     },
+     "value": 52,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 63,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Konrad Zuse",
+      "en": "Konrad Zuse"
+     },
+     "value": 85,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Nikolaus Kopernikus",
+      "en": "Nicolaus Copernicus"
+     },
+     "value": 70,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": 33,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elvis Presley",
+      "en": "Elvis Presley"
+     },
+     "value": 42,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Albrecht Dürer",
+      "en": "Albrecht Dürer"
+     },
+     "value": 57,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Friedrich Schiller",
+      "en": "Friedrich Schiller"
+     },
+     "value": 46,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Ada Lovelace",
+      "en": "Ada Lovelace"
+     },
+     "value": 37,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Jacob Grimm",
+      "en": "Jacob Grimm"
+     },
+     "value": 78,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Nelson Mandela",
+      "en": "Nelson Mandela"
+     },
+     "value": 95,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-003",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie alt wurde die Person?",
+    "en": "How old did the person become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Astrid Lindgren",
+      "en": "Astrid Lindgren"
+     },
+     "value": 95,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Richard Wagner",
+      "en": "Richard Wagner"
+     },
+     "value": 70,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+     },
+     "value": 37,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Steve Jobs",
+      "en": "Steve Jobs"
+     },
+     "value": 56,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Isaac Newton",
+      "en": "Isaac Newton"
+     },
+     "value": 84,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Rembrandt",
+      "en": "Rembrandt"
+     },
+     "value": 63,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Michael Jackson",
+      "en": "Michael Jackson"
+     },
+     "value": 51,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Kafka",
+      "en": "Franz Kafka"
+     },
+     "value": 41,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
+     },
+     "value": 31,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 46,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 77,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-004",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt wurde die Person?",
+    "en": "How old did the person become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 46,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Astrid Lindgren",
+      "en": "Astrid Lindgren"
+     },
+     "value": 95,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Kafka",
+      "en": "Franz Kafka"
+     },
+     "value": 41,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Rembrandt",
+      "en": "Rembrandt"
+     },
+     "value": 63,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Konrad Zuse",
+      "en": "Konrad Zuse"
+     },
+     "value": 85,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "William Shakespeare",
+      "en": "William Shakespeare"
+     },
+     "value": 52,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Richard Wagner",
+      "en": "Richard Wagner"
+     },
+     "value": 70,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 77,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Wolfgang Amadeus Mozart",
+      "en": "Wolfgang Amadeus Mozart"
+     },
+     "value": 35,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Ludwig van Beethoven",
+      "en": "Ludwig van Beethoven"
+     },
+     "value": 57,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
+     },
+     "value": 31,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-005",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt wurde die Person?",
+    "en": "How old did the person become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 52,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Pablo Picasso",
+      "en": "Pablo Picasso"
+     },
+     "value": 92,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 63,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Friedrich Schiller",
+      "en": "Friedrich Schiller"
+     },
+     "value": 46,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Mahatma Gandhi",
+      "en": "Mahatma Gandhi"
+     },
+     "value": 79,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Ludwig van Beethoven",
+      "en": "Ludwig van Beethoven"
+     },
+     "value": 57,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Marilyn Monroe",
+      "en": "Marilyn Monroe"
+     },
+     "value": 36,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": 33,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Kafka",
+      "en": "Franz Kafka"
+     },
+     "value": 41,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elisabeth I.",
+      "en": "Elizabeth I"
+     },
+     "value": 70,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-006",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie alt wurde die Person?",
+    "en": "How old did the person become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Heinrich VIII.",
+      "en": "Henry VIII"
+     },
+     "value": 56,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Richard Wagner",
+      "en": "Richard Wagner"
+     },
+     "value": 70,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Konrad Zuse",
+      "en": "Konrad Zuse"
+     },
+     "value": 85,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Martin Luther",
+      "en": "Martin Luther"
+     },
+     "value": 63,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 77,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Freddie Mercury",
+      "en": "Freddie Mercury"
+     },
+     "value": 45,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 96,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Martin Luther King",
+      "en": "Martin Luther King Jr."
+     },
+     "value": 39,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Michael Jackson",
+      "en": "Michael Jackson"
+     },
+     "value": 51,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Wolfgang Amadeus Mozart",
+      "en": "Wolfgang Amadeus Mozart"
+     },
+     "value": 35,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
+     },
+     "value": 31,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-007",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie alt wurde die Person?",
+    "en": "How old did the person become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Friedrich Nietzsche",
+      "en": "Friedrich Nietzsche"
+     },
+     "value": 56,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Giuseppe Verdi",
+      "en": "Giuseppe Verdi"
+     },
+     "value": 88,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Walt Disney",
+      "en": "Walt Disney"
+     },
+     "value": 65,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Michael Jackson",
+      "en": "Michael Jackson"
+     },
+     "value": 51,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Mark Twain",
+      "en": "Mark Twain"
+     },
+     "value": 75,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Marilyn Monroe",
+      "en": "Marilyn Monroe"
+     },
+     "value": 36,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
+     },
+     "value": 31,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Jane Austen",
+      "en": "Jane Austen"
+     },
+     "value": 42,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 96,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 46,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-008",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt wurde die Person (Kultur)?",
+    "en": "How old did the person become (culture)?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Albrecht Dürer",
+      "en": "Albrecht Dürer"
+     },
+     "value": 57,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elvis Presley",
+      "en": "Elvis Presley"
+     },
+     "value": 42,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Johann Sebastian Bach",
+      "en": "Johann Sebastian Bach"
+     },
+     "value": 65,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+     },
+     "value": 37,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
+     },
+     "value": 31,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Leo Tolstoi",
+      "en": "Leo Tolstoy"
+     },
+     "value": 82,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Johann Strauss (Sohn)",
+      "en": "Johann Strauss II"
+     },
+     "value": 74,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Frida Kahlo",
+      "en": "Frida Kahlo"
+     },
+     "value": 47,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "William Shakespeare",
+      "en": "William Shakespeare"
+     },
+     "value": 52,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Astrid Lindgren",
+      "en": "Astrid Lindgren"
+     },
+     "value": 95,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-009",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie alt wurde die Person (Kultur)?",
+    "en": "How old did the person become (culture)?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Claude Monet",
+      "en": "Claude Monet"
+     },
+     "value": 86,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Rembrandt",
+      "en": "Rembrandt"
+     },
+     "value": 63,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Friedrich Schiller",
+      "en": "Friedrich Schiller"
+     },
+     "value": 46,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Michael Jackson",
+      "en": "Michael Jackson"
+     },
+     "value": 51,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Joseph Haydn",
+      "en": "Joseph Haydn"
+     },
+     "value": 77,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Astrid Lindgren",
+      "en": "Astrid Lindgren"
+     },
+     "value": 95,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Ludwig van Beethoven",
+      "en": "Ludwig van Beethoven"
+     },
+     "value": 57,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Marilyn Monroe",
+      "en": "Marilyn Monroe"
+     },
+     "value": 36,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elvis Presley",
+      "en": "Elvis Presley"
+     },
+     "value": 42,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Richard Wagner",
+      "en": "Richard Wagner"
+     },
+     "value": 70,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Franz Schubert",
+      "en": "Franz Schubert"
+     },
+     "value": 31,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-010",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt wurde die Person (Wissenschaft, Technik, Politik)?",
+    "en": "How old did the person become (science, technology, politics)?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 96,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Ada Lovelace",
+      "en": "Ada Lovelace"
+     },
+     "value": 37,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Thomas Edison",
+      "en": "Thomas Edison"
+     },
+     "value": 84,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Heinrich VIII.",
+      "en": "Henry VIII"
+     },
+     "value": 56,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 46,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 63,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elisabeth I.",
+      "en": "Elizabeth I"
+     },
+     "value": 70,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": 33,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Ludwig XIV.",
+      "en": "Louis XIV"
+     },
+     "value": 77,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-age-011",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie alt wurde die Person (Wissenschaft, Technik, Politik)?",
+    "en": "How old did the person become (science, technology, politics)?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Galileo Galilei",
+      "en": "Galileo Galilei"
+     },
+     "value": 78,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Napoleon Bonaparte",
+      "en": "Napoleon Bonaparte"
+     },
+     "value": 52,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Carl Benz",
+      "en": "Carl Benz"
+     },
+     "value": 85,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Maria Theresia",
+      "en": "Maria Theresa"
+     },
+     "value": 63,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 96,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Alexander der Große",
+      "en": "Alexander the Great"
+     },
+     "value": 33,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Kleopatra VII.",
+      "en": "Cleopatra VII"
+     },
+     "value": 39,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "Elisabeth I.",
+      "en": "Elizabeth I"
+     },
+     "value": 70,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    },
+    {
+     "name": {
+      "de": "John F. Kennedy",
+      "en": "John F. Kennedy"
+     },
+     "value": 46,
+     "valueNote": {
+      "de": "Todesjahr minus Geburtsjahr (±1 Jahr)",
+      "en": "year of death minus year of birth (±1 year)"
+     }
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-moment-012",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie alt war die Person in diesem Moment?",
+    "en": "How old was the person at that moment?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Napoleon bei der Kaiserkrönung",
+      "en": "Napoleon at his coronation as emperor"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "John Glenn bei seinem zweiten Raumflug",
+      "en": "John Glenn on his second spaceflight"
+     },
+     "value": 77
+    },
+    {
+     "name": {
+      "de": "Mozart bei seiner ersten Komposition (ca.)",
+      "en": "Mozart at his first composition (approx.)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin beim ersten Raumflug",
+      "en": "Yuri Gagarin on the first spaceflight"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Bill Gates bei der Gründung von Microsoft",
+      "en": "Bill Gates when founding Microsoft"
+     },
+     "value": 19
+    },
+    {
+     "name": {
+      "de": "Boris Becker beim ersten Wimbledon-Sieg",
+      "en": "Boris Becker at his first Wimbledon win"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Alexander der Große bei seinem Tod",
+      "en": "Alexander the Great at his death"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Greta Thunberg beim ersten Schulstreik",
+      "en": "Greta Thunberg at her first school strike"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Kolumbus bei der Ankunft in Amerika (ca.)",
+      "en": "Columbus on reaching the Americas (approx.)"
+     },
+     "value": 41
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-moment-013",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie alt war die Person in diesem Moment?",
+    "en": "How old was the person at that moment?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Boris Becker beim ersten Wimbledon-Sieg",
+      "en": "Boris Becker at his first Wimbledon win"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Mozart bei seiner ersten Komposition (ca.)",
+      "en": "Mozart at his first composition (approx.)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "John Glenn bei seinem zweiten Raumflug",
+      "en": "John Glenn on his second spaceflight"
+     },
+     "value": 77
+    },
+    {
+     "name": {
+      "de": "Marie Curie beim ersten Nobelpreis",
+      "en": "Marie Curie at her first Nobel Prize"
+     },
+     "value": 36
+    },
+    {
+     "name": {
+      "de": "Greta Thunberg beim ersten Schulstreik",
+      "en": "Greta Thunberg at her first school strike"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Charles Lindbergh beim Atlantikflug",
+      "en": "Charles Lindbergh on his Atlantic flight"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Bill Gates bei der Gründung von Microsoft",
+      "en": "Bill Gates when founding Microsoft"
+     },
+     "value": 19
+    },
+    {
+     "name": {
+      "de": "Kolumbus bei der Ankunft in Amerika (ca.)",
+      "en": "Columbus on reaching the Americas (approx.)"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Alexander der Große bei seinem Tod",
+      "en": "Alexander the Great at his death"
+     },
+     "value": 32
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-moment-014",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt war die Person in diesem Moment?",
+    "en": "How old was the person at that moment?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bill Gates bei der Gründung von Microsoft",
+      "en": "Bill Gates when founding Microsoft"
+     },
+     "value": 19
+    },
+    {
+     "name": {
+      "de": "Konrad Adenauer bei der Wahl zum Bundeskanzler",
+      "en": "Konrad Adenauer when elected chancellor"
+     },
+     "value": 73
+    },
+    {
+     "name": {
+      "de": "Alexander der Große bei seinem Tod",
+      "en": "Alexander the Great at his death"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Greta Thunberg beim ersten Schulstreik",
+      "en": "Greta Thunberg at her first school strike"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Kolumbus bei der Ankunft in Amerika (ca.)",
+      "en": "Columbus on reaching the Americas (approx.)"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Marie Curie beim ersten Nobelpreis",
+      "en": "Marie Curie at her first Nobel Prize"
+     },
+     "value": 36
+    },
+    {
+     "name": {
+      "de": "Juri Gagarin beim ersten Raumflug",
+      "en": "Yuri Gagarin on the first spaceflight"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Boris Becker beim ersten Wimbledon-Sieg",
+      "en": "Boris Becker at his first Wimbledon win"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Mozart bei seiner ersten Komposition (ca.)",
+      "en": "Mozart at his first composition (approx.)"
+     },
+     "value": 5
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-moment-015",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt war die Person in diesem Moment?",
+    "en": "How old was the person at that moment?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Queen Elizabeth II. bei der Krönung",
+      "en": "Queen Elizabeth II at her coronation"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Marie Curie beim ersten Nobelpreis",
+      "en": "Marie Curie at her first Nobel Prize"
+     },
+     "value": 36
+    },
+    {
+     "name": {
+      "de": "Greta Thunberg beim ersten Schulstreik",
+      "en": "Greta Thunberg at her first school strike"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Konrad Adenauer bei der Wahl zum Bundeskanzler",
+      "en": "Konrad Adenauer when elected chancellor"
+     },
+     "value": 73
+    },
+    {
+     "name": {
+      "de": "Kolumbus bei der Ankunft in Amerika (ca.)",
+      "en": "Columbus on reaching the Americas (approx.)"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Alexander der Große bei seinem Tod",
+      "en": "Alexander the Great at his death"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Steffi Graf beim „Golden Slam“",
+      "en": "Steffi Graf at her \"Golden Slam\""
+     },
+     "value": 19
+    },
+    {
+     "name": {
+      "de": "Boris Becker beim ersten Wimbledon-Sieg",
+      "en": "Boris Becker at his first Wimbledon win"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Mozart bei seiner ersten Komposition (ca.)",
+      "en": "Mozart at his first composition (approx.)"
+     },
+     "value": 5
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-moment-016",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie alt war die Person in diesem Moment?",
+    "en": "How old was the person at that moment?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Queen Elizabeth II. bei der Krönung",
+      "en": "Queen Elizabeth II at her coronation"
+     },
+     "value": 27
+    },
+    {
+     "name": {
+      "de": "Alexander der Große bei seinem Tod",
+      "en": "Alexander the Great at his death"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Steffi Graf beim „Golden Slam“",
+      "en": "Steffi Graf at her \"Golden Slam\""
+     },
+     "value": 19
+    },
+    {
+     "name": {
+      "de": "Napoleon bei der Kaiserkrönung",
+      "en": "Napoleon at his coronation as emperor"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Mozart bei seiner ersten Komposition (ca.)",
+      "en": "Mozart at his first composition (approx.)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Konrad Adenauer bei der Wahl zum Bundeskanzler",
+      "en": "Konrad Adenauer when elected chancellor"
+     },
+     "value": 73
+    },
+    {
+     "name": {
+      "de": "Boris Becker beim ersten Wimbledon-Sieg",
+      "en": "Boris Becker at his first Wimbledon win"
+     },
+     "value": 17
+    },
+    {
+     "name": {
+      "de": "Greta Thunberg beim ersten Schulstreik",
+      "en": "Greta Thunberg at her first school strike"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Kolumbus bei der Ankunft in Amerika (ca.)",
+      "en": "Columbus on reaching the Americas (approx.)"
+     },
+     "value": 41
+    }
+   ],
+   "source": {
+    "title": "Gemeinsame Normdatei (GND) – Lebensdaten der Personen",
+    "publisher": "Deutsche Nationalbibliothek",
+    "year": 2024,
+    "url": "https://portal.dnb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-cell-017",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange lebt die Zelle bzw. das Haar ungefähr?",
+    "en": "Roughly how long does the cell or hair live?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Tage",
+    "en": "days"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kopfhaar (Wachstumsphase, ca.)",
+      "en": "Scalp hair (growth phase, approx.)"
+     },
+     "value": 1800
+    },
+    {
+     "name": {
+      "de": "Leberzellen (ca.)",
+      "en": "Liver cells (approx.)"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Augenlinsenzellen (lebenslang)",
+      "en": "Eye lens cells (lifelong)"
+     },
+     "value": 29000
+    },
+    {
+     "name": {
+      "de": "Blutplättchen",
+      "en": "Platelets"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Rote Blutkörperchen",
+      "en": "Red blood cells"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Weiße Blutkörperchen (Neutrophile, ca.)",
+      "en": "White blood cells (neutrophils, approx.)"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Geschmacksknospen",
+      "en": "Taste buds"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Fettzellen (ca.)",
+      "en": "Fat cells (approx.)"
+     },
+     "value": 3000
+    },
+    {
+     "name": {
+      "de": "Hautzellen (Oberhaut)",
+      "en": "Skin cells (epidermis)"
+     },
+     "value": 28
+    },
+    {
+     "name": {
+      "de": "Darmschleimhautzellen",
+      "en": "Intestinal lining cells"
+     },
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Der menschliche Körper in Zahlen",
+    "publisher": "Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)",
+    "year": 2024,
+    "url": "https://www.mpg.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-body-018",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele sind es beim Menschen ungefähr?",
+    "en": "Roughly how many are there in a human?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Rote Blutkörperchen (ca.)",
+      "en": "Red blood cells (approx.)"
+     },
+     "value": 25000000000000
+    },
+    {
+     "name": {
+      "de": "Geschmacksknospen (ca.)",
+      "en": "Taste buds (approx.)"
+     },
+     "value": 8000
+    },
+    {
+     "name": {
+      "de": "Muskeln (ca.)",
+      "en": "Muscles (approx.)"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Herzschläge pro Tag (ca.)",
+      "en": "Heartbeats per day (approx.)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Zähne (Erwachsene)",
+      "en": "Teeth (adults)"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Nervenzellen im Gehirn (ca.)",
+      "en": "Neurons in the brain (approx.)"
+     },
+     "value": 86000000000
+    },
+    {
+     "name": {
+      "de": "Knochen",
+      "en": "Bones"
+     },
+     "value": 206
+    },
+    {
+     "name": {
+      "de": "Lidschläge pro Tag (ca.)",
+      "en": "Blinks per day (approx.)"
+     },
+     "value": 14400
+    },
+    {
+     "name": {
+      "de": "Haarausfall pro Tag (normal)",
+      "en": "Hair lost per day (normal)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Bakterien im Darm (ca.)",
+      "en": "Bacteria in the gut (approx.)"
+     },
+     "value": 38000000000000
+    },
+    {
+     "name": {
+      "de": "Atemzüge pro Tag (ca.)",
+      "en": "Breaths per day (approx.)"
+     },
+     "value": 20000
+    },
+    {
+     "name": {
+      "de": "Schweißdrüsen (ca.)",
+      "en": "Sweat glands (approx.)"
+     },
+     "value": 3000000
+    }
+   ],
+   "source": {
+    "title": "Der menschliche Körper in Zahlen",
+    "publisher": "Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)",
+    "year": 2024,
+    "url": "https://www.mpg.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-body-019",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele sind es beim Menschen ungefähr?",
+    "en": "Roughly how many are there in a human?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zähne (Erwachsene)",
+      "en": "Teeth (adults)"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Bakterien im Darm (ca.)",
+      "en": "Bacteria in the gut (approx.)"
+     },
+     "value": 38000000000000
+    },
+    {
+     "name": {
+      "de": "Geschmacksknospen (ca.)",
+      "en": "Taste buds (approx.)"
+     },
+     "value": 8000
+    },
+    {
+     "name": {
+      "de": "Atemzüge pro Tag (ca.)",
+      "en": "Breaths per day (approx.)"
+     },
+     "value": 20000
+    },
+    {
+     "name": {
+      "de": "Lidschläge pro Tag (ca.)",
+      "en": "Blinks per day (approx.)"
+     },
+     "value": 14400
+    },
+    {
+     "name": {
+      "de": "Muskeln (ca.)",
+      "en": "Muscles (approx.)"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Haarausfall pro Tag (normal)",
+      "en": "Hair lost per day (normal)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Herzschläge pro Tag (ca.)",
+      "en": "Heartbeats per day (approx.)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Nervenzellen im Gehirn (ca.)",
+      "en": "Neurons in the brain (approx.)"
+     },
+     "value": 86000000000
+    },
+    {
+     "name": {
+      "de": "Rote Blutkörperchen (ca.)",
+      "en": "Red blood cells (approx.)"
+     },
+     "value": 25000000000000
+    },
+    {
+     "name": {
+      "de": "Schweißdrüsen (ca.)",
+      "en": "Sweat glands (approx.)"
+     },
+     "value": 3000000
+    }
+   ],
+   "source": {
+    "title": "Der menschliche Körper in Zahlen",
+    "publisher": "Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)",
+    "year": 2024,
+    "url": "https://www.mpg.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-body-020",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele sind es beim Menschen ungefähr?",
+    "en": "Roughly how many are there in a human?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zähne (Erwachsene)",
+      "en": "Teeth (adults)"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Lidschläge pro Tag (ca.)",
+      "en": "Blinks per day (approx.)"
+     },
+     "value": 14400
+    },
+    {
+     "name": {
+      "de": "Bakterien im Darm (ca.)",
+      "en": "Bacteria in the gut (approx.)"
+     },
+     "value": 38000000000000
+    },
+    {
+     "name": {
+      "de": "Geschmacksknospen (ca.)",
+      "en": "Taste buds (approx.)"
+     },
+     "value": 8000
+    },
+    {
+     "name": {
+      "de": "Knochen",
+      "en": "Bones"
+     },
+     "value": 206
+    },
+    {
+     "name": {
+      "de": "Atemzüge pro Tag (ca.)",
+      "en": "Breaths per day (approx.)"
+     },
+     "value": 20000
+    },
+    {
+     "name": {
+      "de": "Rote Blutkörperchen (ca.)",
+      "en": "Red blood cells (approx.)"
+     },
+     "value": 25000000000000
+    },
+    {
+     "name": {
+      "de": "Muskeln (ca.)",
+      "en": "Muscles (approx.)"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Haarausfall pro Tag (normal)",
+      "en": "Hair lost per day (normal)"
+     },
+     "value": 80
+    },
+    {
+     "name": {
+      "de": "Schweißdrüsen (ca.)",
+      "en": "Sweat glands (approx.)"
+     },
+     "value": 3000000
+    },
+    {
+     "name": {
+      "de": "Nervenzellen im Gehirn (ca.)",
+      "en": "Neurons in the brain (approx.)"
+     },
+     "value": 86000000000
+    }
+   ],
+   "source": {
+    "title": "Der menschliche Körper in Zahlen",
+    "publisher": "Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)",
+    "year": 2024,
+    "url": "https://www.mpg.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-body-021",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele sind es beim Menschen ungefähr?",
+    "en": "Roughly how many are there in a human?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Anzahl",
+    "en": "count"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Nervenzellen im Gehirn (ca.)",
+      "en": "Neurons in the brain (approx.)"
+     },
+     "value": 86000000000
+    },
+    {
+     "name": {
+      "de": "Muskeln (ca.)",
+      "en": "Muscles (approx.)"
+     },
+     "value": 650
+    },
+    {
+     "name": {
+      "de": "Geschmacksknospen (ca.)",
+      "en": "Taste buds (approx.)"
+     },
+     "value": 8000
+    },
+    {
+     "name": {
+      "de": "Bakterien im Darm (ca.)",
+      "en": "Bacteria in the gut (approx.)"
+     },
+     "value": 38000000000000
+    },
+    {
+     "name": {
+      "de": "Knochen",
+      "en": "Bones"
+     },
+     "value": 206
+    },
+    {
+     "name": {
+      "de": "Rote Blutkörperchen (ca.)",
+      "en": "Red blood cells (approx.)"
+     },
+     "value": 25000000000000
+    },
+    {
+     "name": {
+      "de": "Schweißdrüsen (ca.)",
+      "en": "Sweat glands (approx.)"
+     },
+     "value": 3000000
+    },
+    {
+     "name": {
+      "de": "Atemzüge pro Tag (ca.)",
+      "en": "Breaths per day (approx.)"
+     },
+     "value": 20000
+    },
+    {
+     "name": {
+      "de": "Herzschläge pro Tag (ca.)",
+      "en": "Heartbeats per day (approx.)"
+     },
+     "value": 100000
+    },
+    {
+     "name": {
+      "de": "Haarausfall pro Tag (normal)",
+      "en": "Hair lost per day (normal)"
+     },
+     "value": 80
+    }
+   ],
+   "source": {
+    "title": "Der menschliche Körper in Zahlen",
+    "publisher": "Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)",
+    "year": 2024,
+    "url": "https://www.mpg.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-lang-022",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Menschen sprechen die Sprache (Mutter- und Zweitsprache)?",
+    "en": "How many people speak the language (native and second language)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Sprecher",
+    "en": "million speakers"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Polnisch",
+      "en": "Polish"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Dänisch",
+      "en": "Danish"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Russisch",
+      "en": "Russian"
+     },
+     "value": 255
+    },
+    {
+     "name": {
+      "de": "Koreanisch",
+      "en": "Korean"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Japanisch",
+      "en": "Japanese"
+     },
+     "value": 123
+    },
+    {
+     "name": {
+      "de": "Urdu",
+      "en": "Urdu"
+     },
+     "value": 232
+    },
+    {
+     "name": {
+      "de": "Englisch",
+      "en": "English"
+     },
+     "value": 1456
+    },
+    {
+     "name": {
+      "de": "Isländisch",
+      "en": "Icelandic"
+     },
+     "value": 0.35
+    },
+    {
+     "name": {
+      "de": "Spanisch",
+      "en": "Spanish"
+     },
+     "value": 559
+    },
+    {
+     "name": {
+      "de": "Französisch",
+      "en": "French"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Hindi",
+      "en": "Hindi"
+     },
+     "value": 610
+    },
+    {
+     "name": {
+      "de": "Niederländisch",
+      "en": "Dutch"
+     },
+     "value": 25
+    }
+   ],
+   "source": {
+    "title": "Ethnologue: Languages of the World – Sprecherzahlen (L1+L2)",
+    "publisher": "SIL International",
+    "year": 2023,
+    "url": "https://www.ethnologue.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-lang-023",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Menschen sprechen die Sprache (Mutter- und Zweitsprache)?",
+    "en": "How many people speak the language (native and second language)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Sprecher",
+    "en": "million speakers"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Russisch",
+      "en": "Russian"
+     },
+     "value": 255
+    },
+    {
+     "name": {
+      "de": "Niederländisch",
+      "en": "Dutch"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Griechisch",
+      "en": "Greek"
+     },
+     "value": 13.5
+    },
+    {
+     "name": {
+      "de": "Urdu",
+      "en": "Urdu"
+     },
+     "value": 232
+    },
+    {
+     "name": {
+      "de": "Französisch",
+      "en": "French"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Spanisch",
+      "en": "Spanish"
+     },
+     "value": 559
+    },
+    {
+     "name": {
+      "de": "Italienisch",
+      "en": "Italian"
+     },
+     "value": 68
+    },
+    {
+     "name": {
+      "de": "Mandarin-Chinesisch",
+      "en": "Mandarin Chinese"
+     },
+     "value": 1138
+    },
+    {
+     "name": {
+      "de": "Polnisch",
+      "en": "Polish"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Türkisch",
+      "en": "Turkish"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Deutsch",
+      "en": "German"
+     },
+     "value": 133
+    },
+    {
+     "name": {
+      "de": "Dänisch",
+      "en": "Danish"
+     },
+     "value": 6
+    }
+   ],
+   "source": {
+    "title": "Ethnologue: Languages of the World – Sprecherzahlen (L1+L2)",
+    "publisher": "SIL International",
+    "year": 2023,
+    "url": "https://www.ethnologue.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-lang-024",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Menschen sprechen die Sprache (Mutter- und Zweitsprache)?",
+    "en": "How many people speak the language (native and second language)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Sprecher",
+    "en": "million speakers"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Griechisch",
+      "en": "Greek"
+     },
+     "value": 13.5
+    },
+    {
+     "name": {
+      "de": "Englisch",
+      "en": "English"
+     },
+     "value": 1456
+    },
+    {
+     "name": {
+      "de": "Französisch",
+      "en": "French"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Hindi",
+      "en": "Hindi"
+     },
+     "value": 610
+    },
+    {
+     "name": {
+      "de": "Urdu",
+      "en": "Urdu"
+     },
+     "value": 232
+    },
+    {
+     "name": {
+      "de": "Niederländisch",
+      "en": "Dutch"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Mandarin-Chinesisch",
+      "en": "Mandarin Chinese"
+     },
+     "value": 1138
+    },
+    {
+     "name": {
+      "de": "Deutsch",
+      "en": "German"
+     },
+     "value": 133
+    },
+    {
+     "name": {
+      "de": "Hocharabisch",
+      "en": "Standard Arabic"
+     },
+     "value": 274
+    },
+    {
+     "name": {
+      "de": "Koreanisch",
+      "en": "Korean"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Dänisch",
+      "en": "Danish"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Indonesisch",
+      "en": "Indonesian"
+     },
+     "value": 199
+    }
+   ],
+   "source": {
+    "title": "Ethnologue: Languages of the World – Sprecherzahlen (L1+L2)",
+    "publisher": "SIL International",
+    "year": 2023,
+    "url": "https://www.ethnologue.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-lang-025",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Menschen sprechen die Sprache (Mutter- und Zweitsprache)?",
+    "en": "How many people speak the language (native and second language)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Sprecher",
+    "en": "million speakers"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Polnisch",
+      "en": "Polish"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Isländisch",
+      "en": "Icelandic"
+     },
+     "value": 0.35
+    },
+    {
+     "name": {
+      "de": "Indonesisch",
+      "en": "Indonesian"
+     },
+     "value": 199
+    },
+    {
+     "name": {
+      "de": "Urdu",
+      "en": "Urdu"
+     },
+     "value": 232
+    },
+    {
+     "name": {
+      "de": "Dänisch",
+      "en": "Danish"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Mandarin-Chinesisch",
+      "en": "Mandarin Chinese"
+     },
+     "value": 1138
+    },
+    {
+     "name": {
+      "de": "Französisch",
+      "en": "French"
+     },
+     "value": 310
+    },
+    {
+     "name": {
+      "de": "Hocharabisch",
+      "en": "Standard Arabic"
+     },
+     "value": 274
+    },
+    {
+     "name": {
+      "de": "Deutsch",
+      "en": "German"
+     },
+     "value": 133
+    },
+    {
+     "name": {
+      "de": "Niederländisch",
+      "en": "Dutch"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Koreanisch",
+      "en": "Korean"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Griechisch",
+      "en": "Greek"
+     },
+     "value": 13.5
+    }
+   ],
+   "source": {
+    "title": "Ethnologue: Languages of the World – Sprecherzahlen (L1+L2)",
+    "publisher": "SIL International",
+    "year": 2023,
+    "url": "https://www.ethnologue.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-stairs-026",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Stufen muss man steigen?",
+    "en": "How many steps do you have to climb?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stufen",
+    "en": "steps"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Freiheitsstatue (bis zur Krone)",
+      "en": "Statue of Liberty (to the crown)"
+     },
+     "value": 354
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 768
+    },
+    {
+     "name": {
+      "de": "Petersdom (zur Kuppel)",
+      "en": "St. Peter's Basilica (to the dome)"
+     },
+     "value": 551
+    },
+    {
+     "name": {
+      "de": "Niesenbahn-Treppe (Schweiz)",
+      "en": "Niesenbahn stairway (Switzerland)"
+     },
+     "value": 11674
+    },
+    {
+     "name": {
+      "de": "CN Tower (Toronto)",
+      "en": "CN Tower (Toronto)"
+     },
+     "value": 1776
+    },
+    {
+     "name": {
+      "de": "Völkerschlachtdenkmal (Leipzig)",
+      "en": "Monument to the Battle of the Nations (Leipzig)"
+     },
+     "value": 500
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa (Treppenhaus)",
+      "en": "Burj Khalifa (stairwell)"
+     },
+     "value": 2909
+    },
+    {
+     "name": {
+      "de": "Spanische Treppe (Rom)",
+      "en": "Spanish Steps (Rome)"
+     },
+     "value": 135
+    },
+    {
+     "name": {
+      "de": "Empire State Building (bis 86. Etage)",
+      "en": "Empire State Building (to 86th floor)"
+     },
+     "value": 1576
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 294
+    },
+    {
+     "name": {
+      "de": "Eiffelturm (bis zur 2. Etage)",
+      "en": "Eiffel Tower (to 2nd floor)"
+     },
+     "value": 674
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 986
+    }
+   ],
+   "source": {
+    "title": "Stufenzahlen bekannter Bauwerke (Betreiberangaben)",
+    "publisher": "Betreiberangaben, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-stairs-027",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Stufen muss man steigen?",
+    "en": "How many steps do you have to climb?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stufen",
+    "en": "steps"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kölner Dom (Südturm)",
+      "en": "Cologne Cathedral (south tower)"
+     },
+     "value": 533
+    },
+    {
+     "name": {
+      "de": "Niesenbahn-Treppe (Schweiz)",
+      "en": "Niesenbahn stairway (Switzerland)"
+     },
+     "value": 11674
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (bis zur Krone)",
+      "en": "Statue of Liberty (to the crown)"
+     },
+     "value": 354
+    },
+    {
+     "name": {
+      "de": "Spanische Treppe (Rom)",
+      "en": "Spanish Steps (Rome)"
+     },
+     "value": 135
+    },
+    {
+     "name": {
+      "de": "Schiefer Turm von Pisa",
+      "en": "Leaning Tower of Pisa"
+     },
+     "value": 294
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster",
+      "en": "Ulm Minster"
+     },
+     "value": 768
+    },
+    {
+     "name": {
+      "de": "Eiffelturm (bis zur 2. Etage)",
+      "en": "Eiffel Tower (to 2nd floor)"
+     },
+     "value": 674
+    },
+    {
+     "name": {
+      "de": "Empire State Building (bis 86. Etage)",
+      "en": "Empire State Building (to 86th floor)"
+     },
+     "value": 1576
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 986
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa (Treppenhaus)",
+      "en": "Burj Khalifa (stairwell)"
+     },
+     "value": 2909
+    },
+    {
+     "name": {
+      "de": "CN Tower (Toronto)",
+      "en": "CN Tower (Toronto)"
+     },
+     "value": 1776
+    }
+   ],
+   "source": {
+    "title": "Stufenzahlen bekannter Bauwerke (Betreiberangaben)",
+    "publisher": "Betreiberangaben, zusammengestellt",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-walk-028",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange bräuchte man zu Fuß (5 km/h, ohne Pause)?",
+    "en": "How long would it take on foot (5 km/h, without breaks)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eine Stadionrunde",
+      "en": "One lap of a stadium"
+     },
+     "value": 0.08,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Ein Fußballfeld entlang",
+      "en": "Along a football pitch"
+     },
+     "value": 0.021,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Einmal um den Äquator",
+      "en": "Once around the equator"
+     },
+     "value": 8015.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Madrid (Luftlinie)",
+      "en": "Berlin – Madrid (straight line)"
+     },
+     "value": 373.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Einen Marathon",
+      "en": "A marathon"
+     },
+     "value": 8.439,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Die Chinesische Mauer entlang",
+      "en": "Along the Great Wall of China"
+     },
+     "value": 4239.2,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – München (Luftlinie)",
+      "en": "Berlin – Munich (straight line)"
+     },
+     "value": 100.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Bis zur Sonne",
+      "en": "To the Sun"
+     },
+     "value": 29920000.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Hamburg (Luftlinie)",
+      "en": "Berlin – Hamburg (straight line)"
+     },
+     "value": 51.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Paris (Luftlinie)",
+      "en": "Berlin – Paris (straight line)"
+     },
+     "value": 175.6,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Rom (Luftlinie)",
+      "en": "Berlin – Rome (straight line)"
+     },
+     "value": 236.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Bis zum Mond",
+      "en": "To the Moon"
+     },
+     "value": 76880.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    }
+   ],
+   "source": {
+    "title": "Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames)",
+    "publisher": "Eigene Berechnung",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-walk-029",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange bräuchte man zu Fuß (5 km/h, ohne Pause)?",
+    "en": "How long would it take on foot (5 km/h, without breaks)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Einmal um den Äquator",
+      "en": "Once around the equator"
+     },
+     "value": 8015.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Ein Fußballfeld entlang",
+      "en": "Along a football pitch"
+     },
+     "value": 0.021,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Madrid (Luftlinie)",
+      "en": "Berlin – Madrid (straight line)"
+     },
+     "value": 373.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Bis zum Mond",
+      "en": "To the Moon"
+     },
+     "value": 76880.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – München (Luftlinie)",
+      "en": "Berlin – Munich (straight line)"
+     },
+     "value": 100.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Eine Stadionrunde",
+      "en": "One lap of a stadium"
+     },
+     "value": 0.08,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Die Chinesische Mauer entlang",
+      "en": "Along the Great Wall of China"
+     },
+     "value": 4239.2,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Hamburg (Luftlinie)",
+      "en": "Berlin – Hamburg (straight line)"
+     },
+     "value": 51.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Paris (Luftlinie)",
+      "en": "Berlin – Paris (straight line)"
+     },
+     "value": 175.6,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Potsdam",
+      "en": "Berlin – Potsdam"
+     },
+     "value": 5.4,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Einen Marathon",
+      "en": "A marathon"
+     },
+     "value": 8.439,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Rom (Luftlinie)",
+      "en": "Berlin – Rome (straight line)"
+     },
+     "value": 236.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    }
+   ],
+   "source": {
+    "title": "Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames)",
+    "publisher": "Eigene Berechnung",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-walk-030",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange bräuchte man zu Fuß (5 km/h, ohne Pause)?",
+    "en": "How long would it take on foot (5 km/h, without breaks)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Berlin – Hamburg (Luftlinie)",
+      "en": "Berlin – Hamburg (straight line)"
+     },
+     "value": 51.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Die Länge des Nils",
+      "en": "The length of the Nile"
+     },
+     "value": 1330.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Ein Fußballfeld entlang",
+      "en": "Along a football pitch"
+     },
+     "value": 0.021,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Eine Stadionrunde",
+      "en": "One lap of a stadium"
+     },
+     "value": 0.08,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Bis zur Sonne",
+      "en": "To the Sun"
+     },
+     "value": 29920000.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Bis zum Mond",
+      "en": "To the Moon"
+     },
+     "value": 76880.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Einen Marathon",
+      "en": "A marathon"
+     },
+     "value": 8.439,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – München (Luftlinie)",
+      "en": "Berlin – Munich (straight line)"
+     },
+     "value": 100.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Rom (Luftlinie)",
+      "en": "Berlin – Rome (straight line)"
+     },
+     "value": 236.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Die Chinesische Mauer entlang",
+      "en": "Along the Great Wall of China"
+     },
+     "value": 4239.2,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Einmal um den Äquator",
+      "en": "Once around the equator"
+     },
+     "value": 8015.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Potsdam",
+      "en": "Berlin – Potsdam"
+     },
+     "value": 5.4,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    }
+   ],
+   "source": {
+    "title": "Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames)",
+    "publisher": "Eigene Berechnung",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-walk-031",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange bräuchte man zu Fuß (5 km/h, ohne Pause)?",
+    "en": "How long would it take on foot (5 km/h, without breaks)?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Einmal um den Äquator",
+      "en": "Once around the equator"
+     },
+     "value": 8015.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Die Chinesische Mauer entlang",
+      "en": "Along the Great Wall of China"
+     },
+     "value": 4239.2,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Ein Fußballfeld entlang",
+      "en": "Along a football pitch"
+     },
+     "value": 0.021,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – München (Luftlinie)",
+      "en": "Berlin – Munich (straight line)"
+     },
+     "value": 100.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Einen Marathon",
+      "en": "A marathon"
+     },
+     "value": 8.439,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Bis zur Sonne",
+      "en": "To the Sun"
+     },
+     "value": 29920000.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Potsdam",
+      "en": "Berlin – Potsdam"
+     },
+     "value": 5.4,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Hamburg (Luftlinie)",
+      "en": "Berlin – Hamburg (straight line)"
+     },
+     "value": 51.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Madrid (Luftlinie)",
+      "en": "Berlin – Madrid (straight line)"
+     },
+     "value": 373.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin – Rom (Luftlinie)",
+      "en": "Berlin – Rome (straight line)"
+     },
+     "value": 236.8,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Die Länge des Nils",
+      "en": "The length of the Nile"
+     },
+     "value": 1330.0,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Eine Stadionrunde",
+      "en": "One lap of a stadium"
+     },
+     "value": 0.08,
+     "valueNote": {
+      "de": "bei 5 km/h ohne Pause, berechnet",
+      "en": "at 5 km/h without breaks, calculated"
+     }
+    }
+   ],
+   "source": {
+    "title": "Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames)",
+    "publisher": "Eigene Berechnung",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-fields-032",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Fußballfelder groß ist die Fläche?",
+    "en": "How many football pitches would fit on the area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Fußballfelder",
+    "en": "football pitches"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tempelhofer Feld (Berlin)",
+      "en": "Tempelhofer Feld (Berlin)"
+     },
+     "value": 424.4,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 124803.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 75070.0,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Kölner Dom (Grundfläche, ca.)",
+      "en": "Cologne Cathedral (footprint, approx.)"
+     },
+     "value": 1.1,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Fehmarn",
+      "en": "Fehmarn"
+     },
+     "value": 25910.4,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 50082352.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Russland",
+      "en": "Russia"
+     },
+     "value": 2394712324.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Central Park (New York)",
+      "en": "Central Park (New York)"
+     },
+     "value": 477.6,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Sylt",
+      "en": "Sylt"
+     },
+     "value": 13865.5,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Monaco",
+      "en": "Monaco"
+     },
+     "value": 282.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Helgoland",
+      "en": "Heligoland"
+     },
+     "value": 238.1,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Saarland",
+      "en": "Saarland"
+     },
+     "value": 359944.0,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    }
+   ],
+   "source": {
+    "title": "Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames)",
+    "publisher": "Eigene Berechnung",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-fields-033",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Fußballfelder groß ist die Fläche?",
+    "en": "How many football pitches would fit on the area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Fußballfelder",
+    "en": "football pitches"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 75070.0,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 50082352.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Helgoland",
+      "en": "Heligoland"
+     },
+     "value": 238.1,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Tempelhofer Feld (Berlin)",
+      "en": "Tempelhofer Feld (Berlin)"
+     },
+     "value": 424.4,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Mallorca",
+      "en": "Majorca"
+     },
+     "value": 509803.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 124803.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Kölner Dom (Grundfläche, ca.)",
+      "en": "Cologne Cathedral (footprint, approx.)"
+     },
+     "value": 1.1,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Central Park (New York)",
+      "en": "Central Park (New York)"
+     },
+     "value": 477.6,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Vatikanstadt",
+      "en": "Vatican City"
+     },
+     "value": 61.6,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Fehmarn",
+      "en": "Fehmarn"
+     },
+     "value": 25910.4,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Saarland",
+      "en": "Saarland"
+     },
+     "value": 359944.0,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Russland",
+      "en": "Russia"
+     },
+     "value": 2394712324.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    }
+   ],
+   "source": {
+    "title": "Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames)",
+    "publisher": "Eigene Berechnung",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-fields-034",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Fußballfelder groß ist die Fläche?",
+    "en": "How many football pitches would fit on the area?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Fußballfelder",
+    "en": "football pitches"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tempelhofer Feld (Berlin)",
+      "en": "Tempelhofer Feld (Berlin)"
+     },
+     "value": 424.4,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Kölner Dom (Grundfläche, ca.)",
+      "en": "Cologne Cathedral (footprint, approx.)"
+     },
+     "value": 1.1,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Sylt",
+      "en": "Sylt"
+     },
+     "value": 13865.5,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Vatikanstadt",
+      "en": "Vatican City"
+     },
+     "value": 61.6,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Fehmarn",
+      "en": "Fehmarn"
+     },
+     "value": 25910.4,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Helgoland",
+      "en": "Heligoland"
+     },
+     "value": 238.1,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Mallorca",
+      "en": "Majorca"
+     },
+     "value": 509803.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "value": 124803.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Monaco",
+      "en": "Monaco"
+     },
+     "value": 282.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Central Park (New York)",
+      "en": "Central Park (New York)"
+     },
+     "value": 477.6,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 50082352.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    },
+    {
+     "name": {
+      "de": "Russland",
+      "en": "Russia"
+     },
+     "value": 2394712324.9,
+     "valueNote": {
+      "de": "Fußballfeld = 105 × 68 m; berechnet",
+      "en": "football pitch = 105 × 68 m; calculated"
+     }
+    }
+   ],
+   "source": {
+    "title": "Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames)",
+    "publisher": "Eigene Berechnung",
+    "year": 2024,
+    "url": "https://www.cia.gov/the-world-factbook/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-planet-035",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel würde eine 70 kg schwere Person dort auf der Waage anzeigen?",
+    "en": "What would scales show there for a person weighing 70 kg?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Auf Eris",
+      "en": "On Eris"
+     },
+     "value": 5.9,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Ceres",
+      "en": "On Ceres"
+     },
+     "value": 2.0,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Neptun",
+      "en": "On Neptune"
+     },
+     "value": 79.6,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Venus",
+      "en": "On Venus"
+     },
+     "value": 63.3,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf der Erde",
+      "en": "On Earth"
+     },
+     "value": 70.0,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf dem Mond",
+      "en": "On the Moon"
+     },
+     "value": 11.6,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf der Sonne (Oberfläche)",
+      "en": "On the Sun (surface)"
+     },
+     "value": 1955.1,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Jupiter",
+      "en": "On Jupiter"
+     },
+     "value": 176.9,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Pluto",
+      "en": "On Pluto"
+     },
+     "value": 4.4,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Merkur",
+      "en": "On Mercury"
+     },
+     "value": 26.4,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-planet-036",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel würde eine 70 kg schwere Person dort auf der Waage anzeigen?",
+    "en": "What would scales show there for a person weighing 70 kg?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Auf Jupiter",
+      "en": "On Jupiter"
+     },
+     "value": 176.9,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Pluto",
+      "en": "On Pluto"
+     },
+     "value": 4.4,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf dem Mond",
+      "en": "On the Moon"
+     },
+     "value": 11.6,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Neptun",
+      "en": "On Neptune"
+     },
+     "value": 79.6,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf der Sonne (Oberfläche)",
+      "en": "On the Sun (surface)"
+     },
+     "value": 1955.1,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Merkur",
+      "en": "On Mercury"
+     },
+     "value": 26.4,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Ceres",
+      "en": "On Ceres"
+     },
+     "value": 2.0,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf der Erde",
+      "en": "On Earth"
+     },
+     "value": 70.0,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Eris",
+      "en": "On Eris"
+     },
+     "value": 5.9,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    },
+    {
+     "name": {
+      "de": "Auf Uranus",
+      "en": "On Uranus"
+     },
+     "value": 62.0,
+     "valueNote": {
+      "de": "berechnet aus der Oberflächenschwerkraft",
+      "en": "calculated from surface gravity"
+     }
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-vol-037",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie oft passt die Erde von ihrem Volumen her hinein?",
+    "en": "How many Earths would fit into it by volume?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "× Erde",
+    "en": "× Earth"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Mars",
+      "en": "Mars"
+     },
+     "value": 0.151
+    },
+    {
+     "name": {
+      "de": "Jupiter",
+      "en": "Jupiter"
+     },
+     "value": 1321
+    },
+    {
+     "name": {
+      "de": "Saturn",
+      "en": "Saturn"
+     },
+     "value": 764
+    },
+    {
+     "name": {
+      "de": "Uranus",
+      "en": "Uranus"
+     },
+     "value": 63.1
+    },
+    {
+     "name": {
+      "de": "Merkur",
+      "en": "Mercury"
+     },
+     "value": 0.056
+    },
+    {
+     "name": {
+      "de": "Sonne",
+      "en": "Sun"
+     },
+     "value": 1300000
+    },
+    {
+     "name": {
+      "de": "Venus",
+      "en": "Venus"
+     },
+     "value": 0.857
+    },
+    {
+     "name": {
+      "de": "Pluto",
+      "en": "Pluto"
+     },
+     "value": 0.0059
+    },
+    {
+     "name": {
+      "de": "Erdmond",
+      "en": "Earth's Moon"
+     },
+     "value": 0.0203
+    },
+    {
+     "name": {
+      "de": "Neptun",
+      "en": "Neptune"
+     },
+     "value": 57.7
+    }
+   ],
+   "source": {
+    "title": "Planetary Fact Sheet – Metric",
+    "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+    "year": 2024,
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-comb-038",
+   "category": "CURIOUS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele verschiedene Möglichkeiten gibt es?",
+    "en": "How many different possibilities are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Möglichkeiten",
+    "en": "possibilities"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lotto 6 aus 49",
+      "en": "Lotto 6 of 49"
+     },
+     "value": 13983816
+    },
+    {
+     "name": {
+      "de": "Zwei Würfel (unterscheidbar)",
+      "en": "Two dice (distinguishable)"
+     },
+     "value": 36
+    },
+    {
+     "name": {
+      "de": "Pokerhände (5 aus 52 Karten)",
+      "en": "Poker hands (5 of 52 cards)"
+     },
+     "value": 2598960
+    },
+    {
+     "name": {
+      "de": "Reihenfolgen von 9 Klötzchen",
+      "en": "Orders of 9 blocks"
+     },
+     "value": 362880
+    },
+    {
+     "name": {
+      "de": "Skatblätter für einen Spieler (10 aus 32)",
+      "en": "Skat hands for one player (10 of 32)"
+     },
+     "value": 64512240
+    },
+    {
+     "name": {
+      "de": "Münzwurf",
+      "en": "Coin toss"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Ein Würfel",
+      "en": "One die"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Drei Buchstaben (A–Z) hintereinander",
+      "en": "Three letters (A–Z) in a row"
+     },
+     "value": 17576
+    },
+    {
+     "name": {
+      "de": "Gültige Sudoku-Lösungen",
+      "en": "Valid Sudoku grids"
+     },
+     "value": 6.67e+21
+    },
+    {
+     "name": {
+      "de": "Stellungen eines Zauberwürfels",
+      "en": "Rubik's Cube positions"
+     },
+     "value": 4.325200327448986e+19
+    },
+    {
+     "name": {
+      "de": "Vierstellige PIN",
+      "en": "Four-digit PIN"
+     },
+     "value": 10000
+    },
+    {
+     "name": {
+      "de": "Reihenfolgen eines Kartenspiels (52 Karten)",
+      "en": "Orders of a 52-card deck"
+     },
+     "value": 8.0658e+67
+    }
+   ],
+   "source": {
+    "title": "Kombinatorik – exakte Berechnung (Binomialkoeffizienten, Fakultäten)",
+    "publisher": "Eigene Berechnung nach Standardformeln (vgl. Bronstein, Taschenbuch der Mathematik)",
+    "year": 2024,
+    "url": "https://mathworld.wolfram.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-comb-039",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele verschiedene Möglichkeiten gibt es?",
+    "en": "How many different possibilities are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Möglichkeiten",
+    "en": "possibilities"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vierstellige PIN",
+      "en": "Four-digit PIN"
+     },
+     "value": 10000
+    },
+    {
+     "name": {
+      "de": "Pokerhände (5 aus 52 Karten)",
+      "en": "Poker hands (5 of 52 cards)"
+     },
+     "value": 2598960
+    },
+    {
+     "name": {
+      "de": "Münzwurf",
+      "en": "Coin toss"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Dreistelliges Zahlenschloss",
+      "en": "Three-digit combination lock"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Drei Buchstaben (A–Z) hintereinander",
+      "en": "Three letters (A–Z) in a row"
+     },
+     "value": 17576
+    },
+    {
+     "name": {
+      "de": "Gültige Sudoku-Lösungen",
+      "en": "Valid Sudoku grids"
+     },
+     "value": 6.67e+21
+    },
+    {
+     "name": {
+      "de": "Stellungen eines Zauberwürfels",
+      "en": "Rubik's Cube positions"
+     },
+     "value": 4.325200327448986e+19
+    },
+    {
+     "name": {
+      "de": "Ein Würfel",
+      "en": "One die"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Lotto 6 aus 49",
+      "en": "Lotto 6 of 49"
+     },
+     "value": 13983816
+    },
+    {
+     "name": {
+      "de": "Zwei Würfel (unterscheidbar)",
+      "en": "Two dice (distinguishable)"
+     },
+     "value": 36
+    },
+    {
+     "name": {
+      "de": "Eurojackpot (5 aus 50 und 2 aus 12)",
+      "en": "Eurojackpot (5 of 50 and 2 of 12)"
+     },
+     "value": 139838160
+    },
+    {
+     "name": {
+      "de": "Reihenfolgen eines Kartenspiels (52 Karten)",
+      "en": "Orders of a 52-card deck"
+     },
+     "value": 8.0658e+67
+    }
+   ],
+   "source": {
+    "title": "Kombinatorik – exakte Berechnung (Binomialkoeffizienten, Fakultäten)",
+    "publisher": "Eigene Berechnung nach Standardformeln (vgl. Bronstein, Taschenbuch der Mathematik)",
+    "year": 2024,
+    "url": "https://mathworld.wolfram.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-comb-040",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele verschiedene Möglichkeiten gibt es?",
+    "en": "How many different possibilities are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Möglichkeiten",
+    "en": "possibilities"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Drei Buchstaben (A–Z) hintereinander",
+      "en": "Three letters (A–Z) in a row"
+     },
+     "value": 17576
+    },
+    {
+     "name": {
+      "de": "Lotto 6 aus 49",
+      "en": "Lotto 6 of 49"
+     },
+     "value": 13983816
+    },
+    {
+     "name": {
+      "de": "Reihenfolgen eines Kartenspiels (52 Karten)",
+      "en": "Orders of a 52-card deck"
+     },
+     "value": 8.0658e+67
+    },
+    {
+     "name": {
+      "de": "Stellungen eines Zauberwürfels",
+      "en": "Rubik's Cube positions"
+     },
+     "value": 4.325200327448986e+19
+    },
+    {
+     "name": {
+      "de": "Vierstellige PIN",
+      "en": "Four-digit PIN"
+     },
+     "value": 10000
+    },
+    {
+     "name": {
+      "de": "Eurojackpot (5 aus 50 und 2 aus 12)",
+      "en": "Eurojackpot (5 of 50 and 2 of 12)"
+     },
+     "value": 139838160
+    },
+    {
+     "name": {
+      "de": "Skatblätter für einen Spieler (10 aus 32)",
+      "en": "Skat hands for one player (10 of 32)"
+     },
+     "value": 64512240
+    },
+    {
+     "name": {
+      "de": "Reihenfolgen von 9 Klötzchen",
+      "en": "Orders of 9 blocks"
+     },
+     "value": 362880
+    },
+    {
+     "name": {
+      "de": "Zwei Würfel (unterscheidbar)",
+      "en": "Two dice (distinguishable)"
+     },
+     "value": 36
+    },
+    {
+     "name": {
+      "de": "Münzwurf",
+      "en": "Coin toss"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Ein Würfel",
+      "en": "One die"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Dreistelliges Zahlenschloss",
+      "en": "Three-digit combination lock"
+     },
+     "value": 1000
+    }
+   ],
+   "source": {
+    "title": "Kombinatorik – exakte Berechnung (Binomialkoeffizienten, Fakultäten)",
+    "publisher": "Eigene Berechnung nach Standardformeln (vgl. Bronstein, Taschenbuch der Mathematik)",
+    "year": 2024,
+    "url": "https://mathworld.wolfram.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "cur-comb-041",
+   "category": "CURIOUS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele verschiedene Möglichkeiten gibt es?",
+    "en": "How many different possibilities are there?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Möglichkeiten",
+    "en": "possibilities"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Stellungen eines Zauberwürfels",
+      "en": "Rubik's Cube positions"
+     },
+     "value": 4.325200327448986e+19
+    },
+    {
+     "name": {
+      "de": "Zwei Würfel (unterscheidbar)",
+      "en": "Two dice (distinguishable)"
+     },
+     "value": 36
+    },
+    {
+     "name": {
+      "de": "Reihenfolgen von 9 Klötzchen",
+      "en": "Orders of 9 blocks"
+     },
+     "value": 362880
+    },
+    {
+     "name": {
+      "de": "Skatblätter für einen Spieler (10 aus 32)",
+      "en": "Skat hands for one player (10 of 32)"
+     },
+     "value": 64512240
+    },
+    {
+     "name": {
+      "de": "Vierstellige PIN",
+      "en": "Four-digit PIN"
+     },
+     "value": 10000
+    },
+    {
+     "name": {
+      "de": "Dreistelliges Zahlenschloss",
+      "en": "Three-digit combination lock"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "Drei Buchstaben (A–Z) hintereinander",
+      "en": "Three letters (A–Z) in a row"
+     },
+     "value": 17576
+    },
+    {
+     "name": {
+      "de": "Pokerhände (5 aus 52 Karten)",
+      "en": "Poker hands (5 of 52 cards)"
+     },
+     "value": 2598960
+    },
+    {
+     "name": {
+      "de": "Lotto 6 aus 49",
+      "en": "Lotto 6 of 49"
+     },
+     "value": 13983816
+    },
+    {
+     "name": {
+      "de": "Münzwurf",
+      "en": "Coin toss"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Reihenfolgen eines Kartenspiels (52 Karten)",
+      "en": "Orders of a 52-card deck"
+     },
+     "value": 8.0658e+67
+    },
+    {
+     "name": {
+      "de": "Ein Würfel",
+      "en": "One die"
+     },
+     "value": 6
+    }
+   ],
+   "source": {
+    "title": "Kombinatorik – exakte Berechnung (Binomialkoeffizienten, Fakultäten)",
+    "publisher": "Eigene Berechnung nach Standardformeln (vgl. Bronstein, Taschenbuch der Mathematik)",
+    "year": 2024,
+    "url": "https://mathworld.wolfram.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

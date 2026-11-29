@@ -1,0 +1,4696 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "foo-kcal-001",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 208
+    },
+    {
+     "name": {
+      "de": "Salami",
+      "en": "Salami"
+     },
+     "value": 380
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 57
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 717
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 539
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 81
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-002",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 164
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 539
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Haferflocken",
+      "en": "Rolled oats"
+     },
+     "value": 379
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 130
+    }
+   ],
+   "source": {
+    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
+    "publisher": "Max Rubner-Institut",
+    "year": 2024,
+    "url": "https://www.blsdb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-003",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Haferflocken",
+      "en": "Rolled oats"
+     },
+     "value": 379
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 76
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 717
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 158
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 884
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 588
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 343
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-004",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cornflakes",
+      "en": "Cornflakes"
+     },
+     "value": 357
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 884
+    },
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 164
+    },
+    {
+     "name": {
+      "de": "Schweinebauch",
+      "en": "Pork belly"
+     },
+     "value": 518
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 87
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 717
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 31
+    }
+   ],
+   "source": {
+    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
+    "publisher": "Max Rubner-Institut",
+    "year": 2024,
+    "url": "https://www.blsdb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-005",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
+     },
+     "value": 387
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 680
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 535
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 112
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-006",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 208
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 76
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 112
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
+    },
+    {
+     "name": {
+      "de": "Gouda",
+      "en": "Gouda"
+     },
+     "value": 356
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
+     },
+     "value": 536
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Zucker",
+      "en": "Sugar"
+     },
+     "value": 387
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    }
+   ],
+   "source": {
+    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
+    "publisher": "Max Rubner-Institut",
+    "year": 2024,
+    "url": "https://www.blsdb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-007",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
+     },
+     "value": 536
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
+     },
+     "value": 387
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    },
+    {
+     "name": {
+      "de": "Hähnchenbrust",
+      "en": "Chicken breast"
+     },
+     "value": 165
+    },
+    {
+     "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 431
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 61
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 47
+    },
+    {
+     "name": {
+      "de": "Zitrone",
+      "en": "Lemon"
+     },
+     "value": 29
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-008",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 535
+    },
+    {
+     "name": {
+      "de": "Hühnerei",
+      "en": "Chicken egg"
+     },
+     "value": 155
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 717
+    },
+    {
+     "name": {
+      "de": "Magerquark",
+      "en": "Low-fat quark"
+     },
+     "value": 67
+    },
+    {
+     "name": {
+      "de": "Zitrone",
+      "en": "Lemon"
+     },
+     "value": 29
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 282
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 588
+    }
+   ],
+   "source": {
+    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
+    "publisher": "Max Rubner-Institut",
+    "year": 2024,
+    "url": "https://www.blsdb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-009",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)?",
+    "en": "How many kilocalories are in 100 grams (fruit and vegetables)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 282
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 164
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 18
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 57
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-010",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)?",
+    "en": "How many kilocalories are in 100 grams (fruit and vegetables)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 23
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 34
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 69
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 354
+    },
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 282
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-011",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Grundnahrungsmittel und Snacks)?",
+    "en": "How many kilocalories are in 100 grams (staples and snacks)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 588
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 884
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 717
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Zucker",
+      "en": "Sugar"
+     },
+     "value": 387
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 535
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 158
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 112
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-kcal-012",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm (Grundnahrungsmittel und Snacks)?",
+    "en": "How many kilocalories are in 100 grams (staples and snacks)?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 717
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 112
+    },
+    {
+     "name": {
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
+     },
+     "value": 387
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 158
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 579
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 654
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 884
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 304
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-drink-013",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Millilitern?",
+    "en": "How many kilocalories are in 100 millilitres?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kokosmilch",
+      "en": "Coconut milk"
+     },
+     "value": 197
+    },
+    {
+     "name": {
+      "de": "Tee (ungesüßt)",
+      "en": "Tea (unsweetened)"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 64
+    },
+    {
+     "name": {
+      "de": "Rotwein",
+      "en": "Red wine"
+     },
+     "value": 85
+    },
+    {
+     "name": {
+      "de": "Sahne (30 %)",
+      "en": "Cream (30 %)"
+     },
+     "value": 292
+    },
+    {
+     "name": {
+      "de": "Apfelschorle",
+      "en": "Apple spritzer"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Smoothie (Frucht, typisch)",
+      "en": "Fruit smoothie (typical)"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Hafermilch",
+      "en": "Oat milk"
+     },
+     "value": 46
+    },
+    {
+     "name": {
+      "de": "Kakao (mit Milch)",
+      "en": "Cocoa (with milk)"
+     },
+     "value": 77
+    },
+    {
+     "name": {
+      "de": "Cola",
+      "en": "Cola"
+     },
+     "value": 42
+    },
+    {
+     "name": {
+      "de": "Kaffee (schwarz)",
+      "en": "Coffee (black)"
+     },
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-drink-014",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Millilitern?",
+    "en": "How many kilocalories are in 100 millilitres?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bier",
+      "en": "Beer"
+     },
+     "value": 43
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 64
+    },
+    {
+     "name": {
+      "de": "Smoothie (Frucht, typisch)",
+      "en": "Fruit smoothie (typical)"
+     },
+     "value": 55
+    },
+    {
+     "name": {
+      "de": "Apfelschorle",
+      "en": "Apple spritzer"
+     },
+     "value": 24
+    },
+    {
+     "name": {
+      "de": "Kaffee (schwarz)",
+      "en": "Coffee (black)"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Sahne (30 %)",
+      "en": "Cream (30 %)"
+     },
+     "value": 292
+    },
+    {
+     "name": {
+      "de": "Kokosmilch",
+      "en": "Coconut milk"
+     },
+     "value": 197
+    },
+    {
+     "name": {
+      "de": "Kakao (mit Milch)",
+      "en": "Cocoa (with milk)"
+     },
+     "value": 77
+    },
+    {
+     "name": {
+      "de": "Tee (ungesüßt)",
+      "en": "Tea (unsweetened)"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Rotwein",
+      "en": "Red wine"
+     },
+     "value": 85
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prot-015",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel Eiweiß steckt in 100 Gramm?",
+    "en": "How much protein is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 2.9
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 1.9
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Cornflakes",
+      "en": "Cornflakes"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 5.4
+    },
+    {
+     "name": {
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
+     },
+     "value": 10.3
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Kichererbsen (gekocht)",
+      "en": "Chickpeas (cooked)"
+     },
+     "value": 8.9
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prot-016",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Eiweiß steckt in 100 Gramm?",
+    "en": "How much protein is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Cornflakes",
+      "en": "Cornflakes"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "Gouda",
+      "en": "Gouda"
+     },
+     "value": 25
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 1.1
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Linsen (gekocht)",
+      "en": "Lentils (cooked)"
+     },
+     "value": 9.0
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 1.9
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 3.3
+    },
+    {
+     "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 38
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prot-017",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Eiweiß steckt in 100 Gramm?",
+    "en": "How much protein is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 1.1
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 2.0
+    },
+    {
+     "name": {
+      "de": "Honig",
+      "en": "Honey"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Zuckermais",
+      "en": "Sweetcorn"
+     },
+     "value": 3.3
+    },
+    {
+     "name": {
+      "de": "Parmesan",
+      "en": "Parmesan"
+     },
+     "value": 38
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 8.0
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Weintrauben",
+      "en": "Grapes"
+     },
+     "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 2.9
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-fat-018",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel Fett steckt in 100 Gramm?",
+    "en": "How much fat is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Walnüsse",
+      "en": "Walnuts"
+     },
+     "value": 65
+    },
+    {
+     "name": {
+      "de": "Nuss-Nougat-Creme",
+      "en": "Chocolate hazelnut spread"
+     },
+     "value": 31
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Karotte",
+      "en": "Carrot"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Hähnchenbrust",
+      "en": "Chicken breast"
+     },
+     "value": 3.6
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 3.2
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Popcorn (ohne Fett)",
+      "en": "Popcorn (air-popped)"
+     },
+     "value": 4.5
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
+     },
+     "value": 1.0
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-fat-019",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Fett steckt in 100 Gramm?",
+    "en": "How much fat is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Lachs",
+      "en": "Salmon"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 0.9
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Gummibärchen",
+      "en": "Gummy bears"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Hähnchenbrust",
+      "en": "Chicken breast"
+     },
+     "value": 3.6
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Rosinen",
+      "en": "Raisins"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 3.2
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-fat-020",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Fett steckt in 100 Gramm?",
+    "en": "How much fat is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Datteln (getrocknet)",
+      "en": "Dates (dried)"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 0.2
+    },
+    {
+     "name": {
+      "de": "Rosinen",
+      "en": "Raisins"
+     },
+     "value": 0.5
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 3.2
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 3.6
+    },
+    {
+     "name": {
+      "de": "Tofu",
+      "en": "Tofu"
+     },
+     "value": 4.8
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Hühnerei",
+      "en": "Chicken egg"
+     },
+     "value": 11
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-sugar-021",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viel Zucker steckt in 100 Gramm?",
+    "en": "How much sugar is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 6.2
+    },
+    {
+     "name": {
+      "de": "Reis (gekocht)",
+      "en": "Rice (cooked)"
+     },
+     "value": 0.1
+    },
+    {
+     "name": {
+      "de": "Nudeln (gekocht)",
+      "en": "Pasta (cooked)"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 10.0
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 13.7
+    },
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 2.6
+    },
+    {
+     "name": {
+      "de": "Weizenmehl",
+      "en": "Wheat flour"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 1.7
+    },
+    {
+     "name": {
+      "de": "Haferflocken",
+      "en": "Rolled oats"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 5.0
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-sugar-022",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel Zucker steckt in 100 Gramm?",
+    "en": "How much sugar is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 5.7
+    },
+    {
+     "name": {
+      "de": "Zucker",
+      "en": "Sugar"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Gouda",
+      "en": "Gouda"
+     },
+     "value": 2.2
+    },
+    {
+     "name": {
+      "de": "Mandeln",
+      "en": "Almonds"
+     },
+     "value": 4.4
+    },
+    {
+     "name": {
+      "de": "Mayonnaise",
+      "en": "Mayonnaise"
+     },
+     "value": 0.6
+    },
+    {
+     "name": {
+      "de": "Schweinebauch",
+      "en": "Pork belly"
+     },
+     "value": 0.0
+    },
+    {
+     "name": {
+      "de": "Ketchup",
+      "en": "Ketchup"
+     },
+     "value": 22
+    },
+    {
+     "name": {
+      "de": "Avocado",
+      "en": "Avocado"
+     },
+     "value": 0.7
+    },
+    {
+     "name": {
+      "de": "Kokosnuss (Fruchtfleisch)",
+      "en": "Coconut (flesh)"
+     },
+     "value": 6.2
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 10.0
+    },
+    {
+     "name": {
+      "de": "Kartoffelchips",
+      "en": "Potato crisps"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Magerquark",
+      "en": "Low-fat quark"
+     },
+     "value": 4.0
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-sugar-023",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Zucker steckt in 100 Gramm?",
+    "en": "How much sugar is in 100 grams?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 6.2
+    },
+    {
+     "name": {
+      "de": "Spinat",
+      "en": "Spinach"
+     },
+     "value": 0.4
+    },
+    {
+     "name": {
+      "de": "Erdnussbutter",
+      "en": "Peanut butter"
+     },
+     "value": 9.0
+    },
+    {
+     "name": {
+      "de": "Thunfisch (in Wasser)",
+      "en": "Tuna (in water)"
+     },
+     "value": 0.0
+    },
+    {
+     "name": {
+      "de": "Haferflocken",
+      "en": "Rolled oats"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Erbsen (grün)",
+      "en": "Green peas"
+     },
+     "value": 5.7
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 4.2
+    },
+    {
+     "name": {
+      "de": "Vollmilch",
+      "en": "Whole milk"
+     },
+     "value": 4.8
+    },
+    {
+     "name": {
+      "de": "Tomate",
+      "en": "Tomato"
+     },
+     "value": 2.6
+    },
+    {
+     "name": {
+      "de": "Heidelbeeren",
+      "en": "Blueberries"
+     },
+     "value": 10.0
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 12.2
+    },
+    {
+     "name": {
+      "de": "Kartoffel (gekocht)",
+      "en": "Potato (boiled)"
+     },
+     "value": 0.9
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-scov-024",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie scharf ist es (Scoville-Grad)?",
+    "en": "How hot is it (Scoville heat units)?"
+   },
+   "from": {
+    "de": "mild",
+    "en": "mild"
+   },
+   "to": {
+    "de": "scharf",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Scoville",
+    "en": "Scoville"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Peperoncini (Friggitelli)",
+      "en": "Pepperoncini"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Thai-Chili",
+      "en": "Thai chilli"
+     },
+     "value": 75000
+    },
+    {
+     "name": {
+      "de": "Bhut Jolokia",
+      "en": "Bhut jolokia"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Poblano",
+      "en": "Poblano"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Gemüsepaprika",
+      "en": "Bell pepper"
+     },
+     "value": 0
+    },
+    {
+     "name": {
+      "de": "Habanero",
+      "en": "Habanero"
+     },
+     "value": 200000
+    },
+    {
+     "name": {
+      "de": "Carolina Reaper",
+      "en": "Carolina Reaper"
+     },
+     "value": 1641000
+    },
+    {
+     "name": {
+      "de": "Jalapeño",
+      "en": "Jalapeño"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Pepper X (Rekord 2023)",
+      "en": "Pepper X (2023 record)"
+     },
+     "value": 2690000
+    },
+    {
+     "name": {
+      "de": "Cayennepfeffer",
+      "en": "Cayenne pepper"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "Serrano",
+      "en": "Serrano"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Reines Capsaicin",
+      "en": "Pure capsaicin"
+     },
+     "value": 16000000
+    }
+   ],
+   "source": {
+    "title": "Scoville-Skala / Guinness-Rekord schärfste Chili",
+    "publisher": "Guinness World Records / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-scov-025",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie scharf ist es (Scoville-Grad)?",
+    "en": "How hot is it (Scoville heat units)?"
+   },
+   "from": {
+    "de": "mild",
+    "en": "mild"
+   },
+   "to": {
+    "de": "scharf",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Scoville",
+    "en": "Scoville"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cayennepfeffer",
+      "en": "Cayenne pepper"
+     },
+     "value": 40000
+    },
+    {
+     "name": {
+      "de": "Carolina Reaper",
+      "en": "Carolina Reaper"
+     },
+     "value": 1641000
+    },
+    {
+     "name": {
+      "de": "Bhut Jolokia",
+      "en": "Bhut jolokia"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Gemüsepaprika",
+      "en": "Bell pepper"
+     },
+     "value": 0
+    },
+    {
+     "name": {
+      "de": "Reines Capsaicin",
+      "en": "Pure capsaicin"
+     },
+     "value": 16000000
+    },
+    {
+     "name": {
+      "de": "Serrano",
+      "en": "Serrano"
+     },
+     "value": 15000
+    },
+    {
+     "name": {
+      "de": "Habanero",
+      "en": "Habanero"
+     },
+     "value": 200000
+    },
+    {
+     "name": {
+      "de": "Pepper X (Rekord 2023)",
+      "en": "Pepper X (2023 record)"
+     },
+     "value": 2690000
+    },
+    {
+     "name": {
+      "de": "Thai-Chili",
+      "en": "Thai chilli"
+     },
+     "value": 75000
+    },
+    {
+     "name": {
+      "de": "Peperoncini (Friggitelli)",
+      "en": "Pepperoncini"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Poblano",
+      "en": "Poblano"
+     },
+     "value": 1500
+    }
+   ],
+   "source": {
+    "title": "Scoville-Skala / Guinness-Rekord schärfste Chili",
+    "publisher": "Guinness World Records / Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-brand-026",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eis am Stiel (Popsicle)",
+      "en": "Ice lolly (Popsicle)"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Fanta",
+      "en": "Fanta"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Bionade",
+      "en": "Bionade"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Coca-Cola Zero",
+      "en": "Coca-Cola Zero"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Snickers",
+      "en": "Snickers"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Red Bull",
+      "en": "Red Bull"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Ritter Sport (Gründung)",
+      "en": "Ritter Sport (founded)"
+     },
+     "value": 1912
+    },
+    {
+     "name": {
+      "de": "Leibniz-Keks",
+      "en": "Leibniz biscuit"
+     },
+     "value": 1891
+    },
+    {
+     "name": {
+      "de": "Toblerone",
+      "en": "Toblerone"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Ferrero (Gründung)",
+      "en": "Ferrero (founded)"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Sachertorte (erfunden)",
+      "en": "Sachertorte (created)"
+     },
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "Pizza Margherita (Überlieferung)",
+      "en": "Pizza Margherita (tradition)"
+     },
+     "value": 1889
+    }
+   ],
+   "source": {
+    "title": "Unternehmens- und Markengeschichte (Herstellerangaben)",
+    "publisher": "Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)",
+    "year": 2024,
+    "url": "https://www.hdg.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "foo-brand-027",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Toblerone",
+      "en": "Toblerone"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Bionade",
+      "en": "Bionade"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Fanta",
+      "en": "Fanta"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Erster Starbucks (Seattle)",
+      "en": "First Starbucks (Seattle)"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Lindt (Gründung)",
+      "en": "Lindt (founded)"
+     },
+     "value": 1845
+    },
+    {
+     "name": {
+      "de": "Heinz Tomatenketchup",
+      "en": "Heinz tomato ketchup"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Pepsi",
+      "en": "Pepsi"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Snickers",
+      "en": "Snickers"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Leibniz-Keks",
+      "en": "Leibniz biscuit"
+     },
+     "value": 1891
+    },
+    {
+     "name": {
+      "de": "Eis am Stiel (Popsicle)",
+      "en": "Ice lolly (Popsicle)"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Pringles",
+      "en": "Pringles"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Haribo (Gründung)",
+      "en": "Haribo (founded)"
+     },
+     "value": 1920
+    }
+   ],
+   "source": {
+    "title": "Unternehmens- und Markengeschichte (Herstellerangaben)",
+    "publisher": "Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)",
+    "year": 2024,
+    "url": "https://www.hdg.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "foo-brand-028",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Milka",
+      "en": "Milka"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Nescafé (Instantkaffee)",
+      "en": "Nescafé (instant coffee)"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Pepsi",
+      "en": "Pepsi"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Big Mac",
+      "en": "Big Mac"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Heinz Tomatenketchup",
+      "en": "Heinz tomato ketchup"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Erster Starbucks (Seattle)",
+      "en": "First Starbucks (Seattle)"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Red Bull",
+      "en": "Red Bull"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Eis am Stiel (Popsicle)",
+      "en": "Ice lolly (Popsicle)"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Fanta",
+      "en": "Fanta"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Sachertorte (erfunden)",
+      "en": "Sachertorte (created)"
+     },
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "Bounty",
+      "en": "Bounty"
+     },
+     "value": 1951
+    },
+    {
+     "name": {
+      "de": "Club-Mate",
+      "en": "Club-Mate"
+     },
+     "value": 1924
+    }
+   ],
+   "source": {
+    "title": "Unternehmens- und Markengeschichte (Herstellerangaben)",
+    "publisher": "Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)",
+    "year": 2024,
+    "url": "https://www.hdg.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "foo-brand-029",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Snickers",
+      "en": "Snickers"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "Erster Starbucks (Seattle)",
+      "en": "First Starbucks (Seattle)"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Fanta",
+      "en": "Fanta"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Heinz Tomatenketchup",
+      "en": "Heinz tomato ketchup"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Capri-Sonne",
+      "en": "Capri-Sun"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Ben & Jerry's",
+      "en": "Ben & Jerry's"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "Bionade",
+      "en": "Bionade"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Coca-Cola Zero",
+      "en": "Coca-Cola Zero"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Lindt (Gründung)",
+      "en": "Lindt (founded)"
+     },
+     "value": 1845
+    },
+    {
+     "name": {
+      "de": "Pepsi",
+      "en": "Pepsi"
+     },
+     "value": 1893
+    },
+    {
+     "name": {
+      "de": "Milka",
+      "en": "Milka"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Leibniz-Keks",
+      "en": "Leibniz biscuit"
+     },
+     "value": 1891
+    }
+   ],
+   "source": {
+    "title": "Unternehmens- und Markengeschichte (Herstellerangaben)",
+    "publisher": "Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)",
+    "year": 2024,
+    "url": "https://www.hdg.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "foo-brand-030",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Coca-Cola",
+      "en": "Coca-Cola"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Coca-Cola Zero",
+      "en": "Coca-Cola Zero"
+     },
+     "value": 2005
+    },
+    {
+     "name": {
+      "de": "Toblerone",
+      "en": "Toblerone"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Pringles",
+      "en": "Pringles"
+     },
+     "value": 1968
+    },
+    {
+     "name": {
+      "de": "Pizza Margherita (Überlieferung)",
+      "en": "Pizza Margherita (tradition)"
+     },
+     "value": 1889
+    },
+    {
+     "name": {
+      "de": "Bounty",
+      "en": "Bounty"
+     },
+     "value": 1951
+    },
+    {
+     "name": {
+      "de": "Snickers",
+      "en": "Snickers"
+     },
+     "value": 1930
+    },
+    {
+     "name": {
+      "de": "KitKat",
+      "en": "KitKat"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Erster Starbucks (Seattle)",
+      "en": "First Starbucks (Seattle)"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Ferrero (Gründung)",
+      "en": "Ferrero (founded)"
+     },
+     "value": 1946
+    },
+    {
+     "name": {
+      "de": "Nescafé (Instantkaffee)",
+      "en": "Nescafé (instant coffee)"
+     },
+     "value": 1938
+    },
+    {
+     "name": {
+      "de": "Bionade",
+      "en": "Bionade"
+     },
+     "value": 1995
+    }
+   ],
+   "source": {
+    "title": "Unternehmens- und Markengeschichte (Herstellerangaben)",
+    "publisher": "Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)",
+    "year": 2024,
+    "url": "https://www.hdg.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "foo-brand-031",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ben & Jerry's",
+      "en": "Ben & Jerry's"
+     },
+     "value": 1978
+    },
+    {
+     "name": {
+      "de": "KitKat",
+      "en": "KitKat"
+     },
+     "value": 1935
+    },
+    {
+     "name": {
+      "de": "Milka",
+      "en": "Milka"
+     },
+     "value": 1901
+    },
+    {
+     "name": {
+      "de": "Eis am Stiel (Popsicle)",
+      "en": "Ice lolly (Popsicle)"
+     },
+     "value": 1905
+    },
+    {
+     "name": {
+      "de": "Bionade",
+      "en": "Bionade"
+     },
+     "value": 1995
+    },
+    {
+     "name": {
+      "de": "Fanta",
+      "en": "Fanta"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Big Mac",
+      "en": "Big Mac"
+     },
+     "value": 1967
+    },
+    {
+     "name": {
+      "de": "Currywurst (Berlin)",
+      "en": "Currywurst (Berlin)"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Lindt (Gründung)",
+      "en": "Lindt (founded)"
+     },
+     "value": 1845
+    },
+    {
+     "name": {
+      "de": "Sachertorte (erfunden)",
+      "en": "Sachertorte (created)"
+     },
+     "value": 1832
+    },
+    {
+     "name": {
+      "de": "Heinz Tomatenketchup",
+      "en": "Heinz tomato ketchup"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Pepsi",
+      "en": "Pepsi"
+     },
+     "value": 1893
+    }
+   ],
+   "source": {
+    "title": "Unternehmens- und Markengeschichte (Herstellerangaben)",
+    "publisher": "Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)",
+    "year": 2024,
+    "url": "https://www.hdg.de/lemo/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1,
+   "years": true
+  },
+  {
+   "id": "foo-cook-032",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Welche Temperatur ist es?",
+    "en": "Which temperature is it?"
+   },
+   "from": {
+    "de": "kalt",
+    "en": "cold"
+   },
+   "to": {
+    "de": "heiß",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hähnchen durchgegart (Kerntemperatur)",
+      "en": "Chicken cooked through (core temperature)"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Steak „medium“ (Kerntemperatur)",
+      "en": "Steak \"medium\" (core temperature)"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Frittierfett (typisch)",
+      "en": "Deep-frying oil (typical)"
+     },
+     "value": 175
+    },
+    {
+     "name": {
+      "de": "Kühlschrank (empfohlen, max.)",
+      "en": "Fridge (recommended max.)"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Zucker karamellisiert (ca.)",
+      "en": "Sugar caramelises (approx.)"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Wasser kocht (Meereshöhe)",
+      "en": "Water boils (sea level)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Brot backen (typisch)",
+      "en": "Baking bread (typical)"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Butter schmilzt (ca.)",
+      "en": "Butter melts (approx.)"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Neapolitanischer Pizzaofen",
+      "en": "Neapolitan pizza oven"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Tiefkühlen schockgefroren (Industrie, ca.)",
+      "en": "Industrial blast freezing (approx.)"
+     },
+     "value": -40
+    },
+    {
+     "name": {
+      "de": "Gefrierschrank",
+      "en": "Freezer"
+     },
+     "value": -18
+    }
+   ],
+   "source": {
+    "title": "Garen und Lebensmittelsicherheit – Temperaturen",
+    "publisher": "Bundeszentrum für Ernährung (BZfE)",
+    "year": 2024,
+    "url": "https://www.bzfe.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-cook-033",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Welche Temperatur ist es?",
+    "en": "Which temperature is it?"
+   },
+   "from": {
+    "de": "kalt",
+    "en": "cold"
+   },
+   "to": {
+    "de": "heiß",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Neapolitanischer Pizzaofen",
+      "en": "Neapolitan pizza oven"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Brot backen (typisch)",
+      "en": "Baking bread (typical)"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Gefrierschrank",
+      "en": "Freezer"
+     },
+     "value": -18
+    },
+    {
+     "name": {
+      "de": "Hähnchen durchgegart (Kerntemperatur)",
+      "en": "Chicken cooked through (core temperature)"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Steak „medium“ (Kerntemperatur)",
+      "en": "Steak \"medium\" (core temperature)"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Schokolade schmilzt im Mund (ca.)",
+      "en": "Chocolate melts in the mouth (approx.)"
+     },
+     "value": 34.0
+    },
+    {
+     "name": {
+      "de": "Wasser kocht (Meereshöhe)",
+      "en": "Water boils (sea level)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Frittierfett (typisch)",
+      "en": "Deep-frying oil (typical)"
+     },
+     "value": 175
+    },
+    {
+     "name": {
+      "de": "Zucker karamellisiert (ca.)",
+      "en": "Sugar caramelises (approx.)"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Kühlschrank (empfohlen, max.)",
+      "en": "Fridge (recommended max.)"
+     },
+     "value": 7
+    },
+    {
+     "name": {
+      "de": "Tiefkühlen schockgefroren (Industrie, ca.)",
+      "en": "Industrial blast freezing (approx.)"
+     },
+     "value": -40
+    }
+   ],
+   "source": {
+    "title": "Garen und Lebensmittelsicherheit – Temperaturen",
+    "publisher": "Bundeszentrum für Ernährung (BZfE)",
+    "year": 2024,
+    "url": "https://www.bzfe.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-cook-034",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Welche Temperatur ist es?",
+    "en": "Which temperature is it?"
+   },
+   "from": {
+    "de": "kalt",
+    "en": "cold"
+   },
+   "to": {
+    "de": "heiß",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Steak „medium“ (Kerntemperatur)",
+      "en": "Steak \"medium\" (core temperature)"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Tiefkühlen schockgefroren (Industrie, ca.)",
+      "en": "Industrial blast freezing (approx.)"
+     },
+     "value": -40
+    },
+    {
+     "name": {
+      "de": "Gefrierschrank",
+      "en": "Freezer"
+     },
+     "value": -18
+    },
+    {
+     "name": {
+      "de": "Wasser kocht (Meereshöhe)",
+      "en": "Water boils (sea level)"
+     },
+     "value": 100
+    },
+    {
+     "name": {
+      "de": "Zucker karamellisiert (ca.)",
+      "en": "Sugar caramelises (approx.)"
+     },
+     "value": 160
+    },
+    {
+     "name": {
+      "de": "Schokolade schmilzt im Mund (ca.)",
+      "en": "Chocolate melts in the mouth (approx.)"
+     },
+     "value": 34.0
+    },
+    {
+     "name": {
+      "de": "Neapolitanischer Pizzaofen",
+      "en": "Neapolitan pizza oven"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Brot backen (typisch)",
+      "en": "Baking bread (typical)"
+     },
+     "value": 230
+    },
+    {
+     "name": {
+      "de": "Hähnchen durchgegart (Kerntemperatur)",
+      "en": "Chicken cooked through (core temperature)"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Kühlschrank (empfohlen, max.)",
+      "en": "Fridge (recommended max.)"
+     },
+     "value": 7
+    }
+   ],
+   "source": {
+    "title": "Garen und Lebensmittelsicherheit – Temperaturen",
+    "publisher": "Bundeszentrum für Ernährung (BZfE)",
+    "year": 2024,
+    "url": "https://www.bzfe.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-piece-035",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist ein typisches Stück?",
+    "en": "How heavy is a typical piece?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Reiskorn",
+      "en": "Grain of rice"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Hokkaido-Kürbis",
+      "en": "Hokkaido pumpkin"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Weintraube",
+      "en": "Grape"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Banane (ohne Schale)",
+      "en": "Banana (peeled)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Weißkohl (Kopf)",
+      "en": "White cabbage (head)"
+     },
+     "value": 1800
+    },
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Heidelbeere",
+      "en": "Blueberry"
+     },
+     "value": 1.0
+    }
+   ],
+   "source": {
+    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
+    "publisher": "Max Rubner-Institut",
+    "year": 2024,
+    "url": "https://www.blsdb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-piece-036",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist ein typisches Stück?",
+    "en": "How heavy is a typical piece?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ananas",
+      "en": "Pineapple"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Hokkaido-Kürbis",
+      "en": "Hokkaido pumpkin"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Heidelbeere",
+      "en": "Blueberry"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Weintraube",
+      "en": "Grape"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Banane (ohne Schale)",
+      "en": "Banana (peeled)"
+     },
+     "value": 120
+    },
+    {
+     "name": {
+      "de": "Weißkohl (Kopf)",
+      "en": "White cabbage (head)"
+     },
+     "value": 1800
+    },
+    {
+     "name": {
+      "de": "Reiskorn",
+      "en": "Grain of rice"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 300
+    }
+   ],
+   "source": {
+    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
+    "publisher": "Max Rubner-Institut",
+    "year": 2024,
+    "url": "https://www.blsdb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-piece-037",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schwer ist ein typisches Stück?",
+    "en": "How heavy is a typical piece?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weißkohl (Kopf)",
+      "en": "White cabbage (head)"
+     },
+     "value": 1800
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Reiskorn",
+      "en": "Grain of rice"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Heidelbeere",
+      "en": "Blueberry"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 58
+    },
+    {
+     "name": {
+      "de": "Wassermelone",
+      "en": "Watermelon"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Kiwi",
+      "en": "Kiwi"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Hokkaido-Kürbis",
+      "en": "Hokkaido pumpkin"
+     },
+     "value": 1200
+    },
+    {
+     "name": {
+      "de": "Weintraube",
+      "en": "Grape"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Mango",
+      "en": "Mango"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Banane (ohne Schale)",
+      "en": "Banana (peeled)"
+     },
+     "value": 120
+    }
+   ],
+   "source": {
+    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
+    "publisher": "Max Rubner-Institut",
+    "year": 2024,
+    "url": "https://www.blsdb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-prod-038",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel wird davon weltweit pro Jahr geerntet (2022)?",
+    "en": "How much of it is harvested worldwide per year (2022)?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Mio. Tonnen",
+    "en": "million tonnes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kakaobohnen",
+      "en": "Cocoa beans"
+     },
+     "value": 5.9
+    },
+    {
+     "name": {
+      "de": "Hopfen",
+      "en": "Hops"
+     },
+     "value": 0.12
+    },
+    {
+     "name": {
+      "de": "Zwiebeln (trocken)",
+      "en": "Onions (dry)"
+     },
+     "value": 111
+    },
+    {
+     "name": {
+      "de": "Mais",
+      "en": "Maize"
+     },
+     "value": 1163
+    },
+    {
+     "name": {
+      "de": "Sojabohnen",
+      "en": "Soybeans"
+     },
+     "value": 349
+    },
+    {
+     "name": {
+      "de": "Kaffee (Rohkaffee)",
+      "en": "Coffee (green)"
+     },
+     "value": 10.7
+    },
+    {
+     "name": {
+      "de": "Bananen",
+      "en": "Bananas"
+     },
+     "value": 135
+    },
+    {
+     "name": {
+      "de": "Zuckerrohr",
+      "en": "Sugar cane"
+     },
+     "value": 1922
+    },
+    {
+     "name": {
+      "de": "Tomaten",
+      "en": "Tomatoes"
+     },
+     "value": 186
+    },
+    {
+     "name": {
+      "de": "Weizen",
+      "en": "Wheat"
+     },
+     "value": 808
+    },
+    {
+     "name": {
+      "de": "Äpfel",
+      "en": "Apples"
+     },
+     "value": 96
+    }
+   ],
+   "source": {
+    "title": "FAOSTAT – Crops and livestock products (Weltproduktion 2022)",
+    "publisher": "Food and Agriculture Organization of the United Nations (FAO)",
+    "year": 2024,
+    "url": "https://www.fao.org/faostat/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-vitc-039",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Vitamin C steckt in 100 Gramm?",
+    "en": "How much vitamin C is in 100 grams?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "little"
+   },
+   "to": {
+    "de": "viel",
+    "en": "a lot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "mg",
+    "en": "mg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kartoffel (roh)",
+      "en": "Potato (raw)"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Orange",
+      "en": "Orange"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Gurke",
+      "en": "Cucumber"
+     },
+     "value": 3
+    },
+    {
+     "name": {
+      "de": "Erdbeere",
+      "en": "Strawberry"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Hagebutte",
+      "en": "Rose hip"
+     },
+     "value": 1250
+    },
+    {
+     "name": {
+      "de": "Acerola-Kirsche",
+      "en": "Acerola cherry"
+     },
+     "value": 1700
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 9
+    },
+    {
+     "name": {
+      "de": "Sanddorn",
+      "en": "Sea buckthorn"
+     },
+     "value": 450
+    },
+    {
+     "name": {
+      "de": "Paprika (rot)",
+      "en": "Red pepper"
+     },
+     "value": 140
+    },
+    {
+     "name": {
+      "de": "Brokkoli",
+      "en": "Broccoli"
+     },
+     "value": 90
+    },
+    {
+     "name": {
+      "de": "Schwarze Johannisbeere",
+      "en": "Blackcurrant"
+     },
+     "value": 180
+    }
+   ],
+   "source": {
+    "title": "Bundeslebensmittelschlüssel (BLS) – Nährwerte",
+    "publisher": "Max Rubner-Institut",
+    "year": 2024,
+    "url": "https://www.blsdb.de/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-portion-040",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viele Kilokalorien hat die Portion?",
+    "en": "How many kilocalories does the portion have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 78
+    },
+    {
+     "name": {
+      "de": "Tasse schwarzer Kaffee",
+      "en": "Cup of black coffee"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Pizza Margherita (ganze, ca.)",
+      "en": "Whole Margherita pizza (approx.)"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Gurke (ganze, 400 g)",
+      "en": "Cucumber (whole, 400 g)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Big Mac",
+      "en": "Big Mac"
+     },
+     "value": 563
+    },
+    {
+     "name": {
+      "de": "Gummibärchen (Tüte, 200 g)",
+      "en": "Gummy bears (200 g bag)"
+     },
+     "value": 686
+    },
+    {
+     "name": {
+      "de": "Bier (0,5 l)",
+      "en": "Beer (0.5 l)"
+     },
+     "value": 215
+    },
+    {
+     "name": {
+      "de": "Banane (mittelgroß)",
+      "en": "Banana (medium)"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Liter Cola",
+      "en": "Litre of cola"
+     },
+     "value": 420
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "foo-portion-041",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viele Kilokalorien hat die Portion?",
+    "en": "How many kilocalories does the portion have?"
+   },
+   "from": {
+    "de": "wenige",
+    "en": "few"
+   },
+   "to": {
+    "de": "viele",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Banane (mittelgroß)",
+      "en": "Banana (medium)"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Liter Cola",
+      "en": "Litre of cola"
+     },
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Big Mac",
+      "en": "Big Mac"
+     },
+     "value": 563
+    },
+    {
+     "name": {
+      "de": "Tasse schwarzer Kaffee",
+      "en": "Cup of black coffee"
+     },
+     "value": 2
+    },
+    {
+     "name": {
+      "de": "Gurke (ganze, 400 g)",
+      "en": "Cucumber (whole, 400 g)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Apfel (mittelgroß)",
+      "en": "Apple (medium)"
+     },
+     "value": 72
+    },
+    {
+     "name": {
+      "de": "Pizza Margherita (ganze, ca.)",
+      "en": "Whole Margherita pizza (approx.)"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Gummibärchen (Tüte, 200 g)",
+      "en": "Gummy bears (200 g bag)"
+     },
+     "value": 686
+    },
+    {
+     "name": {
+      "de": "Croissant",
+      "en": "Croissant"
+     },
+     "value": 230
+    }
+   ],
+   "source": {
+    "title": "FoodData Central (Nährwerte je 100 g)",
+    "publisher": "U.S. Department of Agriculture (USDA)",
+    "year": 2024,
+    "url": "https://fdc.nal.usda.gov/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

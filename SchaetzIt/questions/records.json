@@ -1,0 +1,4641 @@
+{
+ "schemaVersion": 2,
+ "questions": [
+  {
+   "id": "rec-tall-001",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist der Rekordhalter?",
+    "en": "How tall is the record holder?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ulmer Münster (höchster Kirchturm)",
+      "en": "Ulm Minster (tallest church steeple)"
+     },
+     "value": 161.5
+    },
+    {
+     "name": {
+      "de": "Statue of Unity (höchste Statue)",
+      "en": "Statue of Unity (tallest statue)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Salto Ángel (höchster Wasserfall)",
+      "en": "Angel Falls (tallest waterfall)"
+     },
+     "value": 979
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (ursprünglich)",
+      "en": "Great Pyramid (original)"
+     },
+     "value": 146.6
+    },
+    {
+     "name": {
+      "de": "Schornstein des Kraftwerks Ekibastus",
+      "en": "Ekibastuz power station chimney"
+     },
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Leuchtturm von Dschidda (höchster Leuchtturm)",
+      "en": "Jeddah Light (tallest lighthouse)"
+     },
+     "value": 133
+    },
+    {
+     "name": {
+      "de": "Viaduc de Millau (höchster Brückenpfeiler)",
+      "en": "Millau Viaduct (tallest bridge pier)"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Ain Dubai (größtes Riesenrad)",
+      "en": "Ain Dubai (largest Ferris wheel)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Giraffe (Rekord)",
+      "en": "Giraffe (record)"
+     },
+     "value": 5.88
+    },
+    {
+     "name": {
+      "de": "KVLY-Sendemast (USA)",
+      "en": "KVLY-TV mast (USA)"
+     },
+     "value": 629
+    },
+    {
+     "name": {
+      "de": "Mount Everest",
+      "en": "Mount Everest"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-tall-002",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist der Rekordhalter?",
+    "en": "How tall is the record holder?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Fontäne König Fahd (Dschidda)",
+      "en": "King Fahd's Fountain (Jeddah)"
+     },
+     "value": 312
+    },
+    {
+     "name": {
+      "de": "Ain Dubai (größtes Riesenrad)",
+      "en": "Ain Dubai (largest Ferris wheel)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Salto Ángel (höchster Wasserfall)",
+      "en": "Angel Falls (tallest waterfall)"
+     },
+     "value": 979
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (ursprünglich)",
+      "en": "Great Pyramid (original)"
+     },
+     "value": 146.6
+    },
+    {
+     "name": {
+      "de": "Mount Everest",
+      "en": "Mount Everest"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Leuchtturm von Dschidda (höchster Leuchtturm)",
+      "en": "Jeddah Light (tallest lighthouse)"
+     },
+     "value": 133
+    },
+    {
+     "name": {
+      "de": "KVLY-Sendemast (USA)",
+      "en": "KVLY-TV mast (USA)"
+     },
+     "value": 629
+    },
+    {
+     "name": {
+      "de": "Statue of Unity (höchste Statue)",
+      "en": "Statue of Unity (tallest statue)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    },
+    {
+     "name": {
+      "de": "Hyperion (höchster Baum)",
+      "en": "Hyperion (tallest tree)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Riesenbambus (Rekord, ca.)",
+      "en": "Giant bamboo (record, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Schornstein des Kraftwerks Ekibastus",
+      "en": "Ekibastuz power station chimney"
+     },
+     "value": 420
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-tall-003",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist der Rekordhalter?",
+    "en": "How tall is the record holder?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (ursprünglich)",
+      "en": "Great Pyramid (original)"
+     },
+     "value": 146.6
+    },
+    {
+     "name": {
+      "de": "Staumauer Jinping I (China)",
+      "en": "Jinping-I Dam (China)"
+     },
+     "value": 305
+    },
+    {
+     "name": {
+      "de": "Statue of Unity (höchste Statue)",
+      "en": "Statue of Unity (tallest statue)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Giraffe (Rekord)",
+      "en": "Giraffe (record)"
+     },
+     "value": 5.88
+    },
+    {
+     "name": {
+      "de": "Mount Everest",
+      "en": "Mount Everest"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Salto Ángel (höchster Wasserfall)",
+      "en": "Angel Falls (tallest waterfall)"
+     },
+     "value": 979
+    },
+    {
+     "name": {
+      "de": "Riesenbambus (Rekord, ca.)",
+      "en": "Giant bamboo (record, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa (höchstes Gebäude)",
+      "en": "Burj Khalifa (tallest building)"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Leuchtturm von Dschidda (höchster Leuchtturm)",
+      "en": "Jeddah Light (tallest lighthouse)"
+     },
+     "value": 133
+    },
+    {
+     "name": {
+      "de": "Ain Dubai (größtes Riesenrad)",
+      "en": "Ain Dubai (largest Ferris wheel)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Viaduc de Millau (höchster Brückenpfeiler)",
+      "en": "Millau Viaduct (tallest bridge pier)"
+     },
+     "value": 343
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-tall-004",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist der Rekordhalter?",
+    "en": "How tall is the record holder?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "KVLY-Sendemast (USA)",
+      "en": "KVLY-TV mast (USA)"
+     },
+     "value": 629
+    },
+    {
+     "name": {
+      "de": "Riesenbambus (Rekord, ca.)",
+      "en": "Giant bamboo (record, approx.)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Giraffe (Rekord)",
+      "en": "Giraffe (record)"
+     },
+     "value": 5.88
+    },
+    {
+     "name": {
+      "de": "Fontäne König Fahd (Dschidda)",
+      "en": "King Fahd's Fountain (Jeddah)"
+     },
+     "value": 312
+    },
+    {
+     "name": {
+      "de": "Statue of Unity (höchste Statue)",
+      "en": "Statue of Unity (tallest statue)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Viaduc de Millau (höchster Brückenpfeiler)",
+      "en": "Millau Viaduct (tallest bridge pier)"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (ursprünglich)",
+      "en": "Great Pyramid (original)"
+     },
+     "value": 146.6
+    },
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    },
+    {
+     "name": {
+      "de": "Schornstein des Kraftwerks Ekibastus",
+      "en": "Ekibastuz power station chimney"
+     },
+     "value": 420
+    },
+    {
+     "name": {
+      "de": "Mount Everest",
+      "en": "Mount Everest"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Ain Dubai (größtes Riesenrad)",
+      "en": "Ain Dubai (largest Ferris wheel)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster (höchster Kirchturm)",
+      "en": "Ulm Minster (tallest church steeple)"
+     },
+     "value": 161.5
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-tall-005",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch ist der Rekordhalter?",
+    "en": "How tall is the record holder?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ulmer Münster (höchster Kirchturm)",
+      "en": "Ulm Minster (tallest church steeple)"
+     },
+     "value": 161.5
+    },
+    {
+     "name": {
+      "de": "Statue of Unity (höchste Statue)",
+      "en": "Statue of Unity (tallest statue)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Mount Everest",
+      "en": "Mount Everest"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Hyperion (höchster Baum)",
+      "en": "Hyperion (tallest tree)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa (höchstes Gebäude)",
+      "en": "Burj Khalifa (tallest building)"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Viaduc de Millau (höchster Brückenpfeiler)",
+      "en": "Millau Viaduct (tallest bridge pier)"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (ursprünglich)",
+      "en": "Great Pyramid (original)"
+     },
+     "value": 146.6
+    },
+    {
+     "name": {
+      "de": "Giraffe (Rekord)",
+      "en": "Giraffe (record)"
+     },
+     "value": 5.88
+    },
+    {
+     "name": {
+      "de": "Fontäne König Fahd (Dschidda)",
+      "en": "King Fahd's Fountain (Jeddah)"
+     },
+     "value": 312
+    },
+    {
+     "name": {
+      "de": "Ain Dubai (größtes Riesenrad)",
+      "en": "Ain Dubai (largest Ferris wheel)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Salto Ángel (höchster Wasserfall)",
+      "en": "Angel Falls (tallest waterfall)"
+     },
+     "value": 979
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-deep-006",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie tief reicht es hinab?",
+    "en": "How deep does it go?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ostsee (tiefste Stelle)",
+      "en": "Baltic Sea (deepest point)"
+     },
+     "value": 459
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Werjowkina (tiefste Höhle)",
+      "en": "Veryovkina (deepest cave)"
+     },
+     "value": 2212
+    },
+    {
+     "name": {
+      "de": "Freitauchen ohne Limit (Herbert Nitsch)",
+      "en": "No-limits freediving (Herbert Nitsch)"
+     },
+     "value": 214
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": 3800
+    },
+    {
+     "name": {
+      "de": "Tiefster Pool der Welt (Deep Dive Dubai)",
+      "en": "Deepest pool (Deep Dive Dubai)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Eurotunnel (tiefster Punkt)",
+      "en": "Channel Tunnel (deepest point)"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Marianengraben",
+      "en": "Mariana Trench"
+     },
+     "value": 10935
+    },
+    {
+     "name": {
+      "de": "Tiefster Gerätetauchgang (Ahmed Gabr)",
+      "en": "Deepest scuba dive (Ahmed Gabr)"
+     },
+     "value": 332
+    },
+    {
+     "name": {
+      "de": "Grand Canyon",
+      "en": "Grand Canyon"
+     },
+     "value": 1857
+    },
+    {
+     "name": {
+      "de": "Kola-Bohrung (tiefstes Bohrloch)",
+      "en": "Kola Superdeep Borehole"
+     },
+     "value": 12262
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-deep-007",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie tief reicht es hinab?",
+    "en": "How deep does it go?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kola-Bohrung (tiefstes Bohrloch)",
+      "en": "Kola Superdeep Borehole"
+     },
+     "value": 12262
+    },
+    {
+     "name": {
+      "de": "Marianengraben",
+      "en": "Mariana Trench"
+     },
+     "value": 10935
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Grand Canyon",
+      "en": "Grand Canyon"
+     },
+     "value": 1857
+    },
+    {
+     "name": {
+      "de": "Freitauchen ohne Limit (Herbert Nitsch)",
+      "en": "No-limits freediving (Herbert Nitsch)"
+     },
+     "value": 214
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": 3800
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Eurotunnel (tiefster Punkt)",
+      "en": "Channel Tunnel (deepest point)"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Ostsee (tiefste Stelle)",
+      "en": "Baltic Sea (deepest point)"
+     },
+     "value": 459
+    },
+    {
+     "name": {
+      "de": "Werjowkina (tiefste Höhle)",
+      "en": "Veryovkina (deepest cave)"
+     },
+     "value": 2212
+    },
+    {
+     "name": {
+      "de": "Tiefster Pool der Welt (Deep Dive Dubai)",
+      "en": "Deepest pool (Deep Dive Dubai)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "U-Bahnhof Arsenalna (Kiew)",
+      "en": "Arsenalna metro station (Kyiv)"
+     },
+     "value": 105
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-deep-008",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie tief reicht es hinab?",
+    "en": "How deep does it go?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": 3800
+    },
+    {
+     "name": {
+      "de": "Eurotunnel (tiefster Punkt)",
+      "en": "Channel Tunnel (deepest point)"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Kola-Bohrung (tiefstes Bohrloch)",
+      "en": "Kola Superdeep Borehole"
+     },
+     "value": 12262
+    },
+    {
+     "name": {
+      "de": "Tiefster Pool der Welt (Deep Dive Dubai)",
+      "en": "Deepest pool (Deep Dive Dubai)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Grand Canyon",
+      "en": "Grand Canyon"
+     },
+     "value": 1857
+    },
+    {
+     "name": {
+      "de": "Totes Meer (Uferlinie unter dem Meeresspiegel)",
+      "en": "Dead Sea (shoreline below sea level)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Werjowkina (tiefste Höhle)",
+      "en": "Veryovkina (deepest cave)"
+     },
+     "value": 2212
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "U-Bahnhof Arsenalna (Kiew)",
+      "en": "Arsenalna metro station (Kyiv)"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Freitauchen ohne Limit (Herbert Nitsch)",
+      "en": "No-limits freediving (Herbert Nitsch)"
+     },
+     "value": 214
+    },
+    {
+     "name": {
+      "de": "Tiefster Gerätetauchgang (Ahmed Gabr)",
+      "en": "Deepest scuba dive (Ahmed Gabr)"
+     },
+     "value": 332
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-deep-009",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie tief reicht es hinab?",
+    "en": "How deep does it go?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "U-Bahnhof Arsenalna (Kiew)",
+      "en": "Arsenalna metro station (Kyiv)"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Marianengraben",
+      "en": "Mariana Trench"
+     },
+     "value": 10935
+    },
+    {
+     "name": {
+      "de": "Grand Canyon",
+      "en": "Grand Canyon"
+     },
+     "value": 1857
+    },
+    {
+     "name": {
+      "de": "Tiefstes Bergwerk (Mponeng)",
+      "en": "Deepest mine (Mponeng)"
+     },
+     "value": 4000
+    },
+    {
+     "name": {
+      "de": "Werjowkina (tiefste Höhle)",
+      "en": "Veryovkina (deepest cave)"
+     },
+     "value": 2212
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Kola-Bohrung (tiefstes Bohrloch)",
+      "en": "Kola Superdeep Borehole"
+     },
+     "value": 12262
+    },
+    {
+     "name": {
+      "de": "Tiefster Gerätetauchgang (Ahmed Gabr)",
+      "en": "Deepest scuba dive (Ahmed Gabr)"
+     },
+     "value": 332
+    },
+    {
+     "name": {
+      "de": "Freitauchen ohne Limit (Herbert Nitsch)",
+      "en": "No-limits freediving (Herbert Nitsch)"
+     },
+     "value": 214
+    },
+    {
+     "name": {
+      "de": "Ostsee (tiefste Stelle)",
+      "en": "Baltic Sea (deepest point)"
+     },
+     "value": 459
+    },
+    {
+     "name": {
+      "de": "Tiefster Pool der Welt (Deep Dive Dubai)",
+      "en": "Deepest pool (Deep Dive Dubai)"
+     },
+     "value": 60
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-deep-010",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie tief reicht es hinab?",
+    "en": "How deep does it go?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "U-Bahnhof Arsenalna (Kiew)",
+      "en": "Arsenalna metro station (Kyiv)"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Eurotunnel (tiefster Punkt)",
+      "en": "Channel Tunnel (deepest point)"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Marianengraben",
+      "en": "Mariana Trench"
+     },
+     "value": 10935
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": 3800
+    },
+    {
+     "name": {
+      "de": "Grand Canyon",
+      "en": "Grand Canyon"
+     },
+     "value": 1857
+    },
+    {
+     "name": {
+      "de": "Tiefster Pool der Welt (Deep Dive Dubai)",
+      "en": "Deepest pool (Deep Dive Dubai)"
+     },
+     "value": 60
+    },
+    {
+     "name": {
+      "de": "Freitauchen ohne Limit (Herbert Nitsch)",
+      "en": "No-limits freediving (Herbert Nitsch)"
+     },
+     "value": 214
+    },
+    {
+     "name": {
+      "de": "Totes Meer (Uferlinie unter dem Meeresspiegel)",
+      "en": "Dead Sea (shoreline below sea level)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Kola-Bohrung (tiefstes Bohrloch)",
+      "en": "Kola Superdeep Borehole"
+     },
+     "value": 12262
+    },
+    {
+     "name": {
+      "de": "Werjowkina (tiefste Höhle)",
+      "en": "Veryovkina (deepest cave)"
+     },
+     "value": 2212
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-long-011",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Elbe",
+      "en": "Elbe"
+     },
+     "value": 1094
+    },
+    {
+     "name": {
+      "de": "Chinesische Mauer (alle Abschnitte)",
+      "en": "Great Wall of China (all sections)"
+     },
+     "value": 21196
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 57.1
+    },
+    {
+     "name": {
+      "de": "Erdäquator",
+      "en": "Earth's equator"
+     },
+     "value": 40075
+    },
+    {
+     "name": {
+      "de": "Eurotunnel",
+      "en": "Channel Tunnel"
+     },
+     "value": 50.5
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 2.737
+    },
+    {
+     "name": {
+      "de": "Hadrianswall",
+      "en": "Hadrian's Wall"
+     },
+     "value": 117.5
+    },
+    {
+     "name": {
+      "de": "Great Barrier Reef",
+      "en": "Great Barrier Reef"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Transsibirische Eisenbahn",
+      "en": "Trans-Siberian Railway"
+     },
+     "value": 9288
+    },
+    {
+     "name": {
+      "de": "Panamakanal",
+      "en": "Panama Canal"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Danyang–Kunshan-Brücke (längste Brücke)",
+      "en": "Danyang–Kunshan Bridge (longest bridge)"
+     },
+     "value": 164.8
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 193
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Rekordhaltern",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-long-012",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Transsibirische Eisenbahn",
+      "en": "Trans-Siberian Railway"
+     },
+     "value": 9288
+    },
+    {
+     "name": {
+      "de": "Anden (längstes Gebirge an Land)",
+      "en": "Andes (longest mountain range on land)"
+     },
+     "value": 7000
+    },
+    {
+     "name": {
+      "de": "Rhein",
+      "en": "Rhine"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Eurotunnel",
+      "en": "Channel Tunnel"
+     },
+     "value": 50.5
+    },
+    {
+     "name": {
+      "de": "Chinesische Mauer (alle Abschnitte)",
+      "en": "Great Wall of China (all sections)"
+     },
+     "value": 21196
+    },
+    {
+     "name": {
+      "de": "Erdäquator",
+      "en": "Earth's equator"
+     },
+     "value": 40075
+    },
+    {
+     "name": {
+      "de": "Panamakanal",
+      "en": "Panama Canal"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 2.737
+    },
+    {
+     "name": {
+      "de": "Elbe",
+      "en": "Elbe"
+     },
+     "value": 1094
+    },
+    {
+     "name": {
+      "de": "Danyang–Kunshan-Brücke (längste Brücke)",
+      "en": "Danyang–Kunshan Bridge (longest bridge)"
+     },
+     "value": 164.8
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 57.1
+    },
+    {
+     "name": {
+      "de": "Marathon",
+      "en": "Marathon"
+     },
+     "value": 42.195
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Rekordhaltern",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-long-013",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hadrianswall",
+      "en": "Hadrian's Wall"
+     },
+     "value": 117.5
+    },
+    {
+     "name": {
+      "de": "Eurotunnel",
+      "en": "Channel Tunnel"
+     },
+     "value": 50.5
+    },
+    {
+     "name": {
+      "de": "Nil",
+      "en": "Nile"
+     },
+     "value": 6650
+    },
+    {
+     "name": {
+      "de": "Danyang–Kunshan-Brücke (längste Brücke)",
+      "en": "Danyang–Kunshan Bridge (longest bridge)"
+     },
+     "value": 164.8
+    },
+    {
+     "name": {
+      "de": "Transsibirische Eisenbahn",
+      "en": "Trans-Siberian Railway"
+     },
+     "value": 9288
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 57.1
+    },
+    {
+     "name": {
+      "de": "Rhein",
+      "en": "Rhine"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Great Barrier Reef",
+      "en": "Great Barrier Reef"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Marathon",
+      "en": "Marathon"
+     },
+     "value": 42.195
+    },
+    {
+     "name": {
+      "de": "Elbe",
+      "en": "Elbe"
+     },
+     "value": 1094
+    },
+    {
+     "name": {
+      "de": "Erdäquator",
+      "en": "Earth's equator"
+     },
+     "value": 40075
+    },
+    {
+     "name": {
+      "de": "Längster Fußgänger-Hängebrücke (Arouca 516, Länge)",
+      "en": "Pedestrian suspension bridge (Arouca 516, length)"
+     },
+     "value": 0.516
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Rekordhaltern",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-long-014",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 57.1
+    },
+    {
+     "name": {
+      "de": "Suezkanal",
+      "en": "Suez Canal"
+     },
+     "value": 193
+    },
+    {
+     "name": {
+      "de": "Hadrianswall",
+      "en": "Hadrian's Wall"
+     },
+     "value": 117.5
+    },
+    {
+     "name": {
+      "de": "Rhein",
+      "en": "Rhine"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Erdäquator",
+      "en": "Earth's equator"
+     },
+     "value": 40075
+    },
+    {
+     "name": {
+      "de": "Anden (längstes Gebirge an Land)",
+      "en": "Andes (longest mountain range on land)"
+     },
+     "value": 7000
+    },
+    {
+     "name": {
+      "de": "Danyang–Kunshan-Brücke (längste Brücke)",
+      "en": "Danyang–Kunshan Bridge (longest bridge)"
+     },
+     "value": 164.8
+    },
+    {
+     "name": {
+      "de": "Chinesische Mauer (alle Abschnitte)",
+      "en": "Great Wall of China (all sections)"
+     },
+     "value": 21196
+    },
+    {
+     "name": {
+      "de": "Panamakanal",
+      "en": "Panama Canal"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Marathon",
+      "en": "Marathon"
+     },
+     "value": 42.195
+    },
+    {
+     "name": {
+      "de": "Great Barrier Reef",
+      "en": "Great Barrier Reef"
+     },
+     "value": 2300
+    },
+    {
+     "name": {
+      "de": "Eurotunnel",
+      "en": "Channel Tunnel"
+     },
+     "value": 50.5
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Rekordhaltern",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-long-015",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 2.737
+    },
+    {
+     "name": {
+      "de": "Panamakanal",
+      "en": "Panama Canal"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Hadrianswall",
+      "en": "Hadrian's Wall"
+     },
+     "value": 117.5
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 57.1
+    },
+    {
+     "name": {
+      "de": "Danyang–Kunshan-Brücke (längste Brücke)",
+      "en": "Danyang–Kunshan Bridge (longest bridge)"
+     },
+     "value": 164.8
+    },
+    {
+     "name": {
+      "de": "Elbe",
+      "en": "Elbe"
+     },
+     "value": 1094
+    },
+    {
+     "name": {
+      "de": "Längster Fußgänger-Hängebrücke (Arouca 516, Länge)",
+      "en": "Pedestrian suspension bridge (Arouca 516, length)"
+     },
+     "value": 0.516
+    },
+    {
+     "name": {
+      "de": "Rhein",
+      "en": "Rhine"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Chinesische Mauer (alle Abschnitte)",
+      "en": "Great Wall of China (all sections)"
+     },
+     "value": 21196
+    },
+    {
+     "name": {
+      "de": "Anden (längstes Gebirge an Land)",
+      "en": "Andes (longest mountain range on land)"
+     },
+     "value": 7000
+    },
+    {
+     "name": {
+      "de": "Eurotunnel",
+      "en": "Channel Tunnel"
+     },
+     "value": 50.5
+    },
+    {
+     "name": {
+      "de": "Erdäquator",
+      "en": "Earth's equator"
+     },
+     "value": 40075
+    }
+   ],
+   "source": {
+    "title": "Encyclopaedia Britannica – Artikel zu den Rekordhaltern",
+    "publisher": "Encyclopaedia Britannica",
+    "year": 2024,
+    "url": "https://www.britannica.com/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-heavy-016",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist der Rekordhalter?",
+    "en": "How heavy is the record holder?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cullinan-Diamant (roh)",
+      "en": "Cullinan diamond (rough)"
+     },
+     "value": 0.621
+    },
+    {
+     "name": {
+      "de": "Pottwal (Männchen)",
+      "en": "Sperm whale (male)"
+     },
+     "value": 45000
+    },
+    {
+     "name": {
+      "de": "Antonow An-225 (max. Startgewicht)",
+      "en": "Antonov An-225 (max. take-off weight)"
+     },
+     "value": 640000
+    },
+    {
+     "name": {
+      "de": "Riesenmammutbaum „General Sherman“",
+      "en": "Giant sequoia \"General Sherman\""
+     },
+     "value": 1900000
+    },
+    {
+     "name": {
+      "de": "Zar-Glocke (Moskau)",
+      "en": "Tsar Bell (Moscow)"
+     },
+     "value": 202000
+    },
+    {
+     "name": {
+      "de": "Hoba-Meteorit (größter bekannter)",
+      "en": "Hoba meteorite (largest known)"
+     },
+     "value": 60000
+    },
+    {
+     "name": {
+      "de": "Goliathfrosch",
+      "en": "Goliath frog"
+     },
+     "value": 3.3
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant (Rekord)",
+      "en": "African elephant (record)"
+     },
+     "value": 10900
+    },
+    {
+     "name": {
+      "de": "Straußenei",
+      "en": "Ostrich egg"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": 5900000000
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Kupferhülle)",
+      "en": "Statue of Liberty (copper skin)"
+     },
+     "value": 27000
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 10100000
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-heavy-017",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schwer ist der Rekordhalter?",
+    "en": "How heavy is the record holder?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Hoba-Meteorit (größter bekannter)",
+      "en": "Hoba meteorite (largest known)"
+     },
+     "value": 60000
+    },
+    {
+     "name": {
+      "de": "Straußenei",
+      "en": "Ostrich egg"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Antonow An-225 (max. Startgewicht)",
+      "en": "Antonov An-225 (max. take-off weight)"
+     },
+     "value": 640000
+    },
+    {
+     "name": {
+      "de": "Pottwal (Männchen)",
+      "en": "Sperm whale (male)"
+     },
+     "value": 45000
+    },
+    {
+     "name": {
+      "de": "Blauwal (Rekord, ca.)",
+      "en": "Blue whale (record, approx.)"
+     },
+     "value": 190000
+    },
+    {
+     "name": {
+      "de": "Cullinan-Diamant (roh)",
+      "en": "Cullinan diamond (rough)"
+     },
+     "value": 0.621
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": 5900000000
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Kupferhülle)",
+      "en": "Statue of Liberty (copper skin)"
+     },
+     "value": 27000
+    },
+    {
+     "name": {
+      "de": "Riesenmammutbaum „General Sherman“",
+      "en": "Giant sequoia \"General Sherman\""
+     },
+     "value": 1900000
+    },
+    {
+     "name": {
+      "de": "Goliathfrosch",
+      "en": "Goliath frog"
+     },
+     "value": 3.3
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 10100000
+    },
+    {
+     "name": {
+      "de": "Riesenkürbis (Rekord 2023)",
+      "en": "Giant pumpkin (2023 record)"
+     },
+     "value": 1247
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-heavy-018",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist der Rekordhalter?",
+    "en": "How heavy is the record holder?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Goliathfrosch",
+      "en": "Goliath frog"
+     },
+     "value": 3.3
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Kupferhülle)",
+      "en": "Statue of Liberty (copper skin)"
+     },
+     "value": 27000
+    },
+    {
+     "name": {
+      "de": "Pottwal (Männchen)",
+      "en": "Sperm whale (male)"
+     },
+     "value": 45000
+    },
+    {
+     "name": {
+      "de": "Hoba-Meteorit (größter bekannter)",
+      "en": "Hoba meteorite (largest known)"
+     },
+     "value": 60000
+    },
+    {
+     "name": {
+      "de": "Straußenei",
+      "en": "Ostrich egg"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 10100000
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant (Rekord)",
+      "en": "African elephant (record)"
+     },
+     "value": 10900
+    },
+    {
+     "name": {
+      "de": "Riesenmammutbaum „General Sherman“",
+      "en": "Giant sequoia \"General Sherman\""
+     },
+     "value": 1900000
+    },
+    {
+     "name": {
+      "de": "Blauwal (Rekord, ca.)",
+      "en": "Blue whale (record, approx.)"
+     },
+     "value": 190000
+    },
+    {
+     "name": {
+      "de": "Cullinan-Diamant (roh)",
+      "en": "Cullinan diamond (rough)"
+     },
+     "value": 0.621
+    },
+    {
+     "name": {
+      "de": "Antonow An-225 (max. Startgewicht)",
+      "en": "Antonov An-225 (max. take-off weight)"
+     },
+     "value": 640000
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": 5900000000
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-heavy-019",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist der Rekordhalter?",
+    "en": "How heavy is the record holder?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Afrikanischer Elefant (Rekord)",
+      "en": "African elephant (record)"
+     },
+     "value": 10900
+    },
+    {
+     "name": {
+      "de": "Antonow An-225 (max. Startgewicht)",
+      "en": "Antonov An-225 (max. take-off weight)"
+     },
+     "value": 640000
+    },
+    {
+     "name": {
+      "de": "Zar-Glocke (Moskau)",
+      "en": "Tsar Bell (Moscow)"
+     },
+     "value": 202000
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": 5900000000
+    },
+    {
+     "name": {
+      "de": "Cullinan-Diamant (roh)",
+      "en": "Cullinan diamond (rough)"
+     },
+     "value": 0.621
+    },
+    {
+     "name": {
+      "de": "Riesenmammutbaum „General Sherman“",
+      "en": "Giant sequoia \"General Sherman\""
+     },
+     "value": 1900000
+    },
+    {
+     "name": {
+      "de": "Goliathfrosch",
+      "en": "Goliath frog"
+     },
+     "value": 3.3
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Kupferhülle)",
+      "en": "Statue of Liberty (copper skin)"
+     },
+     "value": 27000
+    },
+    {
+     "name": {
+      "de": "Hoba-Meteorit (größter bekannter)",
+      "en": "Hoba meteorite (largest known)"
+     },
+     "value": 60000
+    },
+    {
+     "name": {
+      "de": "Riesenkürbis (Rekord 2023)",
+      "en": "Giant pumpkin (2023 record)"
+     },
+     "value": 1247
+    },
+    {
+     "name": {
+      "de": "Straußenei",
+      "en": "Ostrich egg"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 10100000
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-heavy-020",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schwer ist der Rekordhalter?",
+    "en": "How heavy is the record holder?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kg",
+    "en": "kg"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Cullinan-Diamant (roh)",
+      "en": "Cullinan diamond (rough)"
+     },
+     "value": 0.621
+    },
+    {
+     "name": {
+      "de": "Blauwal (Rekord, ca.)",
+      "en": "Blue whale (record, approx.)"
+     },
+     "value": 190000
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 10100000
+    },
+    {
+     "name": {
+      "de": "Riesenkürbis (Rekord 2023)",
+      "en": "Giant pumpkin (2023 record)"
+     },
+     "value": 1247
+    },
+    {
+     "name": {
+      "de": "Pottwal (Männchen)",
+      "en": "Sperm whale (male)"
+     },
+     "value": 45000
+    },
+    {
+     "name": {
+      "de": "Afrikanischer Elefant (Rekord)",
+      "en": "African elephant (record)"
+     },
+     "value": 10900
+    },
+    {
+     "name": {
+      "de": "Hoba-Meteorit (größter bekannter)",
+      "en": "Hoba meteorite (largest known)"
+     },
+     "value": 60000
+    },
+    {
+     "name": {
+      "de": "Straußenei",
+      "en": "Ostrich egg"
+     },
+     "value": 1.4
+    },
+    {
+     "name": {
+      "de": "Antonow An-225 (max. Startgewicht)",
+      "en": "Antonov An-225 (max. take-off weight)"
+     },
+     "value": 640000
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide",
+      "en": "Great Pyramid of Giza"
+     },
+     "value": 5900000000
+    },
+    {
+     "name": {
+      "de": "Riesenmammutbaum „General Sherman“",
+      "en": "Giant sequoia \"General Sherman\""
+     },
+     "value": 1900000
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (Kupferhülle)",
+      "en": "Statue of Liberty (copper skin)"
+     },
+     "value": 27000
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-fast-021",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell war bzw. ist der Rekord?",
+    "en": "How fast was or is the record?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Thrust SSC (Landgeschwindigkeitsrekord)",
+      "en": "Thrust SSC (land speed record)"
+     },
+     "value": 1228
+    },
+    {
+     "name": {
+      "de": "X-15 (schnellstes Raketenflugzeug)",
+      "en": "X-15 (fastest rocket plane)"
+     },
+     "value": 7274
+    },
+    {
+     "name": {
+      "de": "Schnellster Aufzug (Shanghai Tower)",
+      "en": "Fastest elevator (Shanghai Tower)"
+     },
+     "value": 73.8
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird",
+      "en": "SR-71 Blackbird"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "Apollo 10 (schnellste Menschen)",
+      "en": "Apollo 10 (fastest humans)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "Magnetschwebebahn L0 (Rekord)",
+      "en": "L0 maglev (record)"
+     },
+     "value": 603
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Schnellste Achterbahn (Formula Rossa)",
+      "en": "Fastest roller coaster (Formula Rossa)"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Wanderfalke (gemessener Sturzflug)",
+      "en": "Peregrine falcon (measured dive)"
+     },
+     "value": 389
+    },
+    {
+     "name": {
+      "de": "Parker Solar Probe (Rekord)",
+      "en": "Parker Solar Probe (record)"
+     },
+     "value": 692000
+    },
+    {
+     "name": {
+      "de": "Bugatti Chiron Super Sport (Rekord)",
+      "en": "Bugatti Chiron Super Sport (record)"
+     },
+     "value": 490.5
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-fast-022",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie schnell war bzw. ist der Rekord?",
+    "en": "How fast was or is the record?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Apollo 10 (schnellste Menschen)",
+      "en": "Apollo 10 (fastest humans)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "TGV (Rekord 2007)",
+      "en": "TGV (2007 record)"
+     },
+     "value": 574.8
+    },
+    {
+     "name": {
+      "de": "Fahrrad im Windschatten (Rekord)",
+      "en": "Bicycle with pacing (record)"
+     },
+     "value": 296
+    },
+    {
+     "name": {
+      "de": "Parker Solar Probe (Rekord)",
+      "en": "Parker Solar Probe (record)"
+     },
+     "value": 692000
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird",
+      "en": "SR-71 Blackbird"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "Schnellster Aufzug (Shanghai Tower)",
+      "en": "Fastest elevator (Shanghai Tower)"
+     },
+     "value": 73.8
+    },
+    {
+     "name": {
+      "de": "Bugatti Chiron Super Sport (Rekord)",
+      "en": "Bugatti Chiron Super Sport (record)"
+     },
+     "value": 490.5
+    },
+    {
+     "name": {
+      "de": "X-15 (schnellstes Raketenflugzeug)",
+      "en": "X-15 (fastest rocket plane)"
+     },
+     "value": 7274
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    },
+    {
+     "name": {
+      "de": "Wanderfalke (gemessener Sturzflug)",
+      "en": "Peregrine falcon (measured dive)"
+     },
+     "value": 389
+    },
+    {
+     "name": {
+      "de": "Schnellste Achterbahn (Formula Rossa)",
+      "en": "Fastest roller coaster (Formula Rossa)"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Thrust SSC (Landgeschwindigkeitsrekord)",
+      "en": "Thrust SSC (land speed record)"
+     },
+     "value": 1228
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-fast-023",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schnell war bzw. ist der Rekord?",
+    "en": "How fast was or is the record?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Bugatti Chiron Super Sport (Rekord)",
+      "en": "Bugatti Chiron Super Sport (record)"
+     },
+     "value": 490.5
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird",
+      "en": "SR-71 Blackbird"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "X-15 (schnellstes Raketenflugzeug)",
+      "en": "X-15 (fastest rocket plane)"
+     },
+     "value": 7274
+    },
+    {
+     "name": {
+      "de": "Apollo 10 (schnellste Menschen)",
+      "en": "Apollo 10 (fastest humans)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "Magnetschwebebahn L0 (Rekord)",
+      "en": "L0 maglev (record)"
+     },
+     "value": 603
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    },
+    {
+     "name": {
+      "de": "Fahrrad im Windschatten (Rekord)",
+      "en": "Bicycle with pacing (record)"
+     },
+     "value": 296
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Schnellster Aufzug (Shanghai Tower)",
+      "en": "Fastest elevator (Shanghai Tower)"
+     },
+     "value": 73.8
+    },
+    {
+     "name": {
+      "de": "Wanderfalke (gemessener Sturzflug)",
+      "en": "Peregrine falcon (measured dive)"
+     },
+     "value": 389
+    },
+    {
+     "name": {
+      "de": "Parker Solar Probe (Rekord)",
+      "en": "Parker Solar Probe (record)"
+     },
+     "value": 692000
+    },
+    {
+     "name": {
+      "de": "Schnellste Achterbahn (Formula Rossa)",
+      "en": "Fastest roller coaster (Formula Rossa)"
+     },
+     "value": 240
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-fast-024",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schnell war bzw. ist der Rekord?",
+    "en": "How fast was or is the record?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    },
+    {
+     "name": {
+      "de": "Apollo 10 (schnellste Menschen)",
+      "en": "Apollo 10 (fastest humans)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Wanderfalke (gemessener Sturzflug)",
+      "en": "Peregrine falcon (measured dive)"
+     },
+     "value": 389
+    },
+    {
+     "name": {
+      "de": "Spirit of Australia (Wassergeschwindigkeitsrekord)",
+      "en": "Spirit of Australia (water speed record)"
+     },
+     "value": 511
+    },
+    {
+     "name": {
+      "de": "Magnetschwebebahn L0 (Rekord)",
+      "en": "L0 maglev (record)"
+     },
+     "value": 603
+    },
+    {
+     "name": {
+      "de": "Schnellster Aufzug (Shanghai Tower)",
+      "en": "Fastest elevator (Shanghai Tower)"
+     },
+     "value": 73.8
+    },
+    {
+     "name": {
+      "de": "Schnellste Achterbahn (Formula Rossa)",
+      "en": "Fastest roller coaster (Formula Rossa)"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "X-15 (schnellstes Raketenflugzeug)",
+      "en": "X-15 (fastest rocket plane)"
+     },
+     "value": 7274
+    },
+    {
+     "name": {
+      "de": "Fahrrad im Windschatten (Rekord)",
+      "en": "Bicycle with pacing (record)"
+     },
+     "value": 296
+    },
+    {
+     "name": {
+      "de": "Parker Solar Probe (Rekord)",
+      "en": "Parker Solar Probe (record)"
+     },
+     "value": 692000
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird",
+      "en": "SR-71 Blackbird"
+     },
+     "value": 3530
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-fast-025",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie schnell war bzw. ist der Rekord?",
+    "en": "How fast was or is the record?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "TGV (Rekord 2007)",
+      "en": "TGV (2007 record)"
+     },
+     "value": 574.8
+    },
+    {
+     "name": {
+      "de": "Apollo 10 (schnellste Menschen)",
+      "en": "Apollo 10 (fastest humans)"
+     },
+     "value": 39897
+    },
+    {
+     "name": {
+      "de": "Spirit of Australia (Wassergeschwindigkeitsrekord)",
+      "en": "Spirit of Australia (water speed record)"
+     },
+     "value": 511
+    },
+    {
+     "name": {
+      "de": "Parker Solar Probe (Rekord)",
+      "en": "Parker Solar Probe (record)"
+     },
+     "value": 692000
+    },
+    {
+     "name": {
+      "de": "Gepard",
+      "en": "Cheetah"
+     },
+     "value": 110
+    },
+    {
+     "name": {
+      "de": "Schnellster Aufzug (Shanghai Tower)",
+      "en": "Fastest elevator (Shanghai Tower)"
+     },
+     "value": 73.8
+    },
+    {
+     "name": {
+      "de": "X-15 (schnellstes Raketenflugzeug)",
+      "en": "X-15 (fastest rocket plane)"
+     },
+     "value": 7274
+    },
+    {
+     "name": {
+      "de": "Wanderfalke (gemessener Sturzflug)",
+      "en": "Peregrine falcon (measured dive)"
+     },
+     "value": 389
+    },
+    {
+     "name": {
+      "de": "Schnellste Achterbahn (Formula Rossa)",
+      "en": "Fastest roller coaster (Formula Rossa)"
+     },
+     "value": 240
+    },
+    {
+     "name": {
+      "de": "Thrust SSC (Landgeschwindigkeitsrekord)",
+      "en": "Thrust SSC (land speed record)"
+     },
+     "value": 1228
+    },
+    {
+     "name": {
+      "de": "SR-71 Blackbird",
+      "en": "SR-71 Blackbird"
+     },
+     "value": 3530
+    },
+    {
+     "name": {
+      "de": "Usain Bolt (Spitzentempo)",
+      "en": "Usain Bolt (top speed)"
+     },
+     "value": 44.7
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-temp-026",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch bzw. niedrig ist der Temperaturrekord?",
+    "en": "How high or low is the temperature record?"
+   },
+   "from": {
+    "de": "kalt",
+    "en": "cold"
+   },
+   "to": {
+    "de": "heiß",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wärmster Wert in der Antarktis (2020)",
+      "en": "Warmest Antarctic reading (2020)"
+     },
+     "value": 18.3
+    },
+    {
+     "name": {
+      "de": "Kälterekord Nordhalbkugel (Werchojansk)",
+      "en": "Northern hemisphere cold record (Verkhoyansk)"
+     },
+     "value": -67.8
+    },
+    {
+     "name": {
+      "de": "Hitzerekord der Erde (Death Valley)",
+      "en": "Earth's heat record (Death Valley)"
+     },
+     "value": 56.7
+    },
+    {
+     "name": {
+      "de": "Höchste Jahresmitteltemperatur (Dallol, ca.)",
+      "en": "Highest annual mean temperature (Dallol, approx.)"
+     },
+     "value": 34.4
+    },
+    {
+     "name": {
+      "de": "Kälterekord Europa (Ust-Schtschugor)",
+      "en": "European cold record (Ust-Shchugor)"
+     },
+     "value": -58.1
+    },
+    {
+     "name": {
+      "de": "Hitzerekord Sibirien (Werchojansk, 2020)",
+      "en": "Siberia heat record (Verkhoyansk, 2020)"
+     },
+     "value": 38.0
+    },
+    {
+     "name": {
+      "de": "Hitzerekord Europa (Sizilien, 2021)",
+      "en": "European heat record (Sicily, 2021)"
+     },
+     "value": 48.8
+    },
+    {
+     "name": {
+      "de": "Kälterekord der Erde (Wostok)",
+      "en": "Earth's cold record (Vostok)"
+     },
+     "value": -89.2
+    },
+    {
+     "name": {
+      "de": "Kälterekord Alpen (Funtensee, inoffiziell)",
+      "en": "Alpine cold record (Funtensee, unofficial)"
+     },
+     "value": -45.9
+    },
+    {
+     "name": {
+      "de": "Heißeste gemessene Bodentemperatur (Lut-Wüste)",
+      "en": "Hottest measured ground temperature (Lut Desert)"
+     },
+     "value": 70.7
+    },
+    {
+     "name": {
+      "de": "Kälterekord Deutschland (offiziell, 1929)",
+      "en": "Germany's official cold record (1929)"
+     },
+     "value": -37.8
+    }
+   ],
+   "source": {
+    "title": "WMO Weather and Climate Extremes Archive",
+    "publisher": "World Meteorological Organization (WMO)",
+    "year": 2024,
+    "url": "https://wmo.asu.edu/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-temp-027",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch bzw. niedrig ist der Temperaturrekord?",
+    "en": "How high or low is the temperature record?"
+   },
+   "from": {
+    "de": "kalt",
+    "en": "cold"
+   },
+   "to": {
+    "de": "heiß",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Wärmster Wert in der Antarktis (2020)",
+      "en": "Warmest Antarctic reading (2020)"
+     },
+     "value": 18.3
+    },
+    {
+     "name": {
+      "de": "Kälterekord Nordhalbkugel (Werchojansk)",
+      "en": "Northern hemisphere cold record (Verkhoyansk)"
+     },
+     "value": -67.8
+    },
+    {
+     "name": {
+      "de": "Hitzerekord Deutschland (2019)",
+      "en": "Germany's heat record (2019)"
+     },
+     "value": 41.2
+    },
+    {
+     "name": {
+      "de": "Hitzerekord der Erde (Death Valley)",
+      "en": "Earth's heat record (Death Valley)"
+     },
+     "value": 56.7
+    },
+    {
+     "name": {
+      "de": "Kälterekord der Erde (Wostok)",
+      "en": "Earth's cold record (Vostok)"
+     },
+     "value": -89.2
+    },
+    {
+     "name": {
+      "de": "Höchste Jahresmitteltemperatur (Dallol, ca.)",
+      "en": "Highest annual mean temperature (Dallol, approx.)"
+     },
+     "value": 34.4
+    },
+    {
+     "name": {
+      "de": "Kälterekord Europa (Ust-Schtschugor)",
+      "en": "European cold record (Ust-Shchugor)"
+     },
+     "value": -58.1
+    },
+    {
+     "name": {
+      "de": "Kälterekord Deutschland (offiziell, 1929)",
+      "en": "Germany's official cold record (1929)"
+     },
+     "value": -37.8
+    },
+    {
+     "name": {
+      "de": "Hitzerekord Europa (Sizilien, 2021)",
+      "en": "European heat record (Sicily, 2021)"
+     },
+     "value": 48.8
+    },
+    {
+     "name": {
+      "de": "Kälterekord Alpen (Funtensee, inoffiziell)",
+      "en": "Alpine cold record (Funtensee, unofficial)"
+     },
+     "value": -45.9
+    },
+    {
+     "name": {
+      "de": "Heißeste gemessene Bodentemperatur (Lut-Wüste)",
+      "en": "Hottest measured ground temperature (Lut Desert)"
+     },
+     "value": 70.7
+    }
+   ],
+   "source": {
+    "title": "WMO Weather and Climate Extremes Archive",
+    "publisher": "World Meteorological Organization (WMO)",
+    "year": 2024,
+    "url": "https://wmo.asu.edu/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-temp-028",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie hoch bzw. niedrig ist der Temperaturrekord?",
+    "en": "How high or low is the temperature record?"
+   },
+   "from": {
+    "de": "kalt",
+    "en": "cold"
+   },
+   "to": {
+    "de": "heiß",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "°C",
+    "en": "°C"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kälterekord Deutschland (offiziell, 1929)",
+      "en": "Germany's official cold record (1929)"
+     },
+     "value": -37.8
+    },
+    {
+     "name": {
+      "de": "Heißeste gemessene Bodentemperatur (Lut-Wüste)",
+      "en": "Hottest measured ground temperature (Lut Desert)"
+     },
+     "value": 70.7
+    },
+    {
+     "name": {
+      "de": "Kälterekord der Erde (Wostok)",
+      "en": "Earth's cold record (Vostok)"
+     },
+     "value": -89.2
+    },
+    {
+     "name": {
+      "de": "Wärmster Wert in der Antarktis (2020)",
+      "en": "Warmest Antarctic reading (2020)"
+     },
+     "value": 18.3
+    },
+    {
+     "name": {
+      "de": "Kälterekord Nordhalbkugel (Werchojansk)",
+      "en": "Northern hemisphere cold record (Verkhoyansk)"
+     },
+     "value": -67.8
+    },
+    {
+     "name": {
+      "de": "Kälterekord Alpen (Funtensee, inoffiziell)",
+      "en": "Alpine cold record (Funtensee, unofficial)"
+     },
+     "value": -45.9
+    },
+    {
+     "name": {
+      "de": "Hitzerekord Sibirien (Werchojansk, 2020)",
+      "en": "Siberia heat record (Verkhoyansk, 2020)"
+     },
+     "value": 38.0
+    },
+    {
+     "name": {
+      "de": "Hitzerekord der Erde (Death Valley)",
+      "en": "Earth's heat record (Death Valley)"
+     },
+     "value": 56.7
+    },
+    {
+     "name": {
+      "de": "Hitzerekord Europa (Sizilien, 2021)",
+      "en": "European heat record (Sicily, 2021)"
+     },
+     "value": 48.8
+    },
+    {
+     "name": {
+      "de": "Höchste Jahresmitteltemperatur (Dallol, ca.)",
+      "en": "Highest annual mean temperature (Dallol, approx.)"
+     },
+     "value": 34.4
+    }
+   ],
+   "source": {
+    "title": "WMO Weather and Climate Extremes Archive",
+    "publisher": "World Meteorological Organization (WMO)",
+    "year": 2024,
+    "url": "https://wmo.asu.edu/",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-old-029",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt ist es bzw. wurde es?",
+    "en": "How old is it or did it become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ältester Mensch (Jeanne Calment)",
+      "en": "Oldest person (Jeanne Calment)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Älteste Pyramide (Djoser, ca.)",
+      "en": "Oldest pyramid (Djoser, approx.)"
+     },
+     "value": 4650
+    },
+    {
+     "name": {
+      "de": "Ältestes Musikinstrument (Flöte vom Geißenklösterle)",
+      "en": "Oldest musical instrument (Geißenklösterle flute)"
+     },
+     "value": 42000
+    },
+    {
+     "name": {
+      "de": "Älteste Universität (al-Qarawiyyin, Gründung 859)",
+      "en": "Oldest university (al-Qarawiyyin, founded 859)"
+     },
+     "value": 1165
+    },
+    {
+     "name": {
+      "de": "Grönlandwal (geschätzt)",
+      "en": "Bowhead whale (estimated)"
+     },
+     "value": 211
+    },
+    {
+     "name": {
+      "de": "Ötzi (Gletschermumie, ca.)",
+      "en": "Ötzi the Iceman (approx.)"
+     },
+     "value": 5300
+    },
+    {
+     "name": {
+      "de": "Älteste Gesteine (Acasta-Gneis)",
+      "en": "Oldest rocks (Acasta Gneiss)"
+     },
+     "value": 4030000000
+    },
+    {
+     "name": {
+      "de": "Ältester Klonbaum „Old Tjikko“ (Wurzelsystem)",
+      "en": "Oldest clonal tree \"Old Tjikko\" (root system)"
+     },
+     "value": 9550
+    },
+    {
+     "name": {
+      "de": "Islandmuschel „Ming“",
+      "en": "Ocean quahog \"Ming\""
+     },
+     "value": 507
+    },
+    {
+     "name": {
+      "de": "Älteste Lebensspuren (Stromatolithen)",
+      "en": "Oldest traces of life (stromatolites)"
+     },
+     "value": 3480000000
+    },
+    {
+     "name": {
+      "de": "Älteste Höhlenmalerei (Sulawesi)",
+      "en": "Oldest cave painting (Sulawesi)"
+     },
+     "value": 51200
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-old-030",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie alt ist es bzw. wurde es?",
+    "en": "How old is it or did it become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Grönlandwal (geschätzt)",
+      "en": "Bowhead whale (estimated)"
+     },
+     "value": 211
+    },
+    {
+     "name": {
+      "de": "Methusalem-Kiefer",
+      "en": "Methuselah pine"
+     },
+     "value": 4850
+    },
+    {
+     "name": {
+      "de": "Ältestes Musikinstrument (Flöte vom Geißenklösterle)",
+      "en": "Oldest musical instrument (Geißenklösterle flute)"
+     },
+     "value": 42000
+    },
+    {
+     "name": {
+      "de": "Älteste Lebensspuren (Stromatolithen)",
+      "en": "Oldest traces of life (stromatolites)"
+     },
+     "value": 3480000000
+    },
+    {
+     "name": {
+      "de": "Ältester Mensch (Jeanne Calment)",
+      "en": "Oldest person (Jeanne Calment)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Älteste Universität (al-Qarawiyyin, Gründung 859)",
+      "en": "Oldest university (al-Qarawiyyin, founded 859)"
+     },
+     "value": 1165
+    },
+    {
+     "name": {
+      "de": "Ältester Klonbaum „Old Tjikko“ (Wurzelsystem)",
+      "en": "Oldest clonal tree \"Old Tjikko\" (root system)"
+     },
+     "value": 9550
+    },
+    {
+     "name": {
+      "de": "Islandmuschel „Ming“",
+      "en": "Ocean quahog \"Ming\""
+     },
+     "value": 507
+    },
+    {
+     "name": {
+      "de": "Älteste Höhlenmalerei (Sulawesi)",
+      "en": "Oldest cave painting (Sulawesi)"
+     },
+     "value": 51200
+    },
+    {
+     "name": {
+      "de": "Ötzi (Gletschermumie, ca.)",
+      "en": "Ötzi the Iceman (approx.)"
+     },
+     "value": 5300
+    },
+    {
+     "name": {
+      "de": "Älteste Gesteine (Acasta-Gneis)",
+      "en": "Oldest rocks (Acasta Gneiss)"
+     },
+     "value": 4030000000
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-old-031",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie alt ist es bzw. wurde es?",
+    "en": "How old is it or did it become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ältester Mensch (Jeanne Calment)",
+      "en": "Oldest person (Jeanne Calment)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Ältestes Musikinstrument (Flöte vom Geißenklösterle)",
+      "en": "Oldest musical instrument (Geißenklösterle flute)"
+     },
+     "value": 42000
+    },
+    {
+     "name": {
+      "de": "Älteste Gesteine (Acasta-Gneis)",
+      "en": "Oldest rocks (Acasta Gneiss)"
+     },
+     "value": 4030000000
+    },
+    {
+     "name": {
+      "de": "Ötzi (Gletschermumie, ca.)",
+      "en": "Ötzi the Iceman (approx.)"
+     },
+     "value": 5300
+    },
+    {
+     "name": {
+      "de": "Älteste Universität (al-Qarawiyyin, Gründung 859)",
+      "en": "Oldest university (al-Qarawiyyin, founded 859)"
+     },
+     "value": 1165
+    },
+    {
+     "name": {
+      "de": "Methusalem-Kiefer",
+      "en": "Methuselah pine"
+     },
+     "value": 4850
+    },
+    {
+     "name": {
+      "de": "Grönlandwal (geschätzt)",
+      "en": "Bowhead whale (estimated)"
+     },
+     "value": 211
+    },
+    {
+     "name": {
+      "de": "Ältester Klonbaum „Old Tjikko“ (Wurzelsystem)",
+      "en": "Oldest clonal tree \"Old Tjikko\" (root system)"
+     },
+     "value": 9550
+    },
+    {
+     "name": {
+      "de": "Älteste Lebensspuren (Stromatolithen)",
+      "en": "Oldest traces of life (stromatolites)"
+     },
+     "value": 3480000000
+    },
+    {
+     "name": {
+      "de": "Islandmuschel „Ming“",
+      "en": "Ocean quahog \"Ming\""
+     },
+     "value": 507
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-place-032",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Auf welcher Höhe bzw. Tiefe (über/unter dem Meeresspiegel)?",
+    "en": "At which height or depth (above/below sea level)?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Höchster Bahnhof (Tanggula)",
+      "en": "Highest railway station (Tanggula)"
+     },
+     "value": 5068
+    },
+    {
+     "name": {
+      "de": "Mount Everest (Gipfel)",
+      "en": "Mount Everest (summit)"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Tiefster Gerätetauchgang",
+      "en": "Deepest scuba dive"
+     },
+     "value": -332
+    },
+    {
+     "name": {
+      "de": "Marianengraben (Tauchboot)",
+      "en": "Mariana Trench (submersible)"
+     },
+     "value": -10935
+    },
+    {
+     "name": {
+      "de": "Höchster Fallschirmsprung (Alan Eustace)",
+      "en": "Highest parachute jump (Alan Eustace)"
+     },
+     "value": 41419
+    },
+    {
+     "name": {
+      "de": "Internationale Raumstation (Bahnhöhe)",
+      "en": "International Space Station (orbit)"
+     },
+     "value": 410000
+    },
+    {
+     "name": {
+      "de": "Titicacasee (höchster schiffbarer See)",
+      "en": "Lake Titicaca (highest navigable lake)"
+     },
+     "value": 3812
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": -3800
+    },
+    {
+     "name": {
+      "de": "Totes Meer (tiefster Punkt an Land)",
+      "en": "Dead Sea (lowest point on land)"
+     },
+     "value": -430
+    },
+    {
+     "name": {
+      "de": "Zugspitze",
+      "en": "Zugspitze"
+     },
+     "value": 2962
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-place-033",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Auf welcher Höhe bzw. Tiefe (über/unter dem Meeresspiegel)?",
+    "en": "At which height or depth (above/below sea level)?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Zugspitze",
+      "en": "Zugspitze"
+     },
+     "value": 2962
+    },
+    {
+     "name": {
+      "de": "Internationale Raumstation (Bahnhöhe)",
+      "en": "International Space Station (orbit)"
+     },
+     "value": 410000
+    },
+    {
+     "name": {
+      "de": "Höchste dauerhaft bewohnte Stadt (La Rinconada)",
+      "en": "Highest permanent settlement (La Rinconada)"
+     },
+     "value": 5100
+    },
+    {
+     "name": {
+      "de": "Titicacasee (höchster schiffbarer See)",
+      "en": "Lake Titicaca (highest navigable lake)"
+     },
+     "value": 3812
+    },
+    {
+     "name": {
+      "de": "Totes Meer (tiefster Punkt an Land)",
+      "en": "Dead Sea (lowest point on land)"
+     },
+     "value": -430
+    },
+    {
+     "name": {
+      "de": "Tiefster Gerätetauchgang",
+      "en": "Deepest scuba dive"
+     },
+     "value": -332
+    },
+    {
+     "name": {
+      "de": "Mount Everest (Gipfel)",
+      "en": "Mount Everest (summit)"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Höchster Fallschirmsprung (Alan Eustace)",
+      "en": "Highest parachute jump (Alan Eustace)"
+     },
+     "value": 41419
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": -3800
+    },
+    {
+     "name": {
+      "de": "Marianengraben (Tauchboot)",
+      "en": "Mariana Trench (submersible)"
+     },
+     "value": -10935
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-place-034",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Auf welcher Höhe bzw. Tiefe (über/unter dem Meeresspiegel)?",
+    "en": "At which height or depth (above/below sea level)?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Marianengraben (Tauchboot)",
+      "en": "Mariana Trench (submersible)"
+     },
+     "value": -10935
+    },
+    {
+     "name": {
+      "de": "Mount Everest (Gipfel)",
+      "en": "Mount Everest (summit)"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Höchster Fallschirmsprung (Alan Eustace)",
+      "en": "Highest parachute jump (Alan Eustace)"
+     },
+     "value": 41419
+    },
+    {
+     "name": {
+      "de": "Tiefster Gerätetauchgang",
+      "en": "Deepest scuba dive"
+     },
+     "value": -332
+    },
+    {
+     "name": {
+      "de": "Höchste Hauptstadt (La Paz, Regierungssitz)",
+      "en": "Highest capital (La Paz, seat of government)"
+     },
+     "value": 3640
+    },
+    {
+     "name": {
+      "de": "Zugspitze",
+      "en": "Zugspitze"
+     },
+     "value": 2962
+    },
+    {
+     "name": {
+      "de": "Höchste dauerhaft bewohnte Stadt (La Rinconada)",
+      "en": "Highest permanent settlement (La Rinconada)"
+     },
+     "value": 5100
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": -3800
+    },
+    {
+     "name": {
+      "de": "Internationale Raumstation (Bahnhöhe)",
+      "en": "International Space Station (orbit)"
+     },
+     "value": 410000
+    },
+    {
+     "name": {
+      "de": "Totes Meer (tiefster Punkt an Land)",
+      "en": "Dead Sea (lowest point on land)"
+     },
+     "value": -430
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-place-035",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Auf welcher Höhe bzw. Tiefe (über/unter dem Meeresspiegel)?",
+    "en": "At which height or depth (above/below sea level)?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tiefster Gerätetauchgang",
+      "en": "Deepest scuba dive"
+     },
+     "value": -332
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": -3800
+    },
+    {
+     "name": {
+      "de": "Höchste Hauptstadt (La Paz, Regierungssitz)",
+      "en": "Highest capital (La Paz, seat of government)"
+     },
+     "value": 3640
+    },
+    {
+     "name": {
+      "de": "Totes Meer (tiefster Punkt an Land)",
+      "en": "Dead Sea (lowest point on land)"
+     },
+     "value": -430
+    },
+    {
+     "name": {
+      "de": "Zugspitze",
+      "en": "Zugspitze"
+     },
+     "value": 2962
+    },
+    {
+     "name": {
+      "de": "Mount Everest (Gipfel)",
+      "en": "Mount Everest (summit)"
+     },
+     "value": 8849
+    },
+    {
+     "name": {
+      "de": "Höchster Bahnhof (Tanggula)",
+      "en": "Highest railway station (Tanggula)"
+     },
+     "value": 5068
+    },
+    {
+     "name": {
+      "de": "Marianengraben (Tauchboot)",
+      "en": "Mariana Trench (submersible)"
+     },
+     "value": -10935
+    },
+    {
+     "name": {
+      "de": "Internationale Raumstation (Bahnhöhe)",
+      "en": "International Space Station (orbit)"
+     },
+     "value": 410000
+    },
+    {
+     "name": {
+      "de": "Höchster Fallschirmsprung (Alan Eustace)",
+      "en": "Highest parachute jump (Alan Eustace)"
+     },
+     "value": 41419
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-nature-036",
+   "category": "RECORDS",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lang bzw. groß wird der Rekordhalter in der Natur?",
+    "en": "How long or large is the record holder in nature?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Riesentang (ca.)",
+      "en": "Giant kelp (approx.)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Goliathkäfer",
+      "en": "Goliath beetle"
+     },
+     "value": 0.11
+    },
+    {
+     "name": {
+      "de": "Riesenkalmar (Rekord, ca.)",
+      "en": "Giant squid (record, approx.)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    },
+    {
+     "name": {
+      "de": "Walhai (Rekord, ca.)",
+      "en": "Whale shark (record, approx.)"
+     },
+     "value": 18.8
+    },
+    {
+     "name": {
+      "de": "Bienenelfe (kleinster Vogel)",
+      "en": "Bee hummingbird (smallest bird)"
+     },
+     "value": 0.057
+    },
+    {
+     "name": {
+      "de": "Stabheuschrecke (längstes Insekt)",
+      "en": "Stick insect (longest insect)"
+     },
+     "value": 0.64
+    },
+    {
+     "name": {
+      "de": "Leistenkrokodil (Rekord, ca.)",
+      "en": "Saltwater crocodile (record, approx.)"
+     },
+     "value": 6.2
+    },
+    {
+     "name": {
+      "de": "Löwenmähnenqualle (Rekord mit Tentakeln)",
+      "en": "Lion's mane jellyfish (record incl. tentacles)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Paedophryne amauensis (kleinster Frosch)",
+      "en": "Paedophryne amauensis (smallest frog)"
+     },
+     "value": 0.0077
+    },
+    {
+     "name": {
+      "de": "Netzpython (Rekord)",
+      "en": "Reticulated python (record)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Blauwal (Rekord)",
+      "en": "Blue whale (record)"
+     },
+     "value": 30
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-nature-037",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang bzw. groß wird der Rekordhalter in der Natur?",
+    "en": "How long or large is the record holder in nature?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Paedophryne amauensis (kleinster Frosch)",
+      "en": "Paedophryne amauensis (smallest frog)"
+     },
+     "value": 0.0077
+    },
+    {
+     "name": {
+      "de": "Blauwal (Rekord)",
+      "en": "Blue whale (record)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Riesentang (ca.)",
+      "en": "Giant kelp (approx.)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Riesenkalmar (Rekord, ca.)",
+      "en": "Giant squid (record, approx.)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Bienenelfe (kleinster Vogel)",
+      "en": "Bee hummingbird (smallest bird)"
+     },
+     "value": 0.057
+    },
+    {
+     "name": {
+      "de": "Netzpython (Rekord)",
+      "en": "Reticulated python (record)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Stabheuschrecke (längstes Insekt)",
+      "en": "Stick insect (longest insect)"
+     },
+     "value": 0.64
+    },
+    {
+     "name": {
+      "de": "Strauß (größter Vogel, Höhe)",
+      "en": "Ostrich (tallest bird, height)"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Walhai (Rekord, ca.)",
+      "en": "Whale shark (record, approx.)"
+     },
+     "value": 18.8
+    },
+    {
+     "name": {
+      "de": "Goliathkäfer",
+      "en": "Goliath beetle"
+     },
+     "value": 0.11
+    },
+    {
+     "name": {
+      "de": "Leistenkrokodil (Rekord, ca.)",
+      "en": "Saltwater crocodile (record, approx.)"
+     },
+     "value": 6.2
+    },
+    {
+     "name": {
+      "de": "Löwenmähnenqualle (Rekord mit Tentakeln)",
+      "en": "Lion's mane jellyfish (record incl. tentacles)"
+     },
+     "value": 37
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-nature-038",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang bzw. groß wird der Rekordhalter in der Natur?",
+    "en": "How long or large is the record holder in nature?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Blauwal (Rekord)",
+      "en": "Blue whale (record)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Goliathkäfer",
+      "en": "Goliath beetle"
+     },
+     "value": 0.11
+    },
+    {
+     "name": {
+      "de": "Leistenkrokodil (Rekord, ca.)",
+      "en": "Saltwater crocodile (record, approx.)"
+     },
+     "value": 6.2
+    },
+    {
+     "name": {
+      "de": "Löwenmähnenqualle (Rekord mit Tentakeln)",
+      "en": "Lion's mane jellyfish (record incl. tentacles)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Stabheuschrecke (längstes Insekt)",
+      "en": "Stick insect (longest insect)"
+     },
+     "value": 0.64
+    },
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    },
+    {
+     "name": {
+      "de": "Riesenkalmar (Rekord, ca.)",
+      "en": "Giant squid (record, approx.)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Bienenelfe (kleinster Vogel)",
+      "en": "Bee hummingbird (smallest bird)"
+     },
+     "value": 0.057
+    },
+    {
+     "name": {
+      "de": "Walhai (Rekord, ca.)",
+      "en": "Whale shark (record, approx.)"
+     },
+     "value": 18.8
+    },
+    {
+     "name": {
+      "de": "Netzpython (Rekord)",
+      "en": "Reticulated python (record)"
+     },
+     "value": 10
+    },
+    {
+     "name": {
+      "de": "Riesentang (ca.)",
+      "en": "Giant kelp (approx.)"
+     },
+     "value": 45
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-nature-039",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lang bzw. groß wird der Rekordhalter in der Natur?",
+    "en": "How long or large is the record holder in nature?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Löwenmähnenqualle (Rekord mit Tentakeln)",
+      "en": "Lion's mane jellyfish (record incl. tentacles)"
+     },
+     "value": 37
+    },
+    {
+     "name": {
+      "de": "Leistenkrokodil (Rekord, ca.)",
+      "en": "Saltwater crocodile (record, approx.)"
+     },
+     "value": 6.2
+    },
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    },
+    {
+     "name": {
+      "de": "Blauwal (Rekord)",
+      "en": "Blue whale (record)"
+     },
+     "value": 30
+    },
+    {
+     "name": {
+      "de": "Bienenelfe (kleinster Vogel)",
+      "en": "Bee hummingbird (smallest bird)"
+     },
+     "value": 0.057
+    },
+    {
+     "name": {
+      "de": "Walhai (Rekord, ca.)",
+      "en": "Whale shark (record, approx.)"
+     },
+     "value": 18.8
+    },
+    {
+     "name": {
+      "de": "Stabheuschrecke (längstes Insekt)",
+      "en": "Stick insect (longest insect)"
+     },
+     "value": 0.64
+    },
+    {
+     "name": {
+      "de": "Paedophryne amauensis (kleinster Frosch)",
+      "en": "Paedophryne amauensis (smallest frog)"
+     },
+     "value": 0.0077
+    },
+    {
+     "name": {
+      "de": "Riesenkalmar (Rekord, ca.)",
+      "en": "Giant squid (record, approx.)"
+     },
+     "value": 13
+    },
+    {
+     "name": {
+      "de": "Goliathkäfer",
+      "en": "Goliath beetle"
+     },
+     "value": 0.11
+    },
+    {
+     "name": {
+      "de": "Netzpython (Rekord)",
+      "en": "Reticulated python (record)"
+     },
+     "value": 10
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-dur-040",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lange dauerte der Rekord?",
+    "en": "How long did the record last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Längste Olympische Spiele (London 1908)",
+      "en": "Longest Olympic Games (London 1908)"
+     },
+     "value": 4440
+    },
+    {
+     "name": {
+      "de": "Erste Weltumrundung im Ballon ohne Halt (1999)",
+      "en": "First non-stop balloon circumnavigation (1999)"
+     },
+     "value": 477
+    },
+    {
+     "name": {
+      "de": "Längste totale Sonnenfinsternis (Maximum, ca.)",
+      "en": "Longest total solar eclipse (maximum, approx.)"
+     },
+     "value": 0.125
+    },
+    {
+     "name": {
+      "de": "Längster Linienflug (Singapur–New York, ca.)",
+      "en": "Longest scheduled flight (Singapore–New York, approx.)"
+     },
+     "value": 18.7
+    },
+    {
+     "name": {
+      "de": "Längste Regentschaft eines Monarchen (Ludwig XIV.)",
+      "en": "Longest reign of a monarch (Louis XIV)"
+     },
+     "value": 630720
+    },
+    {
+     "name": {
+      "de": "Längster Weltraumflug am Stück (Poljakow)",
+      "en": "Longest single spaceflight (Polyakov)"
+     },
+     "value": 10488
+    },
+    {
+     "name": {
+      "de": "Längster Marathon-Lauf auf dem Laufband (Rekord, ca.)",
+      "en": "Longest treadmill run record (approx.)"
+     },
+     "value": 168
+    },
+    {
+     "name": {
+      "de": "Längster Schlafentzug (Randy Gardner, 1964)",
+      "en": "Longest sleep deprivation (Randy Gardner, 1964)"
+     },
+     "value": 264
+    },
+    {
+     "name": {
+      "de": "Längste Mondfinsternis des 21. Jahrhunderts (2018, Totalität)",
+      "en": "Longest lunar eclipse of the 21st century (2018, totality)"
+     },
+     "value": 1.72
+    },
+    {
+     "name": {
+      "de": "Längstes Tennismatch (Isner–Mahut 2010)",
+      "en": "Longest tennis match (Isner–Mahut 2010)"
+     },
+     "value": 11.1
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  },
+  {
+   "id": "rec-dur-041",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lange dauerte der Rekord?",
+    "en": "How long did the record last?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stunden",
+    "en": "hours"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Längster Schlafentzug (Randy Gardner, 1964)",
+      "en": "Longest sleep deprivation (Randy Gardner, 1964)"
+     },
+     "value": 264
+    },
+    {
+     "name": {
+      "de": "Erste Weltumrundung im Ballon ohne Halt (1999)",
+      "en": "First non-stop balloon circumnavigation (1999)"
+     },
+     "value": 477
+    },
+    {
+     "name": {
+      "de": "Längste Mondfinsternis des 21. Jahrhunderts (2018, Totalität)",
+      "en": "Longest lunar eclipse of the 21st century (2018, totality)"
+     },
+     "value": 1.72
+    },
+    {
+     "name": {
+      "de": "Längste Regentschaft eines Monarchen (Ludwig XIV.)",
+      "en": "Longest reign of a monarch (Louis XIV)"
+     },
+     "value": 630720
+    },
+    {
+     "name": {
+      "de": "Längste Olympische Spiele (London 1908)",
+      "en": "Longest Olympic Games (London 1908)"
+     },
+     "value": 4440
+    },
+    {
+     "name": {
+      "de": "Längstes Tennismatch (Isner–Mahut 2010)",
+      "en": "Longest tennis match (Isner–Mahut 2010)"
+     },
+     "value": 11.1
+    },
+    {
+     "name": {
+      "de": "Längster Weltraumflug am Stück (Poljakow)",
+      "en": "Longest single spaceflight (Polyakov)"
+     },
+     "value": 10488
+    },
+    {
+     "name": {
+      "de": "Längster Linienflug (Singapur–New York, ca.)",
+      "en": "Longest scheduled flight (Singapore–New York, approx.)"
+     },
+     "value": 18.7
+    },
+    {
+     "name": {
+      "de": "Längster Marathon-Lauf auf dem Laufband (Rekord, ca.)",
+      "en": "Longest treadmill run record (approx.)"
+     },
+     "value": 168
+    }
+   ],
+   "source": {
+    "title": "Guinness World Records – Rekorddatenbank",
+    "publisher": "Guinness World Records",
+    "year": 2024,
+    "url": "https://www.guinnessworldrecords.com/records",
+    "retrievedAt": "2026-11-29"
+   },
+   "verification": "needs-review",
+   "version": 1
+  }
+ ]
+}

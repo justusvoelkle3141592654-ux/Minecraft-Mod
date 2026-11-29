@@ -50,6 +50,48 @@ jede Karte gegen ihre Quelle geprüft und danach auf `"verification": "verified"
 | ani-wing-040 | ANIMALS | Wie groß ist die Flügelspannweite? | Animal Diversity Web – Species accounts (Körpermaße, Fortpflanzung) (University of Michigan, Museum of Zoology) https://animaldiversity.org/ |
 | ani-ext-041 | ANIMALS | Wann starb die Tierart aus? | The IUCN Red List of Threatened Species (International Union for Conservation of Nature (IUCN)) https://www.iucnredlist.org/ |
 | ani-species-042 | ANIMALS | Wie viele Arten sind ungefähr bekannt? | Catalogue of Life – Artenzahlen (Catalogue of Life (Species 2000 & ITIS)) https://www.catalogueoflife.org/ |
+| nat-temp-001 | NATURE | Wie heiß bzw. kalt ist es? | Wetter- und Klimaextreme / Temperaturangaben (World Meteorological Organization (WMO) – Weather and Climate Extremes Archive) https://wmo.asu.edu/ |
+| nat-temp-002 | NATURE | Wie heiß bzw. kalt ist es? | Wetter- und Klimaextreme / Temperaturangaben (World Meteorological Organization (WMO) – Weather and Climate Extremes Archive) https://wmo.asu.edu/ |
+| nat-temp-003 | NATURE | Wie heiß bzw. kalt ist es? | Wetter- und Klimaextreme / Temperaturangaben (World Meteorological Organization (WMO) – Weather and Climate Extremes Archive) https://wmo.asu.edu/ |
+| nat-temp-004 | NATURE | Wie heiß bzw. kalt ist es? | Wetter- und Klimaextreme / Temperaturangaben (World Meteorological Organization (WMO) – Weather and Climate Extremes Archive) https://wmo.asu.edu/ |
+| nat-temp-005 | NATURE | Wie heiß bzw. kalt ist es? | Wetter- und Klimaextreme / Temperaturangaben (World Meteorological Organization (WMO) – Weather and Climate Extremes Archive) https://wmo.asu.edu/ |
+| nat-fall-006 | NATURE | Wie hoch ist der Wasserfall (Gesamtfallhöhe)? | World Waterfall Database (World Waterfall Database) https://www.worldwaterfalldatabase.com/ |
+| nat-fall-007 | NATURE | Wie hoch ist der Wasserfall (Gesamtfallhöhe)? | World Waterfall Database (World Waterfall Database) https://www.worldwaterfalldatabase.com/ |
+| nat-fall-008 | NATURE | Wie hoch ist der Wasserfall (Gesamtfallhöhe)? | World Waterfall Database (World Waterfall Database) https://www.worldwaterfalldatabase.com/ |
+| nat-fall-009 | NATURE | Wie hoch ist der Wasserfall (Gesamtfallhöhe)? | World Waterfall Database (World Waterfall Database) https://www.worldwaterfalldatabase.com/ |
+| nat-volc-010 | NATURE | Wie hoch ist der Vulkan über dem Meeresspiegel? | Global Volcanism Program – Volcanoes of the World (Smithsonian Institution) https://volcano.si.edu/ |
+| nat-volc-011 | NATURE | Wie hoch ist der Vulkan über dem Meeresspiegel? | Global Volcanism Program – Volcanoes of the World (Smithsonian Institution) https://volcano.si.edu/ |
+| nat-volc-012 | NATURE | Wie hoch ist der Vulkan über dem Meeresspiegel? | Global Volcanism Program – Volcanoes of the World (Smithsonian Institution) https://volcano.si.edu/ |
+| nat-volc-013 | NATURE | Wie hoch ist der Vulkan über dem Meeresspiegel? | Global Volcanism Program – Volcanoes of the World (Smithsonian Institution) https://volcano.si.edu/ |
+| nat-volc-014 | NATURE | Wie hoch ist der Vulkan über dem Meeresspiegel? | Global Volcanism Program – Volcanoes of the World (Smithsonian Institution) https://volcano.si.edu/ |
+| nat-ocean-015 | NATURE | Wie groß ist die Fläche des Meeres? | Ocean facts (Fläche und Tiefe der Ozeane und Meere) (NOAA – National Ocean Service) https://oceanservice.noaa.gov/facts/ |
+| nat-ocean-016 | NATURE | Wie groß ist die Fläche des Meeres? | Ocean facts (Fläche und Tiefe der Ozeane und Meere) (NOAA – National Ocean Service) https://oceanservice.noaa.gov/facts/ |
+| nat-ocean-017 | NATURE | Wie groß ist die Fläche des Meeres? | Ocean facts (Fläche und Tiefe der Ozeane und Meere) (NOAA – National Ocean Service) https://oceanservice.noaa.gov/facts/ |
+| nat-ocean-018 | NATURE | Wie groß ist die Fläche des Meeres? | Ocean facts (Fläche und Tiefe der Ozeane und Meere) (NOAA – National Ocean Service) https://oceanservice.noaa.gov/facts/ |
+| nat-depth-019 | NATURE | Wie tief ist das Gewässer an der tiefsten Stelle? | Ocean facts (Fläche und Tiefe der Ozeane und Meere) (NOAA – National Ocean Service) https://oceanservice.noaa.gov/facts/ |
+| nat-depth-020 | NATURE | Wie tief ist das Gewässer an der tiefsten Stelle? | Ocean facts (Fläche und Tiefe der Ozeane und Meere) (NOAA – National Ocean Service) https://oceanservice.noaa.gov/facts/ |
+| nat-desert-021 | NATURE | Wie groß ist die Fläche? | Desert – größte Wüsten der Erde (Encyclopaedia Britannica) https://www.britannica.com/science/desert |
+| nat-desert-022 | NATURE | Wie groß ist die Fläche? | Desert – größte Wüsten der Erde (Encyclopaedia Britannica) https://www.britannica.com/science/desert |
+| nat-desert-023 | NATURE | Wie groß ist die Fläche? | Desert – größte Wüsten der Erde (Encyclopaedia Britannica) https://www.britannica.com/science/desert |
+| nat-desert-024 | NATURE | Wie groß ist die Fläche? | Desert – größte Wüsten der Erde (Encyclopaedia Britannica) https://www.britannica.com/science/desert |
+| nat-rain-025 | NATURE | Wie viel Regen fällt dort im Jahr (Mittel)? | Klimadaten (Jahresniederschlag) (Deutscher Wetterdienst (DWD) / WMO Climate Normals) https://www.dwd.de/ |
+| nat-rain-026 | NATURE | Wie viel Regen fällt dort im Jahr (Mittel)? | Klimadaten (Jahresniederschlag) (Deutscher Wetterdienst (DWD) / WMO Climate Normals) https://www.dwd.de/ |
+| nat-seed-027 | NATURE | Wie schwer ist der Samen bzw. die Frucht? | Seed Information Database (Samengewichte) (Royal Botanic Gardens, Kew) https://ser-sid.org/ |
+| nat-seed-028 | NATURE | Wie schwer ist der Samen bzw. die Frucht? | Seed Information Database (Samengewichte) (Royal Botanic Gardens, Kew) https://ser-sid.org/ |
+| nat-geo-029 | NATURE | Vor wie vielen Millionen Jahren geschah es? | International Chronostratigraphic Chart (International Commission on Stratigraphy (ICS)) https://stratigraphy.org/chart |
+| nat-geo-030 | NATURE | Vor wie vielen Millionen Jahren geschah es? | International Chronostratigraphic Chart (International Commission on Stratigraphy (ICS)) https://stratigraphy.org/chart |
+| nat-geo-031 | NATURE | Vor wie vielen Millionen Jahren geschah es? | International Chronostratigraphic Chart (International Commission on Stratigraphy (ICS)) https://stratigraphy.org/chart |
+| nat-flow-032 | NATURE | Wie viel Wasser führt der Fluss an der Mündung (Mittel)? | Global Runoff Data Centre – Abflussdaten großer Flüsse (Bundesanstalt für Gewässerkunde (GRDC)) https://grdc.bafg.de/ |
+| nat-flow-033 | NATURE | Wie viel Wasser führt der Fluss an der Mündung (Mittel)? | Global Runoff Data Centre – Abflussdaten großer Flüsse (Bundesanstalt für Gewässerkunde (GRDC)) https://grdc.bafg.de/ |
+| nat-lake-034 | NATURE | Wie tief ist der See an seiner tiefsten Stelle? | World Lake Database (International Lake Environment Committee Foundation (ILEC)) https://wldb.ilec.or.jp/ |
+| nat-lake-035 | NATURE | Wie tief ist der See an seiner tiefsten Stelle? | World Lake Database (International Lake Environment Committee Foundation (ILEC)) https://wldb.ilec.or.jp/ |
+| nat-lake-036 | NATURE | Wie tief ist der See an seiner tiefsten Stelle? | World Lake Database (International Lake Environment Committee Foundation (ILEC)) https://wldb.ilec.or.jp/ |
+| nat-earth-037 | NATURE | Wie tief unter der Erdoberfläche liegt es? | Aufbau der Erde (Schalenbau) (Deutsches GeoForschungsZentrum (GFZ)) https://www.gfz-potsdam.de/ |
+| nat-earth-038 | NATURE | Wie tief unter der Erdoberfläche liegt es? | Aufbau der Erde (Schalenbau) (Deutsches GeoForschungsZentrum (GFZ)) https://www.gfz-potsdam.de/ |
+| nat-earth-039 | NATURE | Wie tief unter der Erdoberfläche liegt es? | Aufbau der Erde (Schalenbau) (Deutsches GeoForschungsZentrum (GFZ)) https://www.gfz-potsdam.de/ |
+| nat-park-040 | NATURE | Wie groß ist das Schutzgebiet? | Protected Planet – World Database on Protected Areas (UNEP-WCMC / IUCN) https://www.protectedplanet.net/ |
+| nat-park-041 | NATURE | Wie groß ist das Schutzgebiet? | Protected Planet – World Database on Protected Areas (UNEP-WCMC / IUCN) https://www.protectedplanet.net/ |
+| nat-water-042 | NATURE | Wie viel Wasser ist darin gespeichert? | The Water Cycle – Where is Earth's water? (U.S. Geological Survey (USGS)) https://www.usgs.gov/special-topics/water-science-school |
 | sci-diam-001 | SCIENCE | Wie groß ist der Durchmesser des Himmelskörpers? | Planetary Fact Sheet – Metric (NASA Goddard Space Flight Center (NSSDCA)) https://nssdc.gsfc.nasa.gov/planetary/factsheet/ |
 | sci-diam-002 | SCIENCE | Wie groß ist der Durchmesser des Himmelskörpers? | Planetary Fact Sheet – Metric (NASA Goddard Space Flight Center (NSSDCA)) https://nssdc.gsfc.nasa.gov/planetary/factsheet/ |
 | sci-diam-003 | SCIENCE | Wie groß ist der Durchmesser des Himmelskörpers? | Planetary Fact Sheet – Metric (NASA Goddard Space Flight Center (NSSDCA)) https://nssdc.gsfc.nasa.gov/planetary/factsheet/ |
@@ -216,3 +258,251 @@ jede Karte gegen ihre Quelle geprüft und danach auf `"verification": "verified"
 | geo-island-041 | GEOGRAPHY | Wie groß ist die Insel? | Liste der größten Inseln der Erde (Wikipedia (de), Wikimedia Foundation) https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Inseln_der_Erde |
 | geo-elev-042 | GEOGRAPHY | Auf welcher Höhe liegt die Stadt? | Encyclopaedia Britannica – city articles (elevation) (Encyclopaedia Britannica) https://www.britannica.com/ |
 | geo-elev-043 | GEOGRAPHY | Auf welcher Höhe liegt die Stadt? | Encyclopaedia Britannica – city articles (elevation) (Encyclopaedia Britannica) https://www.britannica.com/ |
+| spo-diam-001 | SPORT | Wie groß ist der Durchmesser? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-diam-002 | SPORT | Wie groß ist der Durchmesser? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-diam-003 | SPORT | Wie groß ist der Durchmesser? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-gear-004 | SPORT | Wie schwer ist das Sportgerät? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-gear-005 | SPORT | Wie schwer ist das Sportgerät? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-gear-006 | SPORT | Wie schwer ist das Sportgerät? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-summer-007 | SPORT | In welchem Jahr fanden dort Olympische Sommerspiele statt? | Olympische Spiele – Austragungsorte (Internationales Olympisches Komitee (IOC)) https://olympics.com/de/olympische-spiele |
+| spo-summer-008 | SPORT | In welchem Jahr fanden dort Olympische Sommerspiele statt? | Olympische Spiele – Austragungsorte (Internationales Olympisches Komitee (IOC)) https://olympics.com/de/olympische-spiele |
+| spo-summer-009 | SPORT | In welchem Jahr fanden dort Olympische Sommerspiele statt? | Olympische Spiele – Austragungsorte (Internationales Olympisches Komitee (IOC)) https://olympics.com/de/olympische-spiele |
+| spo-summer-010 | SPORT | In welchem Jahr fanden dort Olympische Sommerspiele statt? | Olympische Spiele – Austragungsorte (Internationales Olympisches Komitee (IOC)) https://olympics.com/de/olympische-spiele |
+| spo-winter-011 | SPORT | In welchem Jahr fanden dort Olympische Winterspiele statt? | Olympische Spiele – Austragungsorte (Internationales Olympisches Komitee (IOC)) https://olympics.com/de/olympische-spiele |
+| spo-winter-012 | SPORT | In welchem Jahr fanden dort Olympische Winterspiele statt? | Olympische Spiele – Austragungsorte (Internationales Olympisches Komitee (IOC)) https://olympics.com/de/olympische-spiele |
+| spo-winter-013 | SPORT | In welchem Jahr fanden dort Olympische Winterspiele statt? | Olympische Spiele – Austragungsorte (Internationales Olympisches Komitee (IOC)) https://olympics.com/de/olympische-spiele |
+| spo-dist-014 | SPORT | Wie lang ist die Strecke bzw. das Spielfeld? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-dist-015 | SPORT | Wie lang ist die Strecke bzw. das Spielfeld? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-dist-016 | SPORT | Wie lang ist die Strecke bzw. das Spielfeld? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-team-017 | SPORT | Wie viele Spieler einer Mannschaft stehen gleichzeitig auf dem Feld? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-run-018 | SPORT | Wie lange dauert der Weltrekord? | World Records (Stand 2024) (World Athletics) https://worldathletics.org/records/by-category/world-records |
+| spo-run-019 | SPORT | Wie lange dauert der Weltrekord? | World Records (Stand 2024) (World Athletics) https://worldathletics.org/records/by-category/world-records |
+| spo-field-020 | SPORT | Wie weit bzw. hoch ist der Weltrekord? | World Records (Stand 2024) (World Athletics) https://worldathletics.org/records/by-category/world-records |
+| spo-field-021 | SPORT | Wie weit bzw. hoch ist der Weltrekord? | World Records (Stand 2024) (World Athletics) https://worldathletics.org/records/by-category/world-records |
+| spo-field-022 | SPORT | Wie weit bzw. hoch ist der Weltrekord? | World Records (Stand 2024) (World Athletics) https://worldathletics.org/records/by-category/world-records |
+| spo-found-023 | SPORT | Wann war es so weit? | Gründungsdaten von Sportverbänden und Wettbewerben (Encyclopaedia Britannica) https://www.britannica.com/sports |
+| spo-found-024 | SPORT | Wann war es so weit? | Gründungsdaten von Sportverbänden und Wettbewerben (Encyclopaedia Britannica) https://www.britannica.com/sports |
+| spo-found-025 | SPORT | Wann war es so weit? | Gründungsdaten von Sportverbänden und Wettbewerben (Encyclopaedia Britannica) https://www.britannica.com/sports |
+| spo-found-026 | SPORT | Wann war es so weit? | Gründungsdaten von Sportverbänden und Wettbewerben (Encyclopaedia Britannica) https://www.britannica.com/sports |
+| spo-wc-027 | SPORT | In welchem Jahr war das bei einer Fußball-WM der Männer? | FIFA World Cup – frühere Turniere (FIFA) https://www.fifa.com/ |
+| spo-wc-028 | SPORT | In welchem Jahr war das bei einer Fußball-WM der Männer? | FIFA World Cup – frühere Turniere (FIFA) https://www.fifa.com/ |
+| spo-wc-029 | SPORT | In welchem Jahr war das bei einer Fußball-WM der Männer? | FIFA World Cup – frühere Turniere (FIFA) https://www.fifa.com/ |
+| spo-stad-030 | SPORT | Wie viele Zuschauer fasst das Stadion? | Stadionkapazitäten (Stand 2024, Vereins- und Betreiberangaben) (Vereins-/Betreiberangaben, zusammengestellt) https://www.stadiumguide.com/ |
+| spo-race-031 | SPORT | Wie lang ist die Wettkampfstrecke? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-race-032 | SPORT | Wie lang ist die Wettkampfstrecke? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-race-033 | SPORT | Wie lang ist die Wettkampfstrecke? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-height-034 | SPORT | Wie hoch ist es? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-height-035 | SPORT | Wie hoch ist es? | Offizielle Regelwerke der Sportverbände (FIFA, FIBA, IHF, ITF, ITTF, FIVB, World Athletics) (Internationale Sportverbände) https://www.worldathletics.org/about-iaaf/documents/book-of-rules |
+| spo-ath-036 | SPORT | In welchem Jahr wurde die Sportlerin bzw. der Sportler geboren? | Biografien der Sportlerinnen und Sportler (Geburtsjahre) (Olympedia / Encyclopaedia Britannica) https://www.olympedia.org/ |
+| spo-ath-037 | SPORT | In welchem Jahr wurde die Sportlerin bzw. der Sportler geboren? | Biografien der Sportlerinnen und Sportler (Geburtsjahre) (Olympedia / Encyclopaedia Britannica) https://www.olympedia.org/ |
+| spo-ath-038 | SPORT | In welchem Jahr wurde die Sportlerin bzw. der Sportler geboren? | Biografien der Sportlerinnen und Sportler (Geburtsjahre) (Olympedia / Encyclopaedia Britannica) https://www.olympedia.org/ |
+| spo-ath-039 | SPORT | In welchem Jahr wurde die Sportlerin bzw. der Sportler geboren? | Biografien der Sportlerinnen und Sportler (Geburtsjahre) (Olympedia / Encyclopaedia Britannica) https://www.olympedia.org/ |
+| spo-speed-040 | SPORT | Wie schnell ist es? | Guinness World Records – sports speed records (Guinness World Records) https://www.guinnessworldrecords.com/ |
+| spo-speed-041 | SPORT | Wie schnell ist es? | Guinness World Records – sports speed records (Guinness World Records) https://www.guinnessworldrecords.com/ |
+| foo-kcal-001 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-kcal-002 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm? | Bundeslebensmittelschlüssel (BLS) – Nährwerte (Max Rubner-Institut) https://www.blsdb.de/ |
+| foo-kcal-003 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-kcal-004 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm? | Bundeslebensmittelschlüssel (BLS) – Nährwerte (Max Rubner-Institut) https://www.blsdb.de/ |
+| foo-kcal-005 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-kcal-006 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm? | Bundeslebensmittelschlüssel (BLS) – Nährwerte (Max Rubner-Institut) https://www.blsdb.de/ |
+| foo-kcal-007 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-kcal-008 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm? | Bundeslebensmittelschlüssel (BLS) – Nährwerte (Max Rubner-Institut) https://www.blsdb.de/ |
+| foo-kcal-009 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-kcal-010 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm (Obst und Gemüse)? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-kcal-011 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm (Grundnahrungsmittel und Snacks)? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-kcal-012 | FOOD | Wie viele Kilokalorien stecken in 100 Gramm (Grundnahrungsmittel und Snacks)? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-drink-013 | FOOD | Wie viele Kilokalorien stecken in 100 Millilitern? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-drink-014 | FOOD | Wie viele Kilokalorien stecken in 100 Millilitern? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-prot-015 | FOOD | Wie viel Eiweiß steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-prot-016 | FOOD | Wie viel Eiweiß steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-prot-017 | FOOD | Wie viel Eiweiß steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-fat-018 | FOOD | Wie viel Fett steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-fat-019 | FOOD | Wie viel Fett steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-fat-020 | FOOD | Wie viel Fett steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-sugar-021 | FOOD | Wie viel Zucker steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-sugar-022 | FOOD | Wie viel Zucker steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-sugar-023 | FOOD | Wie viel Zucker steckt in 100 Gramm? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-scov-024 | FOOD | Wie scharf ist es (Scoville-Grad)? | Scoville-Skala / Guinness-Rekord schärfste Chili (Guinness World Records / Encyclopaedia Britannica) https://www.guinnessworldrecords.com/ |
+| foo-scov-025 | FOOD | Wie scharf ist es (Scoville-Grad)? | Scoville-Skala / Guinness-Rekord schärfste Chili (Guinness World Records / Encyclopaedia Britannica) https://www.guinnessworldrecords.com/ |
+| foo-brand-026 | FOOD | Wann wurde es erfunden bzw. gegründet? | Unternehmens- und Markengeschichte (Herstellerangaben) (Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)) https://www.hdg.de/lemo/ |
+| foo-brand-027 | FOOD | Wann wurde es erfunden bzw. gegründet? | Unternehmens- und Markengeschichte (Herstellerangaben) (Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)) https://www.hdg.de/lemo/ |
+| foo-brand-028 | FOOD | Wann wurde es erfunden bzw. gegründet? | Unternehmens- und Markengeschichte (Herstellerangaben) (Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)) https://www.hdg.de/lemo/ |
+| foo-brand-029 | FOOD | Wann wurde es erfunden bzw. gegründet? | Unternehmens- und Markengeschichte (Herstellerangaben) (Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)) https://www.hdg.de/lemo/ |
+| foo-brand-030 | FOOD | Wann wurde es erfunden bzw. gegründet? | Unternehmens- und Markengeschichte (Herstellerangaben) (Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)) https://www.hdg.de/lemo/ |
+| foo-brand-031 | FOOD | Wann wurde es erfunden bzw. gegründet? | Unternehmens- und Markengeschichte (Herstellerangaben) (Herstellerangaben, zusammengestellt (z. B. Haus der Geschichte, LeMO)) https://www.hdg.de/lemo/ |
+| foo-cook-032 | FOOD | Welche Temperatur ist es? | Garen und Lebensmittelsicherheit – Temperaturen (Bundeszentrum für Ernährung (BZfE)) https://www.bzfe.de/ |
+| foo-cook-033 | FOOD | Welche Temperatur ist es? | Garen und Lebensmittelsicherheit – Temperaturen (Bundeszentrum für Ernährung (BZfE)) https://www.bzfe.de/ |
+| foo-cook-034 | FOOD | Welche Temperatur ist es? | Garen und Lebensmittelsicherheit – Temperaturen (Bundeszentrum für Ernährung (BZfE)) https://www.bzfe.de/ |
+| foo-piece-035 | FOOD | Wie schwer ist ein typisches Stück? | Bundeslebensmittelschlüssel (BLS) – Nährwerte (Max Rubner-Institut) https://www.blsdb.de/ |
+| foo-piece-036 | FOOD | Wie schwer ist ein typisches Stück? | Bundeslebensmittelschlüssel (BLS) – Nährwerte (Max Rubner-Institut) https://www.blsdb.de/ |
+| foo-piece-037 | FOOD | Wie schwer ist ein typisches Stück? | Bundeslebensmittelschlüssel (BLS) – Nährwerte (Max Rubner-Institut) https://www.blsdb.de/ |
+| foo-prod-038 | FOOD | Wie viel wird davon weltweit pro Jahr geerntet (2022)? | FAOSTAT – Crops and livestock products (Weltproduktion 2022) (Food and Agriculture Organization of the United Nations (FAO)) https://www.fao.org/faostat/ |
+| foo-vitc-039 | FOOD | Wie viel Vitamin C steckt in 100 Gramm? | Bundeslebensmittelschlüssel (BLS) – Nährwerte (Max Rubner-Institut) https://www.blsdb.de/ |
+| foo-portion-040 | FOOD | Wie viele Kilokalorien hat die Portion? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| foo-portion-041 | FOOD | Wie viele Kilokalorien hat die Portion? | FoodData Central (Nährwerte je 100 g) (U.S. Department of Agriculture (USDA)) https://fdc.nal.usda.gov/ |
+| eve-dur-001 | EVERYDAY | Wie lange dauert es? | Zeiteinheiten (SI) und typische Dauern (Physikalisch-Technische Bundesanstalt (PTB)) https://www.ptb.de/ |
+| eve-dur-002 | EVERYDAY | Wie lange dauert es? | Zeiteinheiten (SI) und typische Dauern (Physikalisch-Technische Bundesanstalt (PTB)) https://www.ptb.de/ |
+| eve-dur-003 | EVERYDAY | Wie lange dauert es? | Zeiteinheiten (SI) und typische Dauern (Physikalisch-Technische Bundesanstalt (PTB)) https://www.ptb.de/ |
+| eve-dur-004 | EVERYDAY | Wie lange dauert es? | Zeiteinheiten (SI) und typische Dauern (Physikalisch-Technische Bundesanstalt (PTB)) https://www.ptb.de/ |
+| eve-size-005 | EVERYDAY | Wie groß ist es (längste Seite bzw. Durchmesser)? | Euro-Banknoten und -Münzen – technische Merkmale (Europäische Zentralbank (EZB)) https://www.ecb.europa.eu/euro/ |
+| eve-size-006 | EVERYDAY | Wie groß ist es (längste Seite bzw. Durchmesser)? | Euro-Banknoten und -Münzen – technische Merkmale (Europäische Zentralbank (EZB)) https://www.ecb.europa.eu/euro/ |
+| eve-size-007 | EVERYDAY | Wie groß ist es (längste Seite bzw. Durchmesser)? | Euro-Banknoten und -Münzen – technische Merkmale (Europäische Zentralbank (EZB)) https://www.ecb.europa.eu/euro/ |
+| eve-size-008 | EVERYDAY | Wie groß ist es (längste Seite bzw. Durchmesser)? | Euro-Banknoten und -Münzen – technische Merkmale (Europäische Zentralbank (EZB)) https://www.ecb.europa.eu/euro/ |
+| eve-weight-009 | EVERYDAY | Wie schwer ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-weight-010 | EVERYDAY | Wie schwer ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-weight-011 | EVERYDAY | Wie schwer ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-weight-012 | EVERYDAY | Wie schwer ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-vol-013 | EVERYDAY | Wie viel passt hinein? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-vol-014 | EVERYDAY | Wie viel passt hinein? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-vol-015 | EVERYDAY | Wie viel passt hinein? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-vol-016 | EVERYDAY | Wie viel passt hinein? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-inv-017 | EVERYDAY | Wann wurde es erfunden bzw. eingeführt? | Erfindungen des Alltags (Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten) https://www.dpma.de/ |
+| eve-inv-018 | EVERYDAY | Wann wurde es erfunden bzw. eingeführt? | Erfindungen des Alltags (Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten) https://www.dpma.de/ |
+| eve-inv-019 | EVERYDAY | Wann wurde es erfunden bzw. eingeführt? | Erfindungen des Alltags (Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten) https://www.dpma.de/ |
+| eve-inv-020 | EVERYDAY | Wann wurde es erfunden bzw. eingeführt? | Erfindungen des Alltags (Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten) https://www.dpma.de/ |
+| eve-inv-021 | EVERYDAY | Wann wurde es erfunden bzw. eingeführt? | Erfindungen des Alltags (Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten) https://www.dpma.de/ |
+| eve-inv-022 | EVERYDAY | Wann wurde es erfunden bzw. eingeführt? | Erfindungen des Alltags (Deutsches Patent- und Markenamt (DPMA) – Erfindergeschichten) https://www.dpma.de/ |
+| eve-de-023 | EVERYDAY | Wann wurde es in Deutschland eingeführt? | Chronik: Einführung von Regelungen in Deutschland (Bundesregierung / Bundesgesetzblatt) https://www.bundesregierung.de/ |
+| eve-de-024 | EVERYDAY | Wann wurde es in Deutschland eingeführt? | Chronik: Einführung von Regelungen in Deutschland (Bundesregierung / Bundesgesetzblatt) https://www.bundesregierung.de/ |
+| eve-speed-025 | EVERYDAY | Wie schnell darf bzw. kann man hier in Deutschland höchstens fahren? | Straßenverkehrs-Ordnung (StVO) und Elektrokleinstfahrzeuge-Verordnung (Bundesministerium für Digitales und Verkehr / gesetze-im-internet.de) https://www.gesetze-im-internet.de/stvo_2013/ |
+| eve-dist-026 | EVERYDAY | Wie weit ist es Luftlinie von Berlin entfernt? | Luftlinienentfernungen (Großkreisberechnung) (GeoNames / Großkreisformel) https://www.geonames.org/ |
+| eve-dist-027 | EVERYDAY | Wie weit ist es Luftlinie von Berlin entfernt? | Luftlinienentfernungen (Großkreisberechnung) (GeoNames / Großkreisformel) https://www.geonames.org/ |
+| eve-dist-028 | EVERYDAY | Wie weit ist es Luftlinie von Berlin entfernt? | Luftlinienentfernungen (Großkreisberechnung) (GeoNames / Großkreisformel) https://www.geonames.org/ |
+| eve-noise-029 | EVERYDAY | Wie laut ist es (typisch)? | Lärm – Geräuschpegel im Vergleich (Umweltbundesamt (UBA)) https://www.umweltbundesamt.de/themen/verkehr-laerm |
+| eve-noise-030 | EVERYDAY | Wie laut ist es (typisch)? | Lärm – Geräuschpegel im Vergleich (Umweltbundesamt (UBA)) https://www.umweltbundesamt.de/themen/verkehr-laerm |
+| eve-noise-031 | EVERYDAY | Wie laut ist es (typisch)? | Lärm – Geräuschpegel im Vergleich (Umweltbundesamt (UBA)) https://www.umweltbundesamt.de/themen/verkehr-laerm |
+| eve-power-032 | EVERYDAY | Wie viel elektrische Leistung braucht das Gerät? | Stromverbrauch von Haushaltsgeräten (typische Leistung) (co2online / Verbraucherzentrale) https://www.co2online.de/ |
+| eve-power-033 | EVERYDAY | Wie viel elektrische Leistung braucht das Gerät? | Stromverbrauch von Haushaltsgeräten (typische Leistung) (co2online / Verbraucherzentrale) https://www.co2online.de/ |
+| eve-power-034 | EVERYDAY | Wie viel elektrische Leistung braucht das Gerät? | Stromverbrauch von Haushaltsgeräten (typische Leistung) (co2online / Verbraucherzentrale) https://www.co2online.de/ |
+| eve-len-035 | EVERYDAY | Wie lang ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-len-036 | EVERYDAY | Wie lang ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-len-037 | EVERYDAY | Wie lang ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-height-038 | EVERYDAY | Wie hoch ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-height-039 | EVERYDAY | Wie hoch ist es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-count-040 | EVERYDAY | Wie viele sind es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| eve-count-041 | EVERYDAY | Wie viele sind es? | Produktdaten und Normgrößen (Herstellerangaben, typische Werte) (Verbraucherzentrale / Herstellerangaben) https://www.verbraucherzentrale.de/ |
+| rec-tall-001 | RECORDS | Wie hoch ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-tall-002 | RECORDS | Wie hoch ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-tall-003 | RECORDS | Wie hoch ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-tall-004 | RECORDS | Wie hoch ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-tall-005 | RECORDS | Wie hoch ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-deep-006 | RECORDS | Wie tief reicht es hinab? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-deep-007 | RECORDS | Wie tief reicht es hinab? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-deep-008 | RECORDS | Wie tief reicht es hinab? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-deep-009 | RECORDS | Wie tief reicht es hinab? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-deep-010 | RECORDS | Wie tief reicht es hinab? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-long-011 | RECORDS | Wie lang ist es? | Encyclopaedia Britannica – Artikel zu den Rekordhaltern (Encyclopaedia Britannica) https://www.britannica.com/ |
+| rec-long-012 | RECORDS | Wie lang ist es? | Encyclopaedia Britannica – Artikel zu den Rekordhaltern (Encyclopaedia Britannica) https://www.britannica.com/ |
+| rec-long-013 | RECORDS | Wie lang ist es? | Encyclopaedia Britannica – Artikel zu den Rekordhaltern (Encyclopaedia Britannica) https://www.britannica.com/ |
+| rec-long-014 | RECORDS | Wie lang ist es? | Encyclopaedia Britannica – Artikel zu den Rekordhaltern (Encyclopaedia Britannica) https://www.britannica.com/ |
+| rec-long-015 | RECORDS | Wie lang ist es? | Encyclopaedia Britannica – Artikel zu den Rekordhaltern (Encyclopaedia Britannica) https://www.britannica.com/ |
+| rec-heavy-016 | RECORDS | Wie schwer ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-heavy-017 | RECORDS | Wie schwer ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-heavy-018 | RECORDS | Wie schwer ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-heavy-019 | RECORDS | Wie schwer ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-heavy-020 | RECORDS | Wie schwer ist der Rekordhalter? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-fast-021 | RECORDS | Wie schnell war bzw. ist der Rekord? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-fast-022 | RECORDS | Wie schnell war bzw. ist der Rekord? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-fast-023 | RECORDS | Wie schnell war bzw. ist der Rekord? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-fast-024 | RECORDS | Wie schnell war bzw. ist der Rekord? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-fast-025 | RECORDS | Wie schnell war bzw. ist der Rekord? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-temp-026 | RECORDS | Wie hoch bzw. niedrig ist der Temperaturrekord? | WMO Weather and Climate Extremes Archive (World Meteorological Organization (WMO)) https://wmo.asu.edu/ |
+| rec-temp-027 | RECORDS | Wie hoch bzw. niedrig ist der Temperaturrekord? | WMO Weather and Climate Extremes Archive (World Meteorological Organization (WMO)) https://wmo.asu.edu/ |
+| rec-temp-028 | RECORDS | Wie hoch bzw. niedrig ist der Temperaturrekord? | WMO Weather and Climate Extremes Archive (World Meteorological Organization (WMO)) https://wmo.asu.edu/ |
+| rec-old-029 | RECORDS | Wie alt ist es bzw. wurde es? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-old-030 | RECORDS | Wie alt ist es bzw. wurde es? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-old-031 | RECORDS | Wie alt ist es bzw. wurde es? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-place-032 | RECORDS | Auf welcher Höhe bzw. Tiefe (über/unter dem Meeresspiegel)? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-place-033 | RECORDS | Auf welcher Höhe bzw. Tiefe (über/unter dem Meeresspiegel)? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-place-034 | RECORDS | Auf welcher Höhe bzw. Tiefe (über/unter dem Meeresspiegel)? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-place-035 | RECORDS | Auf welcher Höhe bzw. Tiefe (über/unter dem Meeresspiegel)? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-nature-036 | RECORDS | Wie lang bzw. groß wird der Rekordhalter in der Natur? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-nature-037 | RECORDS | Wie lang bzw. groß wird der Rekordhalter in der Natur? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-nature-038 | RECORDS | Wie lang bzw. groß wird der Rekordhalter in der Natur? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-nature-039 | RECORDS | Wie lang bzw. groß wird der Rekordhalter in der Natur? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-dur-040 | RECORDS | Wie lange dauerte der Rekord? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| rec-dur-041 | RECORDS | Wie lange dauerte der Rekord? | Guinness World Records – Rekorddatenbank (Guinness World Records) https://www.guinnessworldrecords.com/records |
+| cur-age-001 | CURIOUS | Wie alt wurde die Person? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-002 | CURIOUS | Wie alt wurde die Person? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-003 | CURIOUS | Wie alt wurde die Person? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-004 | CURIOUS | Wie alt wurde die Person? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-005 | CURIOUS | Wie alt wurde die Person? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-006 | CURIOUS | Wie alt wurde die Person? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-007 | CURIOUS | Wie alt wurde die Person? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-008 | CURIOUS | Wie alt wurde die Person (Kultur)? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-009 | CURIOUS | Wie alt wurde die Person (Kultur)? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-010 | CURIOUS | Wie alt wurde die Person (Wissenschaft, Technik, Politik)? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-age-011 | CURIOUS | Wie alt wurde die Person (Wissenschaft, Technik, Politik)? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-moment-012 | CURIOUS | Wie alt war die Person in diesem Moment? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-moment-013 | CURIOUS | Wie alt war die Person in diesem Moment? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-moment-014 | CURIOUS | Wie alt war die Person in diesem Moment? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-moment-015 | CURIOUS | Wie alt war die Person in diesem Moment? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-moment-016 | CURIOUS | Wie alt war die Person in diesem Moment? | Gemeinsame Normdatei (GND) – Lebensdaten der Personen (Deutsche Nationalbibliothek) https://portal.dnb.de/ |
+| cur-cell-017 | CURIOUS | Wie lange lebt die Zelle bzw. das Haar ungefähr? | Der menschliche Körper in Zahlen (Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)) https://www.mpg.de/ |
+| cur-body-018 | CURIOUS | Wie viele sind es beim Menschen ungefähr? | Der menschliche Körper in Zahlen (Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)) https://www.mpg.de/ |
+| cur-body-019 | CURIOUS | Wie viele sind es beim Menschen ungefähr? | Der menschliche Körper in Zahlen (Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)) https://www.mpg.de/ |
+| cur-body-020 | CURIOUS | Wie viele sind es beim Menschen ungefähr? | Der menschliche Körper in Zahlen (Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)) https://www.mpg.de/ |
+| cur-body-021 | CURIOUS | Wie viele sind es beim Menschen ungefähr? | Der menschliche Körper in Zahlen (Max-Planck-Gesellschaft / Spektrum der Wissenschaft (Übersichtsartikel)) https://www.mpg.de/ |
+| cur-lang-022 | CURIOUS | Wie viele Menschen sprechen die Sprache (Mutter- und Zweitsprache)? | Ethnologue: Languages of the World – Sprecherzahlen (L1+L2) (SIL International) https://www.ethnologue.com/ |
+| cur-lang-023 | CURIOUS | Wie viele Menschen sprechen die Sprache (Mutter- und Zweitsprache)? | Ethnologue: Languages of the World – Sprecherzahlen (L1+L2) (SIL International) https://www.ethnologue.com/ |
+| cur-lang-024 | CURIOUS | Wie viele Menschen sprechen die Sprache (Mutter- und Zweitsprache)? | Ethnologue: Languages of the World – Sprecherzahlen (L1+L2) (SIL International) https://www.ethnologue.com/ |
+| cur-lang-025 | CURIOUS | Wie viele Menschen sprechen die Sprache (Mutter- und Zweitsprache)? | Ethnologue: Languages of the World – Sprecherzahlen (L1+L2) (SIL International) https://www.ethnologue.com/ |
+| cur-stairs-026 | CURIOUS | Wie viele Stufen muss man steigen? | Stufenzahlen bekannter Bauwerke (Betreiberangaben) (Betreiberangaben, zusammengestellt) https://www.guinnessworldrecords.com/ |
+| cur-stairs-027 | CURIOUS | Wie viele Stufen muss man steigen? | Stufenzahlen bekannter Bauwerke (Betreiberangaben) (Betreiberangaben, zusammengestellt) https://www.guinnessworldrecords.com/ |
+| cur-walk-028 | CURIOUS | Wie lange bräuchte man zu Fuß (5 km/h, ohne Pause)? | Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames) (Eigene Berechnung) https://www.cia.gov/the-world-factbook/ |
+| cur-walk-029 | CURIOUS | Wie lange bräuchte man zu Fuß (5 km/h, ohne Pause)? | Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames) (Eigene Berechnung) https://www.cia.gov/the-world-factbook/ |
+| cur-walk-030 | CURIOUS | Wie lange bräuchte man zu Fuß (5 km/h, ohne Pause)? | Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames) (Eigene Berechnung) https://www.cia.gov/the-world-factbook/ |
+| cur-walk-031 | CURIOUS | Wie lange bräuchte man zu Fuß (5 km/h, ohne Pause)? | Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames) (Eigene Berechnung) https://www.cia.gov/the-world-factbook/ |
+| cur-fields-032 | CURIOUS | Wie viele Fußballfelder groß ist die Fläche? | Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames) (Eigene Berechnung) https://www.cia.gov/the-world-factbook/ |
+| cur-fields-033 | CURIOUS | Wie viele Fußballfelder groß ist die Fläche? | Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames) (Eigene Berechnung) https://www.cia.gov/the-world-factbook/ |
+| cur-fields-034 | CURIOUS | Wie viele Fußballfelder groß ist die Fläche? | Eigene Berechnung aus Strecken- bzw. Flächenangaben (CIA World Factbook, GeoNames) (Eigene Berechnung) https://www.cia.gov/the-world-factbook/ |
+| cur-planet-035 | CURIOUS | Wie viel würde eine 70 kg schwere Person dort auf der Waage anzeigen? | Planetary Fact Sheet – Metric (NASA Goddard Space Flight Center (NSSDCA)) https://nssdc.gsfc.nasa.gov/planetary/factsheet/ |
+| cur-planet-036 | CURIOUS | Wie viel würde eine 70 kg schwere Person dort auf der Waage anzeigen? | Planetary Fact Sheet – Metric (NASA Goddard Space Flight Center (NSSDCA)) https://nssdc.gsfc.nasa.gov/planetary/factsheet/ |
+| cur-vol-037 | CURIOUS | Wie oft passt die Erde von ihrem Volumen her hinein? | Planetary Fact Sheet – Metric (NASA Goddard Space Flight Center (NSSDCA)) https://nssdc.gsfc.nasa.gov/planetary/factsheet/ |
+| cur-comb-038 | CURIOUS | Wie viele verschiedene Möglichkeiten gibt es? | Kombinatorik – exakte Berechnung (Binomialkoeffizienten, Fakultäten) (Eigene Berechnung nach Standardformeln (vgl. Bronstein, Taschenbuch der Mathematik)) https://mathworld.wolfram.com/ |
+| cur-comb-039 | CURIOUS | Wie viele verschiedene Möglichkeiten gibt es? | Kombinatorik – exakte Berechnung (Binomialkoeffizienten, Fakultäten) (Eigene Berechnung nach Standardformeln (vgl. Bronstein, Taschenbuch der Mathematik)) https://mathworld.wolfram.com/ |
+| cur-comb-040 | CURIOUS | Wie viele verschiedene Möglichkeiten gibt es? | Kombinatorik – exakte Berechnung (Binomialkoeffizienten, Fakultäten) (Eigene Berechnung nach Standardformeln (vgl. Bronstein, Taschenbuch der Mathematik)) https://mathworld.wolfram.com/ |
+| cur-comb-041 | CURIOUS | Wie viele verschiedene Möglichkeiten gibt es? | Kombinatorik – exakte Berechnung (Binomialkoeffizienten, Fakultäten) (Eigene Berechnung nach Standardformeln (vgl. Bronstein, Taschenbuch der Mathematik)) https://mathworld.wolfram.com/ |
+| ent-film-001 | ENTERTAINMENT | Wann kam der Film heraus? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-film-002 | ENTERTAINMENT | Wann kam der Film heraus? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-film-003 | ENTERTAINMENT | Wann kam der Film heraus? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-film-004 | ENTERTAINMENT | Wann kam der Film heraus? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-film-005 | ENTERTAINMENT | Wann kam der Film heraus? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-film-006 | ENTERTAINMENT | Wann kam der Film heraus? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-film-007 | ENTERTAINMENT | Wann kam der Film heraus? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-film-008 | ENTERTAINMENT | Wann kam der Film heraus? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-music-009 | ENTERTAINMENT | Wann wurde das Werk veröffentlicht bzw. uraufgeführt? | Discogs – Veröffentlichungsdaten / Werkverzeichnisse (Discogs / Encyclopaedia Britannica) https://www.discogs.com/ |
+| ent-music-010 | ENTERTAINMENT | Wann wurde das Werk veröffentlicht bzw. uraufgeführt? | Discogs – Veröffentlichungsdaten / Werkverzeichnisse (Discogs / Encyclopaedia Britannica) https://www.discogs.com/ |
+| ent-music-011 | ENTERTAINMENT | Wann wurde das Werk veröffentlicht bzw. uraufgeführt? | Discogs – Veröffentlichungsdaten / Werkverzeichnisse (Discogs / Encyclopaedia Britannica) https://www.discogs.com/ |
+| ent-music-012 | ENTERTAINMENT | Wann wurde das Werk veröffentlicht bzw. uraufgeführt? | Discogs – Veröffentlichungsdaten / Werkverzeichnisse (Discogs / Encyclopaedia Britannica) https://www.discogs.com/ |
+| ent-music-013 | ENTERTAINMENT | Wann wurde das Werk veröffentlicht bzw. uraufgeführt? | Discogs – Veröffentlichungsdaten / Werkverzeichnisse (Discogs / Encyclopaedia Britannica) https://www.discogs.com/ |
+| ent-music-014 | ENTERTAINMENT | Wann wurde das Werk veröffentlicht bzw. uraufgeführt? | Discogs – Veröffentlichungsdaten / Werkverzeichnisse (Discogs / Encyclopaedia Britannica) https://www.discogs.com/ |
+| ent-book-015 | ENTERTAINMENT | Wann erschien das Buch zum ersten Mal? | Katalog der Deutschen Nationalbibliothek / Erstausgaben (Deutsche Nationalbibliothek / Encyclopaedia Britannica) https://portal.dnb.de/ |
+| ent-book-016 | ENTERTAINMENT | Wann erschien das Buch zum ersten Mal? | Katalog der Deutschen Nationalbibliothek / Erstausgaben (Deutsche Nationalbibliothek / Encyclopaedia Britannica) https://portal.dnb.de/ |
+| ent-book-017 | ENTERTAINMENT | Wann erschien das Buch zum ersten Mal? | Katalog der Deutschen Nationalbibliothek / Erstausgaben (Deutsche Nationalbibliothek / Encyclopaedia Britannica) https://portal.dnb.de/ |
+| ent-book-018 | ENTERTAINMENT | Wann erschien das Buch zum ersten Mal? | Katalog der Deutschen Nationalbibliothek / Erstausgaben (Deutsche Nationalbibliothek / Encyclopaedia Britannica) https://portal.dnb.de/ |
+| ent-book-019 | ENTERTAINMENT | Wann erschien das Buch zum ersten Mal? | Katalog der Deutschen Nationalbibliothek / Erstausgaben (Deutsche Nationalbibliothek / Encyclopaedia Britannica) https://portal.dnb.de/ |
+| ent-book-020 | ENTERTAINMENT | Wann erschien das Buch zum ersten Mal? | Katalog der Deutschen Nationalbibliothek / Erstausgaben (Deutsche Nationalbibliothek / Encyclopaedia Britannica) https://portal.dnb.de/ |
+| ent-book-021 | ENTERTAINMENT | Wann erschien das Buch zum ersten Mal? | Katalog der Deutschen Nationalbibliothek / Erstausgaben (Deutsche Nationalbibliothek / Encyclopaedia Britannica) https://portal.dnb.de/ |
+| ent-tv-022 | ENTERTAINMENT | Wann lief die erste Folge? | Fernsehlexikon – Erstausstrahlungen (fernsehserien.de / Encyclopaedia Britannica) https://www.fernsehserien.de/ |
+| ent-tv-023 | ENTERTAINMENT | Wann lief die erste Folge? | Fernsehlexikon – Erstausstrahlungen (fernsehserien.de / Encyclopaedia Britannica) https://www.fernsehserien.de/ |
+| ent-tv-024 | ENTERTAINMENT | Wann lief die erste Folge? | Fernsehlexikon – Erstausstrahlungen (fernsehserien.de / Encyclopaedia Britannica) https://www.fernsehserien.de/ |
+| ent-tv-025 | ENTERTAINMENT | Wann lief die erste Folge? | Fernsehlexikon – Erstausstrahlungen (fernsehserien.de / Encyclopaedia Britannica) https://www.fernsehserien.de/ |
+| ent-tv-026 | ENTERTAINMENT | Wann lief die erste Folge? | Fernsehlexikon – Erstausstrahlungen (fernsehserien.de / Encyclopaedia Britannica) https://www.fernsehserien.de/ |
+| ent-game-027 | ENTERTAINMENT | Wann erschien das Spiel? | Spiele- und Videospielgeschichte (Erstveröffentlichung) (Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin) https://www.computerspielemuseum.de/ |
+| ent-game-028 | ENTERTAINMENT | Wann erschien das Spiel? | Spiele- und Videospielgeschichte (Erstveröffentlichung) (Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin) https://www.computerspielemuseum.de/ |
+| ent-game-029 | ENTERTAINMENT | Wann erschien das Spiel? | Spiele- und Videospielgeschichte (Erstveröffentlichung) (Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin) https://www.computerspielemuseum.de/ |
+| ent-game-030 | ENTERTAINMENT | Wann erschien das Spiel? | Spiele- und Videospielgeschichte (Erstveröffentlichung) (Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin) https://www.computerspielemuseum.de/ |
+| ent-game-031 | ENTERTAINMENT | Wann erschien das Spiel? | Spiele- und Videospielgeschichte (Erstveröffentlichung) (Deutsches Spielearchiv Nürnberg / Computerspielemuseum Berlin) https://www.computerspielemuseum.de/ |
+| ent-anim-032 | ENTERTAINMENT | Wann kam der Animationsfilm ins Kino? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-anim-033 | ENTERTAINMENT | Wann kam der Animationsfilm ins Kino? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-anim-034 | ENTERTAINMENT | Wann kam der Animationsfilm ins Kino? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-runtime-035 | ENTERTAINMENT | Wie lang ist der Film (Kinofassung)? | Filmportal / Internet Movie Database – Erstaufführung (filmportal.de (Deutsches Filminstitut & Filmmuseum) / IMDb) https://www.filmportal.de/ |
+| ent-paint-036 | ENTERTAINMENT | Wann entstand das Kunstwerk? | Museumsdatenbanken zu den Gemälden (Entstehungsjahr) (Louvre, MoMA, Rijksmuseum, Nationalmuseum Oslo u. a.) https://www.britannica.com/art |
+| ent-paint-037 | ENTERTAINMENT | Wann entstand das Kunstwerk? | Museumsdatenbanken zu den Gemälden (Entstehungsjahr) (Louvre, MoMA, Rijksmuseum, Nationalmuseum Oslo u. a.) https://www.britannica.com/art |
+| ent-paint-038 | ENTERTAINMENT | Wann entstand das Kunstwerk? | Museumsdatenbanken zu den Gemälden (Entstehungsjahr) (Louvre, MoMA, Rijksmuseum, Nationalmuseum Oslo u. a.) https://www.britannica.com/art |
+| ent-paint-039 | ENTERTAINMENT | Wann entstand das Kunstwerk? | Museumsdatenbanken zu den Gemälden (Entstehungsjahr) (Louvre, MoMA, Rijksmuseum, Nationalmuseum Oslo u. a.) https://www.britannica.com/art |
+| ent-comic-040 | ENTERTAINMENT | Wann hatte die Figur ihren ersten Auftritt? | Comic-Geschichte – Erstauftritte der Figuren (Encyclopaedia Britannica / Verlagsangaben) https://www.britannica.com/art/comic-strip |
+| ent-comic-041 | ENTERTAINMENT | Wann hatte die Figur ihren ersten Auftritt? | Comic-Geschichte – Erstauftritte der Figuren (Encyclopaedia Britannica / Verlagsangaben) https://www.britannica.com/art/comic-strip |
+| ent-comic-042 | ENTERTAINMENT | Wann hatte die Figur ihren ersten Auftritt? | Comic-Geschichte – Erstauftritte der Figuren (Encyclopaedia Britannica / Verlagsangaben) https://www.britannica.com/art/comic-strip |
+| ent-comic-043 | ENTERTAINMENT | Wann hatte die Figur ihren ersten Auftritt? | Comic-Geschichte – Erstauftritte der Figuren (Encyclopaedia Britannica / Verlagsangaben) https://www.britannica.com/art/comic-strip |
