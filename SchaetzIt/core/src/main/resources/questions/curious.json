@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "cur-ages",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie alt wurde die Person?",
+    "en": "How old did the person become?"
+   },
+   "from": {
+    "de": "jung",
+    "en": "young"
+   },
+   "to": {
+    "de": "alt",
+    "en": "old"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahre",
+    "en": "years"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ludwig van Beethoven",
+      "en": "Ludwig van Beethoven"
+     },
+     "value": 56
+    },
+    {
+     "name": {
+      "de": "Elisabeth II.",
+      "en": "Elizabeth II"
+     },
+     "value": 96
+    },
+    {
+     "name": {
+      "de": "Pablo Picasso",
+      "en": "Pablo Picasso"
+     },
+     "value": 91
+    },
+    {
+     "name": {
+      "de": "Wolfgang Amadeus Mozart",
+      "en": "Wolfgang Amadeus Mozart"
+     },
+     "value": 35
+    },
+    {
+     "name": {
+      "de": "Elvis Presley",
+      "en": "Elvis Presley"
+     },
+     "value": 42
+    },
+    {
+     "name": {
+      "de": "Jeanne Calment (ältester Mensch)",
+      "en": "Jeanne Calment (oldest person)"
+     },
+     "value": 122
+    },
+    {
+     "name": {
+      "de": "Johann Wolfgang von Goethe",
+      "en": "Johann Wolfgang von Goethe"
+     },
+     "value": 82
+    },
+    {
+     "name": {
+      "de": "Johannes Heesters",
+      "en": "Johannes Heesters"
+     },
+     "value": 108
+    },
+    {
+     "name": {
+      "de": "Albert Einstein",
+      "en": "Albert Einstein"
+     },
+     "value": 76
+    }
+   ],
+   "source": "Wikipedia-Artikel der Personen (Lebensdaten)"
+  }
+ ]
+}

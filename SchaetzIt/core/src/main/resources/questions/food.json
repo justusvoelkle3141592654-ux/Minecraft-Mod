@@ -1,0 +1,270 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "foo-brands",
+   "category": "FOOD",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann wurde es erfunden bzw. gegründet?",
+    "en": "When was it invented or founded?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Toblerone",
+      "en": "Toblerone"
+     },
+     "value": 1908
+    },
+    {
+     "name": {
+      "de": "Currywurst (Berlin)",
+      "en": "Currywurst (Berlin)"
+     },
+     "value": 1949
+    },
+    {
+     "name": {
+      "de": "Heinz Tomatenketchup",
+      "en": "Heinz tomato ketchup"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "Erster Starbucks (Seattle)",
+      "en": "First Starbucks (Seattle)"
+     },
+     "value": 1971
+    },
+    {
+     "name": {
+      "de": "Red Bull",
+      "en": "Red Bull"
+     },
+     "value": 1987
+    },
+    {
+     "name": {
+      "de": "Nutella",
+      "en": "Nutella"
+     },
+     "value": 1964
+    },
+    {
+     "name": {
+      "de": "Haribo",
+      "en": "Haribo"
+     },
+     "value": 1920
+    },
+    {
+     "name": {
+      "de": "Fanta",
+      "en": "Fanta"
+     },
+     "value": 1940
+    },
+    {
+     "name": {
+      "de": "Coca-Cola",
+      "en": "Coca-Cola"
+     },
+     "value": 1886
+    }
+   ],
+   "source": "Wikipedia-Artikel der Produkte und Unternehmen",
+   "years": true
+  },
+  {
+   "id": "foo-calories",
+   "category": "FOOD",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele Kilokalorien stecken in 100 Gramm?",
+    "en": "How many kilocalories are in 100 grams?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "few"
+   },
+   "to": {
+    "de": "viel",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "kcal",
+    "en": "kcal"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Vollmilchschokolade",
+      "en": "Milk chocolate"
+     },
+     "value": 535
+    },
+    {
+     "name": {
+      "de": "Weißbrot",
+      "en": "White bread"
+     },
+     "value": 265
+    },
+    {
+     "name": {
+      "de": "Salatgurke",
+      "en": "Cucumber"
+     },
+     "value": 15
+    },
+    {
+     "name": {
+      "de": "Speiseöl",
+      "en": "Cooking oil"
+     },
+     "value": 884
+    },
+    {
+     "name": {
+      "de": "Zucker",
+      "en": "Sugar"
+     },
+     "value": 400
+    },
+    {
+     "name": {
+      "de": "Hühnerei",
+      "en": "Chicken egg"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Butter",
+      "en": "Butter"
+     },
+     "value": 741
+    },
+    {
+     "name": {
+      "de": "Banane",
+      "en": "Banana"
+     },
+     "value": 89
+    },
+    {
+     "name": {
+      "de": "Apfel",
+      "en": "Apple"
+     },
+     "value": 52
+    }
+   ],
+   "source": "Nährwerttabellen (z. B. USDA FoodData Central), gerundete Durchschnittswerte"
+  },
+  {
+   "id": "foo-scoville",
+   "category": "FOOD",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie scharf ist es (Scoville-Grad)?",
+    "en": "How hot is it (Scoville heat units)?"
+   },
+   "from": {
+    "de": "mild",
+    "en": "mild"
+   },
+   "to": {
+    "de": "scharf",
+    "en": "hot"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Scoville",
+    "en": "Scoville"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Carolina Reaper",
+      "en": "Carolina Reaper"
+     },
+     "value": 1641000
+    },
+    {
+     "name": {
+      "de": "Jalapeño",
+      "en": "Jalapeño"
+     },
+     "value": 5000
+    },
+    {
+     "name": {
+      "de": "Peperoncini (Friggitelli)",
+      "en": "Pepperoncini"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Gemüsepaprika",
+      "en": "Bell pepper"
+     },
+     "value": 0
+    },
+    {
+     "name": {
+      "de": "Poblano",
+      "en": "Poblano"
+     },
+     "value": 1500
+    },
+    {
+     "name": {
+      "de": "Habanero",
+      "en": "Habanero"
+     },
+     "value": 200000
+    },
+    {
+     "name": {
+      "de": "Bhut Jolokia",
+      "en": "Bhut jolokia"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Reines Capsaicin",
+      "en": "Pure capsaicin"
+     },
+     "value": 16000000
+    },
+    {
+     "name": {
+      "de": "Cayennepfeffer",
+      "en": "Cayenne pepper"
+     },
+     "value": 40000
+    }
+   ],
+   "source": "Wikipedia: Scoville-Skala (Mittelwerte der angegebenen Spannen)"
+  }
+ ]
+}

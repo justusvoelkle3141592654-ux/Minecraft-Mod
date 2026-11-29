@@ -1,0 +1,533 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "eve-durations",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie lange dauert es?",
+    "en": "How long does it take?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Sekunden",
+    "en": "seconds"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Ein Fußballspiel (ohne Pause)",
+      "en": "A football match (without break)"
+     },
+     "value": 5400
+    },
+    {
+     "name": {
+      "de": "Ein Herzschlag in Ruhe",
+      "en": "A heartbeat at rest"
+     },
+     "value": 0.8
+    },
+    {
+     "name": {
+      "de": "Ein Wimpernschlag",
+      "en": "A blink of an eye"
+     },
+     "value": 0.3
+    },
+    {
+     "name": {
+      "de": "Ein Jahr",
+      "en": "One year"
+     },
+     "value": 31536000
+    },
+    {
+     "name": {
+      "de": "Eine Million Sekunden",
+      "en": "One million seconds"
+     },
+     "value": 1000000
+    },
+    {
+     "name": {
+      "de": "Ein Tag",
+      "en": "One day"
+     },
+     "value": 86400
+    },
+    {
+     "name": {
+      "de": "Halbzeitpause beim Fußball",
+      "en": "Football half-time break"
+     },
+     "value": 900
+    },
+    {
+     "name": {
+      "de": "Eine Woche",
+      "en": "One week"
+     },
+     "value": 604800
+    },
+    {
+     "name": {
+      "de": "Eine Milliarde Sekunden",
+      "en": "One billion seconds"
+     },
+     "value": 1000000000
+    }
+   ],
+   "source": "Umrechnung der Zeiteinheiten; Lidschlag/Herzschlag als Richtwerte"
+  },
+  {
+   "id": "eve-sizes",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist es (längste Seite bzw. Durchmesser)?",
+    "en": "How big is it (longest side or diameter)?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "cm",
+    "en": "cm"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "50-Euro-Schein",
+      "en": "50 euro note"
+     },
+     "value": 14.0
+    },
+    {
+     "name": {
+      "de": "DIN-A4-Blatt",
+      "en": "A4 sheet of paper"
+     },
+     "value": 29.7
+    },
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 2.325
+    },
+    {
+     "name": {
+      "de": "500-Euro-Schein",
+      "en": "500 euro note"
+     },
+     "value": 16.0
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 2.575
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 1.625
+    },
+    {
+     "name": {
+      "de": "5-Euro-Schein",
+      "en": "5 euro note"
+     },
+     "value": 12.0
+    },
+    {
+     "name": {
+      "de": "Kreditkarte",
+      "en": "Credit card"
+     },
+     "value": 8.56
+    },
+    {
+     "name": {
+      "de": "Fußballtor (Höhe)",
+      "en": "Football goal (height)"
+     },
+     "value": 244
+    }
+   ],
+   "source": "EZB (Euro-Banknoten und -Münzen); ISO 216; ISO/IEC 7810; FIFA-Regeln"
+  },
+  {
+   "id": "eve-counts",
+   "category": "EVERYDAY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie viele sind es?",
+    "en": "How many are there?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "few"
+   },
+   "to": {
+    "de": "viel",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Stück",
+    "en": "pieces"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Tierkreiszeichen",
+      "en": "Signs of the zodiac"
+     },
+     "value": 12
+    },
+    {
+     "name": {
+      "de": "Tasten eines Klaviers",
+      "en": "Keys on a piano"
+     },
+     "value": 88
+    },
+    {
+     "name": {
+      "de": "Steine im Domino (Doppel-Sechs)",
+      "en": "Tiles in double-six dominoes"
+     },
+     "value": 28
+    },
+    {
+     "name": {
+      "de": "Karten beim Skat",
+      "en": "Cards in a Skat deck"
+     },
+     "value": 32
+    },
+    {
+     "name": {
+      "de": "Augen auf einem Würfel (zusammen)",
+      "en": "Pips on a die (total)"
+     },
+     "value": 21
+    },
+    {
+     "name": {
+      "de": "Karten im Pokerblatt (ohne Joker)",
+      "en": "Cards in a poker deck (no jokers)"
+     },
+     "value": 52
+    },
+    {
+     "name": {
+      "de": "Seiten eines Würfels",
+      "en": "Faces of a die"
+     },
+     "value": 6
+    },
+    {
+     "name": {
+      "de": "Felder beim Monopoly",
+      "en": "Spaces on a Monopoly board"
+     },
+     "value": 40
+    },
+    {
+     "name": {
+      "de": "Schachfiguren pro Spieler",
+      "en": "Chess pieces per player"
+     },
+     "value": 16
+    }
+   ],
+   "source": "Allgemein bekannte Spielregeln und Normen"
+  },
+  {
+   "id": "eve-weights",
+   "category": "EVERYDAY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schwer ist es?",
+    "en": "How heavy is it?"
+   },
+   "from": {
+    "de": "leicht",
+    "en": "light"
+   },
+   "to": {
+    "de": "schwer",
+    "en": "heavy"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "g",
+    "en": "g"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Golfball",
+      "en": "Golf ball"
+     },
+     "value": 45.9
+    },
+    {
+     "name": {
+      "de": "1-Euro-Münze",
+      "en": "1 euro coin"
+     },
+     "value": 7.5
+    },
+    {
+     "name": {
+      "de": "2-Euro-Münze",
+      "en": "2 euro coin"
+     },
+     "value": 8.5
+    },
+    {
+     "name": {
+      "de": "Ein Liter Wasser",
+      "en": "One litre of water"
+     },
+     "value": 1000
+    },
+    {
+     "name": {
+      "de": "1-Cent-Münze",
+      "en": "1 cent coin"
+     },
+     "value": 2.3
+    },
+    {
+     "name": {
+      "de": "DIN-A4-Blatt (80 g/m²)",
+      "en": "A4 sheet (80 g/m²)"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Fußball",
+      "en": "Football (soccer)"
+     },
+     "value": 430
+    },
+    {
+     "name": {
+      "de": "Tischtennisball",
+      "en": "Table tennis ball"
+     },
+     "value": 2.7
+    },
+    {
+     "name": {
+      "de": "Hühnerei (Größe M)",
+      "en": "Chicken egg (medium)"
+     },
+     "value": 58
+    }
+   ],
+   "source": "EZB (Euro-Münzen); ITTF; R&A; EU-Vermarktungsnormen für Eier; FIFA"
+  },
+  {
+   "id": "eve-dialcodes",
+   "category": "EVERYDAY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie lautet die internationale Telefonvorwahl?",
+    "en": "What is the international dialling code?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "+",
+    "en": "+"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Deutschland",
+      "en": "Germany"
+     },
+     "value": 49
+    },
+    {
+     "name": {
+      "de": "Italien",
+      "en": "Italy"
+     },
+     "value": 39
+    },
+    {
+     "name": {
+      "de": "Schweiz",
+      "en": "Switzerland"
+     },
+     "value": 41
+    },
+    {
+     "name": {
+      "de": "China",
+      "en": "China"
+     },
+     "value": 86
+    },
+    {
+     "name": {
+      "de": "Frankreich",
+      "en": "France"
+     },
+     "value": 33
+    },
+    {
+     "name": {
+      "de": "Österreich",
+      "en": "Austria"
+     },
+     "value": 43
+    },
+    {
+     "name": {
+      "de": "USA",
+      "en": "USA"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "Japan",
+      "en": "Japan"
+     },
+     "value": 81
+    },
+    {
+     "name": {
+      "de": "Indien",
+      "en": "India"
+     },
+     "value": 91
+    }
+   ],
+   "source": "ITU-T E.164 Ländervorwahlen"
+  },
+  {
+   "id": "eve-volumes",
+   "category": "CURIOUS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie viel passt hinein?",
+    "en": "How much does it hold?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "few"
+   },
+   "to": {
+    "de": "viel",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Liter",
+    "en": "litres"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Weinflasche",
+      "en": "Wine bottle"
+     },
+     "value": 0.75
+    },
+    {
+     "name": {
+      "de": "Getränkedose",
+      "en": "Drink can"
+     },
+     "value": 0.33
+    },
+    {
+     "name": {
+      "de": "Maßkrug",
+      "en": "Beer stein (Maß)"
+     },
+     "value": 1.0
+    },
+    {
+     "name": {
+      "de": "Bierfass (Standard)",
+      "en": "Beer keg (standard)"
+     },
+     "value": 50
+    },
+    {
+     "name": {
+      "de": "Badewanne (gefüllt)",
+      "en": "Bathtub (filled)"
+     },
+     "value": 150
+    },
+    {
+     "name": {
+      "de": "Teelöffel",
+      "en": "Teaspoon"
+     },
+     "value": 0.005
+    },
+    {
+     "name": {
+      "de": "Schnapsglas (2 cl)",
+      "en": "Shot glass (2 cl)"
+     },
+     "value": 0.02
+    },
+    {
+     "name": {
+      "de": "Olympisches Schwimmbecken",
+      "en": "Olympic swimming pool"
+     },
+     "value": 2500000
+    },
+    {
+     "name": {
+      "de": "Getränkekasten (20 × 0,5 l)",
+      "en": "Crate of drinks (20 × 0.5 l)"
+     },
+     "value": 10
+    }
+   ],
+   "source": "Übliche Normgrößen; Olympia-Becken 50 × 25 × 2 m"
+  }
+ ]
+}

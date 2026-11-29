@@ -1,0 +1,447 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "tec-milestones",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wann geschah es?",
+    "en": "When did it happen?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Erste Mondlandung",
+      "en": "First Moon landing"
+     },
+     "value": 1969
+    },
+    {
+     "name": {
+      "de": "Gutenberg-Bibel gedruckt",
+      "en": "Gutenberg Bible printed"
+     },
+     "value": 1454
+    },
+    {
+     "name": {
+      "de": "IBM PC kommt auf den Markt",
+      "en": "IBM PC released"
+     },
+     "value": 1981
+    },
+    {
+     "name": {
+      "de": "Erstes iPhone wird vorgestellt",
+      "en": "First iPhone unveiled"
+     },
+     "value": 2007
+    },
+    {
+     "name": {
+      "de": "Erster Motorflug der Brüder Wright",
+      "en": "Wright brothers' first powered flight"
+     },
+     "value": 1903
+    },
+    {
+     "name": {
+      "de": "Benz Patent-Motorwagen",
+      "en": "Benz Patent-Motorwagen"
+     },
+     "value": 1886
+    },
+    {
+     "name": {
+      "de": "Bell meldet das Telefon zum Patent an",
+      "en": "Bell patents the telephone"
+     },
+     "value": 1876
+    },
+    {
+     "name": {
+      "de": "World Wide Web wird öffentlich",
+      "en": "World Wide Web goes public"
+     },
+     "value": 1991
+    },
+    {
+     "name": {
+      "de": "Facebook startet",
+      "en": "Facebook launches"
+     },
+     "value": 2004
+    }
+   ],
+   "source": "Wikipedia-Artikel der Ereignisse",
+   "years": true
+  },
+  {
+   "id": "tec-gadgets",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wann kam es auf den Markt bzw. online?",
+    "en": "When was it released?"
+   },
+   "from": {
+    "de": "früh",
+    "en": "early"
+   },
+   "to": {
+    "de": "spät",
+    "en": "late"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Jahr",
+    "en": "year"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "ChatGPT",
+      "en": "ChatGPT"
+     },
+     "value": 2022
+    },
+    {
+     "name": {
+      "de": "Instagram",
+      "en": "Instagram"
+     },
+     "value": 2010
+    },
+    {
+     "name": {
+      "de": "Walkman",
+      "en": "Walkman"
+     },
+     "value": 1979
+    },
+    {
+     "name": {
+      "de": "Nintendo Switch",
+      "en": "Nintendo Switch"
+     },
+     "value": 2017
+    },
+    {
+     "name": {
+      "de": "PlayStation",
+      "en": "PlayStation"
+     },
+     "value": 1994
+    },
+    {
+     "name": {
+      "de": "Audio-CD",
+      "en": "Audio CD"
+     },
+     "value": 1982
+    },
+    {
+     "name": {
+      "de": "iPod",
+      "en": "iPod"
+     },
+     "value": 2001
+    },
+    {
+     "name": {
+      "de": "Game Boy",
+      "en": "Game Boy"
+     },
+     "value": 1989
+    },
+    {
+     "name": {
+      "de": "Nintendo Wii",
+      "en": "Nintendo Wii"
+     },
+     "value": 2006
+    }
+   ],
+   "source": "Wikipedia-Artikel der Produkte (Erstveröffentlichung weltweit)",
+   "years": true
+  },
+  {
+   "id": "tec-buildings",
+   "category": "TECHNOLOGY",
+   "difficulty": 1,
+   "question": {
+    "de": "Wie hoch ist das Bauwerk?",
+    "en": "How tall is the structure?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Kölner Dom",
+      "en": "Cologne Cathedral"
+     },
+     "value": 157
+    },
+    {
+     "name": {
+      "de": "Berliner Fernsehturm",
+      "en": "Berlin TV Tower"
+     },
+     "value": 368
+    },
+    {
+     "name": {
+      "de": "Empire State Building (mit Antenne)",
+      "en": "Empire State Building (with antenna)"
+     },
+     "value": 443
+    },
+    {
+     "name": {
+      "de": "Tokyo Skytree",
+      "en": "Tokyo Skytree"
+     },
+     "value": 634
+    },
+    {
+     "name": {
+      "de": "Eiffelturm",
+      "en": "Eiffel Tower"
+     },
+     "value": 330
+    },
+    {
+     "name": {
+      "de": "Brandenburger Tor",
+      "en": "Brandenburg Gate"
+     },
+     "value": 26
+    },
+    {
+     "name": {
+      "de": "Cheops-Pyramide (heute)",
+      "en": "Great Pyramid of Giza (today)"
+     },
+     "value": 139
+    },
+    {
+     "name": {
+      "de": "Burj Khalifa",
+      "en": "Burj Khalifa"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Freiheitsstatue (mit Sockel)",
+      "en": "Statue of Liberty (with pedestal)"
+     },
+     "value": 93
+    }
+   ],
+   "source": "Wikipedia-Artikel der Bauwerke (gerundet)"
+  },
+  {
+   "id": "tec-speed",
+   "category": "TECHNOLOGY",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie schnell ist es unterwegs?",
+    "en": "How fast does it travel?"
+   },
+   "from": {
+    "de": "langsam",
+    "en": "slow"
+   },
+   "to": {
+    "de": "schnell",
+    "en": "fast"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km/h",
+    "en": "km/h"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Internationale Raumstation ISS",
+      "en": "International Space Station"
+     },
+     "value": 27600
+    },
+    {
+     "name": {
+      "de": "ICE 3 (im Linienbetrieb)",
+      "en": "ICE 3 train (in service)"
+     },
+     "value": 300
+    },
+    {
+     "name": {
+      "de": "Formel-1-Wagen (Spitzentempo)",
+      "en": "Formula 1 car (top speed)"
+     },
+     "value": 370
+    },
+    {
+     "name": {
+      "de": "Fußgänger",
+      "en": "Pedestrian"
+     },
+     "value": 5
+    },
+    {
+     "name": {
+      "de": "Richtgeschwindigkeit Autobahn",
+      "en": "Recommended speed on the Autobahn"
+     },
+     "value": 130
+    },
+    {
+     "name": {
+      "de": "E-Scooter (in Deutschland erlaubt)",
+      "en": "E-scooter (legal limit in Germany)"
+     },
+     "value": 20
+    },
+    {
+     "name": {
+      "de": "Concorde (Reisegeschwindigkeit)",
+      "en": "Concorde (cruising speed)"
+     },
+     "value": 2180
+    },
+    {
+     "name": {
+      "de": "Containerschiff (Reisegeschwindigkeit)",
+      "en": "Container ship (cruising speed)"
+     },
+     "value": 45
+    },
+    {
+     "name": {
+      "de": "Boeing 747 (Reisegeschwindigkeit)",
+      "en": "Boeing 747 (cruising speed)"
+     },
+     "value": 900
+    }
+   ],
+   "source": "Wikipedia-Artikel der Fahrzeuge; StVO / eKFV (gerundete Richtwerte)"
+  },
+  {
+   "id": "tec-storage",
+   "category": "TECHNOLOGY",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie viel Speicher bzw. Daten passen darauf?",
+    "en": "How much data does it hold?"
+   },
+   "from": {
+    "de": "wenig",
+    "en": "few"
+   },
+   "to": {
+    "de": "viel",
+    "en": "many"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "Byte",
+    "en": "bytes"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "DVD (einlagig)",
+      "en": "DVD (single layer)"
+     },
+     "value": 4700000000
+    },
+    {
+     "name": {
+      "de": "3,5-Zoll-Diskette",
+      "en": "3.5-inch floppy disk"
+     },
+     "value": 1474560
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher des Apollo-Bordcomputers",
+      "en": "Apollo Guidance Computer RAM"
+     },
+     "value": 4096
+    },
+    {
+     "name": {
+      "de": "CD-ROM",
+      "en": "CD-ROM"
+     },
+     "value": 700000000
+    },
+    {
+     "name": {
+      "de": "Ein Textzeichen (ASCII)",
+      "en": "One text character (ASCII)"
+     },
+     "value": 1
+    },
+    {
+     "name": {
+      "de": "1-Terabyte-Festplatte",
+      "en": "1 terabyte hard drive"
+     },
+     "value": 1000000000000
+    },
+    {
+     "name": {
+      "de": "Blu-ray (zweilagig)",
+      "en": "Blu-ray (dual layer)"
+     },
+     "value": 50000000000
+    },
+    {
+     "name": {
+      "de": "Blu-ray (einlagig)",
+      "en": "Blu-ray (single layer)"
+     },
+     "value": 25000000000
+    },
+    {
+     "name": {
+      "de": "Arbeitsspeicher des Commodore 64",
+      "en": "Commodore 64 RAM"
+     },
+     "value": 65536
+    }
+   ],
+   "source": "Wikipedia-Artikel der Datenträger und Computer"
+  }
+ ]
+}

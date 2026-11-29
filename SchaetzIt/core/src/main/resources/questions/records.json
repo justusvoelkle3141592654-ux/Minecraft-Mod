@@ -1,0 +1,357 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "rec-depths",
+   "category": "RECORDS",
+   "difficulty": 3,
+   "question": {
+    "de": "Wie tief reicht es hinab?",
+    "en": "How deep does it go?"
+   },
+   "from": {
+    "de": "flach",
+    "en": "shallow"
+   },
+   "to": {
+    "de": "tief",
+    "en": "deep"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eurotunnel (tiefster Punkt)",
+      "en": "Channel Tunnel (deepest point)"
+     },
+     "value": 75
+    },
+    {
+     "name": {
+      "de": "Baikalsee",
+      "en": "Lake Baikal"
+     },
+     "value": 1642
+    },
+    {
+     "name": {
+      "de": "Bodensee",
+      "en": "Lake Constance"
+     },
+     "value": 251
+    },
+    {
+     "name": {
+      "de": "Grand Canyon",
+      "en": "Grand Canyon"
+     },
+     "value": 1857
+    },
+    {
+     "name": {
+      "de": "U-Bahnhof Arsenalna (Kiew)",
+      "en": "Arsenalna metro station (Kyiv)"
+     },
+     "value": 105
+    },
+    {
+     "name": {
+      "de": "Wrack der Titanic",
+      "en": "Wreck of the Titanic"
+     },
+     "value": 3800
+    },
+    {
+     "name": {
+      "de": "Marianengraben",
+      "en": "Mariana Trench"
+     },
+     "value": 10935
+    },
+    {
+     "name": {
+      "de": "Kola-Bohrung (tiefstes Bohrloch)",
+      "en": "Kola Superdeep Borehole"
+     },
+     "value": 12262
+    },
+    {
+     "name": {
+      "de": "Ostsee (tiefste Stelle)",
+      "en": "Baltic Sea (deepest point)"
+     },
+     "value": 459
+    }
+   ],
+   "source": "Wikipedia-Artikel der Orte (gerundet)"
+  },
+  {
+   "id": "rec-heights",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie hoch ist der Rekordhalter?",
+    "en": "How tall is the record holder?"
+   },
+   "from": {
+    "de": "niedrig",
+    "en": "low"
+   },
+   "to": {
+    "de": "hoch",
+    "en": "high"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "m",
+    "en": "m"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Burj Khalifa (höchstes Gebäude)",
+      "en": "Burj Khalifa (tallest building)"
+     },
+     "value": 828
+    },
+    {
+     "name": {
+      "de": "Viaduc de Millau (höchster Brückenpfeiler)",
+      "en": "Millau Viaduct (tallest bridge pier)"
+     },
+     "value": 343
+    },
+    {
+     "name": {
+      "de": "Robert Wadlow (größter Mensch)",
+      "en": "Robert Wadlow (tallest person)"
+     },
+     "value": 2.72
+    },
+    {
+     "name": {
+      "de": "Ulmer Münster (höchster Kirchturm)",
+      "en": "Ulm Minster (tallest church steeple)"
+     },
+     "value": 161.5
+    },
+    {
+     "name": {
+      "de": "Hyperion (höchster Baum)",
+      "en": "Hyperion (tallest tree)"
+     },
+     "value": 116
+    },
+    {
+     "name": {
+      "de": "Ain Dubai (größtes Riesenrad)",
+      "en": "Ain Dubai (largest Ferris wheel)"
+     },
+     "value": 250
+    },
+    {
+     "name": {
+      "de": "Statue of Unity (höchste Statue)",
+      "en": "Statue of Unity (tallest statue)"
+     },
+     "value": 182
+    },
+    {
+     "name": {
+      "de": "Salto Ángel (höchster Wasserfall)",
+      "en": "Angel Falls (tallest waterfall)"
+     },
+     "value": 979
+    },
+    {
+     "name": {
+      "de": "Mount Everest",
+      "en": "Mount Everest"
+     },
+     "value": 8849
+    }
+   ],
+   "source": "Wikipedia-Artikel der Rekordhalter (gerundet)"
+  },
+  {
+   "id": "rec-lengths",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie lang ist es?",
+    "en": "How long is it?"
+   },
+   "from": {
+    "de": "kurz",
+    "en": "short"
+   },
+   "to": {
+    "de": "lang",
+    "en": "long"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km",
+    "en": "km"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Eurotunnel",
+      "en": "Channel Tunnel"
+     },
+     "value": 50.5
+    },
+    {
+     "name": {
+      "de": "Gotthard-Basistunnel",
+      "en": "Gotthard Base Tunnel"
+     },
+     "value": 57.1
+    },
+    {
+     "name": {
+      "de": "Transsibirische Eisenbahn",
+      "en": "Trans-Siberian Railway"
+     },
+     "value": 9288
+    },
+    {
+     "name": {
+      "de": "Danyang–Kunshan-Brücke (längste Brücke)",
+      "en": "Danyang–Kunshan Bridge (longest bridge)"
+     },
+     "value": 164.8
+    },
+    {
+     "name": {
+      "de": "Nil",
+      "en": "Nile"
+     },
+     "value": 6650
+    },
+    {
+     "name": {
+      "de": "Rhein",
+      "en": "Rhine"
+     },
+     "value": 1233
+    },
+    {
+     "name": {
+      "de": "Marathon",
+      "en": "Marathon"
+     },
+     "value": 42.195
+    },
+    {
+     "name": {
+      "de": "Golden Gate Bridge",
+      "en": "Golden Gate Bridge"
+     },
+     "value": 2.737
+    },
+    {
+     "name": {
+      "de": "Erdäquator",
+      "en": "Earth's equator"
+     },
+     "value": 40075
+    }
+   ],
+   "source": "Wikipedia-Artikel (gerundet)"
+  },
+  {
+   "id": "rec-islands",
+   "category": "RECORDS",
+   "difficulty": 2,
+   "question": {
+    "de": "Wie groß ist die Insel?",
+    "en": "How large is the island?"
+   },
+   "from": {
+    "de": "klein",
+    "en": "small"
+   },
+   "to": {
+    "de": "groß",
+    "en": "big"
+   },
+   "order": "asc",
+   "unit": {
+    "de": "km²",
+    "en": "km²"
+   },
+   "items": [
+    {
+     "name": {
+      "de": "Grönland",
+      "en": "Greenland"
+     },
+     "value": 2166000
+    },
+    {
+     "name": {
+      "de": "Madagaskar",
+      "en": "Madagascar"
+     },
+     "value": 587000
+    },
+    {
+     "name": {
+      "de": "Mallorca",
+      "en": "Majorca"
+     },
+     "value": 3640
+    },
+    {
+     "name": {
+      "de": "Island",
+      "en": "Iceland"
+     },
+     "value": 103000
+    },
+    {
+     "name": {
+      "de": "Rügen",
+      "en": "Rügen"
+     },
+     "value": 926
+    },
+    {
+     "name": {
+      "de": "Neuguinea",
+      "en": "New Guinea"
+     },
+     "value": 786000
+    },
+    {
+     "name": {
+      "de": "Borneo",
+      "en": "Borneo"
+     },
+     "value": 743000
+    },
+    {
+     "name": {
+      "de": "Sizilien",
+      "en": "Sicily"
+     },
+     "value": 25700
+    },
+    {
+     "name": {
+      "de": "Großbritannien",
+      "en": "Great Britain"
+     },
+     "value": 209000
+    }
+   ],
+   "source": "Wikipedia: Liste der größten Inseln der Erde (gerundet)"
+  }
+ ]
+}
