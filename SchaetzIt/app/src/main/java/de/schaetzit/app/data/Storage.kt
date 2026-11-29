@@ -1,17 +1,31 @@
 package de.schaetzit.app.data
 
-import de.schaetzit.core.AiLevel
-import de.schaetzit.core.Category
-import de.schaetzit.core.GameState
-import de.schaetzit.core.Lang
-import de.schaetzit.core.RuleConfig
+import de.schaetzit.core.model.AiLevel
+import de.schaetzit.core.model.Category
+import de.schaetzit.core.model.GameState
+import de.schaetzit.core.model.Lang
+import de.schaetzit.core.model.Phase
+import de.schaetzit.core.model.Player
+import de.schaetzit.core.model.RuleConfig
+import de.schaetzit.core.questions.QuestionDatabase
+import de.schaetzit.core.stats.GameMode
+import de.schaetzit.core.stats.StatsData
+import de.schaetzit.core.stats.StatsLogic
 import kotlinx.serialization.KSerializer
-import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 import java.io.File
 
-/** Small JSON file store with atomic writes (write temp file, then rename). */
+/**
+ * Small JSON file store with atomic writes (write temp file, then rename).
+ *
+ * Decision (documented in docs/ARCHITECTURE.md): plain JSON files instead of DataStore/Room.
+ * The data are a handful of small documents that are always read and written as a whole;
+ * kotlinx.serialization is already used for the game state and the network protocol, so the
+ * same classes are stored without a second mapping layer. Files live in the app's private
+ * storage and survive app restarts, process death and app updates.
+ */
 class JsonStore(private val dir: File) {
     val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
 
@@ -23,19 +37,20 @@ class JsonStore(private val dir: File) {
         return try { json.decodeFromString(serializer, f.readText()) } catch (e: Exception) { null }
     }
 
+    fun raw(name: String): String? = File(dir, name).takeIf { it.exists() }?.readText()
+
     @Synchronized
-    fun <T> write(name: String, serializer: KSerializer<T>, value: T) {
+    fun <T> write(name: String, serializer: KSerializer<T>, value: T) = writeRaw(name, json.encodeToString(serializer, value))
+
+    @Synchronized
+    fun writeRaw(name: String, text: String) {
         val tmp = File(dir, "$name.tmp")
-        tmp.writeText(json.encodeToString(serializer, value))
+        tmp.writeText(text)
         val target = File(dir, name)
-        if (!tmp.renameTo(target)) {
-            target.delete()
-            tmp.renameTo(target)
-        }
+        if (!tmp.renameTo(target)) { target.delete(); tmp.renameTo(target) }
     }
 
     fun delete(name: String) { File(dir, name).delete() }
-    fun exists(name: String) = File(dir, name).exists()
 }
 
 @Serializable
@@ -47,71 +62,36 @@ data class Settings(
     val lang: Lang? = null,
     val music: Boolean = true,
     val sfx: Boolean = true,
-    val volume: Float = 0.7f,
+    /** Master volume 0..1. */
+    val volume: Float = 0.8f,
+    val musicVolume: Float = 0.5f,
+    val sfxVolume: Float = 0.9f,
     val haptics: Boolean = true,
     val reduceMotion: Boolean = false,
     val theme: ThemeMode = ThemeMode.SYSTEM,
-    /** Show the "pass the device" curtain between human players in local games. */
+    /** Show the "pass the device" screen between human players in local games. */
     val passScreen: Boolean = true,
     val serverUrl: String = "",
+    /** The privacy note for online games was shown and accepted. */
+    val onlinePrivacyAccepted: Boolean = false,
     val playerName: String = "",
     val playerColor: Int = 0,
+    /** Accessibility: visible alternative controls (buttons) for the gestures. */
+    val altControls: Boolean = false,
+    /** Accessibility: larger touch targets on the board. */
+    val largeTargets: Boolean = false,
+    /** Accessibility: additional text scaling (1.0 = system default). */
+    val textScale: Float = 1.0f,
     /** Categories pre-selected in the setup wizard. */
     val defaultCategories: Set<Category> = Category.entries.toSet(),
+    /** Last used wizard values (pre-filled next time). */
     val lastAiCount: Int = 2,
     val lastAiLevel: AiLevel = AiLevel.MEDIUM,
     val lastRules: RuleConfig = RuleConfig(),
-    val lastLocalNames: List<String> = emptyList(),
-)
-
-@Serializable
-enum class GameMode { LOCAL, ONLINE, AI }
-
-/** A finished game in the history. */
-@Serializable
-data class HistoryEntry(
-    val timestamp: Long,
-    val mode: GameMode,
-    val players: List<HistoryPlayer>,
-    val rounds: Int,
-)
-
-@Serializable
-data class HistoryPlayer(
-    val name: String,
-    val ai: Boolean,
-    val score: Int,
-    val place: Int,
-    val correctPlacements: Int,
-    val placements: Int,
-    val correctDoubts: Int,
-    val doubts: Int,
-)
-
-/** Accumulated statistics per player name. */
-@Serializable
-data class Profile(
-    val name: String,
-    val ai: Boolean = false,
-    val games: Int = 0,
-    val wins: Int = 0,
-    val losses: Int = 0,
-    val totalPoints: Int = 0,
-    val bestScore: Int = 0,
-    val placements: Int = 0,
-    val correctPlacements: Int = 0,
-    val doubts: Int = 0,
-    val correctDoubts: Int = 0,
-    val finalResorts: Int = 0,
-    val correctFinalResorts: Int = 0,
-)
-
-@Serializable
-data class StatsData(
-    val profiles: Map<String, Profile> = emptyMap(),
-    val history: List<HistoryEntry> = emptyList(),
-    /** Question ids of recent games, used to avoid repeats. */
-    val recentQuestions: List<String> = emptyList(),
+    val lastDifficulties: Set<Int> = setOf(1, 2, 3),
+    val lastLocalPlayers: List<Player> = emptyList(),
+    val lastAiPlayers: List<Player> = emptyList(),
+    val lastMode: GameMode = GameMode.AI,
 )
 
 @Serializable
@@ -119,46 +99,17 @@ data class SavedGame(
     val mode: GameMode,
     val state: GameState,
     val savedAt: Long,
-)
-
-object StatsLogic {
-    const val MAX_HISTORY = 200
-    const val MAX_RECENT = 60
-
-    /** Pure function: adds a finished game to the statistics. */
-    fun record(data: StatsData, state: GameState, mode: GameMode, now: Long, ranking: List<Triple<Int, de.schaetzit.core.Player, Int>>): StatsData {
-        val profiles = data.profiles.toMutableMap()
-        val historyPlayers = ranking.map { (place, p, score) ->
-            val st = state.stats[p.id] ?: de.schaetzit.core.PlayerGameStats()
-            val ai = p.kind == de.schaetzit.core.PlayerKind.AI
-            val key = profileKey(p.name, ai)
-            val old = profiles[key] ?: Profile(p.name, ai)
-            profiles[key] = old.copy(
-                games = old.games + 1,
-                wins = old.wins + if (place == 1) 1 else 0,
-                losses = old.losses + if (place == 1) 0 else 1,
-                totalPoints = old.totalPoints + score,
-                bestScore = maxOf(old.bestScore, score),
-                placements = old.placements + st.placements,
-                correctPlacements = old.correctPlacements + st.correctPlacements,
-                doubts = old.doubts + st.doubts,
-                correctDoubts = old.correctDoubts + st.correctDoubts,
-                finalResorts = old.finalResorts + st.finalResorts,
-                correctFinalResorts = old.correctFinalResorts + st.correctFinalResorts,
-            )
-            HistoryPlayer(p.name, ai, score, place, st.correctPlacements, st.placements, st.correctDoubts, st.doubts)
-        }
-        val entry = HistoryEntry(now, mode, historyPlayers, state.totalRounds)
-        val recent = (state.deck + data.recentQuestions).distinct().take(MAX_RECENT)
-        return data.copy(
-            profiles = profiles,
-            history = (listOf(entry) + data.history).take(MAX_HISTORY),
-            recentQuestions = recent,
-        )
+    val schemaVersion: Int = SCHEMA_VERSION,
+) {
+    companion object {
+        /** Increase when GameState changes incompatibly; older saves are then discarded with a notice. */
+        const val SCHEMA_VERSION = 2
     }
-
-    fun profileKey(name: String, ai: Boolean) = (if (ai) "ai:" else "h:") + name.trim().lowercase()
 }
+
+/** Exported user data (settings + statistics). */
+@Serializable
+data class ExportData(val format: String = "schaetzit-export", val version: Int = 1, val settings: Settings, val stats: StatsData)
 
 class Repository(dir: File) {
     private val store = JsonStore(dir)
@@ -168,13 +119,17 @@ class Repository(dir: File) {
     var stats: StatsData = store.read("stats.json", StatsData.serializer()) ?: StatsData()
         private set
 
+    /** Set when an incompatible old save game was discarded (shown once in the menu). */
+    var discardedOldSave = false
+        private set
+
     fun updateSettings(f: (Settings) -> Settings) {
         settings = f(settings)
         store.write("settings.json", Settings.serializer(), settings)
     }
 
-    fun recordGame(state: GameState, mode: GameMode, ranking: List<Triple<Int, de.schaetzit.core.Player, Int>>) {
-        stats = StatsLogic.record(stats, state, mode, System.currentTimeMillis(), ranking)
+    fun recordGame(state: GameState, mode: GameMode, ranking: List<Triple<Int, Player, Int>>) {
+        stats = StatsLogic.record(stats, state, mode, System.currentTimeMillis(), ranking) { id -> QuestionDatabase.byId(id)?.category }
         store.write("stats.json", StatsData.serializer(), stats)
     }
 
@@ -188,12 +143,23 @@ class Repository(dir: File) {
         store.write("stats.json", StatsData.serializer(), stats)
     }
 
-    fun loadSavedGame(): SavedGame? = store.read("savegame.json", SavedGame.serializer())
-        ?.takeIf { it.state.phase != de.schaetzit.core.Phase.GAME_OVER }
+    /** Loads the save game; incompatible or unreadable saves are discarded (never a crash). */
+    fun loadSavedGame(): SavedGame? {
+        val raw = store.raw("savegame.json") ?: return null
+        val save = try { store.json.decodeFromString(SavedGame.serializer(), raw) } catch (e: Exception) { null }
+        if (save == null || save.schemaVersion != SavedGame.SCHEMA_VERSION || save.state.questionId?.let { QuestionDatabase.byId(it) == null } == true ||
+            save.state.deck.any { QuestionDatabase.byId(it) == null }) {
+            store.delete("savegame.json")
+            discardedOldSave = true
+            return null
+        }
+        return save.takeIf { it.state.phase != Phase.GAME_OVER }
+    }
 
     fun saveGame(game: SavedGame) = store.write("savegame.json", SavedGame.serializer(), game)
     fun deleteSavedGame() = store.delete("savegame.json")
     fun hasSavedGame() = loadSavedGame() != null
+    fun acknowledgeDiscardNotice() { discardedOldSave = false }
 
     /** Random token per device, used to reconnect to online rooms. */
     val deviceToken: String by lazy {
@@ -201,8 +167,15 @@ class Repository(dir: File) {
             ?: java.util.UUID.randomUUID().toString().also { store.write("token.json", String.serializer(), it) }
     }
 
-    fun resetAll() {
-        store.delete("stats.json"); store.delete("savegame.json"); store.delete("settings.json")
-        settings = Settings(); stats = StatsData()
+    fun exportJson(): String = store.json.encodeToString(ExportData.serializer(), ExportData(settings = settings, stats = stats))
+
+    /** Imports settings and statistics; returns false if the text is not a valid export. */
+    fun importJson(text: String): Boolean {
+        val data = try { store.json.decodeFromString(ExportData.serializer(), text) } catch (e: Exception) { return false }
+        if (data.format != "schaetzit-export") return false
+        settings = data.settings; stats = data.stats
+        store.write("settings.json", Settings.serializer(), settings)
+        store.write("stats.json", StatsData.serializer(), stats)
+        return true
     }
 }

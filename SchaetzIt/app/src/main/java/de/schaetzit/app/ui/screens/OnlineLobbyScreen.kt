@@ -52,16 +52,16 @@ import de.schaetzit.app.ui.theme.LocalPalette
 import de.schaetzit.app.ui.theme.Type
 import de.schaetzit.app.ui.theme.playerColor
 import de.schaetzit.app.ui.theme.tr
-import de.schaetzit.core.AiPersonas
-import de.schaetzit.core.ClientMessage
-import de.schaetzit.core.GameConfig
-import de.schaetzit.core.GameEngine
-import de.schaetzit.core.LobbySettings
-import de.schaetzit.core.Player
-import de.schaetzit.core.PlayerKind
-import de.schaetzit.core.QuestionDatabase
-import de.schaetzit.core.RoomCodes
-import de.schaetzit.core.RuleConfig
+import de.schaetzit.core.ai.AiPersonas
+import de.schaetzit.core.protocol.ClientMessage
+import de.schaetzit.core.model.GameConfig
+import de.schaetzit.core.engine.GameEngine
+import de.schaetzit.core.protocol.LobbySettings
+import de.schaetzit.core.model.Player
+import de.schaetzit.core.model.PlayerKind
+import de.schaetzit.core.questions.QuestionDatabase
+import de.schaetzit.core.protocol.RoomCodes
+import de.schaetzit.core.model.RuleConfig
 import kotlin.random.Random
 
 @Composable
@@ -172,7 +172,7 @@ private fun Lobby(vm: AppViewModel, client: OnlineClient) {
                 clipboard.setText(AnnotatedString(r.code))
             }
             GlossyButton(tr("Teilen", "Share"), Modifier.weight(1f), color = p.accent3, textColor = Color.White, icon = Icons.Default.Share, height = 46.dp) {
-                val text = if (lang == de.schaetzit.core.Lang.DE) "Spiel mit mir Schätz it! – Raumcode: ${r.code}" else "Play Schätz it! with me – room code: ${r.code}"
+                val text = if (lang == de.schaetzit.core.model.Lang.DE) "Spiel mit mir Schätz it! – Raumcode: ${r.code}" else "Play Schätz it! with me – room code: ${r.code}"
                 val intent = android.content.Intent(android.content.Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(android.content.Intent.EXTRA_TEXT, text) }
                 context.startActivity(android.content.Intent.createChooser(intent, null))
             }
@@ -242,8 +242,8 @@ private fun Lobby(vm: AppViewModel, client: OnlineClient) {
     lastError?.let { Text(errorText(it, lang), style = Type.smallBold, color = p.bad) }
 }
 
-fun errorText(code: String, lang: de.schaetzit.core.Lang): String {
-    val de = lang == de.schaetzit.core.Lang.DE
+fun errorText(code: String, lang: de.schaetzit.core.model.Lang): String {
+    val de = lang == de.schaetzit.core.model.Lang.DE
     return when (code) {
         "room_not_found" -> if (de) "Raum nicht gefunden. Code prüfen." else "Room not found. Check the code."
         "already_started" -> if (de) "Das Spiel in diesem Raum läuft bereits." else "The game in this room has already started."

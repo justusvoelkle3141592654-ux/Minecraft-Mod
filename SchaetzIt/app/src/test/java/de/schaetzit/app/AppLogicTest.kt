@@ -1,19 +1,19 @@
 package de.schaetzit.app
 
-import de.schaetzit.app.data.GameMode
+import de.schaetzit.core.stats.GameMode
 import de.schaetzit.app.data.Repository
 import de.schaetzit.app.data.SavedGame
-import de.schaetzit.app.data.StatsData
-import de.schaetzit.app.data.StatsLogic
+import de.schaetzit.core.stats.StatsData
+import de.schaetzit.core.stats.StatsLogic
 import de.schaetzit.app.data.ThemeMode
 import de.schaetzit.app.game.createEngine
 import de.schaetzit.app.online.OnlineClient
 import de.schaetzit.app.ui.board.Format
-import de.schaetzit.core.GameConfig
-import de.schaetzit.core.Lang
-import de.schaetzit.core.Player
-import de.schaetzit.core.PlayerKind
-import de.schaetzit.core.QuestionDatabase
+import de.schaetzit.core.model.GameConfig
+import de.schaetzit.core.model.Lang
+import de.schaetzit.core.model.Player
+import de.schaetzit.core.model.PlayerKind
+import de.schaetzit.core.questions.QuestionDatabase
 import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
@@ -102,7 +102,7 @@ class AppLogicTest {
     }
 
     @Test fun everyCategoryHasALabelInBothLanguages() {
-        de.schaetzit.core.Category.entries.forEach {
+        de.schaetzit.core.model.Category.entries.forEach {
             assertTrue(Format.category(it, Lang.DE).isNotBlank())
             assertTrue(Format.category(it, Lang.EN).isNotBlank())
         }

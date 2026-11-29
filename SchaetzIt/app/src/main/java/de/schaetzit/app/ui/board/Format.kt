@@ -1,8 +1,8 @@
 package de.schaetzit.app.ui.board
 
-import de.schaetzit.core.Category
-import de.schaetzit.core.Lang
-import de.schaetzit.core.Question
+import de.schaetzit.core.model.Category
+import de.schaetzit.core.model.Lang
+import de.schaetzit.core.model.Question
 import java.text.NumberFormat
 import java.util.Locale
 import kotlin.math.abs

@@ -37,7 +37,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import de.schaetzit.app.AppViewModel
 import de.schaetzit.app.BuildConfigInfo
-import de.schaetzit.app.data.Profile
+import de.schaetzit.core.stats.Profile
 import de.schaetzit.app.data.ThemeMode
 import de.schaetzit.app.ui.board.Format
 import de.schaetzit.app.ui.components.BlockView
@@ -51,9 +51,9 @@ import de.schaetzit.app.ui.theme.LocalLang
 import de.schaetzit.app.ui.theme.LocalPalette
 import de.schaetzit.app.ui.theme.Type
 import de.schaetzit.app.ui.theme.tr
-import de.schaetzit.core.BlockColor
-import de.schaetzit.core.Lang
-import de.schaetzit.core.QuestionDatabase
+import de.schaetzit.core.model.BlockColor
+import de.schaetzit.core.model.Lang
+import de.schaetzit.core.questions.QuestionDatabase
 import java.text.DateFormat
 import java.util.Date
 
@@ -136,9 +136,9 @@ fun StatsScreen(vm: AppViewModel) {
             stats.history.take(30).forEach { e ->
                 Column(Modifier.padding(vertical = 6.dp)) {
                     Text(df.format(Date(e.timestamp)) + " · " + when (e.mode) {
-                        de.schaetzit.app.data.GameMode.AI -> tr("gegen KI", "vs. AI")
-                        de.schaetzit.app.data.GameMode.LOCAL -> tr("ein Gerät", "one device")
-                        de.schaetzit.app.data.GameMode.ONLINE -> "online"
+                        de.schaetzit.core.stats.GameMode.AI -> tr("gegen KI", "vs. AI")
+                        de.schaetzit.core.stats.GameMode.LOCAL -> tr("ein Gerät", "one device")
+                        de.schaetzit.core.stats.GameMode.ONLINE -> "online"
                     }, style = Type.small, color = p.muted)
                     Text(e.players.sortedBy { it.place }.joinToString("  ") { "${it.place}. ${it.name} ${it.score}" }, style = Type.bodyBold, color = p.onSurface)
                 }
