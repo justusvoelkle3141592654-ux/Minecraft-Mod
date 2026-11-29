@@ -1,8 +1,11 @@
 package de.schaetzit.server
 
+import de.schaetzit.core.protocol.Protocol
+import de.schaetzit.core.questions.QuestionDatabase
+import io.ktor.http.ContentType
 import io.ktor.server.application.Application
-import io.ktor.server.application.install
 import io.ktor.server.application.call
+import io.ktor.server.application.install
 import io.ktor.server.engine.embeddedServer
 import io.ktor.server.netty.Netty
 import io.ktor.server.response.respondText
@@ -17,17 +20,23 @@ import io.ktor.websocket.Frame
 import io.ktor.websocket.readText
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import org.slf4j.LoggerFactory
 import java.time.Duration
 
 private class WsConnection(private val session: WebSocketServerSession) : Connection {
     override suspend fun send(text: String) = session.send(Frame.Text(text))
 }
 
-fun Application.schaetzItModule(manager: RoomManager = RoomManager()) {
+/**
+ * Ktor module. Heartbeat: the server pings every 10 s; a client that does not answer within
+ * 30 s is disconnected and marked offline.
+ */
+fun Application.schaetzItModule(managerFactory: (kotlinx.coroutines.CoroutineScope) -> RoomManager = { RoomManager(it) }) {
+    val manager = managerFactory(this)
     install(WebSockets) {
-        pingPeriod = Duration.ofSeconds(15)
+        pingPeriod = Duration.ofSeconds(10)
         timeout = Duration.ofSeconds(30)
-        maxFrameSize = 512 * 1024
+        maxFrameSize = 1024 * 1024
     }
     launch {
         while (true) {
@@ -37,6 +46,12 @@ fun Application.schaetzItModule(manager: RoomManager = RoomManager()) {
     }
     routing {
         get("/") { call.respondText("Schätz it! server OK") }
+        get("/health") {
+            call.respondText(
+                """{"status":"ok","protocol":${Protocol.VERSION},"rooms":${manager.roomCount()},"questions":${QuestionDatabase.all().size}}""",
+                ContentType.Application.Json,
+            )
+        }
         webSocket("/ws") {
             val conn = WsConnection(this)
             try {
@@ -52,5 +67,6 @@ fun Application.schaetzItModule(manager: RoomManager = RoomManager()) {
 
 fun main() {
     val port = System.getenv("PORT")?.toIntOrNull() ?: 8080
+    LoggerFactory.getLogger("SchaetzItServer").info("Schätz it! server starting on port {} (protocol {}, {} questions)", port, Protocol.VERSION, QuestionDatabase.all().size)
     embeddedServer(Netty, port = port, host = "0.0.0.0") { schaetzItModule() }.start(wait = true)
 }
