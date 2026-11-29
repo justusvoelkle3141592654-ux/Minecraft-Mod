@@ -102,20 +102,21 @@ class OnlineClient(private val scope: CoroutineScope, private val token: String)
         ws = http.newWebSocket(request, object : WebSocketListener() {
             override fun onOpen(webSocket: WebSocket, response: Response) {
                 attempts = 0
-                conn.value = ConnState.CONNECTED
                 val code = room.value?.code ?: joinCode
                 val msg = when {
                     code != null -> ClientMessage.Join(code, name, color, token, seq = nextSeq())
                     wantCreate -> ClientMessage.Create(name, color, token, seq = nextSeq())
                     else -> null
                 }
-                msg?.let { webSocket.send(Protocol.encode(it)) }
+                // "Connected" only once the server has (re-)admitted us (Welcome), so no intent
+                // can be sent in the gap between socket open and join.
+                if (msg == null) conn.value = ConnState.CONNECTED else webSocket.send(Protocol.encode(msg))
             }
 
             override fun onMessage(webSocket: WebSocket, text: String) {
                 val m = try { Protocol.decodeServer(text) } catch (e: Exception) { return }
                 when (m) {
-                    is ServerMessage.Welcome -> { myId.value = m.you; room.value = m.room; joinCode = m.room.code; wantCreate = false }
+                    is ServerMessage.Welcome -> { myId.value = m.you; room.value = m.room; joinCode = m.room.code; wantCreate = false; conn.value = ConnState.CONNECTED }
                     is ServerMessage.Room -> room.value = m.room
                     is ServerMessage.State -> {
                         val cur = state.value

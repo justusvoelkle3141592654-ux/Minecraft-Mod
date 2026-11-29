@@ -17,7 +17,7 @@ Grundlage: offizielle Spielanleitung „Schätz it“, moses. Verlag, Art.-Nr. 9
 | Zweifel unberechtigt: Zweifler −1, Person davor +2 | `pointsWrongDoubt = -1`, `pointsDoubtedButCorrect = 2` |
 | Nach dem 9. Begriff: ein letztes Mal anzweifeln; angezweifelte Person prüft heimlich; bei falscher Reihe darf neu sortiert werden, +1 bei Erfolg | `finalDoubt = true`, Phase `FINAL_RESORT`, `pointsFinalResort = 1` |
 | Nächste Runde beginnt die Person links vom letzten Beginner | `GameEngine.nextRound` |
-| Spielende, wenn jeder einmal begonnen hat; mehr Durchgänge möglich | `cycles` (1–3 im Assistenten) |
+| Spielende, wenn jeder einmal begonnen hat; mehr Durchgänge möglich | `cycles` (1–5 im Assistenten, Standard 1) |
 | Gleichstand = geteilter Sieg | `GameEngine.winners/ranking` |
 | Stapel nach Schwierigkeit vorsortiert | Deck wird nach Schwierigkeit sortiert (leicht zuerst) |
 
@@ -31,6 +31,17 @@ Grundlage: offizielle Spielanleitung „Schätz it“, moses. Verlag, Art.-Nr. 9
 | „Heimliches Prüfen“ beim letzten Zweifel | Die App prüft automatisch und zeigt nur „korrekt/falsch“ an; die Lösung bleibt verdeckt. | – |
 | Zählweise „richtige Schätzung“ für die Statistik | Ein gelegtes Klötzchen steht relativ zu allen anderen richtig. | – |
 | Farbzuordnung der Klötzchen zu den Begriffen | Pro Karte zufällig, aber fest. | – |
-| Kartenanzahl | Die Originalkarten werden nicht verwendet; eigene Datenbank mit 62 Karten. | `tools/build_questions.py` |
+| Kartenanzahl | Die Originalkarten werden nicht verwendet; eigene Datenbank mit 498 Karten (je 9–12 Begriffe, pro Runde werden 9 gezogen). | `tools/build_questions.py` |
 
 Alle Punktwerte stehen in `RuleConfig` und lassen sich zentral ändern.
+
+## Abweichung zur Spezifikation (Masterprompt V2, Abschnitt 5.4)
+
+Die Spezifikation (5.4, Punkt 2) sagt „Schätzen (nur bei Durchwinken)“, d. h. nach einem Zweifel endet der Zug ohne neuen Begriff. Die gedruckte Anleitung
+sagt dagegen, dass die Person nach dem Zweifeln (berechtigt oder nicht) **anschließend den
+nächsten Begriff einordnet**. Die App folgt der Anleitung: nach dem Zweifel geht es über
+`CORRECT_BLOCKS` bzw. `CLOSE_AFTER_WRONG_DOUBT` → `ADVANCE` → `PLACE` weiter.
+
+## Nicht umgesetzt
+
+- Tiebreak-Karte des Originals: Bei Gleichstand gibt es einen geteilten Sieg.

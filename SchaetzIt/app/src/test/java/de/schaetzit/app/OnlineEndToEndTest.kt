@@ -18,6 +18,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.launch
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
@@ -52,10 +53,15 @@ class OnlineEndToEndTest {
         server.stop(100, 500)
     }
 
+    /** Server error codes received by any client (shown when a wait times out). */
+    private val errors = java.util.concurrent.ConcurrentLinkedQueue<String>()
+
+    private fun watch(c: OnlineClient) = c.also { cl -> scope.launch { cl.errors.collect { errors += it } } }
+
     private fun waitFor(timeoutMs: Long = 15_000, what: String, cond: () -> Boolean) {
         val end = System.currentTimeMillis() + timeoutMs
         while (!cond()) {
-            if (System.currentTimeMillis() > end) throw AssertionError("timeout waiting for $what")
+            if (System.currentTimeMillis() > end) throw AssertionError("timeout waiting for $what; server errors: $errors")
             Thread.sleep(20)
         }
     }
@@ -65,12 +71,12 @@ class OnlineEndToEndTest {
     /** Creates a room with three humans and optionally one server AI, then starts the game. */
     private fun setup(withAi: Boolean, autopilotSeconds: Int = 60): List<OnlineSession> {
         val url = "127.0.0.1:$port"
-        val ca = OnlineClient(scope, "token-a")
+        val ca = watch(OnlineClient(scope, "token-a"))
         ca.create(url, "Anna", 0)
         waitFor(what = "room created") { ca.room.value != null }
         val code = ca.room.value!!.code
-        val cb = OnlineClient(scope, "token-b").also { it.join(url, code, "Ben", 1) }
-        val cc = OnlineClient(scope, "token-c").also { it.join(url, code, "Cem", 2) }
+        val cb = watch(OnlineClient(scope, "token-b")).also { it.join(url, code, "Ben", 1) }
+        val cc = watch(OnlineClient(scope, "token-c")).also { it.join(url, code, "Cem", 2) }
         waitFor(what = "joined") { ca.room.value!!.members.size == 3 && cb.room.value != null && cc.room.value != null }
         val ai = if (withAi) listOf(de.schaetzit.core.model.Player("ai-x", "Prof. Pixel", 3, PlayerKind.AI, "professor")) else emptyList()
         ca.updateSettings(LobbySettings(aiPlayers = ai, autopilotSeconds = autopilotSeconds, aiSpeed = 0.0))
@@ -130,6 +136,7 @@ class OnlineEndToEndTest {
         repeat(12) { step(sessions, rnd) }
         val dropped = sessions[1]
         dropped.client.simulateDrop()
+        waitFor(what = "drop detected", timeoutMs = 5_000) { dropped.client.conn.value != ConnState.CONNECTED }
         waitFor(what = "reconnected", timeoutMs = 20_000) {
             dropped.client.conn.value == ConnState.CONNECTED && dropped.client.room.value?.members?.all { it.connected } == true
         }

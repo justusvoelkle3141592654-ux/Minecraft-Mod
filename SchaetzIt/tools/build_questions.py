@@ -19,6 +19,12 @@ import random
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+# Card IDs that were checked by hand against their source (one ID per line, '#' = comment).
+_VERIFIED_FILE = os.path.join(ROOT, "tools", "verified_ids.txt")
+VERIFIED = set()
+if os.path.exists(_VERIFIED_FILE):
+    with open(_VERIFIED_FILE, encoding="utf-8") as fh:
+        VERIFIED = {ln.split("#")[0].strip() for ln in fh if ln.split("#")[0].strip()}
 OUT = os.path.join(ROOT, "questions")
 sys.path.insert(0, os.path.dirname(__file__))
 
@@ -108,7 +114,7 @@ class Builder:
             "question": question, "from": labels[0], "to": labels[1],
             "order": order, "unit": unit, "items": out_items,
             "source": dict(source, retrievedAt=RETRIEVED),
-            "verification": "needs-review", "version": 1,
+            "verification": "verified" if cid in VERIFIED else "needs-review", "version": 1,
         }
         if years:
             entry["years"] = True

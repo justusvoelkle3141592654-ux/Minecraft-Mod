@@ -252,7 +252,7 @@ private fun ModeStep(w: WizardState, vm: AppViewModel, serverConfigured: Boolean
 }
 
 @Composable
-private fun nameField(value: String, onChange: (String) -> Unit, modifier: Modifier) {
+private fun NameField(value: String, onChange: (String) -> Unit, modifier: Modifier) {
     val p = LocalPalette.current
     OutlinedTextField(
         value = value, onValueChange = { onChange(it.take(16)) }, singleLine = true, modifier = modifier,
@@ -283,7 +283,7 @@ private fun PlayersStep(w: WizardState) {
     w.humans.forEachIndexed { i, pl ->
         Panel(Modifier.fillMaxWidth().padding(vertical = 5.dp), padding = 12.dp) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                nameField(pl.name, { v -> w.humans[i] = pl.copy(name = v) }, Modifier.weight(1f))
+                NameField(pl.name, { v -> w.humans[i] = pl.copy(name = v) }, Modifier.weight(1f))
                 val canRemove = w.mode == GameMode.LOCAL && w.humans.size > 1 && w.humans.size + w.ais.size > RuleConfig.MIN_PLAYERS
                 if (canRemove) IconButton(onClick = { w.humans.removeAt(i) }) { Icon(Icons.Default.Close, tr("Entfernen", "Remove"), tint = p.muted) }
             }

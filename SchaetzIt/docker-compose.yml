@@ -1,0 +1,12 @@
+# Schätz it! Online-Server per Docker Compose.
+# Vorher: ./gradlew :server:fatJar
+# Start:  docker compose up -d     Stopp: docker compose down
+services:
+  schaetzit-server:
+    build: ./server
+    image: schaetzit-server:2.0.0
+    restart: unless-stopped
+    environment:
+      - PORT=8080
+    ports:
+      - "8080:8080"

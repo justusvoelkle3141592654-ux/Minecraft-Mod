@@ -1,0 +1,2 @@
+# Karten-IDs, die von Hand gegen ihre Quelle geprüft wurden (eine ID pro Zeile).
+# Danach: python3 tools/build_questions.py
