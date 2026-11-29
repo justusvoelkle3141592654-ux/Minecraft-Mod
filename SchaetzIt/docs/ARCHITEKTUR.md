@@ -84,4 +84,9 @@ server (JVM)   Ktor-WebSocket-Relay mit Raumverwaltung                → JUnit-
 | Protokoll-Serialisierung, Raumcodes | `ProtocolTest.kt` |
 | Server: Räume, Rechte, Versionen, Reconnect, Host-Wechsel, WebSocket | `server/src/test/.../RoomManagerTest.kt` |
 | App: Speicherung, Statistik, Formatierung, URLs | `app/src/test/.../AppLogicTest.kt` |
-| Online Ende-zu-Ende über echten Server: komplette Partie, Netzabbruch, Host-Wechsel | `app/src/test/.../OnlineEndToEndTest.kt` |
+| Online Ende-zu-Ende über echten Server: komplette Partie, Netzabbruch, Host-Wechsel + Autopilot | `app/src/test/.../OnlineEndToEndTest.kt` |
+| Echte Compose-Oberfläche (Robolectric): Rundenaufbau und erster Zug ausschließlich per Gesten (Karte ziehen, Halter drehen, einschieben, Balken auflegen, Karte schieben, Klötzchen ziehen, anzweifeln), Screenshots aller Bildschirme nach `app/build/screenshots/` | `app/src/test/.../UiFlowTest.kt` |
+
+Hinweis: Ein Test auf einem echten Gerät bzw. hardwarebeschleunigten Emulator stand in der
+Entwicklungsumgebung nicht zur Verfügung (kein KVM). Die Oberfläche wurde mit Robolectric
+gerendert und bedient.

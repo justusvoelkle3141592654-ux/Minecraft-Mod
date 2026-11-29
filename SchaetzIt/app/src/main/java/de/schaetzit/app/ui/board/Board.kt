@@ -58,6 +58,7 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
+import androidx.compose.ui.platform.testTag
 import de.schaetzit.app.audio.Sfx
 import de.schaetzit.app.audio.SoundEngine
 import de.schaetzit.app.ui.components.BlockView
@@ -98,8 +99,9 @@ class BoardGeometry(val w: Float, val h: Float, private val density: Float) {
     val rowH = (cardWindow.height * 0.64f / 9f).coerceIn(dp(17f), dp(36f))
     val headerH = cardWindow.height - rowH * 9
     val sliver = dp(12f)
-    val deckW = minOf(w * 0.42f, (rail.height + tray.height + bottomH) * 0.9f)
-    val deck = Rect(w / 2 - deckW / 2, rail.top, w / 2 + deckW / 2, h - gap)
+    private val deckH = (h - rail.top - gap * 2)
+    val deckW = minOf(w * 0.42f, deckH * 0.72f)
+    val deck = Rect(w / 2 - deckW / 2, h - gap - deckW / 0.72f, w / 2 + deckW / 2, h - gap)
 
     fun railSlot(index: Int, count: Int): Offset {
         val spacing = block * 1.07f
@@ -151,13 +153,30 @@ fun Board(
     onBlockInfo: (Int) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val onActionState = rememberUpdatedState(onAction)
+    val onCardOutState = rememberUpdatedState(onCardOut)
+    val onBlockInfoState = rememberUpdatedState(onBlockInfo)
+    BoardImpl(state, question, canAct, sound, { onActionState.value(it) }, { onCardOutState.value() }, { onBlockInfoState.value(it) }, modifier)
+}
+
+@Composable
+private fun BoardImpl(
+    state: GameState,
+    question: Question?,
+    canAct: Boolean,
+    sound: SoundEngine,
+    onAction: (GameAction) -> Boolean,
+    onCardOut: () -> Unit,
+    onBlockInfo: (Int) -> Unit,
+    modifier: Modifier,
+) {
     val p = LocalPalette.current
     val lang = LocalLang.current
     val reduce = LocalReduceMotion.current
     val scope = rememberCoroutineScope()
-    val me = state.currentPlayer.id
     val st by rememberUpdatedState(state)
     val act by rememberUpdatedState(canAct)
+    fun me() = st.currentPlayer.id
 
     BoxWithConstraints(modifier.fillMaxSize()) {
         val density = LocalDensity.current.density
@@ -208,6 +227,7 @@ fun Board(
             Modifier
                 .offset { IntOffset(g.holder.left.roundToInt(), g.holder.top.roundToInt()) }
                 .size(g.holder.width.toDp(), g.holder.height.toDp())
+                .testTag("holder")
                 .graphicsLayer {
                     rotationY = rotation.value
                     cameraDistance = 14f * density
@@ -232,14 +252,14 @@ fun Board(
                             val s = st
                             if (mode == 1) {
                                 val delta = abs(rotation.value - startRot)
-                                if (delta > 70f && onAction(GameAction.FlipHolder(me))) { sound.play(Sfx.FLIP); sound.haptic() }
+                                if (delta > 70f && onAction(GameAction.FlipHolder(me()))) { sound.play(Sfx.FLIP); sound.haptic() }
                                 flipDragging = false
                             }
                             if (mode == 2) {
                                 val step = if (s.phase == Phase.REVEAL_FIRST) g.headerH + 2 * g.rowH - g.sliver else g.rowH
                                 if (cardLift.value > step * 0.45f) {
                                     if (s.phase == Phase.ROUND_END) { sound.play(Sfx.WHOOSH); onCardOut() }
-                                    else if (onAction(GameAction.AdvanceCard(me))) { sound.play(Sfx.SLIDE); sound.haptic() }
+                                    else if (onAction(GameAction.AdvanceCard(me()))) { sound.play(Sfx.SLIDE); sound.haptic() }
                                 }
                                 pushDragging = false
                             }
@@ -280,6 +300,7 @@ fun Board(
                 .zIndex(5f)
                 .offset { IntOffset((beamPos.value.x + (g.control.width - beamW) * 0f).roundToInt(), beamPos.value.y.roundToInt()) }
                 .size(beamW.toDp(), g.ctrlH.toDp())
+                .testTag("beam")
                 .pointerInput(beamDraggable) {
                     if (!beamDraggable) return@pointerInput
                     detectDragGestures(
@@ -290,14 +311,14 @@ fun Board(
                             if (beamOnWindow(s)) {
                                 val dist = hypot(pos.x - g.control.left, pos.y - g.control.top)
                                 if (dist > g.ctrlH * 1.2f) {
-                                    val a = if (s.phase == Phase.FINAL_RESORT) GameAction.RevealFinal(me) else GameAction.Doubt(me)
+                                    val a = if (s.phase == Phase.FINAL_RESORT) GameAction.RevealFinal(me()) else GameAction.Doubt(me())
                                     if (onAction(a)) { sound.play(Sfx.DRUMROLL); sound.haptic(true) }
                                 }
                             } else {
                                 val center = Offset(pos.x + beamW / 2, pos.y + g.ctrlH / 2)
                                 val zone = g.control.inflate(g.ctrlH * 1.1f)
                                 if (zone.contains(center)) {
-                                    if (onAction(GameAction.CloseWindow(me))) { sound.play(Sfx.SNAP); sound.haptic() }
+                                    if (onAction(GameAction.CloseWindow(me()))) { sound.play(Sfx.SNAP); sound.haptic() }
                                     else sound.play(Sfx.FAIL)
                                 }
                             }
@@ -318,7 +339,7 @@ fun Board(
             val deckDraggable = act && state.phase == Phase.DRAW_CARD
             val handDraggable = act && state.phase == Phase.INSERT_CARD
             Box(
-                Modifier.zIndex(6f)
+                Modifier.zIndex(25f)
                     .offset { IntOffset(g.deck.left.roundToInt(), g.deck.top.roundToInt()) }
                     .size(g.deck.width.toDp(), g.deck.height.toDp()),
             ) {
@@ -330,9 +351,10 @@ fun Board(
                 val inHand = state.phase != Phase.DRAW_CARD
                 val baseY = if (inHand) g.deck.top - g.deck.height * 0.18f else g.deck.top
                 Box(
-                    Modifier.zIndex(7f)
+                    Modifier.zIndex(26f)
                         .offset { IntOffset((g.deck.left + handCard.value.x).roundToInt(), (baseY + handCard.value.y).roundToInt()) }
                         .size(g.deck.width.toDp(), g.deck.height.toDp())
+                        .testTag("handcard")
                         .graphicsLayer {
                             val lift = (-handCard.value.y / g.deck.height).coerceIn(0f, 1f)
                             scaleX = 1f + lift * 0.06f; scaleY = 1f + lift * 0.06f
@@ -346,9 +368,9 @@ fun Board(
                                 onDragEnd = {
                                     val dy = handCard.value.y
                                     if (deckDraggable && dy < -g.deck.height * 0.35f) {
-                                        if (onAction(GameAction.DrawCard(me))) { sound.play(Sfx.WHOOSH); sound.haptic() }
+                                        if (onAction(GameAction.DrawCard(me()))) { sound.play(Sfx.WHOOSH); sound.haptic() }
                                     } else if (handDraggable && baseY + dy < g.holder.bottom - g.deck.height * 0.1f) {
-                                        if (onAction(GameAction.InsertCard(me))) { sound.play(Sfx.SLIDE); sound.haptic() }
+                                        if (onAction(GameAction.InsertCard(me()))) { sound.play(Sfx.SLIDE); sound.haptic() }
                                     }
                                     handDragging = false
                                 },
@@ -376,7 +398,8 @@ private fun RailAndTray(g: BoardGeometry, state: GameState, q: Question?) {
     Box(
         Modifier
             .offset { IntOffset(g.rail.left.roundToInt(), g.rail.top.roundToInt()) }
-            .size(g.rail.width.toDp(), g.rail.height.toDp()),
+            .size(g.rail.width.toDp(), g.rail.height.toDp())
+            .testTag("rail"),
     ) {
         Canvas(Modifier.fillMaxSize()) {
             val r = CornerRadius(size.height * 0.3f)
@@ -399,7 +422,7 @@ private fun RailAndTray(g: BoardGeometry, state: GameState, q: Question?) {
             drawPath(path, Color.White.copy(alpha = 0.16f))
         }
         if (q != null) {
-            Row(Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 2.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+            Row(Modifier.fillMaxWidth().padding(start = 22.dp, end = 22.dp, top = 5.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                 Text(q.from.get(lang), style = Type.smallBold.copy(fontSize = 11.sp), color = Color(0xFFFFE14D))
                 Text(q.to.get(lang) + " ➜", style = Type.smallBold.copy(fontSize = 11.sp), color = Color(0xFFFFE14D))
             }
@@ -615,7 +638,6 @@ private fun BlockLayer(
     var dragCenter by remember { mutableStateOf(Offset.Zero) }
     val st by rememberUpdatedState(state)
     val act by rememberUpdatedState(canAct)
-    val me = state.currentPlayer.id
     val hasCard = state.itemColors.size == 9
 
     // arrangement shown on the rail (with a gap while dragging)
@@ -657,6 +679,7 @@ private fun BlockLayer(
             Modifier
                 .zIndex(if (isDragged) 20f else if (onRail) 9f else 8f)
                 .offset { IntOffset(pos.value.x.roundToInt(), pos.value.y.roundToInt()) }
+                .testTag("block_$item")
                 .graphicsLayer {
                     val s = if (isDragged) 1.18f else 1f
                     scaleX = s; scaleY = s
@@ -678,7 +701,7 @@ private fun BlockLayer(
                             val without = s.arrangement - item
                             if (g.nearRail(dragCenter.y)) {
                                 val idx = g.insertIndex(dragCenter.x, without.size)
-                                if (onAction(GameAction.PlaceBlock(me, item, idx))) { sound.play(Sfx.SNAP); sound.haptic() }
+                                if (onAction(GameAction.PlaceBlock(s.currentPlayer.id, item, idx))) { sound.play(Sfx.SNAP); sound.haptic() }
                             }
                             dragItem = null
                         },

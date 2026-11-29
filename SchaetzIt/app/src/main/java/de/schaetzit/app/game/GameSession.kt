@@ -40,6 +40,8 @@ abstract class GameSession(val mode: GameMode, protected val scope: CoroutineSco
     val lastError = MutableStateFlow<String?>(null)
     /** When true, computer players wait (e.g. while the UI shows a dramatic reveal). */
     val holdAi = MutableStateFlow(false)
+    /** Incremented to make the AI loop re-evaluate without a state change (e.g. autopilot timers). */
+    protected val aiTrigger = MutableStateFlow(0)
     var reduceMotion = false
     private var aiJob: Job? = null
     private var recorded = false
@@ -57,7 +59,7 @@ abstract class GameSession(val mode: GameMode, protected val scope: CoroutineSco
     protected fun startAiLoop() {
         aiJob?.cancel()
         aiJob = scope.launch {
-            kotlinx.coroutines.flow.combine(state, holdAi) { s, h -> s to h }.collectLatest { (s, hold) ->
+            kotlinx.coroutines.flow.combine(state, holdAi, aiTrigger) { s, h, _ -> s to h }.collectLatest { (s, hold) ->
                 if (s == null || hold || !runsAi || s.phase == Phase.GAME_OVER) return@collectLatest
                 val p = s.currentPlayer
                 if (!shouldAutoPlay(s, p.id)) return@collectLatest
@@ -154,6 +156,7 @@ class OnlineSession(
     override val runsAi get() = isHost
     private val offlineSince = HashMap<String, Long>()
     @Volatile private var confirmed: GameState? = null
+    private var autopiloted: Set<String> = emptySet()
 
     init {
         scope.launch {
@@ -187,8 +190,9 @@ class OnlineSession(
                 room.members.forEach { m ->
                     if (m.connected) offlineSince.remove(m.id) else offlineSince.putIfAbsent(m.id, now)
                 }
-                // Re-trigger AI loop evaluation (host might have changed).
-                state.value?.let { holdAi.value = holdAi.value }
+                // Re-evaluate the AI loop only when the set of autopiloted players changes.
+                val eligible = room.members.filter { !it.connected && offlineSeconds(it.id) >= autopilotSeconds }.map { it.id }.toSet()
+                if (eligible != autopiloted) { autopiloted = eligible; aiTrigger.value++ }
             }
         }
         scope.launch { client.room.collect { startAiLoop() } }

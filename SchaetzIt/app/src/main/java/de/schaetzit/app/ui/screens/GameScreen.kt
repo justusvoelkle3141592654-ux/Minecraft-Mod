@@ -317,6 +317,8 @@ private fun hintText(state: GameState, q: Question?, canAct: Boolean, session: G
             Phase.PLACE -> tr("schätzt und setzt ein Klötzchen", "is estimating and placing a block")
             Phase.DECIDE -> tr("überlegt: anzweifeln oder durchwinken?", "is thinking: doubt or wave through?")
             Phase.CORRECT_BLOCKS -> tr("sortiert die Klötzchen richtig", "is sorting the blocks correctly")
+            Phase.CLOSE_AFTER_WRONG_DOUBT -> tr("legt den Holzbalken zurück", "is putting the beam back")
+            Phase.ADVANCE -> tr("schiebt die Karte weiter", "is pushing the card on")
             Phase.FINAL_RESORT -> tr("sortiert neu", "is re-sorting")
             Phase.ROUND_END -> tr("zieht die Karte heraus", "is pulling out the card")
             else -> ""

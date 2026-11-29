@@ -141,7 +141,7 @@ fun GlossyButton(
                 },
         )
         Row(
-            Modifier.matchParentSize().offset(y = (5f - depth).dp).padding(horizontal = 20.dp),
+            Modifier.align(Alignment.Center).heightIn(min = height).offset(y = (5f - depth).dp).padding(horizontal = 20.dp),
             horizontalArrangement = Arrangement.Center,
             verticalAlignment = Alignment.CenterVertically,
         ) {
